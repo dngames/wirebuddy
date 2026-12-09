@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T21:30:43.769Z",
-  "summary": "4/4 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
+  "generatedAt": "2026-12-09T21:44:09.989Z",
+  "summary": "4/4 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "v0584-static-fd4be14a",
+      "currentJobId": "v0584-static-a94f22d2",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 423.3,
-      "lastSeen": "2026-12-09T21:30:39.895Z"
+      "lastSeen": "2026-12-09T21:44:06.759Z"
     },
     {
       "id": "p1-gpu-1",
@@ -49,7 +49,7 @@
         "nvidia"
       ],
       "diskFreeGb": 53.8,
-      "lastSeen": "2026-12-09T21:30:42.451Z"
+      "lastSeen": "2026-12-09T21:44:08.674Z"
     },
     {
       "id": "p1-gpu-2",
@@ -72,7 +72,7 @@
         "nvidia"
       ],
       "diskFreeGb": 374.3,
-      "lastSeen": "2026-12-09T21:30:22.667Z"
+      "lastSeen": "2026-12-09T21:44:00.269Z"
     },
     {
       "id": "win-dev",
@@ -99,8 +99,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 182.1,
-      "lastSeen": "2026-12-09T21:30:38.974Z"
+      "diskFreeGb": 179.9,
+      "lastSeen": "2026-12-09T21:44:05.719Z"
     }
   ],
   "running": [
@@ -110,7 +110,7 @@
       "machine": "p1-gpu-1"
     },
     {
-      "id": "v0584-static-fd4be14a",
+      "id": "v0584-static-a94f22d2",
       "project": "tinytour",
       "machine": "i5-hub"
     },
@@ -120,26 +120,7 @@
       "machine": "win-dev"
     }
   ],
-  "waiting": [
-    {
-      "id": "v0584-static-a94f22d2",
-      "project": "tinytour",
-      "target": "i5-hub",
-      "reason": "Pinned to i5-hub, which is busy with v0584-static-fd4be14a; other machines will not take it"
-    },
-    {
-      "id": "v0584-static-9f20f950",
-      "project": "tinytour",
-      "target": "i5-hub",
-      "reason": "Pinned to i5-hub, which is busy with v0584-static-fd4be14a; other machines will not take it"
-    },
-    {
-      "id": "v0584-static-28e2f58b",
-      "project": "tinytour",
-      "target": "i5-hub",
-      "reason": "Pinned to i5-hub, which is busy with v0584-static-fd4be14a; other machines will not take it"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "9663092fc551d4f4a2dec00e716e9ac32efe89f1",
