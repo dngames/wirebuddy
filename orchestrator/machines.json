@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T21:13:52.956Z",
-  "summary": "4/4 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 10 queued",
+  "generatedAt": "2026-12-09T21:15:23.024Z",
+  "summary": "4/4 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 9 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 423.3,
-      "lastSeen": "2026-12-09T21:13:50.879Z"
+      "lastSeen": "2026-12-09T21:15:21.029Z"
     },
     {
       "id": "p1-gpu-1",
@@ -49,7 +49,7 @@
         "nvidia"
       ],
       "diskFreeGb": 54.1,
-      "lastSeen": "2026-12-09T21:13:52.753Z"
+      "lastSeen": "2026-12-09T21:15:22.901Z"
     },
     {
       "id": "p1-gpu-2",
@@ -72,7 +72,7 @@
         "nvidia"
       ],
       "diskFreeGb": 365,
-      "lastSeen": "2026-12-09T21:13:49.125Z"
+      "lastSeen": "2026-12-09T21:15:19.139Z"
     },
     {
       "id": "win-dev",
@@ -99,11 +99,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 188,
-      "lastSeen": "2026-12-09T21:13:42.207Z"
+      "diskFreeGb": 188.2,
+      "lastSeen": "2026-12-09T21:15:19.166Z"
     }
   ],
   "running": [
+    {
+      "id": "arcane-perf-gpu-42de4e6",
+      "project": "arcane",
+      "machine": "win-dev"
+    },
     {
       "id": "filler-units-a94f22d2",
       "project": "tinytour",
@@ -121,12 +126,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "arcane-perf-gpu-42de4e6",
-      "project": "arcane",
-      "target": "win-dev",
-      "reason": "waiting for a free slot"
-    },
     {
       "id": "v0584-native-a94f22d2",
       "project": "tinytour",
@@ -184,7 +183,7 @@
   ],
   "groups": [],
   "hub": {
-    "commit": "8bbcc265cfdb028051d6164cd84ba4cc7939e667",
+    "commit": "9663092fc551d4f4a2dec00e716e9ac32efe89f1",
     "lastUpdate": {
       "from": "9759d5ed01762a4299052a933cf2eeb555d1cbbf",
       "to": "4981fb776c1d034973bc3d121499bd0ac2c0e125",
