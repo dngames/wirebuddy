@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T22:15:05.916Z",
-  "summary": "4/4 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
+  "generatedAt": "2026-12-09T22:32:05.842Z",
+  "summary": "4/4 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "live-v0.58.4-i5-hub",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -24,13 +24,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 430.6,
-      "lastSeen": "2026-12-09T22:14:38.316Z"
+      "diskFreeGb": 422.2,
+      "lastSeen": "2026-12-09T22:32:03.634Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "v0584-native-a94f22d2",
+      "currentJobId": "live-v0.58.4-p1-gpu-1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -48,8 +48,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 53.7,
-      "lastSeen": "2026-12-09T22:15:01.454Z"
+      "diskFreeGb": 53.5,
+      "lastSeen": "2026-12-09T22:32:05.494Z"
     },
     {
       "id": "p1-gpu-2",
@@ -72,12 +72,12 @@
         "nvidia"
       ],
       "diskFreeGb": 374.3,
-      "lastSeen": "2026-12-09T22:14:47.744Z"
+      "lastSeen": "2026-12-09T22:31:39.753Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "arcane-perf-gpu-f784cd2",
+      "currentJobId": "live-v0.58.4-win-dev",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -99,39 +99,45 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 184.1,
-      "lastSeen": "2026-12-09T22:15:05.312Z"
+      "diskFreeGb": 192.4,
+      "lastSeen": "2026-12-09T22:32:01.785Z"
     }
   ],
   "running": [
     {
-      "id": "REL-HOT-20261209221135-cad8",
+      "id": "live-v0.58.4-win-dev",
       "project": "tinytour",
       "machine": "win-dev"
     },
-    {
-      "id": "arcane-perf-gpu-f784cd2",
-      "project": "arcane",
-      "machine": "win-dev"
-    },
-    {
-      "id": "v0584-native-a94f22d2",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    }
-  ],
-  "waiting": [
     {
       "id": "live-v0.58.4-p1-gpu-1",
       "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with v0584-native-a94f22d2; other machines will not take it"
+      "machine": "p1-gpu-1"
     },
     {
       "id": "live-v0.58.4-i5-hub",
       "project": "tinytour",
+      "machine": "i5-hub"
+    }
+  ],
+  "waiting": [
+    {
+      "id": "v0585-native-656d4c3d",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with live-v0.58.4-p1-gpu-1; other machines will not take it"
+    },
+    {
+      "id": "v0585-static-656d4c3d",
+      "project": "tinytour",
       "target": "i5-hub",
-      "reason": "waiting for a free slot"
+      "reason": "Pinned to i5-hub, which is busy with live-v0.58.4-i5-hub; other machines will not take it"
+    },
+    {
+      "id": "filler-units-656d4c3d",
+      "project": "tinytour",
+      "target": "i5-hub",
+      "reason": "Pinned to i5-hub, which is busy with live-v0.58.4-i5-hub; other machines will not take it"
     }
   ],
   "groups": [],
