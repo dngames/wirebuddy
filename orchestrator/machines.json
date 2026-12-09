@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T21:15:23.024Z",
-  "summary": "4/4 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 9 queued",
+  "generatedAt": "2026-12-09T21:17:15.827Z",
+  "summary": "4/4 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 8 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 423.3,
-      "lastSeen": "2026-12-09T21:15:21.029Z"
+      "lastSeen": "2026-12-09T21:17:11.194Z"
     },
     {
       "id": "p1-gpu-1",
@@ -48,13 +48,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54.1,
-      "lastSeen": "2026-12-09T21:15:22.901Z"
+      "diskFreeGb": 54.8,
+      "lastSeen": "2026-12-09T21:17:13.054Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b1033-ab-tacx-v0572",
+      "currentJobId": "b1033-ab-tacx-v0583",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -71,8 +71,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 365,
-      "lastSeen": "2026-12-09T21:15:19.139Z"
+      "diskFreeGb": 367.9,
+      "lastSeen": "2026-12-09T21:17:15.652Z"
     },
     {
       "id": "win-dev",
@@ -99,8 +99,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 188.2,
-      "lastSeen": "2026-12-09T21:15:19.166Z"
+      "diskFreeGb": 188,
+      "lastSeen": "2026-12-09T21:17:14.398Z"
     }
   ],
   "running": [
@@ -115,7 +115,7 @@
       "machine": "i5-hub"
     },
     {
-      "id": "b1033-ab-tacx-v0572",
+      "id": "b1033-ab-tacx-v0583",
       "project": "tinytour",
       "machine": "p1-gpu-2"
     },
@@ -161,12 +161,6 @@
       "project": "tinytour",
       "target": "i5-hub",
       "reason": "Pinned to i5-hub, which is busy with filler-units-a94f22d2; other machines will not take it"
-    },
-    {
-      "id": "b1033-ab-tacx-v0583",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with b1033-ab-tacx-v0572; other machines will not take it"
     },
     {
       "id": "v0584-static-fd4be14a",
