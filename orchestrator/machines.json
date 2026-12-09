@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T23:25:36.463Z",
-  "summary": "4/4 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 5 queued",
+  "generatedAt": "2026-12-09T23:47:10.200Z",
+  "summary": "4/4 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 7 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "filler-units-03badec9",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -24,13 +24,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 423.1,
-      "lastSeen": "2026-12-09T23:25:31.573Z"
+      "diskFreeGb": 8.7,
+      "lowDisk": true,
+      "lastSeen": "2026-12-09T23:46:48.510Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "live-v0.58.4-p1-gpu-1",
+      "currentJobId": "v0585-native-03badec9",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -48,8 +49,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 52.8,
-      "lastSeen": "2026-12-09T23:25:35.106Z"
+      "diskFreeGb": 52.6,
+      "lastSeen": "2026-12-09T23:47:06.279Z"
     },
     {
       "id": "p1-gpu-2",
@@ -72,7 +73,7 @@
         "nvidia"
       ],
       "diskFreeGb": 374.3,
-      "lastSeen": "2026-12-09T23:25:24.276Z"
+      "lastSeen": "2026-12-09T23:46:50.780Z"
     },
     {
       "id": "win-dev",
@@ -99,57 +100,64 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 184.9,
-      "lastSeen": "2026-12-09T23:25:33.337Z"
+      "diskFreeGb": 183.2,
+      "lastSeen": "2026-12-09T23:47:06.859Z"
     }
   ],
   "running": [
     {
-      "id": "filler-units-03badec9",
+      "id": "v0585-native-03badec9",
       "project": "tinytour",
-      "machine": "i5-hub"
+      "machine": "p1-gpu-1"
     },
     {
       "id": "live-v0.58.4-win-dev",
       "project": "tinytour",
       "machine": "win-dev"
-    },
-    {
-      "id": "live-v0.58.4-p1-gpu-1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
     {
+      "id": "pl-gate-3389109-i5-hub",
+      "project": "peloton",
+      "target": "i5-hub",
+      "reason": "Waiting for disk space on i5-hub: 8.7 GB free. The runner cleans old job folders (newest kept) and takes the job as soon as there is room"
+    },
+    {
+      "id": "v0585-static-f1034cf2",
+      "project": "tinytour",
+      "target": "i5-hub",
+      "reason": "Waiting for disk space on i5-hub: 8.7 GB free. The runner cleans old job folders (newest kept) and takes the job as soon as there is room"
+    },
+    {
+      "id": "filler-units-f1034cf2",
+      "project": "tinytour",
+      "target": "i5-hub",
+      "reason": "Waiting for disk space on i5-hub: 8.7 GB free. The runner cleans old job folders (newest kept) and takes the job as soon as there is room"
+    },
+    {
       "id": "arcane-perf-gpu-i5hub-ecc597f",
       "project": "arcane",
       "target": "i5-hub",
-      "reason": "Pinned to i5-hub, which is busy with filler-units-03badec9; other machines will not take it"
-    },
-    {
-      "id": "v0585-native-03badec9",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with live-v0.58.4-p1-gpu-1; other machines will not take it"
+      "reason": "Waiting for disk space on i5-hub: 8.7 GB free. The runner cleans old job folders (newest kept) and takes the job as soon as there is room"
     },
     {
       "id": "v0585-static-03badec9",
       "project": "tinytour",
       "target": "i5-hub",
-      "reason": "Pinned to i5-hub, which is busy with filler-units-03badec9; other machines will not take it"
-    },
-    {
-      "id": "v0585-native-656d4c3d",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with live-v0.58.4-p1-gpu-1; other machines will not take it"
+      "reason": "Waiting for disk space on i5-hub: 8.7 GB free. The runner cleans old job folders (newest kept) and takes the job as soon as there is room"
     },
     {
       "id": "v0585-static-656d4c3d",
       "project": "tinytour",
       "target": "i5-hub",
-      "reason": "Pinned to i5-hub, which is busy with filler-units-03badec9; other machines will not take it"
+      "reason": "Waiting for disk space on i5-hub: 8.7 GB free. The runner cleans old job folders (newest kept) and takes the job as soon as there is room"
+    },
+    {
+      "id": "live-v0.58.4-p1-gpu-1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with v0585-native-03badec9; other machines will not take it"
     }
   ],
   "groups": [],
