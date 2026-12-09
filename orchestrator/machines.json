@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T23:47:10.200Z",
-  "summary": "4/4 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 7 queued",
+  "generatedAt": "2026-12-09T23:53:13.173Z",
+  "summary": "4/4 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 6 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -26,12 +26,12 @@
       ],
       "diskFreeGb": 8.7,
       "lowDisk": true,
-      "lastSeen": "2026-12-09T23:46:48.510Z"
+      "lastSeen": "2026-12-09T23:52:50.093Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "v0585-native-03badec9",
+      "currentJobId": "live-v0.58.4-p1-gpu-1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -49,8 +49,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 52.6,
-      "lastSeen": "2026-12-09T23:47:06.279Z"
+      "diskFreeGb": 53.3,
+      "lastSeen": "2026-12-09T23:53:13.023Z"
     },
     {
       "id": "p1-gpu-2",
@@ -73,7 +73,7 @@
         "nvidia"
       ],
       "diskFreeGb": 374.3,
-      "lastSeen": "2026-12-09T23:46:50.780Z"
+      "lastSeen": "2026-12-09T23:53:05.129Z"
     },
     {
       "id": "win-dev",
@@ -100,20 +100,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 183.2,
-      "lastSeen": "2026-12-09T23:47:06.859Z"
+      "diskFreeGb": 182.9,
+      "lastSeen": "2026-12-09T23:53:13.125Z"
     }
   ],
   "running": [
     {
-      "id": "v0585-native-03badec9",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
       "id": "live-v0.58.4-win-dev",
       "project": "tinytour",
       "machine": "win-dev"
+    },
+    {
+      "id": "live-v0.58.4-p1-gpu-1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
@@ -152,12 +152,6 @@
       "project": "tinytour",
       "target": "i5-hub",
       "reason": "Waiting for disk space on i5-hub: 8.7 GB free. The runner cleans old job folders (newest kept) and takes the job as soon as there is room"
-    },
-    {
-      "id": "live-v0.58.4-p1-gpu-1",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with v0585-native-03badec9; other machines will not take it"
     }
   ],
   "groups": [],
