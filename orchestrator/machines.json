@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T21:44:20.023Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 4 running, 1 queued",
+  "generatedAt": "2026-12-10T21:48:19.137Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,13 +25,13 @@
         "nvidia"
       ],
       "diskFreeGb": 42.1,
-      "lastSeen": "2026-12-10T21:44:15.384Z"
+      "lastSeen": "2026-12-10T21:48:15.779Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v0600-native-b6441d53",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,12 +49,12 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 144.7,
-      "lastSeen": "2026-12-10T21:44:17.602Z"
+      "diskFreeGb": 152.8,
+      "lastSeen": "2026-12-10T21:48:04.085Z"
     },
     {
       "id": "p1-gpu-1",
-      "mode": "offline",
+      "mode": "full",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 50.3,
-      "lastSeen": "2026-12-10T20:44:02.607Z"
+      "diskFreeGb": 49.2,
+      "lastSeen": "2026-12-10T21:48:14.150Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 365.9,
-      "lastSeen": "2026-12-10T21:44:19.431Z"
+      "lastSeen": "2026-12-10T21:48:14.488Z"
     },
     {
       "id": "win-dev",
@@ -124,8 +124,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 184.5,
-      "lastSeen": "2026-12-10T21:44:19.460Z"
+      "diskFreeGb": 184.1,
+      "lastSeen": "2026-12-10T21:48:14.916Z"
     }
   ],
   "running": [
@@ -133,11 +133,6 @@
       "id": "b733-family-ride-1",
       "project": "tinytour",
       "machine": "p1-gpu-2"
-    },
-    {
-      "id": "v0600-native-b6441d53",
-      "project": "tinytour",
-      "machine": "kickr"
     },
     {
       "id": "v0600-units-b6441d53",
