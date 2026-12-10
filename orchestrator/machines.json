@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T12:03:06.479Z",
+  "generatedAt": "2026-12-10T12:04:41.805Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
   "machines": [
     {
@@ -25,13 +25,13 @@
         "nvidia"
       ],
       "diskFreeGb": 42.6,
-      "lastSeen": "2026-12-10T12:03:05.977Z"
+      "lastSeen": "2026-12-10T12:04:33.700Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1040-gpu-cost-651f6801",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,8 +49,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 156.1,
-      "lastSeen": "2026-12-10T12:02:44.601Z"
+      "diskFreeGb": 149.4,
+      "lastSeen": "2026-12-10T12:04:39.963Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 56,
-      "lastSeen": "2026-12-10T12:03:06.444Z"
+      "lastSeen": "2026-12-10T12:04:41.574Z"
     },
     {
       "id": "p1-gpu-2",
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 366.2,
-      "lastSeen": "2026-12-10T12:03:01.676Z"
+      "diskFreeGb": 365.5,
+      "lastSeen": "2026-12-10T12:04:41.670Z"
     },
     {
       "id": "win-dev",
@@ -124,11 +124,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 180.3,
-      "lastSeen": "2026-12-10T12:02:53.219Z"
+      "diskFreeGb": 180.4,
+      "lastSeen": "2026-12-10T12:04:23.462Z"
     }
   ],
   "running": [
+    {
+      "id": "b1040-gpu-cost-651f6801",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
     {
       "id": "arcane-hotseat-clock-p1gpu1-fff0167",
       "project": "arcane",
@@ -138,11 +143,6 @@
       "id": "b1076-tacx-hold45-fix",
       "project": "tinytour",
       "machine": "p1-gpu-2"
-    },
-    {
-      "id": "arcane-hotseat-clock-i5hub-fff0167",
-      "project": "arcane",
-      "machine": "i5-hub"
     }
   ],
   "waiting": [
