@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T03:00:31.067Z",
+  "generatedAt": "2026-12-10T03:02:52.060Z",
   "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 0 queued",
   "machines": [
     {
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42.6,
-      "lastSeen": "2026-12-10T03:00:26.975Z"
+      "lastSeen": "2026-12-10T03:02:47.331Z"
     },
     {
       "id": "kickr",
@@ -55,8 +55,8 @@
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1004-grass-coverage-native-7711701b-c",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 51.3,
-      "lastSeen": "2026-12-10T03:00:26.159Z"
+      "diskFreeGb": 59.3,
+      "lastSeen": "2026-12-10T03:02:30.825Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 374.2,
-      "lastSeen": "2026-12-10T03:00:18.654Z"
+      "lastSeen": "2026-12-10T03:02:49.712Z"
     },
     {
       "id": "win-dev",
@@ -125,7 +125,7 @@
         "nvidia"
       ],
       "diskFreeGb": 178.4,
-      "lastSeen": "2026-12-10T03:00:10.848Z"
+      "lastSeen": "2026-12-10T03:02:41.424Z"
     }
   ],
   "running": [
