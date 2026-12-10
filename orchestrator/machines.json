@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T11:53:09.448Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 3 queued",
+  "generatedAt": "2026-12-10T11:55:41.782Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
-      "mode": "light",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "mode": "full",
+      "currentJobId": "arcane-hotseat-clock-i5hub-fff0167",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42.7,
-      "lastSeen": "2026-12-10T11:53:05.594Z"
+      "lastSeen": "2026-12-10T11:55:36.814Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 156.1,
-      "lastSeen": "2026-12-10T11:52:42.277Z"
+      "lastSeen": "2026-12-10T11:55:12.748Z"
     },
     {
       "id": "p1-gpu-1",
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 59.4,
-      "lastSeen": "2026-12-10T11:53:05.729Z"
+      "diskFreeGb": 58,
+      "lastSeen": "2026-12-10T11:55:41.009Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 365.5,
-      "lastSeen": "2026-12-10T11:53:07.485Z"
+      "lastSeen": "2026-12-10T11:55:38.002Z"
     },
     {
       "id": "win-dev",
@@ -125,7 +125,7 @@
         "nvidia"
       ],
       "diskFreeGb": 180.3,
-      "lastSeen": "2026-12-10T11:52:49.780Z"
+      "lastSeen": "2026-12-10T11:55:20.375Z"
     }
   ],
   "running": [
@@ -138,6 +138,11 @@
       "id": "b1076-tacx-hold45-v0590",
       "project": "tinytour",
       "machine": "p1-gpu-2"
+    },
+    {
+      "id": "arcane-hotseat-clock-i5hub-fff0167",
+      "project": "arcane",
+      "machine": "i5-hub"
     }
   ],
   "waiting": [
@@ -148,16 +153,10 @@
       "reason": "Pinned to p1-gpu-2, which is busy with b1076-tacx-hold45-v0590; other machines will not take it"
     },
     {
-      "id": "arcane-hotseat-clock-i5hub-fff0167",
-      "project": "arcane",
-      "target": "i5-hub",
-      "reason": "Target machine \"i5-hub\" is in mode \"light\""
-    },
-    {
       "id": "live-v0.59.0-i5-hub",
       "project": "tinytour",
       "target": "i5-hub",
-      "reason": "Target machine \"i5-hub\" is in mode \"light\""
+      "reason": "Pinned to i5-hub, which is busy with arcane-hotseat-clock-i5hub-fff0167; other machines will not take it"
     }
   ],
   "groups": [],
