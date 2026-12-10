@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T22:08:27.478Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-10T22:10:22.184Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-units-i5-b6441d53",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -25,13 +25,13 @@
         "nvidia"
       ],
       "diskFreeGb": 42,
-      "lastSeen": "2026-12-10T22:08:17.180Z"
+      "lastSeen": "2026-12-10T22:10:17.667Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "filler-pops-rtx500-b6441d53",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,8 +49,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 144.6,
-      "lastSeen": "2026-12-10T22:08:24.449Z"
+      "diskFreeGb": 152.6,
+      "lastSeen": "2026-12-10T22:10:13.772Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59,
-      "lastSeen": "2026-12-10T22:08:06.516Z"
+      "lastSeen": "2026-12-10T22:10:07.036Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,14 +97,14 @@
         "nvidia"
       ],
       "diskFreeGb": 374,
-      "lastSeen": "2026-12-10T22:08:19.093Z"
+      "lastSeen": "2026-12-10T22:10:19.464Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "v0600-units-b6441d53",
-      "activeHeavy": 1,
-      "activeLight": 0,
+      "currentJobId": "win-dev-chrome-windows-probe",
+      "activeHeavy": 0,
+      "activeLight": 1,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -124,25 +124,18 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 182.8,
-      "lastSeen": "2026-12-10T22:07:56.942Z"
+      "diskFreeGb": 183.2,
+      "lastSeen": "2026-12-10T22:10:20.628Z"
     }
   ],
   "running": [
     {
-      "id": "filler-pops-rtx500-b6441d53",
+      "id": "filler-units-i5-b6441d53",
       "project": "tinytour",
-      "machine": "kickr"
+      "machine": "i5-hub"
     }
   ],
-  "waiting": [
-    {
-      "id": "win-dev-chrome-windows-probe",
-      "project": "tinytour",
-      "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with v0600-units-b6441d53; other machines will not take it"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "89552d51c73c7316a9feee766aff37f2e3f7b039",
