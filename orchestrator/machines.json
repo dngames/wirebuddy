@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T20:31:57.243Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-10T20:34:42.531Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42.1,
-      "lastSeen": "2026-12-10T20:31:53.687Z"
+      "lastSeen": "2026-12-10T20:34:39.820Z"
     },
     {
       "id": "kickr",
@@ -50,13 +50,13 @@
         "nvidia"
       ],
       "diskFreeGb": 153.2,
-      "lastSeen": "2026-12-10T20:31:33.499Z"
+      "lastSeen": "2026-12-10T20:34:34.640Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-p1000-win-0e11cf92",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,14 +73,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 51.4,
-      "lastSeen": "2026-12-10T20:31:27.607Z"
+      "diskFreeGb": 42.8,
+      "lastSeen": "2026-12-10T20:34:40.278Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-p1000-linux-0e11cf92",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 374,
-      "lastSeen": "2026-12-10T20:31:27.000Z"
+      "diskFreeGb": 366,
+      "lastSeen": "2026-12-10T20:34:35.676Z"
     },
     {
       "id": "win-dev",
@@ -124,11 +124,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 205.1,
-      "lastSeen": "2026-12-10T20:31:53.259Z"
+      "diskFreeGb": 205,
+      "lastSeen": "2026-12-10T20:34:39.734Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-photos-p1000-win-0e11cf92",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "filler-units-i5-0ded48bd",
       "project": "tinytour",
