@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-10T07:13:22.313Z",
-  "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-10T07:15:05.786Z",
+  "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "filler-units-i5-e62aa8d7",
+      "currentJobId": "arcane-show-profile-i5hub-2081ffe",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42.6,
-      "lastSeen": "2026-12-10T07:13:18.400Z"
+      "lastSeen": "2026-12-10T07:15:05.701Z"
     },
     {
       "id": "kickr",
@@ -74,13 +74,13 @@
         "nvidia"
       ],
       "diskFreeGb": 68.3,
-      "lastSeen": "2026-12-10T07:13:12.320Z"
+      "lastSeen": "2026-12-10T07:14:42.712Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-pops-rtx500-e62aa8d7",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 366,
-      "lastSeen": "2026-12-10T07:13:10.861Z"
+      "diskFreeGb": 374.2,
+      "lastSeen": "2026-12-10T07:14:46.974Z"
     },
     {
       "id": "win-dev",
@@ -124,25 +124,18 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 216.7,
-      "lastSeen": "2026-12-10T07:12:55.209Z"
+      "diskFreeGb": 216.9,
+      "lastSeen": "2026-12-10T07:14:57.120Z"
     }
   ],
   "running": [
     {
-      "id": "filler-units-i5-e62aa8d7",
-      "project": "tinytour",
+      "id": "arcane-show-profile-i5hub-2081ffe",
+      "project": "arcane",
       "machine": "i5-hub"
     }
   ],
-  "waiting": [
-    {
-      "id": "arcane-show-profile-i5hub-2081ffe",
-      "project": "arcane",
-      "target": "i5-hub",
-      "reason": "Pinned to i5-hub, which is busy with filler-units-i5-e62aa8d7; other machines will not take it"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "a96fe99b76509f35086b5b6d24d3cce3b174e3f9",
