@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T11:58:29.041Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
+  "generatedAt": "2026-12-10T11:59:59.791Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -24,8 +24,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 42.7,
-      "lastSeen": "2026-12-10T11:58:28.884Z"
+      "diskFreeGb": 42.6,
+      "lastSeen": "2026-12-10T11:59:45.672Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 156.1,
-      "lastSeen": "2026-12-10T11:58:13.299Z"
+      "lastSeen": "2026-12-10T11:59:43.623Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 56,
-      "lastSeen": "2026-12-10T11:58:26.396Z"
+      "lastSeen": "2026-12-10T11:59:56.611Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 365.5,
-      "lastSeen": "2026-12-10T11:58:27.531Z"
+      "lastSeen": "2026-12-10T11:59:57.548Z"
     },
     {
       "id": "win-dev",
@@ -124,8 +124,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 180.3,
-      "lastSeen": "2026-12-10T11:58:21.466Z"
+      "diskFreeGb": 180.4,
+      "lastSeen": "2026-12-10T11:59:52.684Z"
     }
   ],
   "running": [
@@ -138,11 +138,6 @@
       "id": "b1076-tacx-hold45-v0590",
       "project": "tinytour",
       "machine": "p1-gpu-2"
-    },
-    {
-      "id": "arcane-hotseat-clock-i5hub-fff0167",
-      "project": "arcane",
-      "machine": "i5-hub"
     }
   ],
   "waiting": [
@@ -151,6 +146,12 @@
       "project": "tinytour",
       "target": "p1-gpu-2",
       "reason": "Pinned to p1-gpu-2, which is busy with b1076-tacx-hold45-v0590; other machines will not take it"
+    },
+    {
+      "id": "arcane-hotseat-clock-i5hub-fff0167",
+      "project": "arcane",
+      "target": "i5-hub",
+      "reason": "waiting for a free slot"
     },
     {
       "id": "live-v0.59.0-i5-hub",
