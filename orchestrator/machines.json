@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T10:47:05.879Z",
-  "summary": "4/5 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
+  "generatedAt": "2026-12-10T10:49:27.002Z",
+  "summary": "4/5 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 150.7,
-      "lastSeen": "2026-12-10T10:46:43.832Z"
+      "lastSeen": "2026-12-10T10:49:14.373Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59.8,
-      "lastSeen": "2026-12-10T10:46:40.283Z"
+      "lastSeen": "2026-12-10T10:49:12.286Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 374.7,
-      "lastSeen": "2026-12-10T10:46:51.377Z"
+      "lastSeen": "2026-12-10T10:49:22.404Z"
     },
     {
       "id": "win-dev",
@@ -124,17 +124,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 173.6,
-      "lastSeen": "2026-12-10T10:47:05.392Z"
+      "diskFreeGb": 173.9,
+      "lastSeen": "2026-12-10T10:49:06.058Z"
     }
   ],
-  "running": [
-    {
-      "id": "live-v0.59.0-win-dev",
-      "project": "tinytour",
-      "machine": "win-dev"
-    }
-  ],
+  "running": [],
   "waiting": [
     {
       "id": "arcane-hotseat-clock-i5hub-fff0167",
