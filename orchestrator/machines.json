@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T07:54:17.916Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-10T07:57:04.190Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
-      "mode": "full",
-      "currentJobId": "live-v0.59.0-i5-hub",
-      "activeHeavy": 1,
+      "mode": "light",
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -25,11 +25,11 @@
         "nvidia"
       ],
       "diskFreeGb": 42.6,
-      "lastSeen": "2026-12-10T07:54:17.682Z"
+      "lastSeen": "2026-12-10T07:56:43.890Z"
     },
     {
       "id": "kickr",
-      "mode": "full",
+      "mode": "light",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 151,
-      "lastSeen": "2026-12-10T07:54:13.743Z"
+      "lastSeen": "2026-12-10T07:56:54.935Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 53.3,
-      "lastSeen": "2026-12-10T07:54:13.877Z"
+      "lastSeen": "2026-12-10T07:57:04.142Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 374.1,
-      "lastSeen": "2026-12-10T07:54:15.635Z"
+      "lastSeen": "2026-12-10T07:56:38.821Z"
     },
     {
       "id": "win-dev",
@@ -125,7 +125,7 @@
         "nvidia"
       ],
       "diskFreeGb": 214.7,
-      "lastSeen": "2026-12-10T07:54:12.464Z"
+      "lastSeen": "2026-12-10T07:56:57.983Z"
     }
   ],
   "running": [
@@ -133,14 +133,22 @@
       "id": "live-v0.59.0-p1-gpu-1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
+    }
+  ],
+  "waiting": [
+    {
+      "id": "pl-probe-i5-nvsmi-1",
+      "project": "peloton",
+      "target": "i5-hub",
+      "reason": "waiting for a free slot"
     },
     {
       "id": "live-v0.59.0-i5-hub",
       "project": "tinytour",
-      "machine": "i5-hub"
+      "target": "i5-hub",
+      "reason": "Target machine \"i5-hub\" is in mode \"light\""
     }
   ],
-  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "b8ff5aedbbbbfedd4fb63a7e520ce26ed87afaab",
