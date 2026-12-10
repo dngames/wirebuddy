@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T22:06:26.645Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
+  "generatedAt": "2026-12-10T22:08:27.478Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -24,8 +24,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 42.1,
-      "lastSeen": "2026-12-10T22:06:16.579Z"
+      "diskFreeGb": 42,
+      "lastSeen": "2026-12-10T22:08:17.180Z"
     },
     {
       "id": "kickr",
@@ -49,14 +49,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 145.4,
-      "lastSeen": "2026-12-10T22:06:24.384Z"
+      "diskFreeGb": 144.6,
+      "lastSeen": "2026-12-10T22:08:24.449Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-photos-p1000-win-b6441d53",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 51,
-      "lastSeen": "2026-12-10T22:06:24.310Z"
+      "diskFreeGb": 59,
+      "lastSeen": "2026-12-10T22:08:06.516Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 374,
-      "lastSeen": "2026-12-10T22:06:18.009Z"
+      "lastSeen": "2026-12-10T22:08:19.093Z"
     },
     {
       "id": "win-dev",
@@ -125,24 +125,14 @@
         "nvidia"
       ],
       "diskFreeGb": 182.8,
-      "lastSeen": "2026-12-10T22:06:22.517Z"
+      "lastSeen": "2026-12-10T22:07:56.942Z"
     }
   ],
   "running": [
     {
-      "id": "filler-photos-p1000-win-b6441d53",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
       "id": "filler-pops-rtx500-b6441d53",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "v0600-units-b6441d53",
-      "project": "tinytour",
-      "machine": "win-dev"
     }
   ],
   "waiting": [
