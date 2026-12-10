@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T22:31:47.567Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-10T22:34:09.207Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42,
-      "lastSeen": "2026-12-10T22:31:45.359Z"
+      "lastSeen": "2026-12-10T22:34:05.575Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 152.6,
-      "lastSeen": "2026-12-10T22:31:20.472Z"
+      "lastSeen": "2026-12-10T22:33:50.962Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,12 +74,12 @@
         "nvidia"
       ],
       "diskFreeGb": 58.5,
-      "lastSeen": "2026-12-10T22:31:21.935Z"
+      "lastSeen": "2026-12-10T22:33:52.509Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-photos-p1000-linux-b6441d53",
+      "currentJobId": "v0600-units-b6441d53-r2",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 366,
-      "lastSeen": "2026-12-10T22:31:44.607Z"
+      "diskFreeGb": 366.6,
+      "lastSeen": "2026-12-10T22:34:08.677Z"
     },
     {
       "id": "win-dev",
@@ -124,13 +124,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 190.2,
-      "lastSeen": "2026-12-10T22:31:45.689Z"
+      "diskFreeGb": 190,
+      "lastSeen": "2026-12-10T22:33:46.023Z"
     }
   ],
   "running": [
     {
-      "id": "filler-photos-p1000-linux-b6441d53",
+      "id": "v0600-units-b6441d53-r2",
       "project": "tinytour",
       "machine": "p1-gpu-2"
     },
@@ -140,14 +140,7 @@
       "machine": "i5-hub"
     }
   ],
-  "waiting": [
-    {
-      "id": "v0600-units-b6441d53-r2",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with filler-photos-p1000-linux-b6441d53; other machines will not take it"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "89552d51c73c7316a9feee766aff37f2e3f7b039",
