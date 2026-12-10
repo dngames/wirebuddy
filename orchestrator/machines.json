@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T03:04:33.090Z",
-  "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 0 queued",
+  "generatedAt": "2026-12-10T03:10:24.591Z",
+  "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42.6,
-      "lastSeen": "2026-12-10T03:04:32.642Z"
+      "lastSeen": "2026-12-10T03:10:23.354Z"
     },
     {
       "id": "kickr",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59.3,
-      "lastSeen": "2026-12-10T03:04:31.283Z"
+      "lastSeen": "2026-12-10T03:10:02.519Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 374.2,
-      "lastSeen": "2026-12-10T03:04:20.016Z"
+      "lastSeen": "2026-12-10T03:10:21.351Z"
     },
     {
       "id": "win-dev",
@@ -124,8 +124,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 178.5,
-      "lastSeen": "2026-12-10T03:04:11.772Z"
+      "diskFreeGb": 178.4,
+      "lastSeen": "2026-12-10T03:10:13.438Z"
     }
   ],
   "running": [
@@ -135,7 +135,14 @@
       "machine": "i5-hub"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "arcane-show-profile-i5hub-7895f3d",
+      "project": "arcane",
+      "target": "i5-hub",
+      "reason": "Pinned to i5-hub, which is busy with filler-units-81e25aaa; other machines will not take it"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "a96fe99b76509f35086b5b6d24d3cce3b174e3f9",
