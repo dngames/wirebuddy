@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T11:20:30.053Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
+  "generatedAt": "2026-12-10T11:23:09.232Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42.7,
-      "lastSeen": "2026-12-10T11:20:24.519Z"
+      "lastSeen": "2026-12-10T11:22:55.488Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 156.1,
-      "lastSeen": "2026-12-10T11:20:03.658Z"
+      "lastSeen": "2026-12-10T11:23:04.281Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59.6,
-      "lastSeen": "2026-12-10T11:20:27.852Z"
+      "lastSeen": "2026-12-10T11:22:58.349Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 365.5,
-      "lastSeen": "2026-12-10T11:20:27.150Z"
+      "lastSeen": "2026-12-10T11:23:07.205Z"
     },
     {
       "id": "win-dev",
@@ -125,7 +125,7 @@
         "nvidia"
       ],
       "diskFreeGb": 180.4,
-      "lastSeen": "2026-12-10T11:20:10.658Z"
+      "lastSeen": "2026-12-10T11:22:42.481Z"
     }
   ],
   "running": [
@@ -136,6 +136,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "b1076-tacx-hold45-fix",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with b1076-tacx-hold45-v0590; other machines will not take it"
+    },
     {
       "id": "arcane-hotseat-clock-i5hub-fff0167",
       "project": "arcane",
