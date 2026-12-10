@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T15:16:43.455Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 5 running, 0 queued",
+  "generatedAt": "2026-12-10T15:18:46.903Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42.6,
-      "lastSeen": "2026-12-10T15:16:42.184Z"
+      "lastSeen": "2026-12-10T15:18:43.727Z"
     },
     {
       "id": "kickr",
@@ -49,14 +49,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 149.2,
-      "lastSeen": "2026-12-10T15:16:41.960Z"
+      "diskFreeGb": 148.1,
+      "lastSeen": "2026-12-10T15:18:46.230Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-photos-p1000-win-e5065948",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,14 +73,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 58.1,
-      "lastSeen": "2026-12-10T15:16:42.639Z"
+      "diskFreeGb": 65.2,
+      "lastSeen": "2026-12-10T15:18:42.162Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-photos-p1000-linux-e5065948",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 367.4,
-      "lastSeen": "2026-12-10T15:16:42.068Z"
+      "diskFreeGb": 374.7,
+      "lastSeen": "2026-12-10T15:18:35.174Z"
     },
     {
       "id": "win-dev",
@@ -124,8 +124,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 230.2,
-      "lastSeen": "2026-12-10T15:16:39.006Z"
+      "diskFreeGb": 224.1,
+      "lastSeen": "2026-12-10T15:18:44.367Z"
     }
   ],
   "running": [
@@ -133,16 +133,6 @@
       "id": "filler-photos-rtx500-e5065948",
       "project": "tinytour",
       "machine": "win-dev"
-    },
-    {
-      "id": "filler-photos-p1000-linux-e5065948",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
-    {
-      "id": "filler-photos-p1000-win-e5065948",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     },
     {
       "id": "filler-pops-rtx500-e5065948",
