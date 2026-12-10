@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T13:18:54.854Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 0 queued",
+  "generatedAt": "2026-12-10T13:20:40.118Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42.6,
-      "lastSeen": "2026-12-10T13:18:43.355Z"
+      "lastSeen": "2026-12-10T13:20:14.590Z"
     },
     {
       "id": "kickr",
@@ -50,13 +50,13 @@
         "nvidia"
       ],
       "diskFreeGb": 156,
-      "lastSeen": "2026-12-10T13:18:44.827Z"
+      "lastSeen": "2026-12-10T13:20:16.030Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0591-feature-7edd3824",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 57.9,
-      "lastSeen": "2026-12-10T13:18:26.978Z"
+      "diskFreeGb": 56.4,
+      "lastSeen": "2026-12-10T13:20:38.063Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,13 +97,13 @@
         "nvidia"
       ],
       "diskFreeGb": 374.7,
-      "lastSeen": "2026-12-10T13:18:30.303Z"
+      "lastSeen": "2026-12-10T13:20:30.783Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0591-units-7edd3824",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -124,12 +124,30 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 201.1,
-      "lastSeen": "2026-12-10T13:18:26.843Z"
+      "diskFreeGb": 200.1,
+      "lastSeen": "2026-12-10T13:20:37.995Z"
     }
   ],
-  "running": [],
-  "waiting": [],
+  "running": [
+    {
+      "id": "v0591-units-7edd3824",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
+      "id": "v0591-feature-7edd3824",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    }
+  ],
+  "waiting": [
+    {
+      "id": "b960-cloud-shadows-gpu-kickr-77cfc2b3",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "waiting for a free slot"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "ae83ff0c91c90bcab8515d32b0f9064cb7c39d9e",
