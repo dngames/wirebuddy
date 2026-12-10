@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T10:49:27.002Z",
-  "summary": "4/5 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 2 queued",
+  "generatedAt": "2026-12-10T10:51:10.791Z",
+  "summary": "4/5 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -30,8 +30,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-pops-rtx500-2c0dead3",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,8 +49,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 150.7,
-      "lastSeen": "2026-12-10T10:49:14.373Z"
+      "diskFreeGb": 153.3,
+      "lastSeen": "2026-12-10T10:51:09.798Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,13 +74,13 @@
         "nvidia"
       ],
       "diskFreeGb": 59.8,
-      "lastSeen": "2026-12-10T10:49:12.286Z"
+      "lastSeen": "2026-12-10T10:50:43.202Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-p1000-linux-2c0dead3",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,14 +96,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 374.7,
-      "lastSeen": "2026-12-10T10:49:22.404Z"
+      "diskFreeGb": 366.7,
+      "lastSeen": "2026-12-10T10:51:07.781Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "live-v0.59.0-win-dev",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -124,11 +124,22 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 173.9,
-      "lastSeen": "2026-12-10T10:49:06.058Z"
+      "diskFreeGb": 180.8,
+      "lastSeen": "2026-12-10T10:50:53.957Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "filler-photos-p1000-linux-2c0dead3",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
+    {
+      "id": "filler-pops-rtx500-2c0dead3",
+      "project": "tinytour",
+      "machine": "kickr"
+    }
+  ],
   "waiting": [
     {
       "id": "arcane-hotseat-clock-i5hub-fff0167",
