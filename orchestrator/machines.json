@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-10T09:53:31.574Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
+  "generatedAt": "2026-12-10T09:55:10.345Z",
+  "summary": "4/5 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
-      "mode": "light",
+      "mode": "offline",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 150.8,
-      "lastSeen": "2026-12-10T09:53:24.233Z"
+      "lastSeen": "2026-12-10T09:54:42.194Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,13 +74,13 @@
         "nvidia"
       ],
       "diskFreeGb": 60.9,
-      "lastSeen": "2026-12-10T09:53:11.562Z"
+      "lastSeen": "2026-12-10T09:54:58.249Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "pl-gate-ae83ff0",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 374.7,
-      "lastSeen": "2026-12-10T09:53:15.285Z"
+      "lastSeen": "2026-12-10T09:54:55.552Z"
     },
     {
       "id": "win-dev",
@@ -124,8 +124,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 183.7,
-      "lastSeen": "2026-12-10T09:53:29.865Z"
+      "diskFreeGb": 183.4,
+      "lastSeen": "2026-12-10T09:55:10.001Z"
     }
   ],
   "running": [
@@ -140,13 +140,13 @@
       "id": "arcane-hotseat-clock-i5hub-fff0167",
       "project": "arcane",
       "target": "i5-hub",
-      "reason": "Target machine \"i5-hub\" is in mode \"light\""
+      "reason": "Target machine \"i5-hub\" is offline"
     },
     {
       "id": "live-v0.59.0-i5-hub",
       "project": "tinytour",
       "target": "i5-hub",
-      "reason": "Target machine \"i5-hub\" is in mode \"light\""
+      "reason": "Target machine \"i5-hub\" is offline"
     }
   ],
   "groups": [],
