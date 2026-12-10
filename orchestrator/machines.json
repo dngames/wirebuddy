@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T01:53:25.880Z",
-  "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
+  "generatedAt": "2026-12-10T01:58:11.073Z",
+  "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42.6,
-      "lastSeen": "2026-12-10T01:53:24.149Z"
+      "lastSeen": "2026-12-10T01:58:09.522Z"
     },
     {
       "id": "kickr",
@@ -74,12 +74,12 @@
         "nvidia"
       ],
       "diskFreeGb": 52.1,
-      "lastSeen": "2026-12-10T01:53:23.167Z"
+      "lastSeen": "2026-12-10T01:58:08.665Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-units-7cd91697-b",
+      "currentJobId": "v0586-static-7cd91697-b",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 367.5,
-      "lastSeen": "2026-12-10T01:53:25.808Z"
+      "lastSeen": "2026-12-10T01:58:10.639Z"
     },
     {
       "id": "win-dev",
@@ -125,7 +125,7 @@
         "nvidia"
       ],
       "diskFreeGb": 178.5,
-      "lastSeen": "2026-12-10T01:53:07.964Z"
+      "lastSeen": "2026-12-10T01:58:09.886Z"
     }
   ],
   "running": [
@@ -135,7 +135,7 @@
       "machine": "p1-gpu-1"
     },
     {
-      "id": "filler-units-7cd91697-b",
+      "id": "v0586-static-7cd91697-b",
       "project": "tinytour",
       "machine": "p1-gpu-2"
     },
@@ -147,22 +147,10 @@
   ],
   "waiting": [
     {
-      "id": "v0586-static-7cd91697-b",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with filler-units-7cd91697-b; other machines will not take it"
-    },
-    {
-      "id": "v0585-static-f1034cf2-b",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with filler-units-7cd91697-b; other machines will not take it"
-    },
-    {
       "id": "b1033-tacx-ride-hold-resub-d40ee1ee",
       "project": "tinytour",
       "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with filler-units-7cd91697-b; other machines will not take it"
+      "reason": "Pinned to p1-gpu-2, which is busy with v0586-static-7cd91697-b; other machines will not take it"
     }
   ],
   "groups": [],
