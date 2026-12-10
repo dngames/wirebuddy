@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T22:27:57.410Z",
+  "generatedAt": "2026-12-10T22:29:29.894Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 0 queued",
   "machines": [
     {
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42,
-      "lastSeen": "2026-12-10T22:27:54.930Z"
+      "lastSeen": "2026-12-10T22:29:25.067Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 152.6,
-      "lastSeen": "2026-12-10T22:27:48.783Z"
+      "lastSeen": "2026-12-10T22:29:19.076Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 58.5,
-      "lastSeen": "2026-12-10T22:27:50.859Z"
+      "lastSeen": "2026-12-10T22:29:21.163Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,13 +97,13 @@
         "nvidia"
       ],
       "diskFreeGb": 374,
-      "lastSeen": "2026-12-10T22:27:48.691Z"
+      "lastSeen": "2026-12-10T22:29:18.984Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "filler-photos-rtx500-b6441d53",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -124,8 +124,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 182,
-      "lastSeen": "2026-12-10T22:27:41.317Z"
+      "diskFreeGb": 190.1,
+      "lastSeen": "2026-12-10T22:29:15.142Z"
     }
   ],
   "running": [
