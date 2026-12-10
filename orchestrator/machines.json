@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T08:06:36.644Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-10T08:08:28.814Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42.6,
-      "lastSeen": "2026-12-10T08:06:12.337Z"
+      "lastSeen": "2026-12-10T08:08:12.754Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 150.8,
-      "lastSeen": "2026-12-10T08:06:27.094Z"
+      "lastSeen": "2026-12-10T08:08:27.442Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,13 +74,13 @@
         "nvidia"
       ],
       "diskFreeGb": 53.1,
-      "lastSeen": "2026-12-10T08:06:34.935Z"
+      "lastSeen": "2026-12-10T08:08:25.097Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-p1000-linux-f40f0874",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,13 +96,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 374.1,
-      "lastSeen": "2026-12-10T08:06:12.720Z"
+      "diskFreeGb": 366,
+      "lastSeen": "2026-12-10T08:08:28.073Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "filler-photos-rtx500-f40f0874",
+      "currentJobId": "live-v0.59.0-win-dev",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -124,13 +124,18 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 205.9,
-      "lastSeen": "2026-12-10T08:06:35.723Z"
+      "diskFreeGb": 210.9,
+      "lastSeen": "2026-12-10T08:08:27.853Z"
     }
   ],
   "running": [
     {
-      "id": "filler-photos-rtx500-f40f0874",
+      "id": "filler-photos-p1000-linux-f40f0874",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
+    {
+      "id": "live-v0.59.0-win-dev",
       "project": "tinytour",
       "machine": "win-dev"
     },
@@ -141,12 +146,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "live-v0.59.0-win-dev",
-      "project": "tinytour",
-      "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with filler-photos-rtx500-f40f0874; other machines will not take it"
-    },
     {
       "id": "live-v0.59.0-i5-hub",
       "project": "tinytour",
