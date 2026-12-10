@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T02:28:48.487Z",
-  "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 0 queued",
+  "generatedAt": "2026-12-10T02:42:02.180Z",
+  "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-units-81e25aaa",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42.6,
-      "lastSeen": "2026-12-10T02:28:32.445Z"
+      "lastSeen": "2026-12-10T02:41:59.535Z"
     },
     {
       "id": "kickr",
@@ -55,8 +55,8 @@
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0590-native-81e25aaa",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 59.5,
-      "lastSeen": "2026-12-10T02:28:33.138Z"
+      "diskFreeGb": 51.3,
+      "lastSeen": "2026-12-10T02:41:58.106Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 374.9,
-      "lastSeen": "2026-12-10T02:28:22.281Z"
+      "lastSeen": "2026-12-10T02:41:53.003Z"
     },
     {
       "id": "win-dev",
@@ -125,11 +125,29 @@
         "nvidia"
       ],
       "diskFreeGb": 178.4,
-      "lastSeen": "2026-12-10T02:28:35.887Z"
+      "lastSeen": "2026-12-10T02:41:34.841Z"
     }
   ],
-  "running": [],
-  "waiting": [],
+  "running": [
+    {
+      "id": "v0590-native-81e25aaa",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "filler-units-81e25aaa",
+      "project": "tinytour",
+      "machine": "i5-hub"
+    }
+  ],
+  "waiting": [
+    {
+      "id": "b1004-grass-coverage-native-7711701b",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with v0590-native-81e25aaa; other machines will not take it"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "a96fe99b76509f35086b5b6d24d3cce3b174e3f9",
