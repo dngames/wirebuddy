@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T09:11:12.757Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
+  "generatedAt": "2026-12-10T09:13:31.362Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42.6,
-      "lastSeen": "2026-12-10T09:10:59.469Z"
+      "lastSeen": "2026-12-10T09:13:30.962Z"
     },
     {
       "id": "kickr",
@@ -50,13 +50,13 @@
         "nvidia"
       ],
       "diskFreeGb": 150.7,
-      "lastSeen": "2026-12-10T09:10:46.831Z"
+      "lastSeen": "2026-12-10T09:13:17.597Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-pops-rtx500-f9ac8763",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,14 +73,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 52.9,
-      "lastSeen": "2026-12-10T09:11:09.732Z"
+      "diskFreeGb": 61,
+      "lastSeen": "2026-12-10T09:13:11.692Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-photos-p1000-linux-f9ac8763",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 368.3,
-      "lastSeen": "2026-12-10T09:11:10.682Z"
+      "diskFreeGb": 374.1,
+      "lastSeen": "2026-12-10T09:13:03.809Z"
     },
     {
       "id": "win-dev",
@@ -124,21 +124,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 186.8,
-      "lastSeen": "2026-12-10T09:11:08.650Z"
+      "diskFreeGb": 186.7,
+      "lastSeen": "2026-12-10T09:13:28.932Z"
     }
   ],
   "running": [
-    {
-      "id": "filler-photos-p1000-linux-f9ac8763",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
-    {
-      "id": "filler-pops-rtx500-f9ac8763",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
     {
       "id": "live-v0.59.0-win-dev",
       "project": "tinytour",
