@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T21:15:19.198Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 4 running, 0 queued",
+  "generatedAt": "2026-12-10T21:17:36.604Z",
+  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42.1,
-      "lastSeen": "2026-12-10T21:15:18.743Z"
+      "lastSeen": "2026-12-10T21:17:32.491Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 145,
-      "lastSeen": "2026-12-10T21:15:15.406Z"
+      "lastSeen": "2026-12-10T21:17:35.582Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,8 +79,8 @@
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "v0600-static-e32c6797",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 366.6,
-      "lastSeen": "2026-12-10T21:15:18.866Z"
+      "diskFreeGb": 374,
+      "lastSeen": "2026-12-10T21:17:06.822Z"
     },
     {
       "id": "win-dev",
@@ -124,8 +124,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 199.3,
-      "lastSeen": "2026-12-10T21:15:18.945Z"
+      "diskFreeGb": 198.5,
+      "lastSeen": "2026-12-10T21:17:33.711Z"
     }
   ],
   "running": [
@@ -133,11 +133,6 @@
       "id": "v0600-native-e32c6797",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "v0600-static-e32c6797",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
     },
     {
       "id": "v0600-units-e32c6797",
