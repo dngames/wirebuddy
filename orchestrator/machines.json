@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-10T12:04:41.805Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
+  "generatedAt": "2026-12-10T12:06:26.295Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "arcane-hotseat-clock-i5hub-fff0167",
+      "currentJobId": "live-v0.59.0-i5-hub",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42.6,
-      "lastSeen": "2026-12-10T12:04:33.700Z"
+      "lastSeen": "2026-12-10T12:06:23.429Z"
     },
     {
       "id": "kickr",
@@ -49,8 +49,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 149.4,
-      "lastSeen": "2026-12-10T12:04:39.963Z"
+      "diskFreeGb": 148.2,
+      "lastSeen": "2026-12-10T12:06:25.096Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 56,
-      "lastSeen": "2026-12-10T12:04:41.574Z"
+      "lastSeen": "2026-12-10T12:06:21.748Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 365.5,
-      "lastSeen": "2026-12-10T12:04:41.670Z"
+      "lastSeen": "2026-12-10T12:06:21.670Z"
     },
     {
       "id": "win-dev",
@@ -125,7 +125,7 @@
         "nvidia"
       ],
       "diskFreeGb": 180.4,
-      "lastSeen": "2026-12-10T12:04:23.462Z"
+      "lastSeen": "2026-12-10T12:06:23.863Z"
     }
   ],
   "running": [
@@ -143,16 +143,14 @@
       "id": "b1076-tacx-hold45-fix",
       "project": "tinytour",
       "machine": "p1-gpu-2"
-    }
-  ],
-  "waiting": [
+    },
     {
       "id": "live-v0.59.0-i5-hub",
       "project": "tinytour",
-      "target": "i5-hub",
-      "reason": "Pinned to i5-hub, which is busy with arcane-hotseat-clock-i5hub-fff0167; other machines will not take it"
+      "machine": "i5-hub"
     }
   ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "ae83ff0c91c90bcab8515d32b0f9064cb7c39d9e",
