@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T02:49:32.920Z",
-  "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-10T02:53:11.147Z",
+  "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42.6,
-      "lastSeen": "2026-12-10T02:49:30.442Z"
+      "lastSeen": "2026-12-10T02:53:11.023Z"
     },
     {
       "id": "kickr",
@@ -55,7 +55,7 @@
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "v0590-native-81e25aaa",
+      "currentJobId": "b1004-grass-coverage-native-7711701b",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 51.2,
-      "lastSeen": "2026-12-10T02:49:28.800Z"
+      "diskFreeGb": 52.1,
+      "lastSeen": "2026-12-10T02:53:07.750Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 374.2,
-      "lastSeen": "2026-12-10T02:49:15.978Z"
+      "lastSeen": "2026-12-10T02:52:47.192Z"
     },
     {
       "id": "win-dev",
@@ -125,12 +125,12 @@
         "nvidia"
       ],
       "diskFreeGb": 178.4,
-      "lastSeen": "2026-12-10T02:49:07.263Z"
+      "lastSeen": "2026-12-10T02:53:08.051Z"
     }
   ],
   "running": [
     {
-      "id": "v0590-native-81e25aaa",
+      "id": "b1004-grass-coverage-native-7711701b",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     },
@@ -140,14 +140,7 @@
       "machine": "i5-hub"
     }
   ],
-  "waiting": [
-    {
-      "id": "b1004-grass-coverage-native-7711701b",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with v0590-native-81e25aaa; other machines will not take it"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "a96fe99b76509f35086b5b6d24d3cce3b174e3f9",
