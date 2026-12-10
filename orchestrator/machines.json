@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T12:30:29.503Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-10T12:33:02.481Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 5 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,13 +25,13 @@
         "nvidia"
       ],
       "diskFreeGb": 42.6,
-      "lastSeen": "2026-12-10T12:30:27.694Z"
+      "lastSeen": "2026-12-10T12:32:58.379Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-pops-rtx500-7edd3824",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,14 +49,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 156.1,
-      "lastSeen": "2026-12-10T12:30:01.396Z"
+      "diskFreeGb": 148.9,
+      "lastSeen": "2026-12-10T12:33:02.436Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-p1000-win-7edd3824",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 57.9,
-      "lastSeen": "2026-12-10T12:30:24.191Z"
+      "diskFreeGb": 50.8,
+      "lastSeen": "2026-12-10T12:32:59.806Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,13 +97,13 @@
         "nvidia"
       ],
       "diskFreeGb": 365.5,
-      "lastSeen": "2026-12-10T12:30:26.975Z"
+      "lastSeen": "2026-12-10T12:33:01.810Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-rtx500-7edd3824",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -124,11 +124,26 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 201.1,
-      "lastSeen": "2026-12-10T12:29:59.709Z"
+      "diskFreeGb": 196.9,
+      "lastSeen": "2026-12-10T12:33:01.676Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-photos-rtx500-7edd3824",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
+      "id": "filler-photos-p1000-win-7edd3824",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "filler-pops-rtx500-7edd3824",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
     {
       "id": "b1076-tacx-hold45-fix",
       "project": "tinytour",
