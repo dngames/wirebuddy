@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T07:11:20.035Z",
-  "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
+  "generatedAt": "2026-12-10T07:13:22.313Z",
+  "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42.6,
-      "lastSeen": "2026-12-10T07:11:18.194Z"
+      "lastSeen": "2026-12-10T07:13:18.400Z"
     },
     {
       "id": "kickr",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 68.3,
-      "lastSeen": "2026-12-10T07:11:11.948Z"
+      "lastSeen": "2026-12-10T07:13:12.320Z"
     },
     {
       "id": "p1-gpu-2",
@@ -96,14 +96,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 366.1,
-      "lastSeen": "2026-12-10T07:11:15.784Z"
+      "diskFreeGb": 366,
+      "lastSeen": "2026-12-10T07:13:10.861Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "filler-photos-rtx500-e62aa8d7",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -124,28 +124,25 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 208.9,
-      "lastSeen": "2026-12-10T07:11:15.103Z"
+      "diskFreeGb": 216.7,
+      "lastSeen": "2026-12-10T07:12:55.209Z"
     }
   ],
   "running": [
     {
-      "id": "filler-pops-rtx500-e62aa8d7",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
-    {
       "id": "filler-units-i5-e62aa8d7",
       "project": "tinytour",
       "machine": "i5-hub"
-    },
-    {
-      "id": "filler-photos-rtx500-e62aa8d7",
-      "project": "tinytour",
-      "machine": "win-dev"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "arcane-show-profile-i5hub-2081ffe",
+      "project": "arcane",
+      "target": "i5-hub",
+      "reason": "Pinned to i5-hub, which is busy with filler-units-i5-e62aa8d7; other machines will not take it"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "a96fe99b76509f35086b5b6d24d3cce3b174e3f9",
