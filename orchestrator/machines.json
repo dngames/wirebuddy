@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T22:56:07.611Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-10T23:02:40.014Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42,
-      "lastSeen": "2026-12-10T22:56:02.857Z"
+      "lastSeen": "2026-12-10T23:02:38.870Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 152.6,
-      "lastSeen": "2026-12-10T22:55:56.777Z"
+      "lastSeen": "2026-12-10T23:02:28.229Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,12 +74,12 @@
         "nvidia"
       ],
       "diskFreeGb": 58.5,
-      "lastSeen": "2026-12-10T22:55:56.871Z"
+      "lastSeen": "2026-12-10T23:02:28.355Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "v0600-units-b6441d53-r2",
+      "currentJobId": "b733-family-ride-2",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 366.5,
-      "lastSeen": "2026-12-10T22:56:03.884Z"
+      "diskFreeGb": 367.1,
+      "lastSeen": "2026-12-10T23:02:35.620Z"
     },
     {
       "id": "win-dev",
@@ -124,13 +124,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 190,
-      "lastSeen": "2026-12-10T22:55:53.016Z"
+      "diskFreeGb": 189.8,
+      "lastSeen": "2026-12-10T23:02:25.028Z"
     }
   ],
   "running": [
     {
-      "id": "v0600-units-b6441d53-r2",
+      "id": "b733-family-ride-2",
       "project": "tinytour",
       "machine": "p1-gpu-2"
     },
@@ -140,14 +140,7 @@
       "machine": "i5-hub"
     }
   ],
-  "waiting": [
-    {
-      "id": "b733-family-ride-2",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with v0600-units-b6441d53-r2; other machines will not take it"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "89552d51c73c7316a9feee766aff37f2e3f7b039",
