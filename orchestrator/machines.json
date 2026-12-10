@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T19:04:12.426Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
+  "generatedAt": "2026-12-10T19:05:58.831Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42.4,
-      "lastSeen": "2026-12-10T19:04:07.674Z"
+      "lastSeen": "2026-12-10T19:05:37.837Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 154.2,
-      "lastSeen": "2026-12-10T19:03:46.402Z"
+      "lastSeen": "2026-12-10T19:05:46.935Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 48.8,
-      "lastSeen": "2026-12-10T19:04:11.453Z"
+      "lastSeen": "2026-12-10T19:05:56.545Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 374.1,
-      "lastSeen": "2026-12-10T19:03:54.804Z"
+      "lastSeen": "2026-12-10T19:05:55.428Z"
     },
     {
       "id": "win-dev",
@@ -125,15 +125,10 @@
         "nvidia"
       ],
       "diskFreeGb": 213.8,
-      "lastSeen": "2026-12-10T19:04:10.102Z"
+      "lastSeen": "2026-12-10T19:05:55.401Z"
     }
   ],
   "running": [
-    {
-      "id": "live-v0.59.1-i5-hub",
-      "project": "tinytour",
-      "machine": "i5-hub"
-    },
     {
       "id": "live-v0.59.1-p1-gpu-1",
       "project": "tinytour",
@@ -145,7 +140,14 @@
       "machine": "win-dev"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "live-v0.59.1-i5-hub",
+      "project": "tinytour",
+      "target": "i5-hub",
+      "reason": "waiting for a free slot"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "89552d51c73c7316a9feee766aff37f2e3f7b039",
