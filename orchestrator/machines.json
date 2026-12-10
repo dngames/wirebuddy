@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T15:25:38.471Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 0 queued",
+  "generatedAt": "2026-12-10T15:29:47.612Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0591-integration-e5065948",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42.6,
-      "lastSeen": "2026-12-10T15:25:23.082Z"
+      "lastSeen": "2026-12-10T15:29:44.316Z"
     },
     {
       "id": "kickr",
@@ -50,13 +50,13 @@
         "nvidia"
       ],
       "diskFreeGb": 156,
-      "lastSeen": "2026-12-10T15:25:25.785Z"
+      "lastSeen": "2026-12-10T15:29:32.576Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0591-units-e5065948",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 65.2,
-      "lastSeen": "2026-12-10T15:25:16.231Z"
+      "diskFreeGb": 57.8,
+      "lastSeen": "2026-12-10T15:29:47.145Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 374.7,
-      "lastSeen": "2026-12-10T15:25:09.349Z"
+      "lastSeen": "2026-12-10T15:29:28.851Z"
     },
     {
       "id": "win-dev",
@@ -124,11 +124,22 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 231.3,
-      "lastSeen": "2026-12-10T15:25:16.153Z"
+      "diskFreeGb": 231.2,
+      "lastSeen": "2026-12-10T15:29:21.093Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "v0591-integration-e5065948",
+      "project": "tinytour",
+      "machine": "i5-hub"
+    },
+    {
+      "id": "v0591-units-e5065948",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    }
+  ],
   "waiting": [],
   "groups": [],
   "hub": {
