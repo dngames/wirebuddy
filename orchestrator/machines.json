@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T17:00:37.026Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 0 queued",
+  "generatedAt": "2026-12-10T17:06:18.571Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,13 +25,13 @@
         "nvidia"
       ],
       "diskFreeGb": 42.4,
-      "lastSeen": "2026-12-10T17:00:31.068Z"
+      "lastSeen": "2026-12-10T17:06:02.394Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1086-far-near-coast-cap-formos-465f7d60",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,8 +49,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 155.4,
-      "lastSeen": "2026-12-10T17:00:34.091Z"
+      "diskFreeGb": 150,
+      "lastSeen": "2026-12-10T17:06:16.387Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,13 +74,13 @@
         "nvidia"
       ],
       "diskFreeGb": 65.6,
-      "lastSeen": "2026-12-10T17:00:36.406Z"
+      "lastSeen": "2026-12-10T17:06:08.302Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1086-far-near-coast-platja-to-the-vale-465f7d60",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 374.1,
-      "lastSeen": "2026-12-10T17:00:23.296Z"
+      "diskFreeGb": 367.8,
+      "lastSeen": "2026-12-10T17:06:16.464Z"
     },
     {
       "id": "win-dev",
@@ -125,10 +125,21 @@
         "nvidia"
       ],
       "diskFreeGb": 230.2,
-      "lastSeen": "2026-12-10T17:00:18.113Z"
+      "lastSeen": "2026-12-10T17:05:49.422Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "b1086-far-near-coast-cap-formos-465f7d60",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
+    {
+      "id": "b1086-far-near-coast-platja-to-the-vale-465f7d60",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    }
+  ],
   "waiting": [],
   "groups": [],
   "hub": {
