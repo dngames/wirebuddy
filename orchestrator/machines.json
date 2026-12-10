@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T07:20:17.840Z",
+  "generatedAt": "2026-12-10T07:21:48.386Z",
   "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "arcane-show-profile-i5hub-2081ffe",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42.6,
-      "lastSeen": "2026-12-10T07:20:01.088Z"
+      "lastSeen": "2026-12-10T07:21:34.957Z"
     },
     {
       "id": "kickr",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 68.3,
-      "lastSeen": "2026-12-10T07:20:14.127Z"
+      "lastSeen": "2026-12-10T07:21:44.449Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 374.2,
-      "lastSeen": "2026-12-10T07:19:48.427Z"
+      "lastSeen": "2026-12-10T07:21:18.743Z"
     },
     {
       "id": "win-dev",
@@ -125,7 +125,7 @@
         "nvidia"
       ],
       "diskFreeGb": 216.8,
-      "lastSeen": "2026-12-10T07:19:58.665Z"
+      "lastSeen": "2026-12-10T07:21:29.018Z"
     }
   ],
   "running": [],
