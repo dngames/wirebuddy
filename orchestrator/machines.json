@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T08:04:38.941Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-10T08:06:36.644Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42.6,
-      "lastSeen": "2026-12-10T08:04:11.825Z"
+      "lastSeen": "2026-12-10T08:06:12.337Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 150.8,
-      "lastSeen": "2026-12-10T08:04:26.783Z"
+      "lastSeen": "2026-12-10T08:06:27.094Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 53.1,
-      "lastSeen": "2026-12-10T08:04:34.751Z"
+      "lastSeen": "2026-12-10T08:06:34.935Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 374.1,
-      "lastSeen": "2026-12-10T08:04:12.274Z"
+      "lastSeen": "2026-12-10T08:06:12.720Z"
     },
     {
       "id": "win-dev",
@@ -124,8 +124,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 211.6,
-      "lastSeen": "2026-12-10T08:04:35.521Z"
+      "diskFreeGb": 205.9,
+      "lastSeen": "2026-12-10T08:06:35.723Z"
     }
   ],
   "running": [
@@ -141,6 +141,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "live-v0.59.0-win-dev",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Pinned to win-dev, which is busy with filler-photos-rtx500-f40f0874; other machines will not take it"
+    },
     {
       "id": "live-v0.59.0-i5-hub",
       "project": "tinytour",
