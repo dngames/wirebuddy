@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T23:53:13.173Z",
-  "summary": "4/4 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 6 queued",
+  "generatedAt": "2026-12-10T01:30:55.216Z",
+  "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 5 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-units-7cd91697",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -24,14 +24,38 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 8.7,
-      "lowDisk": true,
-      "lastSeen": "2026-12-09T23:52:50.093Z"
+      "diskFreeGb": 42.6,
+      "lastSeen": "2026-12-10T01:30:51.305Z"
+    },
+    {
+      "id": "kickr",
+      "mode": "offline",
+      "currentJobId": null,
+      "activeHeavy": 0,
+      "activeLight": 0,
+      "capabilities": [
+        "gpu-webgpu",
+        "baker",
+        "cpu-test",
+        "gatekeeper",
+        "local-llm"
+      ],
+      "os": "windows",
+      "shell": "bash",
+      "shells": [
+        "cmd",
+        "bash"
+      ],
+      "gpuAdapters": [
+        "nvidia"
+      ],
+      "diskFreeGb": 148.1,
+      "lastSeen": "2026-12-10T00:58:44.782Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "live-v0.58.4-p1-gpu-1",
+      "currentJobId": "pl-gate-a96fe99-p1g1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -49,14 +73,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 53.3,
-      "lastSeen": "2026-12-09T23:53:13.023Z"
+      "diskFreeGb": 59.5,
+      "lastSeen": "2026-12-10T01:30:50.559Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-units-7cd91697-b",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -72,13 +96,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 374.3,
-      "lastSeen": "2026-12-09T23:53:05.129Z"
+      "diskFreeGb": 367.4,
+      "lastSeen": "2026-12-10T01:30:50.713Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "live-v0.58.4-win-dev",
+      "currentJobId": "b253-corridor-fade-4210a6f5",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -100,63 +124,67 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 182.9,
-      "lastSeen": "2026-12-09T23:53:13.125Z"
+      "diskFreeGb": 170.7,
+      "lastSeen": "2026-12-10T01:30:51.280Z"
     }
   ],
   "running": [
     {
-      "id": "live-v0.58.4-win-dev",
+      "id": "pl-gate-a96fe99-p1g1",
+      "project": "peloton",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "b253-corridor-fade-4210a6f5",
       "project": "tinytour",
       "machine": "win-dev"
     },
     {
-      "id": "live-v0.58.4-p1-gpu-1",
+      "id": "filler-units-7cd91697-b",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
+      "machine": "p1-gpu-2"
+    },
+    {
+      "id": "filler-units-7cd91697",
+      "project": "tinytour",
+      "machine": "i5-hub"
     }
   ],
   "waiting": [
     {
-      "id": "pl-gate-3389109-i5-hub",
-      "project": "peloton",
-      "target": "i5-hub",
-      "reason": "Waiting for disk space on i5-hub: 8.7 GB free. The runner cleans old job folders (newest kept) and takes the job as soon as there is room"
+      "id": "filler-units-df42e21b-early",
+      "project": "tinytour",
+      "target": "",
+      "reason": "waiting for a free slot"
     },
     {
-      "id": "v0585-static-f1034cf2",
+      "id": "v0586-static-7cd91697-b",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with filler-units-7cd91697-b; other machines will not take it"
+    },
+    {
+      "id": "v0585-static-f1034cf2-b",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with filler-units-7cd91697-b; other machines will not take it"
+    },
+    {
+      "id": "b1033-tacx-ride-hold-resub-d40ee1ee",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with filler-units-7cd91697-b; other machines will not take it"
+    },
+    {
+      "id": "v0586-static-7cd91697",
       "project": "tinytour",
       "target": "i5-hub",
-      "reason": "Waiting for disk space on i5-hub: 8.7 GB free. The runner cleans old job folders (newest kept) and takes the job as soon as there is room"
-    },
-    {
-      "id": "filler-units-f1034cf2",
-      "project": "tinytour",
-      "target": "i5-hub",
-      "reason": "Waiting for disk space on i5-hub: 8.7 GB free. The runner cleans old job folders (newest kept) and takes the job as soon as there is room"
-    },
-    {
-      "id": "arcane-perf-gpu-i5hub-ecc597f",
-      "project": "arcane",
-      "target": "i5-hub",
-      "reason": "Waiting for disk space on i5-hub: 8.7 GB free. The runner cleans old job folders (newest kept) and takes the job as soon as there is room"
-    },
-    {
-      "id": "v0585-static-03badec9",
-      "project": "tinytour",
-      "target": "i5-hub",
-      "reason": "Waiting for disk space on i5-hub: 8.7 GB free. The runner cleans old job folders (newest kept) and takes the job as soon as there is room"
-    },
-    {
-      "id": "v0585-static-656d4c3d",
-      "project": "tinytour",
-      "target": "i5-hub",
-      "reason": "Waiting for disk space on i5-hub: 8.7 GB free. The runner cleans old job folders (newest kept) and takes the job as soon as there is room"
+      "reason": "Pinned to i5-hub, which is busy with filler-units-7cd91697; other machines will not take it"
     }
   ],
   "groups": [],
   "hub": {
-    "commit": "507fc9f6b5941d94bb47ffa5f3c6f0086c92fd21",
+    "commit": "6d49284cec1ba3bebf6cf475e73ef0af3abe976e",
     "lastUpdate": {
       "from": "9759d5ed01762a4299052a933cf2eeb555d1cbbf",
       "to": "4981fb776c1d034973bc3d121499bd0ac2c0e125",
