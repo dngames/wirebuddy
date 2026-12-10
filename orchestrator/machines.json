@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T08:55:15.854Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
+  "generatedAt": "2026-12-10T08:57:08.565Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42.6,
-      "lastSeen": "2026-12-10T08:54:53.834Z"
+      "lastSeen": "2026-12-10T08:56:54.568Z"
     },
     {
       "id": "kickr",
@@ -49,14 +49,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 150.7,
-      "lastSeen": "2026-12-10T08:55:11.261Z"
+      "diskFreeGb": 150.8,
+      "lastSeen": "2026-12-10T08:56:41.543Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-photos-p1000-win-590e7bf2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,14 +73,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 53,
-      "lastSeen": "2026-12-10T08:54:58.691Z"
+      "diskFreeGb": 61,
+      "lastSeen": "2026-12-10T08:57:01.349Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-p1000-linux-0c03dcc2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 374.1,
-      "lastSeen": "2026-12-10T08:54:58.198Z"
+      "diskFreeGb": 366.8,
+      "lastSeen": "2026-12-10T08:57:03.679Z"
     },
     {
       "id": "win-dev",
@@ -124,11 +124,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 188.8,
-      "lastSeen": "2026-12-10T08:55:12.093Z"
+      "diskFreeGb": 188.5,
+      "lastSeen": "2026-12-10T08:57:07.292Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-photos-p1000-linux-0c03dcc2",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
     {
       "id": "live-v0.59.0-win-dev",
       "project": "tinytour",
