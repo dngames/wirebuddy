@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T03:27:17.433Z",
-  "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 0 queued",
+  "generatedAt": "2026-12-10T03:31:33.084Z",
+  "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42.6,
-      "lastSeen": "2026-12-10T03:26:54.944Z"
+      "lastSeen": "2026-12-10T03:31:27.461Z"
     },
     {
       "id": "kickr",
@@ -55,8 +55,8 @@
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1004-grass-coverage-native-ddd08cfd",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 59.3,
-      "lastSeen": "2026-12-10T03:27:06.403Z"
+      "diskFreeGb": 51.3,
+      "lastSeen": "2026-12-10T03:31:32.324Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,13 +97,13 @@
         "nvidia"
       ],
       "diskFreeGb": 374.2,
-      "lastSeen": "2026-12-10T03:26:55.841Z"
+      "lastSeen": "2026-12-10T03:31:27.582Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-units-e62aa8d7",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -124,11 +124,22 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 178.5,
-      "lastSeen": "2026-12-10T03:26:47.395Z"
+      "diskFreeGb": 171.2,
+      "lastSeen": "2026-12-10T03:31:28.359Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "b1004-grass-coverage-native-ddd08cfd",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "filler-units-e62aa8d7",
+      "project": "tinytour",
+      "machine": "win-dev"
+    }
+  ],
   "waiting": [],
   "groups": [],
   "hub": {
