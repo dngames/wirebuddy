@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T21:24:33.365Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-10T21:27:59.808Z",
+  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 4 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,12 +25,12 @@
         "nvidia"
       ],
       "diskFreeGb": 42.1,
-      "lastSeen": "2026-12-10T21:24:33.220Z"
+      "lastSeen": "2026-12-10T21:27:58.519Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v0600-native-e32c6797",
+      "currentJobId": "v0600-native-b6441d53",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -49,8 +49,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 144.9,
-      "lastSeen": "2026-12-10T21:24:31.213Z"
+      "diskFreeGb": 146.1,
+      "lastSeen": "2026-12-10T21:27:55.351Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,8 +79,8 @@
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0600-static-b6441d53",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,14 +96,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 374,
-      "lastSeen": "2026-12-10T21:24:10.912Z"
+      "diskFreeGb": 366.6,
+      "lastSeen": "2026-12-10T21:27:57.337Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0600-units-b6441d53",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -124,15 +124,25 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 199.1,
-      "lastSeen": "2026-12-10T21:24:10.749Z"
+      "diskFreeGb": 191.8,
+      "lastSeen": "2026-12-10T21:27:57.428Z"
     }
   ],
   "running": [
     {
-      "id": "v0600-native-e32c6797",
+      "id": "v0600-native-b6441d53",
       "project": "tinytour",
       "machine": "kickr"
+    },
+    {
+      "id": "v0600-static-b6441d53",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
+    {
+      "id": "v0600-units-b6441d53",
+      "project": "tinytour",
+      "machine": "win-dev"
     },
     {
       "id": "v0600-units-e32c6797",
