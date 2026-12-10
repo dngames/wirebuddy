@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T22:29:29.894Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 0 queued",
+  "generatedAt": "2026-12-10T22:31:47.567Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42,
-      "lastSeen": "2026-12-10T22:29:25.067Z"
+      "lastSeen": "2026-12-10T22:31:45.359Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 152.6,
-      "lastSeen": "2026-12-10T22:29:19.076Z"
+      "lastSeen": "2026-12-10T22:31:20.472Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,13 +74,13 @@
         "nvidia"
       ],
       "diskFreeGb": 58.5,
-      "lastSeen": "2026-12-10T22:29:21.163Z"
+      "lastSeen": "2026-12-10T22:31:21.935Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-p1000-linux-b6441d53",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 374,
-      "lastSeen": "2026-12-10T22:29:18.984Z"
+      "diskFreeGb": 366,
+      "lastSeen": "2026-12-10T22:31:44.607Z"
     },
     {
       "id": "win-dev",
@@ -124,18 +124,30 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 190.1,
-      "lastSeen": "2026-12-10T22:29:15.142Z"
+      "diskFreeGb": 190.2,
+      "lastSeen": "2026-12-10T22:31:45.689Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-photos-p1000-linux-b6441d53",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
     {
       "id": "filler-units-i5-b6441d53",
       "project": "tinytour",
       "machine": "i5-hub"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "v0600-units-b6441d53-r2",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with filler-photos-p1000-linux-b6441d53; other machines will not take it"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "89552d51c73c7316a9feee766aff37f2e3f7b039",
