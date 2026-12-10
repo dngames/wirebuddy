@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T01:58:11.073Z",
-  "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
+  "generatedAt": "2026-12-10T02:08:22.514Z",
+  "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "v0586-static-7cd91697",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42.6,
-      "lastSeen": "2026-12-10T01:58:09.522Z"
+      "lastSeen": "2026-12-10T02:08:04.890Z"
     },
     {
       "id": "kickr",
@@ -74,12 +74,12 @@
         "nvidia"
       ],
       "diskFreeGb": 52.1,
-      "lastSeen": "2026-12-10T01:58:08.665Z"
+      "lastSeen": "2026-12-10T02:08:19.510Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "v0586-static-7cd91697-b",
+      "currentJobId": "b1033-tacx-ride-hold-resub-d40ee1ee",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 367.5,
-      "lastSeen": "2026-12-10T01:58:10.639Z"
+      "diskFreeGb": 365.6,
+      "lastSeen": "2026-12-10T02:08:17.792Z"
     },
     {
       "id": "win-dev",
@@ -125,7 +125,7 @@
         "nvidia"
       ],
       "diskFreeGb": 178.5,
-      "lastSeen": "2026-12-10T01:58:09.886Z"
+      "lastSeen": "2026-12-10T02:08:04.985Z"
     }
   ],
   "running": [
@@ -135,24 +135,12 @@
       "machine": "p1-gpu-1"
     },
     {
-      "id": "v0586-static-7cd91697-b",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
-    {
-      "id": "v0586-static-7cd91697",
-      "project": "tinytour",
-      "machine": "i5-hub"
-    }
-  ],
-  "waiting": [
-    {
       "id": "b1033-tacx-ride-hold-resub-d40ee1ee",
       "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with v0586-static-7cd91697-b; other machines will not take it"
+      "machine": "p1-gpu-2"
     }
   ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "a96fe99b76509f35086b5b6d24d3cce3b174e3f9",
