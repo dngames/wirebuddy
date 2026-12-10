@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T20:48:36.401Z",
+  "generatedAt": "2026-12-10T20:51:05.380Z",
   "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 1 running, 0 queued",
   "machines": [
     {
@@ -25,13 +25,13 @@
         "nvidia"
       ],
       "diskFreeGb": 42.1,
-      "lastSeen": "2026-12-10T20:48:11.924Z"
+      "lastSeen": "2026-12-10T20:50:42.719Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "filler-pops-rtx500-e32c6797",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,8 +49,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 144.9,
-      "lastSeen": "2026-12-10T20:48:15.164Z"
+      "diskFreeGb": 153,
+      "lastSeen": "2026-12-10T20:50:53.955Z"
     },
     {
       "id": "p1-gpu-1",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 374,
-      "lastSeen": "2026-12-10T20:48:09.862Z"
+      "lastSeen": "2026-12-10T20:50:42.157Z"
     },
     {
       "id": "win-dev",
@@ -124,8 +124,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 202.7,
-      "lastSeen": "2026-12-10T20:48:36.211Z"
+      "diskFreeGb": 202.6,
+      "lastSeen": "2026-12-10T20:51:05.105Z"
     }
   ],
   "running": [
