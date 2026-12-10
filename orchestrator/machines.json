@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-10T03:22:10.838Z",
-  "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-10T03:24:22.504Z",
+  "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "filler-units-81e25aaa",
+      "currentJobId": "arcane-show-profile-i5hub-7895f3d",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42.6,
-      "lastSeen": "2026-12-10T03:22:09.373Z"
+      "lastSeen": "2026-12-10T03:24:19.208Z"
     },
     {
       "id": "kickr",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59.3,
-      "lastSeen": "2026-12-10T03:22:05.295Z"
+      "lastSeen": "2026-12-10T03:24:05.836Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 374.2,
-      "lastSeen": "2026-12-10T03:21:53.822Z"
+      "lastSeen": "2026-12-10T03:23:54.240Z"
     },
     {
       "id": "win-dev",
@@ -125,24 +125,17 @@
         "nvidia"
       ],
       "diskFreeGb": 178.4,
-      "lastSeen": "2026-12-10T03:21:45.757Z"
+      "lastSeen": "2026-12-10T03:24:16.629Z"
     }
   ],
   "running": [
     {
-      "id": "filler-units-81e25aaa",
-      "project": "tinytour",
+      "id": "arcane-show-profile-i5hub-7895f3d",
+      "project": "arcane",
       "machine": "i5-hub"
     }
   ],
-  "waiting": [
-    {
-      "id": "arcane-show-profile-i5hub-7895f3d",
-      "project": "arcane",
-      "target": "i5-hub",
-      "reason": "Pinned to i5-hub, which is busy with filler-units-81e25aaa; other machines will not take it"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "a96fe99b76509f35086b5b6d24d3cce3b174e3f9",
