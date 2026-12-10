@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T07:45:27.066Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-10T07:47:55.574Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42.6,
-      "lastSeen": "2026-12-10T07:45:22.959Z"
+      "lastSeen": "2026-12-10T07:47:53.850Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 151,
-      "lastSeen": "2026-12-10T07:45:09.020Z"
+      "lastSeen": "2026-12-10T07:47:40.170Z"
     },
     {
       "id": "p1-gpu-1",
@@ -73,14 +73,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 53.5,
-      "lastSeen": "2026-12-10T07:45:23.138Z"
+      "diskFreeGb": 53.4,
+      "lastSeen": "2026-12-10T07:47:53.325Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-p1000-linux-b6eea54d",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,14 +96,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 374.8,
-      "lastSeen": "2026-12-10T07:45:17.970Z"
+      "diskFreeGb": 366.7,
+      "lastSeen": "2026-12-10T07:47:44.474Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-rtx500-b6eea54d",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -124,11 +124,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 216.1,
-      "lastSeen": "2026-12-10T07:45:03.522Z"
+      "diskFreeGb": 208.6,
+      "lastSeen": "2026-12-10T07:47:53.973Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-photos-rtx500-b6eea54d",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
     {
       "id": "live-v0.59.0-p1-gpu-1",
       "project": "tinytour",
