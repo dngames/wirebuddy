@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T12:35:53.587Z",
+  "generatedAt": "2026-12-10T12:37:39.769Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 0 queued",
   "machines": [
     {
@@ -25,12 +25,12 @@
         "nvidia"
       ],
       "diskFreeGb": 42.6,
-      "lastSeen": "2026-12-10T12:35:49.416Z"
+      "lastSeen": "2026-12-10T12:37:35.656Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "filler-pops-rtx500-7edd3824",
+      "currentJobId": "v0591-native-7edd3824",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -49,14 +49,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 148,
-      "lastSeen": "2026-12-10T12:35:52.632Z"
+      "diskFreeGb": 153.3,
+      "lastSeen": "2026-12-10T12:37:38.360Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0591-static-7edd3824",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 57.9,
-      "lastSeen": "2026-12-10T12:35:36.239Z"
+      "diskFreeGb": 51,
+      "lastSeen": "2026-12-10T12:37:35.080Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,13 +97,13 @@
         "nvidia"
       ],
       "diskFreeGb": 365.5,
-      "lastSeen": "2026-12-10T12:35:52.164Z"
+      "lastSeen": "2026-12-10T12:37:37.693Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "filler-photos-rtx500-7edd3824",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -124,20 +124,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 193.2,
-      "lastSeen": "2026-12-10T12:35:52.176Z"
+      "diskFreeGb": 201.1,
+      "lastSeen": "2026-12-10T12:37:26.353Z"
     }
   ],
   "running": [
     {
-      "id": "filler-photos-rtx500-7edd3824",
-      "project": "tinytour",
-      "machine": "win-dev"
-    },
-    {
-      "id": "filler-pops-rtx500-7edd3824",
+      "id": "v0591-native-7edd3824",
       "project": "tinytour",
       "machine": "kickr"
+    },
+    {
+      "id": "v0591-static-7edd3824",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
     },
     {
       "id": "b1076-tacx-hold45-fix",
