@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T01:39:42.967Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 0 queued",
+  "generatedAt": "2026-12-11T01:45:14.782Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,13 +25,13 @@
         "nvidia"
       ],
       "diskFreeGb": 42,
-      "lastSeen": "2026-12-11T01:39:32.793Z"
+      "lastSeen": "2026-12-11T01:45:04.110Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-pops-rtx500-ecdec721",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,8 +49,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 153.4,
-      "lastSeen": "2026-12-11T01:39:34.007Z"
+      "diskFreeGb": 145.7,
+      "lastSeen": "2026-12-11T01:45:10.111Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,13 +74,13 @@
         "nvidia"
       ],
       "diskFreeGb": 62.1,
-      "lastSeen": "2026-12-11T01:39:42.498Z"
+      "lastSeen": "2026-12-11T01:45:14.069Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-far-near-scripted-ecdec721",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 373.9,
-      "lastSeen": "2026-12-11T01:39:32.720Z"
+      "diskFreeGb": 365.9,
+      "lastSeen": "2026-12-11T01:45:13.945Z"
     },
     {
       "id": "win-dev",
@@ -124,11 +124,22 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 211.7,
-      "lastSeen": "2026-12-11T01:39:32.618Z"
+      "diskFreeGb": 211.5,
+      "lastSeen": "2026-12-11T01:45:04.025Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "filler-far-near-scripted-ecdec721",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
+    {
+      "id": "filler-pops-rtx500-ecdec721",
+      "project": "tinytour",
+      "machine": "kickr"
+    }
+  ],
   "waiting": [],
   "groups": [],
   "hub": {
