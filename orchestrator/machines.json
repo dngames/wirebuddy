@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T10:45:57.385Z",
-  "summary": "4/5 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
+  "generatedAt": "2026-12-11T10:49:26.104Z",
+  "summary": "4/5 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -30,8 +30,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b1079-gate-colours-gpu-2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -48,8 +48,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 142.9,
-      "lastSeen": "2026-12-11T10:45:55.181Z"
+      "diskFreeGb": 150.9,
+      "lastSeen": "2026-12-11T10:49:03.586Z"
     },
     {
       "id": "p1-gpu-1",
@@ -72,14 +72,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 51.3,
-      "lastSeen": "2026-12-11T10:45:56.928Z"
+      "diskFreeGb": 49.9,
+      "lastSeen": "2026-12-11T10:49:22.266Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b657-zwift-silent-connect-r2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -95,8 +95,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 364.6,
-      "lastSeen": "2026-12-11T10:45:53.601Z"
+      "diskFreeGb": 373.9,
+      "lastSeen": "2026-12-11T10:49:21.086Z"
     },
     {
       "id": "win-dev",
@@ -124,7 +124,7 @@
         "nvidia"
       ],
       "diskFreeGb": 164.9,
-      "lastSeen": "2026-12-11T10:45:50.288Z"
+      "lastSeen": "2026-12-11T10:49:20.910Z"
     }
   ],
   "running": [
@@ -132,16 +132,6 @@
       "id": "b1072-coast-bits-stills",
       "project": "tinytour",
       "machine": "p1-gpu-1"
-    },
-    {
-      "id": "b657-zwift-silent-connect-r2",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
-    {
-      "id": "b1079-gate-colours-gpu-2",
-      "project": "tinytour",
-      "machine": "kickr"
     }
   ],
   "waiting": [],
