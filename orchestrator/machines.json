@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-11T14:40:33.988Z",
+  "generatedAt": "2026-12-11T14:51:39.650Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "v0601-units-1f8fe274",
+      "currentJobId": "v0601-units-ac1a2ea0",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -25,13 +25,13 @@
         "nvidia"
       ],
       "diskFreeGb": 38.1,
-      "lastSeen": "2026-12-11T14:40:32.621Z"
+      "lastSeen": "2026-12-11T14:51:35.725Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0601-native-ac1a2ea0",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,13 +49,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 150.1,
-      "lastSeen": "2026-12-11T14:40:24.622Z"
+      "diskFreeGb": 141.8,
+      "lastSeen": "2026-12-11T14:51:35.778Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "pl-gate-d6aa75a",
+      "currentJobId": "v0601-static-ac1a2ea0",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -73,14 +73,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 65.1,
-      "lastSeen": "2026-12-11T14:40:31.509Z"
+      "diskFreeGb": 57.4,
+      "lastSeen": "2026-12-11T14:51:39.264Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b756-vw-ride-prime-nvidia-p1-gpu-2-r3",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 358.3,
-      "lastSeen": "2026-12-11T14:40:32.100Z"
+      "diskFreeGb": 366.4,
+      "lastSeen": "2026-12-11T14:51:17.089Z"
     },
     {
       "id": "win-dev",
@@ -124,25 +124,25 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 158.5,
-      "lastSeen": "2026-12-11T14:40:30.902Z"
+      "diskFreeGb": 156.9,
+      "lastSeen": "2026-12-11T14:51:15.805Z"
     }
   ],
   "running": [
     {
-      "id": "pl-gate-d6aa75a",
-      "project": "peloton",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "v0601-units-1f8fe274",
+      "id": "v0601-units-ac1a2ea0",
       "project": "tinytour",
       "machine": "i5-hub"
     },
     {
-      "id": "b756-vw-ride-prime-nvidia-p1-gpu-2-r3",
+      "id": "v0601-static-ac1a2ea0",
       "project": "tinytour",
-      "machine": "p1-gpu-2"
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "v0601-native-ac1a2ea0",
+      "project": "tinytour",
+      "machine": "kickr"
     }
   ],
   "waiting": [
