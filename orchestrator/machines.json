@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T12:17:59.029Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-11T12:21:12.129Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -24,7 +24,7 @@
         "nvidia"
       ],
       "diskFreeGb": 39,
-      "lastSeen": "2026-12-11T12:17:57.250Z"
+      "lastSeen": "2026-12-11T12:21:07.691Z"
     },
     {
       "id": "kickr",
@@ -48,12 +48,12 @@
         "nvidia"
       ],
       "diskFreeGb": 150.5,
-      "lastSeen": "2026-12-11T12:17:55.761Z"
+      "lastSeen": "2026-12-11T12:20:56.377Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "pl-gate-96b56f2",
+      "currentJobId": "pl-gate-96b56f2-b",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -71,14 +71,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 58.7,
-      "lastSeen": "2026-12-11T12:17:55.652Z"
+      "diskFreeGb": 58.6,
+      "lastSeen": "2026-12-11T12:21:10.295Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b747-pic-ground-gpu-bdf03a31",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -94,8 +94,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 373.9,
-      "lastSeen": "2026-12-11T12:17:47.655Z"
+      "diskFreeGb": 366.5,
+      "lastSeen": "2026-12-11T12:21:07.860Z"
     },
     {
       "id": "win-dev",
@@ -122,20 +122,25 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 161.7,
-      "lastSeen": "2026-12-11T12:17:52.264Z"
+      "diskFreeGb": 162,
+      "lastSeen": "2026-12-11T12:20:53.129Z"
     }
   ],
   "running": [
     {
+      "id": "pl-gate-96b56f2-b",
+      "project": "peloton",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "b747-pic-ground-gpu-bdf03a31",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
+    {
       "id": "peloton-token-saving-suite-i5-hub",
       "project": "tinytour",
       "machine": "i5-hub"
-    },
-    {
-      "id": "pl-gate-96b56f2",
-      "project": "peloton",
-      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
