@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T00:56:29.562Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 0 queued",
+  "generatedAt": "2026-12-11T01:00:58.477Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,13 +25,13 @@
         "nvidia"
       ],
       "diskFreeGb": 42,
-      "lastSeen": "2026-12-11T00:56:26.089Z"
+      "lastSeen": "2026-12-11T01:00:28.353Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v0601-native-ae9a3d74",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,14 +49,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 145.3,
-      "lastSeen": "2026-12-11T00:56:27.203Z"
+      "diskFreeGb": 153.4,
+      "lastSeen": "2026-12-11T01:00:42.073Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-far-near-free-ae9a3d74",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54.5,
-      "lastSeen": "2026-12-11T00:56:27.223Z"
+      "diskFreeGb": 62.5,
+      "lastSeen": "2026-12-11T01:00:29.768Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 366.4,
-      "lastSeen": "2026-12-11T00:56:26.216Z"
+      "lastSeen": "2026-12-11T01:00:56.290Z"
     },
     {
       "id": "win-dev",
@@ -124,8 +124,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 201.8,
-      "lastSeen": "2026-12-11T00:56:25.377Z"
+      "diskFreeGb": 200.8,
+      "lastSeen": "2026-12-11T01:00:55.608Z"
     }
   ],
   "running": [
@@ -135,19 +135,9 @@
       "machine": "win-dev"
     },
     {
-      "id": "filler-far-near-free-ae9a3d74",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
       "id": "v0601-units-ae9a3d74",
       "project": "tinytour",
       "machine": "p1-gpu-2"
-    },
-    {
-      "id": "v0601-native-ae9a3d74",
-      "project": "tinytour",
-      "machine": "kickr"
     }
   ],
   "waiting": [],
