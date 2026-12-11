@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T10:22:35.258Z",
-  "summary": "4/5 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 0 queued",
+  "generatedAt": "2026-12-11T10:27:20.425Z",
+  "summary": "4/5 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -30,8 +30,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1079-gate-colours-gpu-2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -48,8 +48,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 151.6,
-      "lastSeen": "2026-12-11T10:22:12.266Z"
+      "diskFreeGb": 142.9,
+      "lastSeen": "2026-12-11T10:27:18.691Z"
     },
     {
       "id": "p1-gpu-1",
@@ -73,13 +73,13 @@
         "nvidia"
       ],
       "diskFreeGb": 58.2,
-      "lastSeen": "2026-12-11T10:22:12.700Z"
+      "lastSeen": "2026-12-11T10:26:51.791Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b657-zwift-silent-connect-r2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -95,8 +95,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 373.9,
-      "lastSeen": "2026-12-11T10:22:27.402Z"
+      "diskFreeGb": 365.3,
+      "lastSeen": "2026-12-11T10:27:18.589Z"
     },
     {
       "id": "win-dev",
@@ -123,11 +123,22 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 166.5,
-      "lastSeen": "2026-12-11T10:22:07.188Z"
+      "diskFreeGb": 165.8,
+      "lastSeen": "2026-12-11T10:27:08.964Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "b657-zwift-silent-connect-r2",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
+    {
+      "id": "b1079-gate-colours-gpu-2",
+      "project": "tinytour",
+      "machine": "kickr"
+    }
+  ],
   "waiting": [],
   "groups": [],
   "hub": {
