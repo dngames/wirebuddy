@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T11:14:33.966Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
+  "generatedAt": "2026-12-11T11:17:33.206Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -24,7 +24,7 @@
         "nvidia"
       ],
       "diskFreeGb": 41.7,
-      "lastSeen": "2026-12-11T11:14:16.870Z"
+      "lastSeen": "2026-12-11T11:17:17.958Z"
     },
     {
       "id": "kickr",
@@ -48,7 +48,7 @@
         "nvidia"
       ],
       "diskFreeGb": 142.7,
-      "lastSeen": "2026-12-11T11:14:30.907Z"
+      "lastSeen": "2026-12-11T11:17:30.953Z"
     },
     {
       "id": "p1-gpu-1",
@@ -72,7 +72,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59,
-      "lastSeen": "2026-12-11T11:14:24.961Z"
+      "lastSeen": "2026-12-11T11:17:28.158Z"
     },
     {
       "id": "p1-gpu-2",
@@ -95,13 +95,13 @@
         "nvidia"
       ],
       "diskFreeGb": 365.8,
-      "lastSeen": "2026-12-11T11:14:32.273Z"
+      "lastSeen": "2026-12-11T11:17:32.295Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "b1105-blocky-altitude-gpu-2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -122,8 +122,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 157.5,
-      "lastSeen": "2026-12-11T11:14:32.459Z"
+      "diskFreeGb": 163.7,
+      "lastSeen": "2026-12-11T11:17:26.904Z"
     }
   ],
   "running": [
@@ -136,11 +136,6 @@
       "id": "b1103-stelvio-road-gpu-r4",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "b1105-blocky-altitude-gpu-2",
-      "project": "tinytour",
-      "machine": "win-dev"
     }
   ],
   "waiting": [
