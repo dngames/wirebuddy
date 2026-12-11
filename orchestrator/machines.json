@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T19:52:20.923Z",
-  "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 3 queued",
+  "generatedAt": "2026-12-11T20:03:06.629Z",
+  "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "b1115-t400-ultralow-dcef1b4d-r2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 33.7,
-      "lastSeen": "2026-12-11T19:52:16.791Z"
+      "lastSeen": "2026-12-11T20:02:59.304Z"
     },
     {
       "id": "kickr",
@@ -55,8 +55,8 @@
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b683-air-bias-road-pictures-1d31463b",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 56,
-      "lastSeen": "2026-12-11T19:52:16.114Z"
+      "diskFreeGb": 64.2,
+      "lastSeen": "2026-12-11T20:02:59.686Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 366.2,
-      "lastSeen": "2026-12-11T19:52:13.572Z"
+      "lastSeen": "2026-12-11T20:02:44.313Z"
     },
     {
       "id": "win-dev",
@@ -124,22 +124,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 101.3,
-      "lastSeen": "2026-12-11T19:52:11.420Z"
+      "diskFreeGb": 100.4,
+      "lastSeen": "2026-12-11T20:02:42.471Z"
     }
   ],
-  "running": [
-    {
-      "id": "b1115-t400-ultralow-dcef1b4d-r2",
-      "project": "tinytour",
-      "machine": "i5-hub"
-    },
-    {
-      "id": "b683-air-bias-road-pictures-1d31463b",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    }
-  ],
+  "running": [],
   "waiting": [
     {
       "id": "v0601-native-f889d893",
