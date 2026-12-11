@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T01:05:44.647Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 0 queued",
+  "generatedAt": "2026-12-11T01:07:40.911Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42,
-      "lastSeen": "2026-12-11T01:05:40.780Z"
+      "lastSeen": "2026-12-11T01:07:39.747Z"
     },
     {
       "id": "kickr",
@@ -49,8 +49,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 146.5,
-      "lastSeen": "2026-12-11T01:05:43.832Z"
+      "diskFreeGb": 145.9,
+      "lastSeen": "2026-12-11T01:07:40.374Z"
     },
     {
       "id": "p1-gpu-1",
@@ -73,14 +73,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 57.6,
-      "lastSeen": "2026-12-11T01:05:41.927Z"
+      "diskFreeGb": 54.7,
+      "lastSeen": "2026-12-11T01:07:39.758Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "v0601-units-ae9a3d74",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 366.4,
-      "lastSeen": "2026-12-11T01:05:41.281Z"
+      "diskFreeGb": 373.9,
+      "lastSeen": "2026-12-11T01:07:40.715Z"
     },
     {
       "id": "win-dev",
@@ -124,8 +124,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 208.3,
-      "lastSeen": "2026-12-11T01:05:20.887Z"
+      "diskFreeGb": 207.9,
+      "lastSeen": "2026-12-11T01:07:21.280Z"
     }
   ],
   "running": [
@@ -143,11 +143,6 @@
       "id": "v0601-units-ecdec721",
       "project": "tinytour",
       "machine": "p1-gpu-1"
-    },
-    {
-      "id": "v0601-units-ae9a3d74",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
     }
   ],
   "waiting": [],
