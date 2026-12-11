@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T02:43:09.542Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 0 queued",
+  "generatedAt": "2026-12-11T02:45:32.406Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "v0601-static-f377cd74",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -25,13 +25,13 @@
         "nvidia"
       ],
       "diskFreeGb": 41.9,
-      "lastSeen": "2026-12-11T02:43:08.548Z"
+      "lastSeen": "2026-12-11T02:45:18.431Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v0601-native-f377cd74",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,14 +49,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 143.1,
-      "lastSeen": "2026-12-11T02:43:07.791Z"
+      "diskFreeGb": 151.2,
+      "lastSeen": "2026-12-11T02:45:02.654Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-photos-p1000-win-f377cd74",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 65,
-      "lastSeen": "2026-12-11T02:43:09.378Z"
+      "diskFreeGb": 70.3,
+      "lastSeen": "2026-12-11T02:45:29.425Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 366.4,
-      "lastSeen": "2026-12-11T02:43:07.251Z"
+      "lastSeen": "2026-12-11T02:45:32.222Z"
     },
     {
       "id": "win-dev",
@@ -125,25 +125,10 @@
         "nvidia"
       ],
       "diskFreeGb": 211.5,
-      "lastSeen": "2026-12-11T02:43:01.192Z"
+      "lastSeen": "2026-12-11T02:45:02.770Z"
     }
   ],
   "running": [
-    {
-      "id": "filler-photos-p1000-win-f377cd74",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "v0601-static-f377cd74",
-      "project": "tinytour",
-      "machine": "i5-hub"
-    },
-    {
-      "id": "v0601-native-f377cd74",
-      "project": "tinytour",
-      "machine": "kickr"
-    },
     {
       "id": "v0601-units-f377cd74",
       "project": "tinytour",
