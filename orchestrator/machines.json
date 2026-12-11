@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T01:45:14.782Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-11T01:47:11.848Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-units-i5-ecdec721",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42,
-      "lastSeen": "2026-12-11T01:45:04.110Z"
+      "lastSeen": "2026-12-11T01:47:09.586Z"
     },
     {
       "id": "kickr",
@@ -49,14 +49,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 145.7,
-      "lastSeen": "2026-12-11T01:45:10.111Z"
+      "diskFreeGb": 144.6,
+      "lastSeen": "2026-12-11T01:47:10.275Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-p1000-win-ecdec721",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 62.1,
-      "lastSeen": "2026-12-11T01:45:14.069Z"
+      "diskFreeGb": 58.5,
+      "lastSeen": "2026-12-11T01:47:09.494Z"
     },
     {
       "id": "p1-gpu-2",
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 365.9,
-      "lastSeen": "2026-12-11T01:45:13.945Z"
+      "diskFreeGb": 365.8,
+      "lastSeen": "2026-12-11T01:46:58.959Z"
     },
     {
       "id": "win-dev",
@@ -125,14 +125,19 @@
         "nvidia"
       ],
       "diskFreeGb": 211.5,
-      "lastSeen": "2026-12-11T01:45:04.025Z"
+      "lastSeen": "2026-12-11T01:47:04.343Z"
     }
   ],
   "running": [
     {
-      "id": "filler-far-near-scripted-ecdec721",
+      "id": "filler-photos-p1000-win-ecdec721",
       "project": "tinytour",
-      "machine": "p1-gpu-2"
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "filler-units-i5-ecdec721",
+      "project": "tinytour",
+      "machine": "i5-hub"
     },
     {
       "id": "filler-pops-rtx500-ecdec721",
