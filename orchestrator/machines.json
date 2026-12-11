@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T00:37:57.312Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 0 queued",
+  "generatedAt": "2026-12-11T00:39:47.416Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42,
-      "lastSeen": "2026-12-11T00:37:54.232Z"
+      "lastSeen": "2026-12-11T00:39:44.396Z"
     },
     {
       "id": "kickr",
@@ -49,8 +49,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 146.5,
-      "lastSeen": "2026-12-11T00:37:55.440Z"
+      "diskFreeGb": 146.1,
+      "lastSeen": "2026-12-11T00:39:45.653Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 64,
-      "lastSeen": "2026-12-11T00:37:53.956Z"
+      "lastSeen": "2026-12-11T00:39:24.307Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,13 +97,13 @@
         "nvidia"
       ],
       "diskFreeGb": 366.5,
-      "lastSeen": "2026-12-11T00:37:56.086Z"
+      "lastSeen": "2026-12-11T00:39:46.076Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "filler-photos-rtx500-ae9a3d74",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -124,8 +124,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 179.5,
-      "lastSeen": "2026-12-11T00:37:53.418Z"
+      "diskFreeGb": 187.5,
+      "lastSeen": "2026-12-11T00:39:46.095Z"
     }
   ],
   "running": [
@@ -143,11 +143,6 @@
       "id": "v0601-native-ae9a3d74",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "filler-photos-rtx500-ae9a3d74",
-      "project": "tinytour",
-      "machine": "win-dev"
     }
   ],
   "waiting": [],
