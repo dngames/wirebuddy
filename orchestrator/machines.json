@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T15:13:14.834Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-11T15:23:31.483Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 38.1,
-      "lastSeen": "2026-12-11T15:13:13.265Z"
+      "lastSeen": "2026-12-11T15:23:29.213Z"
     },
     {
       "id": "kickr",
@@ -50,13 +50,13 @@
         "nvidia"
       ],
       "diskFreeGb": 149.9,
-      "lastSeen": "2026-12-11T15:13:05.285Z"
+      "lastSeen": "2026-12-11T15:23:16.144Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "pl-gate-fef4068-r",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -74,13 +74,13 @@
         "nvidia"
       ],
       "diskFreeGb": 64.7,
-      "lastSeen": "2026-12-11T15:12:56.082Z"
+      "lastSeen": "2026-12-11T15:23:30.647Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1125-cavern-stalls-gap-pair",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 366.4,
-      "lastSeen": "2026-12-11T15:12:48.295Z"
+      "diskFreeGb": 358.2,
+      "lastSeen": "2026-12-11T15:23:28.804Z"
     },
     {
       "id": "win-dev",
@@ -124,11 +124,21 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 141.6,
-      "lastSeen": "2026-12-11T15:13:11.603Z"
+      "diskFreeGb": 140.8,
+      "lastSeen": "2026-12-11T15:23:27.568Z"
     }
   ],
   "running": [
+    {
+      "id": "b1125-cavern-stalls-gap-pair",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
+    {
+      "id": "pl-gate-fef4068-r",
+      "project": "peloton",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "b747-pic-ground-gpu-bdf03a31-r4",
       "project": "tinytour",
