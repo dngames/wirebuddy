@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T17:50:30.187Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-11T18:00:49.686Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0601-units-f889d893",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -25,13 +25,13 @@
         "nvidia"
       ],
       "diskFreeGb": 35.7,
-      "lastSeen": "2026-12-11T17:50:18.577Z"
+      "lastSeen": "2026-12-11T18:00:45.070Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0601-native-f889d893",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,8 +49,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 143,
-      "lastSeen": "2026-12-11T17:50:08.610Z"
+      "diskFreeGb": 137.6,
+      "lastSeen": "2026-12-11T18:00:44.983Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 55.9,
-      "lastSeen": "2026-12-11T17:50:29.344Z"
+      "lastSeen": "2026-12-11T18:00:45.158Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,13 +97,13 @@
         "nvidia"
       ],
       "diskFreeGb": 366.3,
-      "lastSeen": "2026-12-11T17:50:18.503Z"
+      "lastSeen": "2026-12-11T18:00:19.782Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "b1110-harbour-ramp-before-4-wd",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -124,15 +124,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 125.1,
-      "lastSeen": "2026-12-11T17:50:28.914Z"
+      "diskFreeGb": 94.4,
+      "lastSeen": "2026-12-11T18:00:33.827Z"
     }
   ],
   "running": [
     {
-      "id": "b1110-harbour-ramp-before-4-wd",
+      "id": "v0601-units-f889d893",
       "project": "tinytour",
-      "machine": "win-dev"
+      "machine": "i5-hub"
+    },
+    {
+      "id": "v0601-native-f889d893",
+      "project": "tinytour",
+      "machine": "kickr"
     },
     {
       "id": "b683-air-bias-proof-5132e7d9",
@@ -141,6 +146,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "v0601-static-f889d893",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with b683-air-bias-proof-5132e7d9; other machines will not take it"
+    },
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
       "project": "tinytour",
