@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T21:47:55.918Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
+  "generatedAt": "2026-12-11T21:58:05.684Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 33.4,
-      "lastSeen": "2026-12-11T21:47:51.636Z"
+      "lastSeen": "2026-12-11T21:58:02.894Z"
     },
     {
       "id": "kickr",
@@ -48,14 +48,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 142.2,
-      "lastSeen": "2026-12-11T21:47:53.584Z"
+      "diskFreeGb": 140.1,
+      "lastSeen": "2026-12-11T21:58:04.283Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "pl-gate-d13872d",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -72,14 +72,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 62,
-      "lastSeen": "2026-12-11T21:47:55.479Z"
+      "diskFreeGb": 61.8,
+      "lastSeen": "2026-12-11T21:58:02.173Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1131-sea-life-stills-2d70fcf0-r2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -95,8 +95,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 366.2,
-      "lastSeen": "2026-12-11T21:47:47.600Z"
+      "diskFreeGb": 357.3,
+      "lastSeen": "2026-12-11T21:58:01.953Z"
     },
     {
       "id": "win-dev",
@@ -123,15 +123,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 105.3,
-      "lastSeen": "2026-12-11T21:47:39.781Z"
+      "diskFreeGb": 111.6,
+      "lastSeen": "2026-12-11T21:57:42.151Z"
     }
   ],
   "running": [
     {
-      "id": "pl-gate-d13872d",
+      "id": "pl-probe-repack-2",
       "project": "peloton",
       "machine": "p1-gpu-1"
+    },
+    {
+      "id": "b1131-sea-life-stills-2d70fcf0-r2",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
     },
     {
       "id": "filler-units-f889d893",
