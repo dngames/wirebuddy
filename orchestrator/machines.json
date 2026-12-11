@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T11:23:23.909Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-11T11:29:32.942Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-units-i5-f377cd74-b",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -24,7 +24,7 @@
         "nvidia"
       ],
       "diskFreeGb": 41.7,
-      "lastSeen": "2026-12-11T11:23:19.548Z"
+      "lastSeen": "2026-12-11T11:29:31.498Z"
     },
     {
       "id": "kickr",
@@ -47,8 +47,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 142.7,
-      "lastSeen": "2026-12-11T11:23:21.769Z"
+      "diskFreeGb": 142.4,
+      "lastSeen": "2026-12-11T11:29:32.785Z"
     },
     {
       "id": "p1-gpu-1",
@@ -72,12 +72,12 @@
         "nvidia"
       ],
       "diskFreeGb": 59,
-      "lastSeen": "2026-12-11T11:23:00.615Z"
+      "lastSeen": "2026-12-11T11:29:19.327Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b1110-harbour-ramp-after",
+      "currentJobId": "b1110-harbour-ramp-before",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -95,7 +95,7 @@
         "nvidia"
       ],
       "diskFreeGb": 365.7,
-      "lastSeen": "2026-12-11T11:23:22.401Z"
+      "lastSeen": "2026-12-11T11:29:32.916Z"
     },
     {
       "id": "win-dev",
@@ -122,13 +122,18 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 163.5,
-      "lastSeen": "2026-12-11T11:22:58.521Z"
+      "diskFreeGb": 163.4,
+      "lastSeen": "2026-12-11T11:29:19.270Z"
     }
   ],
   "running": [
     {
-      "id": "b1110-harbour-ramp-after",
+      "id": "filler-units-i5-f377cd74-b",
+      "project": "tinytour",
+      "machine": "i5-hub"
+    },
+    {
+      "id": "b1110-harbour-ramp-before",
       "project": "tinytour",
       "machine": "p1-gpu-2"
     },
@@ -138,14 +143,7 @@
       "machine": "kickr"
     }
   ],
-  "waiting": [
-    {
-      "id": "b1110-harbour-ramp-before",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with b1110-harbour-ramp-after; other machines will not take it"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "58ff3e491cd36a25bcb3387ab5da259f823c49b3",
