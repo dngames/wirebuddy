@@ -1,18 +1,19 @@
 {
-  "generatedAt": "2026-12-11T17:27:26.838Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
+  "generatedAt": "2026-12-11T17:35:45.426Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "v0601-units-ea07f306",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
         "cpu-test",
         "gpu-lowref",
-        "gatekeeper"
+        "gatekeeper",
+        "local-llm"
       ],
       "os": "windows",
       "shell": "bash",
@@ -24,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 35.7,
-      "lastSeen": "2026-12-11T17:27:26.538Z"
+      "lastSeen": "2026-12-11T17:35:35.387Z"
     },
     {
       "id": "kickr",
@@ -49,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 145.3,
-      "lastSeen": "2026-12-11T17:27:13.719Z"
+      "lastSeen": "2026-12-11T17:35:22.767Z"
     },
     {
       "id": "p1-gpu-1",
@@ -72,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 56.2,
-      "lastSeen": "2026-12-11T17:27:22.580Z"
+      "diskFreeGb": 56.1,
+      "lastSeen": "2026-12-11T17:35:43.034Z"
     },
     {
       "id": "p1-gpu-2",
@@ -96,12 +97,12 @@
         "nvidia"
       ],
       "diskFreeGb": 358.1,
-      "lastSeen": "2026-12-11T17:27:24.627Z"
+      "lastSeen": "2026-12-11T17:35:44.674Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "b1110-harbour-ramp-after-4-wd",
+      "currentJobId": "b1110-harbour-ramp-before-4-wd",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -124,12 +125,12 @@
         "nvidia"
       ],
       "diskFreeGb": 125.6,
-      "lastSeen": "2026-12-11T17:27:22.629Z"
+      "lastSeen": "2026-12-11T17:35:41.589Z"
     }
   ],
   "running": [
     {
-      "id": "b1110-harbour-ramp-after-4-wd",
+      "id": "b1110-harbour-ramp-before-4-wd",
       "project": "tinytour",
       "machine": "win-dev"
     },
@@ -142,20 +143,9 @@
       "id": "b683-air-bias-proof-5132e7d9",
       "project": "tinytour",
       "machine": "p1-gpu-1"
-    },
-    {
-      "id": "v0601-units-ea07f306",
-      "project": "tinytour",
-      "machine": "i5-hub"
     }
   ],
   "waiting": [
-    {
-      "id": "b1110-harbour-ramp-before-4-wd",
-      "project": "tinytour",
-      "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with b1110-harbour-ramp-after-4-wd; other machines will not take it"
-    },
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
       "project": "tinytour",
