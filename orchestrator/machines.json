@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T00:43:47.359Z",
+  "generatedAt": "2026-12-11T00:51:45.872Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "v0601-static-ae9a3d74",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42,
-      "lastSeen": "2026-12-11T00:43:44.798Z"
+      "lastSeen": "2026-12-11T00:51:24.777Z"
     },
     {
       "id": "kickr",
@@ -49,14 +49,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 145.4,
-      "lastSeen": "2026-12-11T00:43:46.003Z"
+      "diskFreeGb": 145.3,
+      "lastSeen": "2026-12-11T00:51:41.721Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-far-near-free-ae9a3d74",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 64,
-      "lastSeen": "2026-12-11T00:43:25.250Z"
+      "diskFreeGb": 55.9,
+      "lastSeen": "2026-12-11T00:51:41.746Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 366.4,
-      "lastSeen": "2026-12-11T00:43:46.091Z"
+      "lastSeen": "2026-12-11T00:51:41.220Z"
     },
     {
       "id": "win-dev",
@@ -124,20 +124,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 209.7,
-      "lastSeen": "2026-12-11T00:43:47.245Z"
+      "diskFreeGb": 209.6,
+      "lastSeen": "2026-12-11T00:51:19.320Z"
     }
   ],
   "running": [
     {
+      "id": "filler-far-near-free-ae9a3d74",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
       "id": "v0601-units-ae9a3d74",
       "project": "tinytour",
       "machine": "p1-gpu-2"
-    },
-    {
-      "id": "v0601-static-ae9a3d74",
-      "project": "tinytour",
-      "machine": "i5-hub"
     },
     {
       "id": "v0601-native-ae9a3d74",
