@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T17:35:45.426Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
+  "generatedAt": "2026-12-11T17:50:30.187Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 35.7,
-      "lastSeen": "2026-12-11T17:35:35.387Z"
+      "lastSeen": "2026-12-11T17:50:18.577Z"
     },
     {
       "id": "kickr",
@@ -49,8 +49,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 145.3,
-      "lastSeen": "2026-12-11T17:35:22.767Z"
+      "diskFreeGb": 143,
+      "lastSeen": "2026-12-11T17:50:08.610Z"
     },
     {
       "id": "p1-gpu-1",
@@ -73,14 +73,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 56.1,
-      "lastSeen": "2026-12-11T17:35:43.034Z"
+      "diskFreeGb": 55.9,
+      "lastSeen": "2026-12-11T17:50:29.344Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b1125-sea-load-time-pair",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 358.1,
-      "lastSeen": "2026-12-11T17:35:44.674Z"
+      "diskFreeGb": 366.3,
+      "lastSeen": "2026-12-11T17:50:18.503Z"
     },
     {
       "id": "win-dev",
@@ -124,8 +124,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 125.6,
-      "lastSeen": "2026-12-11T17:35:41.589Z"
+      "diskFreeGb": 125.1,
+      "lastSeen": "2026-12-11T17:50:28.914Z"
     }
   ],
   "running": [
@@ -133,11 +133,6 @@
       "id": "b1110-harbour-ramp-before-4-wd",
       "project": "tinytour",
       "machine": "win-dev"
-    },
-    {
-      "id": "b1125-sea-load-time-pair",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
     },
     {
       "id": "b683-air-bias-proof-5132e7d9",
