@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T13:26:31.117Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 5 running, 2 queued",
+  "generatedAt": "2026-12-11T13:29:35.163Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,19 +25,20 @@
         "nvidia"
       ],
       "diskFreeGb": 38.1,
-      "lastSeen": "2026-12-11T13:26:30.385Z"
+      "lastSeen": "2026-12-11T13:29:30.751Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b1103-stelvio-road-gpu-r5",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
         "baker",
         "cpu-test",
-        "gatekeeper"
+        "gatekeeper",
+        "local-llm"
       ],
       "os": "windows",
       "shell": "bash",
@@ -48,8 +49,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 142.2,
-      "lastSeen": "2026-12-11T13:26:28.294Z"
+      "diskFreeGb": 150.2,
+      "lastSeen": "2026-12-11T13:29:21.917Z"
     },
     {
       "id": "p1-gpu-1",
@@ -72,13 +73,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 58.6,
-      "lastSeen": "2026-12-11T13:26:30.740Z"
+      "diskFreeGb": 57.2,
+      "lastSeen": "2026-12-11T13:29:30.983Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b747-pic-ground-gpu-bdf03a31-r3",
+      "currentJobId": "b747-pic-ground-gpu-bdf03a31",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -96,13 +97,13 @@
         "nvidia"
       ],
       "diskFreeGb": 359,
-      "lastSeen": "2026-12-11T13:26:08.166Z"
+      "lastSeen": "2026-12-11T13:29:32.567Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "b1072-coast-bits-stills-7bb8368b-r2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -123,8 +124,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 174.4,
-      "lastSeen": "2026-12-11T13:26:30.103Z"
+      "diskFreeGb": 182.3,
+      "lastSeen": "2026-12-11T13:29:21.211Z"
     }
   ],
   "running": [
@@ -137,16 +138,6 @@
       "id": "filler-units-i5-abe11f16",
       "project": "tinytour",
       "machine": "i5-hub"
-    },
-    {
-      "id": "b1072-coast-bits-stills-7bb8368b-r2",
-      "project": "tinytour",
-      "machine": "win-dev"
-    },
-    {
-      "id": "b1103-stelvio-road-gpu-r5",
-      "project": "tinytour",
-      "machine": "kickr"
     },
     {
       "id": "b747-pic-ground-gpu-bdf03a31",
