@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T18:00:49.686Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
+  "generatedAt": "2026-12-11T18:16:01.905Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,13 +25,13 @@
         "nvidia"
       ],
       "diskFreeGb": 35.7,
-      "lastSeen": "2026-12-11T18:00:45.070Z"
+      "lastSeen": "2026-12-11T18:16:01.632Z"
     },
     {
       "id": "kickr",
-      "mode": "full",
-      "currentJobId": "v0601-native-f889d893",
-      "activeHeavy": 1,
+      "mode": "light",
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,8 +49,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 137.6,
-      "lastSeen": "2026-12-11T18:00:44.983Z"
+      "diskFreeGb": 145.5,
+      "lastSeen": "2026-12-11T18:15:45.581Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 55.9,
-      "lastSeen": "2026-12-11T18:00:45.158Z"
+      "lastSeen": "2026-12-11T18:16:01.506Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 366.3,
-      "lastSeen": "2026-12-11T18:00:19.782Z"
+      "lastSeen": "2026-12-11T18:15:35.775Z"
     },
     {
       "id": "win-dev",
@@ -124,20 +124,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 94.4,
-      "lastSeen": "2026-12-11T18:00:33.827Z"
+      "diskFreeGb": 65.4,
+      "lastSeen": "2026-12-11T18:15:56.908Z"
     }
   ],
   "running": [
     {
+      "id": "b1111-tube-stills-d00988d2",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
       "id": "v0601-units-f889d893",
       "project": "tinytour",
       "machine": "i5-hub"
-    },
-    {
-      "id": "v0601-native-f889d893",
-      "project": "tinytour",
-      "machine": "kickr"
     },
     {
       "id": "b683-air-bias-proof-5132e7d9",
@@ -151,6 +151,12 @@
       "project": "tinytour",
       "target": "p1-gpu-1",
       "reason": "Pinned to p1-gpu-1, which is busy with b683-air-bias-proof-5132e7d9; other machines will not take it"
+    },
+    {
+      "id": "v0601-native-f889d893",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "Target machine \"kickr\" is in mode \"light\""
     },
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
