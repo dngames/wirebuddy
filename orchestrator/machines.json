@@ -1,19 +1,18 @@
 {
-  "generatedAt": "2026-12-11T16:34:00.895Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
+  "generatedAt": "2026-12-11T16:45:31.250Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "v0601-units-ea07f306",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
         "cpu-test",
         "gpu-lowref",
-        "gatekeeper",
-        "local-llm"
+        "gatekeeper"
       ],
       "os": "windows",
       "shell": "bash",
@@ -24,8 +23,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 36.3,
-      "lastSeen": "2026-12-11T16:33:59.679Z"
+      "diskFreeGb": 35.7,
+      "lastSeen": "2026-12-11T16:45:27.111Z"
     },
     {
       "id": "kickr",
@@ -49,8 +48,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 147.3,
-      "lastSeen": "2026-12-11T16:33:38.231Z"
+      "diskFreeGb": 145.3,
+      "lastSeen": "2026-12-11T16:45:23.958Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,13 +73,13 @@
         "nvidia"
       ],
       "diskFreeGb": 64.7,
-      "lastSeen": "2026-12-11T16:33:57.509Z"
+      "lastSeen": "2026-12-11T16:45:02.241Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b1123-sunken-ship-build-3e0c7fa3",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,8 +95,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 358.8,
-      "lastSeen": "2026-12-11T16:33:57.506Z"
+      "diskFreeGb": 366.2,
+      "lastSeen": "2026-12-11T16:45:07.845Z"
     },
     {
       "id": "win-dev",
@@ -124,8 +123,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 130.6,
-      "lastSeen": "2026-12-11T16:33:59.659Z"
+      "diskFreeGb": 126.6,
+      "lastSeen": "2026-12-11T16:45:30.038Z"
     }
   ],
   "running": [
@@ -133,11 +132,6 @@
       "id": "b1072-coast-bits-stills-5035fe0b",
       "project": "tinytour",
       "machine": "win-dev"
-    },
-    {
-      "id": "b1123-sunken-ship-build-3e0c7fa3",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
     },
     {
       "id": "v0601-units-ea07f306",
