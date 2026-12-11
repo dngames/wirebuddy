@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-11T11:08:15.705Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 0 queued",
+  "generatedAt": "2026-12-11T11:14:33.966Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
-      "mode": "light",
+      "mode": "full",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -24,13 +24,13 @@
         "nvidia"
       ],
       "diskFreeGb": 41.7,
-      "lastSeen": "2026-12-11T11:07:51.853Z"
+      "lastSeen": "2026-12-11T11:14:16.870Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1103-stelvio-road-gpu-r4",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -47,8 +47,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 150.9,
-      "lastSeen": "2026-12-11T11:08:09.689Z"
+      "diskFreeGb": 142.7,
+      "lastSeen": "2026-12-11T11:14:30.907Z"
     },
     {
       "id": "p1-gpu-1",
@@ -72,13 +72,13 @@
         "nvidia"
       ],
       "diskFreeGb": 59,
-      "lastSeen": "2026-12-11T11:08:09.565Z"
+      "lastSeen": "2026-12-11T11:14:24.961Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1110-harbour-ramp-after",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -94,14 +94,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 373.9,
-      "lastSeen": "2026-12-11T11:07:55.927Z"
+      "diskFreeGb": 365.8,
+      "lastSeen": "2026-12-11T11:14:32.273Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1105-blocky-altitude-gpu-2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -122,12 +122,35 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 164.7,
-      "lastSeen": "2026-12-11T11:07:55.806Z"
+      "diskFreeGb": 157.5,
+      "lastSeen": "2026-12-11T11:14:32.459Z"
     }
   ],
-  "running": [],
-  "waiting": [],
+  "running": [
+    {
+      "id": "b1110-harbour-ramp-after",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
+    {
+      "id": "b1103-stelvio-road-gpu-r4",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
+    {
+      "id": "b1105-blocky-altitude-gpu-2",
+      "project": "tinytour",
+      "machine": "win-dev"
+    }
+  ],
+  "waiting": [
+    {
+      "id": "b1110-harbour-ramp-before",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with b1110-harbour-ramp-after; other machines will not take it"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "58ff3e491cd36a25bcb3387ab5da259f823c49b3",
