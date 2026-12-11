@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-11T11:29:32.942Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
+  "generatedAt": "2026-12-11T12:13:10.671Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "filler-units-i5-f377cd74-b",
+      "currentJobId": "peloton-token-saving-suite-i5-hub",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -23,35 +23,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 41.7,
-      "lastSeen": "2026-12-11T11:29:31.498Z"
+      "diskFreeGb": 39.1,
+      "lastSeen": "2026-12-11T12:13:06.472Z"
     },
     {
       "id": "kickr",
-      "mode": "full",
-      "currentJobId": "b1103-stelvio-road-gpu-r4",
-      "activeHeavy": 1,
-      "activeLight": 0,
-      "capabilities": [
-        "gpu-webgpu",
-        "baker",
-        "cpu-test",
-        "gatekeeper"
-      ],
-      "os": "windows",
-      "shell": "bash",
-      "shells": [
-        "cmd",
-        "bash"
-      ],
-      "gpuAdapters": [
-        "nvidia"
-      ],
-      "diskFreeGb": 142.4,
-      "lastSeen": "2026-12-11T11:29:32.785Z"
-    },
-    {
-      "id": "p1-gpu-1",
       "mode": "full",
       "currentJobId": null,
       "activeHeavy": 0,
@@ -71,14 +47,38 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 59,
-      "lastSeen": "2026-12-11T11:29:19.327Z"
+      "diskFreeGb": 150.5,
+      "lastSeen": "2026-12-11T12:12:54.502Z"
+    },
+    {
+      "id": "p1-gpu-1",
+      "mode": "full",
+      "currentJobId": "pl-gate-96b56f2",
+      "activeHeavy": 1,
+      "activeLight": 0,
+      "capabilities": [
+        "gpu-webgpu",
+        "baker",
+        "cpu-test",
+        "gatekeeper"
+      ],
+      "os": "windows",
+      "shell": "bash",
+      "shells": [
+        "cmd",
+        "bash"
+      ],
+      "gpuAdapters": [
+        "nvidia"
+      ],
+      "diskFreeGb": 58.7,
+      "lastSeen": "2026-12-11T12:13:10.562Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b1110-harbour-ramp-before",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -94,14 +94,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 365.7,
-      "lastSeen": "2026-12-11T11:29:32.916Z"
+      "diskFreeGb": 373.9,
+      "lastSeen": "2026-12-11T12:12:44.927Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1079-gate-colours-gpu-3",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -122,28 +122,41 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 163.4,
-      "lastSeen": "2026-12-11T11:29:19.270Z"
+      "diskFreeGb": 153.9,
+      "lastSeen": "2026-12-11T12:13:09.899Z"
     }
   ],
   "running": [
     {
-      "id": "filler-units-i5-f377cd74-b",
+      "id": "peloton-token-saving-suite-i5-hub",
       "project": "tinytour",
       "machine": "i5-hub"
     },
     {
-      "id": "b1110-harbour-ramp-before",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
+      "id": "pl-gate-96b56f2",
+      "project": "peloton",
+      "machine": "p1-gpu-1"
     },
     {
-      "id": "b1103-stelvio-road-gpu-r4",
+      "id": "b1079-gate-colours-gpu-3",
       "project": "tinytour",
-      "machine": "kickr"
+      "machine": "win-dev"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "b1117-ultralow-pops-6e5a9ba5",
+      "project": "tinytour",
+      "target": "i5-hub",
+      "reason": "Target machine \"i5-hub\" does not meet job requirements"
+    },
+    {
+      "id": "b1115-t400-ultralow-dcef1b4d",
+      "project": "tinytour",
+      "target": "i5-hub",
+      "reason": "Target machine \"i5-hub\" does not meet job requirements"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "58ff3e491cd36a25bcb3387ab5da259f823c49b3",
