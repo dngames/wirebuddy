@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T19:02:34.547Z",
+  "generatedAt": "2026-12-11T19:11:04.099Z",
   "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 5 queued",
   "machines": [
     {
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 35.7,
-      "lastSeen": "2026-12-11T19:02:27.052Z"
+      "lastSeen": "2026-12-11T19:10:58.094Z"
     },
     {
       "id": "kickr",
@@ -55,7 +55,7 @@
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "pl-gate-22133b9",
+      "currentJobId": "v0601-static-f889d893",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -73,13 +73,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 64.2,
-      "lastSeen": "2026-12-11T19:02:33.657Z"
+      "diskFreeGb": 56.9,
+      "lastSeen": "2026-12-11T19:11:01.348Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b1111-tube-stills-93b8f2ce",
+      "currentJobId": "b1131-sea-life-stills-47a680d9",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -97,12 +97,12 @@
         "nvidia"
       ],
       "diskFreeGb": 357.4,
-      "lastSeen": "2026-12-11T19:02:31.409Z"
+      "lastSeen": "2026-12-11T19:11:01.992Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "b1110-harbour-ramp-before-5-wd",
+      "currentJobId": "b1110-harbour-ramp-after-5-wd",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -124,39 +124,39 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 91.8,
-      "lastSeen": "2026-12-11T19:02:30.559Z"
+      "diskFreeGb": 94.8,
+      "lastSeen": "2026-12-11T19:11:00.057Z"
     }
   ],
   "running": [
     {
-      "id": "b1111-tube-stills-93b8f2ce",
+      "id": "b1131-sea-life-stills-47a680d9",
       "project": "tinytour",
       "machine": "p1-gpu-2"
     },
     {
-      "id": "b1110-harbour-ramp-before-5-wd",
+      "id": "b1110-harbour-ramp-after-5-wd",
       "project": "tinytour",
       "machine": "win-dev"
     },
     {
-      "id": "pl-gate-22133b9",
-      "project": "peloton",
+      "id": "v0601-static-f889d893",
+      "project": "tinytour",
       "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
     {
-      "id": "b1110-harbour-ramp-after-5-wd",
+      "id": "b1111-tube-stills-752040a3",
       "project": "tinytour",
-      "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with b1110-harbour-ramp-before-5-wd; other machines will not take it"
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with b1131-sea-life-stills-47a680d9; other machines will not take it"
     },
     {
-      "id": "v0601-static-f889d893",
+      "id": "b683-air-bias-road-pictures-1d31463b",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with pl-gate-22133b9; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with v0601-static-f889d893; other machines will not take it"
     },
     {
       "id": "v0601-native-f889d893",
@@ -179,7 +179,7 @@
   ],
   "groups": [],
   "hub": {
-    "commit": "ea6e58389135f6ba3c176ccdcebd28bbb4892d3a",
+    "commit": "22133b914863858f9de73866d30ef749a734822d",
     "lastUpdate": {
       "from": "d60bdbe8c218380aaabfef388a36d53a2c9f84c9",
       "to": "ca86bb8e6f0aa8f424ee3bc597db693871a58e8d",
