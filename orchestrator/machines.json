@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T18:39:43.112Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 5 queued",
+  "generatedAt": "2026-12-11T18:47:56.045Z",
+  "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 5 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,11 +25,11 @@
         "nvidia"
       ],
       "diskFreeGb": 35.7,
-      "lastSeen": "2026-12-11T18:39:38.987Z"
+      "lastSeen": "2026-12-11T18:47:55.180Z"
     },
     {
       "id": "kickr",
-      "mode": "light",
+      "mode": "offline",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -73,13 +73,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 64.9,
-      "lastSeen": "2026-12-11T18:39:41.169Z"
+      "diskFreeGb": 64.8,
+      "lastSeen": "2026-12-11T18:47:51.998Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b1117-ultralow-pops-6e5a9ba5-r2",
+      "currentJobId": "b1131-sea-life-stills-c581408d",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 355.3,
-      "lastSeen": "2026-12-11T18:39:39.856Z"
+      "diskFreeGb": 357.4,
+      "lastSeen": "2026-12-11T18:47:55.178Z"
     },
     {
       "id": "win-dev",
@@ -124,20 +124,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 97,
-      "lastSeen": "2026-12-11T18:39:40.008Z"
+      "diskFreeGb": 92.1,
+      "lastSeen": "2026-12-11T18:47:55.935Z"
     }
   ],
   "running": [
     {
+      "id": "b1131-sea-life-stills-c581408d",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
+    {
       "id": "b1110-harbour-ramp-before-5-wd",
       "project": "tinytour",
       "machine": "win-dev"
-    },
-    {
-      "id": "b1117-ultralow-pops-6e5a9ba5-r2",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
     },
     {
       "id": "pl-gate-22133b9",
@@ -167,7 +167,7 @@
       "id": "v0601-native-f889d893",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "Target machine \"kickr\" is in mode \"light\""
+      "reason": "Target machine \"kickr\" is offline"
     },
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
