@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T21:24:32.451Z",
-  "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 3 queued",
+  "generatedAt": "2026-12-11T21:35:36.731Z",
+  "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 33.4,
-      "lastSeen": "2026-12-11T21:24:29.016Z"
+      "lastSeen": "2026-12-11T21:35:35.063Z"
     },
     {
       "id": "kickr",
@@ -73,14 +73,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 64.2,
-      "lastSeen": "2026-12-11T21:24:10.403Z"
+      "diskFreeGb": 63.6,
+      "lastSeen": "2026-12-11T21:35:07.090Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-pops-rtx500-3b54d0ac",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,14 +96,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 366.2,
-      "lastSeen": "2026-12-11T21:24:21.315Z"
+      "diskFreeGb": 357.9,
+      "lastSeen": "2026-12-11T21:35:32.435Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-rtx500-3b54d0ac",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -124,11 +124,21 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 112.4,
-      "lastSeen": "2026-12-11T21:24:22.348Z"
+      "diskFreeGb": 107.4,
+      "lastSeen": "2026-12-11T21:35:33.752Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-photos-rtx500-3b54d0ac",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
+      "id": "filler-pops-rtx500-3b54d0ac",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
     {
       "id": "b1115-t400-spike-895049be",
       "project": "tinytour",
