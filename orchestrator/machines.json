@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T13:23:48.338Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 4 queued",
+  "generatedAt": "2026-12-11T13:26:31.117Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 5 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 38.1,
-      "lastSeen": "2026-12-11T13:23:45.075Z"
+      "lastSeen": "2026-12-11T13:26:30.385Z"
     },
     {
       "id": "kickr",
@@ -49,13 +49,13 @@
         "nvidia"
       ],
       "diskFreeGb": 142.2,
-      "lastSeen": "2026-12-11T13:23:48.076Z"
+      "lastSeen": "2026-12-11T13:26:28.294Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-far-near-free-abe11f16",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -72,13 +72,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 65.1,
-      "lastSeen": "2026-12-11T13:23:40.127Z"
+      "diskFreeGb": 58.6,
+      "lastSeen": "2026-12-11T13:26:30.740Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b747-pic-ground-gpu-bdf03a31-r2",
+      "currentJobId": "b747-pic-ground-gpu-bdf03a31-r3",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -95,8 +95,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 359.1,
-      "lastSeen": "2026-12-11T13:23:22.869Z"
+      "diskFreeGb": 359,
+      "lastSeen": "2026-12-11T13:26:08.166Z"
     },
     {
       "id": "win-dev",
@@ -123,11 +123,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 174.5,
-      "lastSeen": "2026-12-11T13:23:44.821Z"
+      "diskFreeGb": 174.4,
+      "lastSeen": "2026-12-11T13:26:30.103Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-far-near-free-abe11f16",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "filler-units-i5-abe11f16",
       "project": "tinytour",
@@ -150,18 +155,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "b756-vw-ride-prime-nvidia-p1-gpu-2-r2",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with b747-pic-ground-gpu-bdf03a31-r2; other machines will not take it"
-    },
-    {
-      "id": "b747-pic-ground-gpu-bdf03a31-r3",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with b747-pic-ground-gpu-bdf03a31-r2; other machines will not take it"
-    },
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
       "project": "tinytour",
