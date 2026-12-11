@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T12:50:28.232Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 3 queued",
+  "generatedAt": "2026-12-11T13:03:28.669Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -24,7 +24,7 @@
         "nvidia"
       ],
       "diskFreeGb": 38.1,
-      "lastSeen": "2026-12-11T12:49:58.712Z"
+      "lastSeen": "2026-12-11T13:03:23.967Z"
     },
     {
       "id": "kickr",
@@ -48,13 +48,13 @@
         "nvidia"
       ],
       "diskFreeGb": 150.5,
-      "lastSeen": "2026-12-11T12:50:03.357Z"
+      "lastSeen": "2026-12-11T13:03:00.572Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "pl-gate-96b56f2-d",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -71,8 +71,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 57.8,
-      "lastSeen": "2026-12-11T12:50:15.794Z"
+      "diskFreeGb": 65.2,
+      "lastSeen": "2026-12-11T13:03:23.856Z"
     },
     {
       "id": "p1-gpu-2",
@@ -95,13 +95,13 @@
         "nvidia"
       ],
       "diskFreeGb": 366.5,
-      "lastSeen": "2026-12-11T12:50:28.042Z"
+      "lastSeen": "2026-12-11T13:03:28.077Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-rtx500-abe11f16",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -122,11 +122,21 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 162.5,
-      "lastSeen": "2026-12-11T12:49:59.452Z"
+      "diskFreeGb": 154.2,
+      "lastSeen": "2026-12-11T13:03:27.627Z"
     }
   ],
   "running": [
+    {
+      "id": "pl-gate-96b56f2-d",
+      "project": "peloton",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "filler-photos-rtx500-abe11f16",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
     {
       "id": "b747-pic-ground-gpu-bdf03a31",
       "project": "tinytour",
