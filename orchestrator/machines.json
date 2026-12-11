@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T22:08:20.898Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 4 queued",
+  "generatedAt": "2026-12-11T22:19:20.889Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,36 +25,12 @@
         "nvidia"
       ],
       "diskFreeGb": 33.4,
-      "lastSeen": "2026-12-11T22:08:18.427Z"
+      "lastSeen": "2026-12-11T22:19:19.487Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
-      "activeLight": 0,
-      "capabilities": [
-        "gpu-webgpu",
-        "baker",
-        "cpu-test",
-        "gatekeeper"
-      ],
-      "os": "windows",
-      "shell": "bash",
-      "shells": [
-        "cmd",
-        "bash"
-      ],
-      "gpuAdapters": [
-        "nvidia"
-      ],
-      "diskFreeGb": 147.9,
-      "lastSeen": "2026-12-11T22:08:19.558Z"
-    },
-    {
-      "id": "p1-gpu-1",
-      "mode": "full",
-      "currentJobId": "pl-gate-a144ebc",
+      "currentJobId": "filler-pops-rtx500-5dcf0ea5",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -72,8 +48,32 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 61.7,
-      "lastSeen": "2026-12-11T22:08:16.536Z"
+      "diskFreeGb": 144.7,
+      "lastSeen": "2026-12-11T22:19:17.788Z"
+    },
+    {
+      "id": "p1-gpu-1",
+      "mode": "full",
+      "currentJobId": "pl-gate-65d155e",
+      "activeHeavy": 1,
+      "activeLight": 0,
+      "capabilities": [
+        "gpu-webgpu",
+        "baker",
+        "cpu-test",
+        "gatekeeper"
+      ],
+      "os": "windows",
+      "shell": "bash",
+      "shells": [
+        "cmd",
+        "bash"
+      ],
+      "gpuAdapters": [
+        "nvidia"
+      ],
+      "diskFreeGb": 60,
+      "lastSeen": "2026-12-11T22:19:19.078Z"
     },
     {
       "id": "p1-gpu-2",
@@ -96,13 +96,13 @@
         "nvidia"
       ],
       "diskFreeGb": 366.1,
-      "lastSeen": "2026-12-11T22:08:10.959Z"
+      "lastSeen": "2026-12-11T22:19:10.601Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1110-harbour-ramp-after-6-wd",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -123,13 +123,23 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 110.2,
-      "lastSeen": "2026-12-11T22:08:13.932Z"
+      "diskFreeGb": 106.5,
+      "lastSeen": "2026-12-11T22:19:15.916Z"
     }
   ],
   "running": [
     {
-      "id": "pl-gate-a144ebc",
+      "id": "filler-pops-rtx500-5dcf0ea5",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
+    {
+      "id": "b1110-harbour-ramp-after-6-wd",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
+      "id": "pl-gate-65d155e",
       "project": "peloton",
       "machine": "p1-gpu-1"
     },
@@ -140,12 +150,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "b1136-blocky-sky-gpu-1449d874-r3",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with pl-gate-a144ebc; other machines will not take it"
-    },
     {
       "id": "b1115-t400-spike-895049be-r2",
       "project": "tinytour",
