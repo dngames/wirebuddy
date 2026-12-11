@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T13:03:28.669Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
+  "generatedAt": "2026-12-11T13:07:00.682Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -24,13 +24,13 @@
         "nvidia"
       ],
       "diskFreeGb": 38.1,
-      "lastSeen": "2026-12-11T13:03:23.967Z"
+      "lastSeen": "2026-12-11T13:06:32.313Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1103-stelvio-road-gpu-r5",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -47,8 +47,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 150.5,
-      "lastSeen": "2026-12-11T13:03:00.572Z"
+      "diskFreeGb": 142.3,
+      "lastSeen": "2026-12-11T13:06:56.520Z"
     },
     {
       "id": "p1-gpu-1",
@@ -71,8 +71,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 65.2,
-      "lastSeen": "2026-12-11T13:03:23.856Z"
+      "diskFreeGb": 64.7,
+      "lastSeen": "2026-12-11T13:06:59.228Z"
     },
     {
       "id": "p1-gpu-2",
@@ -95,12 +95,12 @@
         "nvidia"
       ],
       "diskFreeGb": 366.5,
-      "lastSeen": "2026-12-11T13:03:28.077Z"
+      "lastSeen": "2026-12-11T13:06:58.087Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "filler-photos-rtx500-abe11f16",
+      "currentJobId": "b1072-coast-bits-stills-7bb8368b-r2",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -122,20 +122,25 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 154.2,
-      "lastSeen": "2026-12-11T13:03:27.627Z"
+      "diskFreeGb": 180.3,
+      "lastSeen": "2026-12-11T13:06:58.267Z"
     }
   ],
   "running": [
     {
+      "id": "b1072-coast-bits-stills-7bb8368b-r2",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
+      "id": "b1103-stelvio-road-gpu-r5",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
+    {
       "id": "pl-gate-96b56f2-d",
       "project": "peloton",
       "machine": "p1-gpu-1"
-    },
-    {
-      "id": "filler-photos-rtx500-abe11f16",
-      "project": "tinytour",
-      "machine": "win-dev"
     },
     {
       "id": "b747-pic-ground-gpu-bdf03a31",
