@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T09:52:34.005Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-11T09:56:39.069Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,34 +25,10 @@
         "nvidia"
       ],
       "diskFreeGb": 42,
-      "lastSeen": "2026-12-11T09:52:24.594Z"
+      "lastSeen": "2026-12-11T09:56:26.723Z"
     },
     {
       "id": "kickr",
-      "mode": "full",
-      "currentJobId": "b1103-stelvio-road-gpu-r3",
-      "activeHeavy": 1,
-      "activeLight": 0,
-      "capabilities": [
-        "gpu-webgpu",
-        "baker",
-        "cpu-test",
-        "gatekeeper"
-      ],
-      "os": "windows",
-      "shell": "bash",
-      "shells": [
-        "cmd",
-        "bash"
-      ],
-      "gpuAdapters": [
-        "nvidia"
-      ],
-      "diskFreeGb": 143.6,
-      "lastSeen": "2026-12-11T09:52:29.670Z"
-    },
-    {
-      "id": "p1-gpu-1",
       "mode": "full",
       "currentJobId": null,
       "activeHeavy": 0,
@@ -72,14 +48,38 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 58.4,
-      "lastSeen": "2026-12-11T09:52:06.954Z"
+      "diskFreeGb": 151.6,
+      "lastSeen": "2026-12-11T09:56:19.924Z"
+    },
+    {
+      "id": "p1-gpu-1",
+      "mode": "full",
+      "currentJobId": "b1079-gate-colours-gpu-1",
+      "activeHeavy": 1,
+      "activeLight": 0,
+      "capabilities": [
+        "gpu-webgpu",
+        "baker",
+        "cpu-test",
+        "gatekeeper"
+      ],
+      "os": "windows",
+      "shell": "bash",
+      "shells": [
+        "cmd",
+        "bash"
+      ],
+      "gpuAdapters": [
+        "nvidia"
+      ],
+      "diskFreeGb": 50.1,
+      "lastSeen": "2026-12-11T09:56:38.437Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b657-zwift-silent-connect-x3",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -95,8 +95,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 364.6,
-      "lastSeen": "2026-12-11T09:52:31.886Z"
+      "diskFreeGb": 373.9,
+      "lastSeen": "2026-12-11T09:56:12.898Z"
     },
     {
       "id": "win-dev",
@@ -123,20 +123,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 182.7,
-      "lastSeen": "2026-12-11T09:52:07.013Z"
+      "diskFreeGb": 182.6,
+      "lastSeen": "2026-12-11T09:56:11.830Z"
     }
   ],
   "running": [
     {
-      "id": "b1103-stelvio-road-gpu-r3",
+      "id": "b1079-gate-colours-gpu-1",
       "project": "tinytour",
-      "machine": "kickr"
-    },
-    {
-      "id": "b657-zwift-silent-connect-x3",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
+      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [],
