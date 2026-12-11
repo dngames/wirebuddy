@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T01:17:49.521Z",
+  "generatedAt": "2026-12-11T01:20:19.221Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 0 queued",
   "machines": [
     {
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42,
-      "lastSeen": "2026-12-11T01:17:47.647Z"
+      "lastSeen": "2026-12-11T01:20:17.812Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 145.3,
-      "lastSeen": "2026-12-11T01:17:46.377Z"
+      "lastSeen": "2026-12-11T01:20:16.108Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,13 +74,13 @@
         "nvidia"
       ],
       "diskFreeGb": 54.6,
-      "lastSeen": "2026-12-11T01:17:47.679Z"
+      "lastSeen": "2026-12-11T01:20:17.833Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-p1000-linux-ecdec721",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,14 +96,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 373.9,
-      "lastSeen": "2026-12-11T01:17:42.501Z"
+      "diskFreeGb": 361.4,
+      "lastSeen": "2026-12-11T01:20:17.962Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "filler-photos-rtx500-ecdec721",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -124,15 +124,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 202.1,
-      "lastSeen": "2026-12-11T01:17:48.158Z"
+      "diskFreeGb": 209.4,
+      "lastSeen": "2026-12-11T01:20:10.830Z"
     }
   ],
   "running": [
     {
-      "id": "filler-photos-rtx500-ecdec721",
+      "id": "filler-photos-p1000-linux-ecdec721",
       "project": "tinytour",
-      "machine": "win-dev"
+      "machine": "p1-gpu-2"
     },
     {
       "id": "v0601-static-ecdec721",
