@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-11T21:35:36.731Z",
-  "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
+  "generatedAt": "2026-12-11T21:47:55.918Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "b1115-t400-spike-895049be",
+      "currentJobId": "filler-units-f889d893",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -25,38 +25,13 @@
         "nvidia"
       ],
       "diskFreeGb": 33.4,
-      "lastSeen": "2026-12-11T21:35:35.063Z"
+      "lastSeen": "2026-12-11T21:47:51.636Z"
     },
     {
       "id": "kickr",
-      "mode": "offline",
-      "currentJobId": null,
-      "activeHeavy": 0,
-      "activeLight": 0,
-      "capabilities": [
-        "gpu-webgpu",
-        "baker",
-        "cpu-test",
-        "gatekeeper",
-        "local-llm"
-      ],
-      "os": "windows",
-      "shell": "bash",
-      "shells": [
-        "cmd",
-        "bash"
-      ],
-      "gpuAdapters": [
-        "nvidia"
-      ],
-      "diskFreeGb": 144.9,
-      "lastSeen": "2026-12-11T18:39:37.468Z"
-    },
-    {
-      "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0601-native-f889d893",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,14 +48,38 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 63.6,
-      "lastSeen": "2026-12-11T21:35:07.090Z"
+      "diskFreeGb": 142.2,
+      "lastSeen": "2026-12-11T21:47:53.584Z"
+    },
+    {
+      "id": "p1-gpu-1",
+      "mode": "full",
+      "currentJobId": "pl-gate-d13872d",
+      "activeHeavy": 1,
+      "activeLight": 0,
+      "capabilities": [
+        "gpu-webgpu",
+        "baker",
+        "cpu-test",
+        "gatekeeper"
+      ],
+      "os": "windows",
+      "shell": "bash",
+      "shells": [
+        "cmd",
+        "bash"
+      ],
+      "gpuAdapters": [
+        "nvidia"
+      ],
+      "diskFreeGb": 62,
+      "lastSeen": "2026-12-11T21:47:55.479Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-pops-rtx500-3b54d0ac",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,14 +95,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 357.9,
-      "lastSeen": "2026-12-11T21:35:32.435Z"
+      "diskFreeGb": 366.2,
+      "lastSeen": "2026-12-11T21:47:47.600Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "filler-photos-rtx500-3b54d0ac",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -124,33 +123,33 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 107.4,
-      "lastSeen": "2026-12-11T21:35:33.752Z"
+      "diskFreeGb": 105.3,
+      "lastSeen": "2026-12-11T21:47:39.781Z"
     }
   ],
   "running": [
     {
-      "id": "filler-photos-rtx500-3b54d0ac",
-      "project": "tinytour",
-      "machine": "win-dev"
+      "id": "pl-gate-d13872d",
+      "project": "peloton",
+      "machine": "p1-gpu-1"
     },
     {
-      "id": "filler-pops-rtx500-3b54d0ac",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
-    {
-      "id": "b1115-t400-spike-895049be",
+      "id": "filler-units-f889d893",
       "project": "tinytour",
       "machine": "i5-hub"
+    },
+    {
+      "id": "v0601-native-f889d893",
+      "project": "tinytour",
+      "machine": "kickr"
     }
   ],
   "waiting": [
     {
-      "id": "v0601-native-f889d893",
+      "id": "b1115-t400-spike-895049be-r2",
       "project": "tinytour",
-      "target": "kickr",
-      "reason": "Target machine \"kickr\" is offline"
+      "target": "i5-hub",
+      "reason": "Pinned to i5-hub, which is busy with filler-units-f889d893; other machines will not take it"
     },
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
