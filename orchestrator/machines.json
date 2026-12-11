@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:33:46.903Z",
+  "generatedAt": "2026-12-11T23:40:24.010Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 3 queued",
   "machines": [
     {
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 33.4,
-      "lastSeen": "2026-12-11T23:33:42.624Z"
+      "lastSeen": "2026-12-11T23:40:23.261Z"
     },
     {
       "id": "kickr",
@@ -50,12 +50,12 @@
         "nvidia"
       ],
       "diskFreeGb": 147.7,
-      "lastSeen": "2026-12-11T23:33:23.136Z"
+      "lastSeen": "2026-12-11T23:40:12.188Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "pl-gate-00425e7",
+      "currentJobId": "pl-gate-10f24f3",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 63.3,
-      "lastSeen": "2026-12-11T23:33:43.156Z"
+      "lastSeen": "2026-12-11T23:40:20.515Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 366.2,
-      "lastSeen": "2026-12-11T23:33:32.163Z"
+      "lastSeen": "2026-12-11T23:40:11.053Z"
     },
     {
       "id": "win-dev",
@@ -124,13 +124,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 68.2,
-      "lastSeen": "2026-12-11T23:33:18.106Z"
+      "diskFreeGb": 84.6,
+      "lastSeen": "2026-12-11T23:40:01.604Z"
     }
   ],
   "running": [
     {
-      "id": "pl-gate-00425e7",
+      "id": "pl-gate-10f24f3",
       "project": "peloton",
       "machine": "p1-gpu-1"
     },
@@ -142,10 +142,10 @@
   ],
   "waiting": [
     {
-      "id": "pl-gate-10f24f3",
-      "project": "peloton",
+      "id": "b1142-p1000-bench",
+      "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with pl-gate-00425e7; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with pl-gate-10f24f3; other machines will not take it"
     },
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
@@ -162,7 +162,7 @@
   ],
   "groups": [],
   "hub": {
-    "commit": "796fcc6d924f84ed084584b1b03614602c992837",
+    "commit": "00425e7be10e55dd3dcee3be8efa662e0352a254",
     "lastUpdate": {
       "from": "d60bdbe8c218380aaabfef388a36d53a2c9f84c9",
       "to": "ca86bb8e6f0aa8f424ee3bc597db693871a58e8d",
