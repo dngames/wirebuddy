@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T01:03:08.685Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 0 queued",
+  "generatedAt": "2026-12-11T01:05:44.647Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0601-static-ecdec721",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -25,13 +25,13 @@
         "nvidia"
       ],
       "diskFreeGb": 42,
-      "lastSeen": "2026-12-11T01:03:00.046Z"
+      "lastSeen": "2026-12-11T01:05:40.780Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0601-native-ecdec721",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,14 +49,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 153.4,
-      "lastSeen": "2026-12-11T01:02:43.119Z"
+      "diskFreeGb": 146.5,
+      "lastSeen": "2026-12-11T01:05:43.832Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0601-units-ecdec721",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 62.5,
-      "lastSeen": "2026-12-11T01:03:00.820Z"
+      "diskFreeGb": 57.6,
+      "lastSeen": "2026-12-11T01:05:41.927Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 366.4,
-      "lastSeen": "2026-12-11T01:03:06.219Z"
+      "lastSeen": "2026-12-11T01:05:41.281Z"
     },
     {
       "id": "win-dev",
@@ -124,11 +124,26 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 209.4,
-      "lastSeen": "2026-12-11T01:02:48.987Z"
+      "diskFreeGb": 208.3,
+      "lastSeen": "2026-12-11T01:05:20.887Z"
     }
   ],
   "running": [
+    {
+      "id": "v0601-static-ecdec721",
+      "project": "tinytour",
+      "machine": "i5-hub"
+    },
+    {
+      "id": "v0601-native-ecdec721",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
+    {
+      "id": "v0601-units-ecdec721",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "v0601-units-ae9a3d74",
       "project": "tinytour",
