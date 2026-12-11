@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T13:43:44.477Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-11T13:45:51.635Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 38.1,
-      "lastSeen": "2026-12-11T13:43:42.631Z"
+      "lastSeen": "2026-12-11T13:45:47.679Z"
     },
     {
       "id": "kickr",
@@ -50,13 +50,13 @@
         "nvidia"
       ],
       "diskFreeGb": 150.2,
-      "lastSeen": "2026-12-11T13:43:29.959Z"
+      "lastSeen": "2026-12-11T13:45:30.369Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "pl-gate-fef4068",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 65.1,
-      "lastSeen": "2026-12-11T13:43:32.905Z"
+      "lastSeen": "2026-12-11T13:45:48.465Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 359,
-      "lastSeen": "2026-12-11T13:43:42.705Z"
+      "lastSeen": "2026-12-11T13:45:47.658Z"
     },
     {
       "id": "win-dev",
@@ -124,11 +124,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 166,
-      "lastSeen": "2026-12-11T13:43:33.052Z"
+      "diskFreeGb": 165.3,
+      "lastSeen": "2026-12-11T13:45:33.656Z"
     }
   ],
   "running": [
+    {
+      "id": "pl-gate-fef4068",
+      "project": "peloton",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "filler-units-i5-abe11f16",
       "project": "tinytour",
@@ -141,6 +146,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "b756-vw-ride-prime-nvidia-p1-gpu-2-r3",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with b747-pic-ground-gpu-bdf03a31; other machines will not take it"
+    },
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
       "project": "tinytour",
