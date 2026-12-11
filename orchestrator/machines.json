@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T22:49:06.185Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 5 queued",
+  "generatedAt": "2026-12-11T23:01:32.789Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 33.4,
-      "lastSeen": "2026-12-11T22:49:04.214Z"
+      "lastSeen": "2026-12-11T23:01:30.390Z"
     },
     {
       "id": "kickr",
@@ -49,14 +49,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 147.9,
-      "lastSeen": "2026-12-11T22:49:04.018Z"
+      "diskFreeGb": 148,
+      "lastSeen": "2026-12-11T23:01:22.491Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "pl-gate-763209f",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -74,13 +74,13 @@
         "nvidia"
       ],
       "diskFreeGb": 60,
-      "lastSeen": "2026-12-11T22:48:36.416Z"
+      "lastSeen": "2026-12-11T23:01:32.338Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b788-062-gpu-pictures",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,13 +96,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 358.7,
-      "lastSeen": "2026-12-11T22:49:02.181Z"
+      "diskFreeGb": 366.2,
+      "lastSeen": "2026-12-11T23:01:03.960Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "b069-062-gpu-pictures",
+      "currentJobId": "b252-062-gpu-pictures",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -124,20 +124,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 91.5,
-      "lastSeen": "2026-12-11T22:49:04.475Z"
+      "diskFreeGb": 67,
+      "lastSeen": "2026-12-11T23:01:16.176Z"
     }
   ],
   "running": [
     {
-      "id": "b069-062-gpu-pictures",
+      "id": "REL-20261211225756-7e93",
       "project": "tinytour",
       "machine": "win-dev"
     },
     {
-      "id": "b788-062-gpu-pictures",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
+      "id": "pl-gate-763209f",
+      "project": "peloton",
+      "machine": "p1-gpu-1"
     },
     {
       "id": "b1115-t400-spike-895049be-r2",
@@ -150,19 +150,13 @@
       "id": "b579-062-gpu-pictures",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with b069-062-gpu-pictures; other machines will not take it"
+      "reason": "Pinned to win-dev, which is busy with b252-062-gpu-pictures; other machines will not take it"
     },
     {
       "id": "b571-062-gpu-pictures",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with b069-062-gpu-pictures; other machines will not take it"
-    },
-    {
-      "id": "b252-062-gpu-pictures",
-      "project": "tinytour",
-      "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with b069-062-gpu-pictures; other machines will not take it"
+      "reason": "Pinned to win-dev, which is busy with b252-062-gpu-pictures; other machines will not take it"
     },
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
