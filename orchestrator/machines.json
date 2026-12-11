@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T14:51:39.650Z",
+  "generatedAt": "2026-12-11T15:02:12.818Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
   "machines": [
     {
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 38.1,
-      "lastSeen": "2026-12-11T14:51:35.725Z"
+      "lastSeen": "2026-12-11T15:02:12.700Z"
     },
     {
       "id": "kickr",
@@ -50,13 +50,13 @@
         "nvidia"
       ],
       "diskFreeGb": 141.8,
-      "lastSeen": "2026-12-11T14:51:35.778Z"
+      "lastSeen": "2026-12-11T15:02:11.745Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "v0601-static-ac1a2ea0",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 57.4,
-      "lastSeen": "2026-12-11T14:51:39.264Z"
+      "diskFreeGb": 64.7,
+      "lastSeen": "2026-12-11T15:01:51.712Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,13 +97,13 @@
         "nvidia"
       ],
       "diskFreeGb": 366.4,
-      "lastSeen": "2026-12-11T14:51:17.089Z"
+      "lastSeen": "2026-12-11T15:02:00.643Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b747-pic-ground-gpu-bdf03a31-r4",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -124,20 +124,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 156.9,
-      "lastSeen": "2026-12-11T14:51:15.805Z"
+      "diskFreeGb": 142.5,
+      "lastSeen": "2026-12-11T15:02:10.310Z"
     }
   ],
   "running": [
     {
+      "id": "b747-pic-ground-gpu-bdf03a31-r4",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
       "id": "v0601-units-ac1a2ea0",
       "project": "tinytour",
       "machine": "i5-hub"
-    },
-    {
-      "id": "v0601-static-ac1a2ea0",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     },
     {
       "id": "v0601-native-ac1a2ea0",
@@ -163,10 +163,13 @@
   "hub": {
     "commit": "d60bdbe8c218380aaabfef388a36d53a2c9f84c9",
     "lastUpdate": {
-      "from": "9759d5ed01762a4299052a933cf2eeb555d1cbbf",
-      "to": "4981fb776c1d034973bc3d121499bd0ac2c0e125",
-      "atMs": 1796645697969
+      "from": "d60bdbe8c218380aaabfef388a36d53a2c9f84c9",
+      "to": "ca86bb8e6f0aa8f424ee3bc597db693871a58e8d",
+      "atMs": 1797001321176
     },
-    "pendingUpdate": null
+    "pendingUpdate": {
+      "target": "ca86bb8e6f0aa8f424ee3bc597db693871a58e8d",
+      "waiting": ""
+    }
   }
 }
