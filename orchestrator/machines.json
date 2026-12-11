@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-11T13:45:51.635Z",
+  "generatedAt": "2026-12-11T14:24:46.794Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "filler-units-i5-abe11f16",
+      "currentJobId": "v0601-units-1f8fe274",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 38.1,
-      "lastSeen": "2026-12-11T13:45:47.679Z"
+      "lastSeen": "2026-12-11T14:24:46.062Z"
     },
     {
       "id": "kickr",
@@ -49,13 +49,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 150.2,
-      "lastSeen": "2026-12-11T13:45:30.369Z"
+      "diskFreeGb": 150.1,
+      "lastSeen": "2026-12-11T14:24:17.428Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "pl-gate-fef4068",
+      "currentJobId": "pl-gate-d60bdbe-b",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 65.1,
-      "lastSeen": "2026-12-11T13:45:48.465Z"
+      "lastSeen": "2026-12-11T14:24:44.292Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 359,
-      "lastSeen": "2026-12-11T13:45:47.658Z"
+      "lastSeen": "2026-12-11T14:24:42.778Z"
     },
     {
       "id": "win-dev",
@@ -124,18 +124,18 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 165.3,
-      "lastSeen": "2026-12-11T13:45:33.656Z"
+      "diskFreeGb": 163.1,
+      "lastSeen": "2026-12-11T14:24:29.648Z"
     }
   ],
   "running": [
     {
-      "id": "pl-gate-fef4068",
+      "id": "pl-gate-d60bdbe-b",
       "project": "peloton",
       "machine": "p1-gpu-1"
     },
     {
-      "id": "filler-units-i5-abe11f16",
+      "id": "v0601-units-1f8fe274",
       "project": "tinytour",
       "machine": "i5-hub"
     },
@@ -167,7 +167,7 @@
   ],
   "groups": [],
   "hub": {
-    "commit": "96b56f20f04635ce8b470ad762d5d402d841859c",
+    "commit": "d60bdbe8c218380aaabfef388a36d53a2c9f84c9",
     "lastUpdate": {
       "from": "9759d5ed01762a4299052a933cf2eeb555d1cbbf",
       "to": "4981fb776c1d034973bc3d121499bd0ac2c0e125",
