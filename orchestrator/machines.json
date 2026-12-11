@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T08:51:18.027Z",
+  "generatedAt": "2026-12-11T08:56:58.845Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
   "machines": [
     {
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42,
-      "lastSeen": "2026-12-11T08:50:56.173Z"
+      "lastSeen": "2026-12-11T08:56:30.971Z"
     },
     {
       "id": "kickr",
@@ -49,7 +49,7 @@
         "nvidia"
       ],
       "diskFreeGb": 152.8,
-      "lastSeen": "2026-12-11T08:50:59.855Z"
+      "lastSeen": "2026-12-11T08:56:38.390Z"
     },
     {
       "id": "p1-gpu-1",
@@ -72,13 +72,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 58.6,
-      "lastSeen": "2026-12-11T08:51:13.677Z"
+      "diskFreeGb": 58.4,
+      "lastSeen": "2026-12-11T08:56:58.316Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b657-kickr-reload-v0600",
+      "currentJobId": "b1103-stelvio-road-gpu-r2",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -95,8 +95,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 364.6,
-      "lastSeen": "2026-12-11T08:51:15.576Z"
+      "diskFreeGb": 366.3,
+      "lastSeen": "2026-12-11T08:56:55.185Z"
     },
     {
       "id": "win-dev",
@@ -123,13 +123,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 188,
-      "lastSeen": "2026-12-11T08:51:15.211Z"
+      "diskFreeGb": 187.3,
+      "lastSeen": "2026-12-11T08:56:55.974Z"
     }
   ],
   "running": [
     {
-      "id": "b657-kickr-reload-v0600",
+      "id": "b1103-stelvio-road-gpu-r2",
       "project": "tinytour",
       "machine": "p1-gpu-2"
     },
@@ -141,10 +141,10 @@
   ],
   "waiting": [
     {
-      "id": "b1103-stelvio-road-gpu-r2",
+      "id": "b733-family-ride-5",
       "project": "tinytour",
       "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with b657-kickr-reload-v0600; other machines will not take it"
+      "reason": "Pinned to p1-gpu-2, which is busy with b1103-stelvio-road-gpu-r2; other machines will not take it"
     }
   ],
   "groups": [],
