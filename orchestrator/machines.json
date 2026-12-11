@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T08:46:14.912Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 0 queued",
+  "generatedAt": "2026-12-11T08:48:19.200Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42,
-      "lastSeen": "2026-12-11T08:45:55.069Z"
+      "lastSeen": "2026-12-11T08:47:55.522Z"
     },
     {
       "id": "kickr",
@@ -49,7 +49,7 @@
         "nvidia"
       ],
       "diskFreeGb": 152.8,
-      "lastSeen": "2026-12-11T08:45:58.584Z"
+      "lastSeen": "2026-12-11T08:47:59.058Z"
     },
     {
       "id": "p1-gpu-1",
@@ -73,13 +73,13 @@
         "nvidia"
       ],
       "diskFreeGb": 58.6,
-      "lastSeen": "2026-12-11T08:46:12.371Z"
+      "lastSeen": "2026-12-11T08:48:13.036Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b657-kickr-reload-v0600",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -95,8 +95,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 373.9,
-      "lastSeen": "2026-12-11T08:45:55.151Z"
+      "diskFreeGb": 365.1,
+      "lastSeen": "2026-12-11T08:48:15.518Z"
     },
     {
       "id": "win-dev",
@@ -123,18 +123,30 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 188,
-      "lastSeen": "2026-12-11T08:46:14.824Z"
+      "diskFreeGb": 188.1,
+      "lastSeen": "2026-12-11T08:48:14.960Z"
     }
   ],
   "running": [
+    {
+      "id": "b657-kickr-reload-v0600",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
     {
       "id": "live-v0.60.0-win-dev",
       "project": "tinytour",
       "machine": "win-dev"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "b1103-stelvio-road-gpu-r2",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with b657-kickr-reload-v0600; other machines will not take it"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "58ff3e491cd36a25bcb3387ab5da259f823c49b3",
