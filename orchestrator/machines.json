@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T06:53:19.260Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 0 queued",
+  "generatedAt": "2026-12-11T06:55:36.990Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "live-v0.60.0-i5-hub",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42,
-      "lastSeen": "2026-12-11T06:53:14.161Z"
+      "lastSeen": "2026-12-11T06:55:36.129Z"
     },
     {
       "id": "kickr",
@@ -49,13 +49,13 @@
         "nvidia"
       ],
       "diskFreeGb": 149.2,
-      "lastSeen": "2026-12-11T06:53:12.737Z"
+      "lastSeen": "2026-12-11T06:55:13.019Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "live-v0.60.0-p1-gpu-1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -72,8 +72,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 70.1,
-      "lastSeen": "2026-12-11T06:53:14.012Z"
+      "diskFreeGb": 67.9,
+      "lastSeen": "2026-12-11T06:55:35.143Z"
     },
     {
       "id": "p1-gpu-2",
@@ -96,13 +96,13 @@
         "nvidia"
       ],
       "diskFreeGb": 365.8,
-      "lastSeen": "2026-12-11T06:53:15.599Z"
+      "lastSeen": "2026-12-11T06:55:35.610Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "live-v0.60.0-win-dev",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -123,11 +123,26 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 210.9,
-      "lastSeen": "2026-12-11T06:52:58.898Z"
+      "diskFreeGb": 208.9,
+      "lastSeen": "2026-12-11T06:55:34.837Z"
     }
   ],
   "running": [
+    {
+      "id": "live-v0.60.0-p1-gpu-1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "live-v0.60.0-i5-hub",
+      "project": "tinytour",
+      "machine": "i5-hub"
+    },
+    {
+      "id": "live-v0.60.0-win-dev",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
     {
       "id": "b733-family-ride-4",
       "project": "tinytour",
