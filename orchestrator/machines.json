@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T16:55:36.561Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
+  "generatedAt": "2026-12-11T17:06:23.209Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0601-units-ea07f306",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -24,7 +24,7 @@
         "nvidia"
       ],
       "diskFreeGb": 35.7,
-      "lastSeen": "2026-12-11T16:55:32.720Z"
+      "lastSeen": "2026-12-11T17:06:19.601Z"
     },
     {
       "id": "kickr",
@@ -49,13 +49,13 @@
         "nvidia"
       ],
       "diskFreeGb": 145.3,
-      "lastSeen": "2026-12-11T16:55:26.628Z"
+      "lastSeen": "2026-12-11T17:05:57.767Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b683-air-bias-proof-fe38304e-r2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -72,8 +72,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 61.3,
-      "lastSeen": "2026-12-11T16:55:33.017Z"
+      "diskFreeGb": 64.5,
+      "lastSeen": "2026-12-11T17:05:55.506Z"
     },
     {
       "id": "p1-gpu-2",
@@ -96,13 +96,13 @@
         "nvidia"
       ],
       "diskFreeGb": 366.2,
-      "lastSeen": "2026-12-11T16:55:10.863Z"
+      "lastSeen": "2026-12-11T17:05:53.746Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "b1072-coast-bits-stills-5035fe0b",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -123,21 +123,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 125.7,
-      "lastSeen": "2026-12-11T16:55:32.582Z"
+      "diskFreeGb": 133.7,
+      "lastSeen": "2026-12-11T17:06:15.033Z"
     }
   ],
   "running": [
-    {
-      "id": "b683-air-bias-proof-fe38304e-r2",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "b1072-coast-bits-stills-5035fe0b",
-      "project": "tinytour",
-      "machine": "win-dev"
-    },
     {
       "id": "v0601-units-ea07f306",
       "project": "tinytour",
