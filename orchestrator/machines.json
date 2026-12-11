@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T19:31:50.852Z",
-  "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
+  "generatedAt": "2026-12-11T19:42:01.269Z",
+  "summary": "4/5 online (i5-hub, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 33.7,
-      "lastSeen": "2026-12-11T19:31:48.685Z"
+      "lastSeen": "2026-12-11T19:41:59.767Z"
     },
     {
       "id": "kickr",
@@ -74,13 +74,13 @@
         "nvidia"
       ],
       "diskFreeGb": 56.2,
-      "lastSeen": "2026-12-11T19:31:49.498Z"
+      "lastSeen": "2026-12-11T19:42:00.212Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b1131-sea-life-stills-3992eafc",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,14 +96,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 357.4,
-      "lastSeen": "2026-12-11T19:31:48.367Z"
+      "diskFreeGb": 366.2,
+      "lastSeen": "2026-12-11T19:41:42.463Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "b1131-sea-life-stills-2d70fcf0",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -124,25 +124,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 94,
-      "lastSeen": "2026-12-11T19:31:48.152Z"
+      "diskFreeGb": 101.2,
+      "lastSeen": "2026-12-11T19:41:40.691Z"
     }
   ],
   "running": [
     {
-      "id": "b1131-sea-life-stills-2d70fcf0",
-      "project": "tinytour",
-      "machine": "win-dev"
-    },
-    {
       "id": "b1115-t400-ultralow-dcef1b4d-r2",
       "project": "tinytour",
       "machine": "i5-hub"
-    },
-    {
-      "id": "b1131-sea-life-stills-3992eafc",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
     },
     {
       "id": "b683-air-bias-road-pictures-1d31463b",
