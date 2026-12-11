@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T15:34:16.284Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-11T15:44:28.740Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,13 +25,13 @@
         "nvidia"
       ],
       "diskFreeGb": 38.2,
-      "lastSeen": "2026-12-11T15:34:00.408Z"
+      "lastSeen": "2026-12-11T15:44:01.592Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b747-pic-ground-gpu-bdf03a31-r5",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,13 +49,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 149.9,
-      "lastSeen": "2026-12-11T15:33:47.764Z"
+      "diskFreeGb": 142.5,
+      "lastSeen": "2026-12-11T15:44:25.035Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "pl-gate-20a03f0",
+      "currentJobId": "pl-control-96b56f2",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 64.7,
-      "lastSeen": "2026-12-11T15:34:11.460Z"
+      "lastSeen": "2026-12-11T15:44:25.674Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 358.2,
-      "lastSeen": "2026-12-11T15:34:13.884Z"
+      "lastSeen": "2026-12-11T15:44:23.948Z"
     },
     {
       "id": "win-dev",
@@ -125,14 +125,19 @@
         "nvidia"
       ],
       "diskFreeGb": 148.4,
-      "lastSeen": "2026-12-11T15:34:09.580Z"
+      "lastSeen": "2026-12-11T15:44:11.110Z"
     }
   ],
   "running": [
     {
-      "id": "pl-gate-20a03f0",
+      "id": "pl-control-96b56f2",
       "project": "peloton",
       "machine": "p1-gpu-1"
+    },
+    {
+      "id": "b747-pic-ground-gpu-bdf03a31-r5",
+      "project": "tinytour",
+      "machine": "kickr"
     },
     {
       "id": "b1125-cavern-stalls-gap-pair",
@@ -141,6 +146,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "pl-gate-f86eceb",
+      "project": "peloton",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with pl-control-96b56f2; other machines will not take it"
+    },
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
       "project": "tinytour",
