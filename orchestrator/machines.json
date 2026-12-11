@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T16:16:48.499Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
+  "generatedAt": "2026-12-11T16:34:00.895Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 36.3,
-      "lastSeen": "2026-12-11T16:16:47.430Z"
+      "lastSeen": "2026-12-11T16:33:59.679Z"
     },
     {
       "id": "kickr",
@@ -49,8 +49,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 148.6,
-      "lastSeen": "2026-12-11T16:16:43.819Z"
+      "diskFreeGb": 147.3,
+      "lastSeen": "2026-12-11T16:33:38.231Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,13 +74,13 @@
         "nvidia"
       ],
       "diskFreeGb": 64.7,
-      "lastSeen": "2026-12-11T16:16:44.522Z"
+      "lastSeen": "2026-12-11T16:33:57.509Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1123-sunken-ship-build-3e0c7fa3",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,14 +96,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 366.2,
-      "lastSeen": "2026-12-11T16:16:21.906Z"
+      "diskFreeGb": 358.8,
+      "lastSeen": "2026-12-11T16:33:57.506Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1072-coast-bits-stills-5035fe0b",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -124,11 +124,21 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 146.9,
-      "lastSeen": "2026-12-11T16:16:23.521Z"
+      "diskFreeGb": 130.6,
+      "lastSeen": "2026-12-11T16:33:59.659Z"
     }
   ],
   "running": [
+    {
+      "id": "b1072-coast-bits-stills-5035fe0b",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
+      "id": "b1123-sunken-ship-build-3e0c7fa3",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
     {
       "id": "v0601-units-ea07f306",
       "project": "tinytour",
@@ -151,7 +161,7 @@
   ],
   "groups": [],
   "hub": {
-    "commit": "2698eb9a62387d47070a2f9ac9604bea6e431595",
+    "commit": "9667f77e100ff3ad07d6b73b3c81e908c1e3dd4b",
     "lastUpdate": {
       "from": "d60bdbe8c218380aaabfef388a36d53a2c9f84c9",
       "to": "ca86bb8e6f0aa8f424ee3bc597db693871a58e8d",
