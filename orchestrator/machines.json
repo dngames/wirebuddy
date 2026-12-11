@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T01:20:19.221Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 0 queued",
+  "generatedAt": "2026-12-11T01:22:18.900Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "v0601-static-ecdec721",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42,
-      "lastSeen": "2026-12-11T01:20:17.812Z"
+      "lastSeen": "2026-12-11T01:21:49.577Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 145.3,
-      "lastSeen": "2026-12-11T01:20:16.108Z"
+      "lastSeen": "2026-12-11T01:22:16.291Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,13 +74,13 @@
         "nvidia"
       ],
       "diskFreeGb": 54.6,
-      "lastSeen": "2026-12-11T01:20:17.833Z"
+      "lastSeen": "2026-12-11T01:22:17.978Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-photos-p1000-linux-ecdec721",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 361.4,
-      "lastSeen": "2026-12-11T01:20:17.962Z"
+      "diskFreeGb": 373.9,
+      "lastSeen": "2026-12-11T01:22:16.689Z"
     },
     {
       "id": "win-dev",
@@ -124,21 +124,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 209.4,
-      "lastSeen": "2026-12-11T01:20:10.830Z"
+      "diskFreeGb": 209.2,
+      "lastSeen": "2026-12-11T01:22:12.290Z"
     }
   ],
   "running": [
-    {
-      "id": "filler-photos-p1000-linux-ecdec721",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
-    {
-      "id": "v0601-static-ecdec721",
-      "project": "tinytour",
-      "machine": "i5-hub"
-    },
     {
       "id": "v0601-native-ecdec721",
       "project": "tinytour",
