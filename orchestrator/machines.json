@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T14:55:33.687Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
+  "generatedAt": "2026-12-12T15:05:52.886Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -24,14 +24,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-12T14:55:30.567Z"
+      "diskFreeGb": 32,
+      "lastSeen": "2026-12-12T15:05:51.509Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-pops-rtx500-78099549",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,14 +49,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 147.8,
-      "lastSeen": "2026-12-12T14:55:33.037Z"
+      "diskFreeGb": 139.4,
+      "lastSeen": "2026-12-12T15:05:48.841Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "owner-stills-b473-still-r6",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,14 +73,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 53.9,
-      "lastSeen": "2026-12-12T14:55:32.049Z"
+      "diskFreeGb": 62.1,
+      "lastSeen": "2026-12-12T15:05:23.340Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b1167-ship-brown-fc0dd109-v1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 365.9,
-      "lastSeen": "2026-12-12T14:55:32.572Z"
+      "diskFreeGb": 373.4,
+      "lastSeen": "2026-12-12T15:05:38.190Z"
     },
     {
       "id": "win-dev",
@@ -125,19 +125,14 @@
         "nvidia"
       ],
       "diskFreeGb": 88.8,
-      "lastSeen": "2026-12-12T14:55:28.553Z"
+      "lastSeen": "2026-12-12T15:05:47.785Z"
     }
   ],
   "running": [
     {
-      "id": "owner-stills-b473-still-r6",
+      "id": "filler-pops-rtx500-78099549",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "b1167-ship-brown-fc0dd109-v1",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
+      "machine": "kickr"
     },
     {
       "id": "filler-units-0b07f212",
