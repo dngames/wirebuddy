@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T01:14:51.261Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
+  "generatedAt": "2026-12-12T01:25:06.757Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "filler-units-i5-1d5e38af",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 33.4,
-      "lastSeen": "2026-12-12T01:14:48.958Z"
+      "lastSeen": "2026-12-12T01:24:42.998Z"
     },
     {
       "id": "kickr",
@@ -50,13 +50,13 @@
         "nvidia"
       ],
       "diskFreeGb": 147.7,
-      "lastSeen": "2026-12-12T01:14:47.048Z"
+      "lastSeen": "2026-12-12T01:24:47.995Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-far-near-free-cab0438c",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,14 +73,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 55.9,
-      "lastSeen": "2026-12-12T01:14:49.142Z"
+      "diskFreeGb": 63.2,
+      "lastSeen": "2026-12-12T01:24:50.388Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-photos-p1000-linux-cab0438c",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 362.7,
-      "lastSeen": "2026-12-12T01:14:46.522Z"
+      "diskFreeGb": 366.2,
+      "lastSeen": "2026-12-12T01:24:45.430Z"
     },
     {
       "id": "win-dev",
@@ -124,27 +124,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 83.4,
-      "lastSeen": "2026-12-12T01:14:33.656Z"
+      "diskFreeGb": 83.5,
+      "lastSeen": "2026-12-12T01:25:04.978Z"
     }
   ],
-  "running": [
-    {
-      "id": "filler-photos-p1000-linux-cab0438c",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
-    {
-      "id": "filler-far-near-free-cab0438c",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "filler-units-i5-1d5e38af",
-      "project": "tinytour",
-      "machine": "i5-hub"
-    }
-  ],
+  "running": [],
   "waiting": [
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
