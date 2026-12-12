@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T09:00:39.399Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 4 queued",
+  "generatedAt": "2026-12-12T09:11:03.853Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.7,
-      "lastSeen": "2026-12-12T09:00:38.575Z"
+      "lastSeen": "2026-12-12T09:10:40.033Z"
     },
     {
       "id": "kickr",
@@ -50,12 +50,12 @@
         "nvidia"
       ],
       "diskFreeGb": 145.7,
-      "lastSeen": "2026-12-12T09:00:25.073Z"
+      "lastSeen": "2026-12-12T09:10:56.075Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1143-post-chain-p1000",
+      "currentJobId": "b1137-cloud-strip-5c17f8d6",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54.6,
-      "lastSeen": "2026-12-12T09:00:35.899Z"
+      "diskFreeGb": 54.7,
+      "lastSeen": "2026-12-12T09:11:00.994Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,12 +97,12 @@
         "nvidia"
       ],
       "diskFreeGb": 366.2,
-      "lastSeen": "2026-12-12T09:00:26.488Z"
+      "lastSeen": "2026-12-12T09:10:57.185Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "b1114-cavern-062-stills-r2",
+      "currentJobId": "b1111-tube-life-5f6e243d",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -124,35 +124,23 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 83.6,
-      "lastSeen": "2026-12-12T09:00:36.494Z"
+      "diskFreeGb": 83.5,
+      "lastSeen": "2026-12-12T09:10:59.963Z"
     }
   ],
   "running": [
     {
-      "id": "b1114-cavern-062-stills-r2",
+      "id": "b1111-tube-life-5f6e243d",
       "project": "tinytour",
       "machine": "win-dev"
     },
     {
-      "id": "b1143-post-chain-p1000",
+      "id": "b1137-cloud-strip-5c17f8d6",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
-    {
-      "id": "b1111-tube-life-5f6e243d",
-      "project": "tinytour",
-      "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with b1114-cavern-062-stills-r2; other machines will not take it"
-    },
-    {
-      "id": "b1137-cloud-strip-5c17f8d6",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1143-post-chain-p1000; other machines will not take it"
-    },
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
       "project": "tinytour",
