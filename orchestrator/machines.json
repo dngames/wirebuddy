@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T21:49:36.107Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
+  "generatedAt": "2026-12-12T22:01:16.602Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 5 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.3,
-      "lastSeen": "2026-12-12T21:49:34.960Z"
+      "lastSeen": "2026-12-12T22:01:16.214Z"
     },
     {
       "id": "kickr",
@@ -50,13 +50,13 @@
         "nvidia"
       ],
       "diskFreeGb": 149.4,
-      "lastSeen": "2026-12-12T21:49:22.360Z"
+      "lastSeen": "2026-12-12T22:00:53.676Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-far-near-free-022d98cf",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 59.7,
-      "lastSeen": "2026-12-12T21:49:09.087Z"
+      "diskFreeGb": 59.3,
+      "lastSeen": "2026-12-12T22:01:15.923Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 373.4,
-      "lastSeen": "2026-12-12T21:49:23.819Z"
+      "lastSeen": "2026-12-12T22:00:54.557Z"
     },
     {
       "id": "win-dev",
@@ -125,10 +125,15 @@
         "nvidia"
       ],
       "diskFreeGb": 85.9,
-      "lastSeen": "2026-12-12T21:49:18.643Z"
+      "lastSeen": "2026-12-12T22:00:49.935Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-far-near-free-022d98cf",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "filler-units-i5-94a6794b",
       "project": "tinytour",
@@ -136,6 +141,24 @@
     }
   ],
   "waiting": [
+    {
+      "id": "filler-photos-rtx500-022d98cf",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "waiting for a free slot"
+    },
+    {
+      "id": "filler-photos-p1000-linux-022d98cf",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "waiting for a free slot"
+    },
+    {
+      "id": "filler-pops-rtx500-022d98cf",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "waiting for a free slot"
+    },
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
       "project": "tinytour",
