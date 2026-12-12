@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T00:33:46.417Z",
+  "generatedAt": "2026-12-12T00:43:54.675Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
   "machines": [
     {
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 33.4,
-      "lastSeen": "2026-12-12T00:33:44.637Z"
+      "lastSeen": "2026-12-12T00:43:50.717Z"
     },
     {
       "id": "kickr",
@@ -50,13 +50,13 @@
         "nvidia"
       ],
       "diskFreeGb": 147.7,
-      "lastSeen": "2026-12-12T00:33:22.720Z"
+      "lastSeen": "2026-12-12T00:43:53.990Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-far-near-free-7d861862",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 63.2,
-      "lastSeen": "2026-12-12T00:33:30.027Z"
+      "diskFreeGb": 55.2,
+      "lastSeen": "2026-12-12T00:43:50.936Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,13 +97,13 @@
         "nvidia"
       ],
       "diskFreeGb": 366.2,
-      "lastSeen": "2026-12-12T00:33:18.600Z"
+      "lastSeen": "2026-12-12T00:43:30.716Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "b1081-junctions-gpu",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -124,20 +124,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 74.2,
-      "lastSeen": "2026-12-12T00:33:44.244Z"
+      "diskFreeGb": 83.8,
+      "lastSeen": "2026-12-12T00:43:37.714Z"
     }
   ],
   "running": [
     {
+      "id": "filler-far-near-free-7d861862",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
       "id": "filler-units-i5-1d5e38af",
       "project": "tinytour",
       "machine": "i5-hub"
-    },
-    {
-      "id": "b1081-junctions-gpu",
-      "project": "tinytour",
-      "machine": "win-dev"
     }
   ],
   "waiting": [
