@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T10:19:01.562Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 6 queued",
+  "generatedAt": "2026-12-12T10:29:16.983Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 11 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-12T10:18:49.382Z"
+      "lastSeen": "2026-12-12T10:28:56.182Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 145.7,
-      "lastSeen": "2026-12-12T10:18:49.347Z"
+      "lastSeen": "2026-12-12T10:28:56.112Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 62.6,
-      "lastSeen": "2026-12-12T10:18:58.701Z"
+      "lastSeen": "2026-12-12T10:29:15.442Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,12 +97,12 @@
         "nvidia"
       ],
       "diskFreeGb": 366.2,
-      "lastSeen": "2026-12-12T10:18:55.399Z"
+      "lastSeen": "2026-12-12T10:29:08.094Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "owner-stills-b590-octa",
+      "currentJobId": "owner-stills-b591-a",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -123,18 +123,54 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 60.7,
-      "lastSeen": "2026-12-12T10:18:53.641Z"
+      "diskFreeGb": 60.4,
+      "lastSeen": "2026-12-12T10:29:13.413Z"
     }
   ],
   "running": [
     {
-      "id": "pl-gate-f4c9418",
-      "project": "peloton",
-      "machine": "p1-gpu-1"
+      "id": "owner-stills-b591-a",
+      "project": "tinytour",
+      "machine": "win-dev"
     }
   ],
   "waiting": [
+    {
+      "id": "owner-stills-b591-b-r2",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Pinned to win-dev, which is busy with owner-stills-b591-a; other machines will not take it"
+    },
+    {
+      "id": "owner-stills-b591-a-r2",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Pinned to win-dev, which is busy with owner-stills-b591-a; other machines will not take it"
+    },
+    {
+      "id": "owner-stills-b590-octa-r2",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Pinned to win-dev, which is busy with owner-stills-b591-a; other machines will not take it"
+    },
+    {
+      "id": "owner-stills-b473-leaves-r2",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with pl-gate-f4c9418; other machines will not take it"
+    },
+    {
+      "id": "owner-stills-b472-blades-r2",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with pl-gate-f4c9418; other machines will not take it"
+    },
+    {
+      "id": "b1166-vale-pop-3cc78dec",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with pl-gate-f4c9418; other machines will not take it"
+    },
     {
       "id": "b1125-cavern-late-list",
       "project": "tinytour",
@@ -145,13 +181,7 @@
       "id": "owner-stills-b591-b",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with owner-stills-b590-octa; other machines will not take it"
-    },
-    {
-      "id": "owner-stills-b591-a",
-      "project": "tinytour",
-      "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with owner-stills-b590-octa; other machines will not take it"
+      "reason": "Pinned to win-dev, which is busy with owner-stills-b591-a; other machines will not take it"
     },
     {
       "id": "b1125-cavern-gaps-base",
