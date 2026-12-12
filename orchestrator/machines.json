@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T11:06:00.947Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 11 queued",
+  "generatedAt": "2026-12-12T11:16:33.585Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 12 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-12T11:05:57.885Z"
+      "lastSeen": "2026-12-12T11:16:28.818Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 147.8,
-      "lastSeen": "2026-12-12T11:05:51.399Z"
+      "lastSeen": "2026-12-12T11:16:31.722Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,13 +74,13 @@
         "nvidia"
       ],
       "diskFreeGb": 54.6,
-      "lastSeen": "2026-12-12T11:05:55.112Z"
+      "lastSeen": "2026-12-12T11:16:21.285Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-p1000-linux-fd061e19",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 366.1,
-      "lastSeen": "2026-12-12T11:05:43.067Z"
+      "diskFreeGb": 358,
+      "lastSeen": "2026-12-12T11:16:22.963Z"
     },
     {
       "id": "win-dev",
@@ -124,8 +124,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 59.2,
-      "lastSeen": "2026-12-12T11:05:56.378Z"
+      "diskFreeGb": 67.2,
+      "lastSeen": "2026-12-12T11:16:32.599Z"
     }
   ],
   "running": [
@@ -135,17 +135,18 @@
       "machine": "i5-hub"
     },
     {
-      "id": "b1166-vale-pop-b0620-791a345f",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
       "id": "b1161-cavern-bands-stills",
       "project": "tinytour",
       "machine": "win-dev"
     }
   ],
   "waiting": [
+    {
+      "id": "b1163-quay-stills-b56753c1",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Pinned to win-dev, which is busy with b1161-cavern-bands-stills; other machines will not take it"
+    },
     {
       "id": "owner-stills-b472-blades-r3",
       "project": "tinytour",
