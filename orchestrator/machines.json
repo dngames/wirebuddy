@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T11:48:24.331Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 10 queued",
+  "generatedAt": "2026-12-12T11:58:45.817Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 9 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "filler-units-i5-fd061e19",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-12T11:48:22.415Z"
+      "lastSeen": "2026-12-12T11:58:33.167Z"
     },
     {
       "id": "kickr",
@@ -50,12 +50,12 @@
         "nvidia"
       ],
       "diskFreeGb": 147.5,
-      "lastSeen": "2026-12-12T11:48:01.429Z"
+      "lastSeen": "2026-12-12T11:58:32.452Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1166-vale-pop-b0610-x5-5dd133ec",
+      "currentJobId": "b1166-vale-pop-b0620-x5-791a345f",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 54.6,
-      "lastSeen": "2026-12-12T11:48:19.131Z"
+      "lastSeen": "2026-12-12T11:58:41.482Z"
     },
     {
       "id": "p1-gpu-2",
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 358.7,
-      "lastSeen": "2026-12-12T11:48:19.461Z"
+      "diskFreeGb": 358.6,
+      "lastSeen": "2026-12-12T11:58:44.516Z"
     },
     {
       "id": "win-dev",
@@ -124,8 +124,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 39.9,
-      "lastSeen": "2026-12-12T11:48:20.946Z"
+      "diskFreeGb": 48.4,
+      "lastSeen": "2026-12-12T11:58:42.748Z"
     }
   ],
   "running": [
@@ -135,14 +135,9 @@
       "machine": "p1-gpu-2"
     },
     {
-      "id": "b1166-vale-pop-b0610-x5-5dd133ec",
+      "id": "b1166-vale-pop-b0620-x5-791a345f",
       "project": "tinytour",
       "machine": "p1-gpu-1"
-    },
-    {
-      "id": "filler-units-i5-fd061e19",
-      "project": "tinytour",
-      "machine": "i5-hub"
     },
     {
       "id": "owner-stills-b590-octa-r2",
@@ -151,12 +146,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "b1166-vale-pop-b0620-x5-791a345f",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1166-vale-pop-b0610-x5-5dd133ec; other machines will not take it"
-    },
     {
       "id": "b1163-quay-stills-b56753c1",
       "project": "tinytour",
@@ -167,7 +156,7 @@
       "id": "owner-stills-b472-blades-r3",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1166-vale-pop-b0610-x5-5dd133ec; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1166-vale-pop-b0620-x5-791a345f; other machines will not take it"
     },
     {
       "id": "b1158-harbour-blank-win-dev",
@@ -191,13 +180,13 @@
       "id": "b1125-cavern-late-list",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1166-vale-pop-b0610-x5-5dd133ec; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1166-vale-pop-b0620-x5-791a345f; other machines will not take it"
     },
     {
       "id": "b1125-cavern-gaps-base",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1166-vale-pop-b0610-x5-5dd133ec; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1166-vale-pop-b0620-x5-791a345f; other machines will not take it"
     },
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
