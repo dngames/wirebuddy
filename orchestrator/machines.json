@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T13:00:54.828Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
+  "generatedAt": "2026-12-12T13:11:09.780Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,13 +25,13 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-12T13:00:50.880Z"
+      "lastSeen": "2026-12-12T13:11:06.933Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "filler-pops-rtx500-84df6420",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,13 +49,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 139.4,
-      "lastSeen": "2026-12-12T13:00:49.817Z"
+      "diskFreeGb": 147.3,
+      "lastSeen": "2026-12-12T13:11:09.281Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1125-cavern-late-list",
+      "currentJobId": "b1166-dist-b0610-3c4c9889",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 54.5,
-      "lastSeen": "2026-12-12T13:00:51.808Z"
+      "lastSeen": "2026-12-12T13:11:05.599Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,13 +97,13 @@
         "nvidia"
       ],
       "diskFreeGb": 373.4,
-      "lastSeen": "2026-12-12T13:00:44.208Z"
+      "lastSeen": "2026-12-12T13:10:56.102Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "b1158-harbour-blank-win-dev",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -124,39 +124,23 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 90,
-      "lastSeen": "2026-12-12T13:00:53.909Z"
+      "diskFreeGb": 92.2,
+      "lastSeen": "2026-12-12T13:10:52.067Z"
     }
   ],
   "running": [
     {
-      "id": "filler-pops-rtx500-84df6420",
+      "id": "b1166-dist-b0610-3c4c9889",
       "project": "tinytour",
-      "machine": "kickr"
+      "machine": "p1-gpu-1"
     },
     {
       "id": "filler-units-c106bbd6",
       "project": "tinytour",
       "machine": "i5-hub"
-    },
-    {
-      "id": "b1158-harbour-blank-win-dev",
-      "project": "tinytour",
-      "machine": "win-dev"
-    },
-    {
-      "id": "b1125-cavern-late-list",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
-    {
-      "id": "b1166-dist-b0610-3c4c9889",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1125-cavern-late-list; other machines will not take it"
-    },
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
       "project": "tinytour",
