@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T11:37:27.703Z",
+  "generatedAt": "2026-12-12T11:48:24.331Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 10 queued",
   "machines": [
     {
@@ -25,13 +25,13 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-12T11:37:26.184Z"
+      "lastSeen": "2026-12-12T11:48:22.415Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b1167-ship-colour-0fb2b2c9-lift",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,8 +49,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 140.2,
-      "lastSeen": "2026-12-12T11:37:23.786Z"
+      "diskFreeGb": 147.5,
+      "lastSeen": "2026-12-12T11:48:01.429Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,13 +74,13 @@
         "nvidia"
       ],
       "diskFreeGb": 54.6,
-      "lastSeen": "2026-12-12T11:37:22.660Z"
+      "lastSeen": "2026-12-12T11:48:19.131Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1167-tube-fog-fbbd488a-fog",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 366.1,
-      "lastSeen": "2026-12-12T11:37:15.334Z"
+      "diskFreeGb": 358.7,
+      "lastSeen": "2026-12-12T11:48:19.461Z"
     },
     {
       "id": "win-dev",
@@ -124,20 +124,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 70.8,
-      "lastSeen": "2026-12-12T11:37:24.755Z"
+      "diskFreeGb": 39.9,
+      "lastSeen": "2026-12-12T11:48:20.946Z"
     }
   ],
   "running": [
     {
+      "id": "b1167-tube-fog-fbbd488a-fog",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
+    {
       "id": "b1166-vale-pop-b0610-x5-5dd133ec",
       "project": "tinytour",
       "machine": "p1-gpu-1"
-    },
-    {
-      "id": "b1167-ship-colour-0fb2b2c9-lift",
-      "project": "tinytour",
-      "machine": "kickr"
     },
     {
       "id": "filler-units-i5-fd061e19",
