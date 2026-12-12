@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T23:09:18.374Z",
+  "generatedAt": "2026-12-12T23:19:57.296Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-units-ac3c472d",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.3,
-      "lastSeen": "2026-12-12T23:09:00.480Z"
+      "lastSeen": "2026-12-12T23:19:52.392Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 148.8,
-      "lastSeen": "2026-12-12T23:08:50.093Z"
+      "lastSeen": "2026-12-12T23:19:51.502Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59.2,
-      "lastSeen": "2026-12-12T23:09:10.505Z"
+      "lastSeen": "2026-12-12T23:19:41.662Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,14 +97,14 @@
         "nvidia"
       ],
       "diskFreeGb": 373.4,
-      "lastSeen": "2026-12-12T23:09:10.494Z"
+      "lastSeen": "2026-12-12T23:19:41.625Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "REL-20261212225838-d56e",
+      "currentJobId": null,
       "activeHeavy": 0,
-      "activeLight": 1,
+      "activeLight": 0,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -125,14 +125,14 @@
         "nvidia"
       ],
       "diskFreeGb": 84,
-      "lastSeen": "2026-12-12T23:09:15.690Z"
+      "lastSeen": "2026-12-12T23:19:31.784Z"
     }
   ],
   "running": [
     {
-      "id": "REL-20261212225838-d56e",
+      "id": "filler-units-ac3c472d",
       "project": "tinytour",
-      "machine": "win-dev"
+      "machine": "i5-hub"
     }
   ],
   "waiting": [
