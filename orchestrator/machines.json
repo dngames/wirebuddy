@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-12T02:30:52.139Z",
-  "summary": "4/5 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 3 queued",
+  "generatedAt": "2026-12-12T02:33:38.802Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
-      "mode": "offline",
-      "currentJobId": "filler-units-i5-cab0438c",
+      "mode": "full",
+      "currentJobId": "filler-units-cab0438c",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -24,8 +24,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 33.4,
-      "lastSeen": "2026-12-12T01:31:19.126Z"
+      "diskFreeGb": 32.8,
+      "lastSeen": "2026-12-12T02:33:33.875Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 147.3,
-      "lastSeen": "2026-12-12T02:30:23.477Z"
+      "lastSeen": "2026-12-12T02:33:23.840Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 63,
-      "lastSeen": "2026-12-12T02:30:36.140Z"
+      "lastSeen": "2026-12-12T02:33:36.491Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 366.2,
-      "lastSeen": "2026-12-12T02:30:23.281Z"
+      "lastSeen": "2026-12-12T02:33:23.828Z"
     },
     {
       "id": "win-dev",
@@ -124,29 +124,29 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 81.8,
-      "lastSeen": "2026-12-12T02:30:43.583Z"
+      "diskFreeGb": 81.9,
+      "lastSeen": "2026-12-12T02:33:13.917Z"
     }
   ],
-  "running": [],
-  "waiting": [
+  "running": [
     {
       "id": "filler-units-cab0438c",
       "project": "tinytour",
-      "target": "i5-hub",
-      "reason": "Target machine \"i5-hub\" is offline"
-    },
+      "machine": "i5-hub"
+    }
+  ],
+  "waiting": [
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
       "project": "tinytour",
       "target": "i5-hub",
-      "reason": "Target machine \"i5-hub\" is offline"
+      "reason": "Target machine \"i5-hub\" does not meet job requirements"
     },
     {
       "id": "b1115-t400-ultralow-dcef1b4d",
       "project": "tinytour",
       "target": "i5-hub",
-      "reason": "Target machine \"i5-hub\" is offline"
+      "reason": "Target machine \"i5-hub\" does not meet job requirements"
     }
   ],
   "groups": [],
