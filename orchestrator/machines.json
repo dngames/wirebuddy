@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T03:42:00.347Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 2 queued",
+  "generatedAt": "2026-12-12T03:53:35.080Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-units-i5-cab0438c-b",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.7,
-      "lastSeen": "2026-12-12T03:41:31.171Z"
+      "lastSeen": "2026-12-12T03:53:32.963Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 147,
-      "lastSeen": "2026-12-12T03:41:31.129Z"
+      "lastSeen": "2026-12-12T03:53:32.355Z"
     },
     {
       "id": "p1-gpu-1",
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 62.9,
-      "lastSeen": "2026-12-12T03:41:44.708Z"
+      "diskFreeGb": 63,
+      "lastSeen": "2026-12-12T03:53:15.970Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,13 +97,13 @@
         "nvidia"
       ],
       "diskFreeGb": 366.2,
-      "lastSeen": "2026-12-12T03:41:31.125Z"
+      "lastSeen": "2026-12-12T03:53:32.332Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-units-cab0438c-b",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -124,11 +124,22 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 81.4,
-      "lastSeen": "2026-12-12T03:41:51.726Z"
+      "diskFreeGb": 73.1,
+      "lastSeen": "2026-12-12T03:53:33.466Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "filler-units-cab0438c-b",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
+      "id": "filler-units-i5-cab0438c-b",
+      "project": "tinytour",
+      "machine": "i5-hub"
+    }
+  ],
   "waiting": [
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
