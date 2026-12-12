@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T12:30:14.406Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 6 queued",
+  "generatedAt": "2026-12-12T12:40:28.280Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 7 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-12T12:30:12.047Z"
+      "lastSeen": "2026-12-12T12:40:23.132Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 147.3,
-      "lastSeen": "2026-12-12T12:30:08.181Z"
+      "lastSeen": "2026-12-12T12:40:09.265Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 54.5,
-      "lastSeen": "2026-12-12T12:30:14.098Z"
+      "lastSeen": "2026-12-12T12:40:25.273Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 366,
-      "lastSeen": "2026-12-12T12:30:10.848Z"
+      "lastSeen": "2026-12-12T12:40:25.904Z"
     },
     {
       "id": "win-dev",
@@ -124,8 +124,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 81.7,
-      "lastSeen": "2026-12-12T12:30:09.970Z"
+      "diskFreeGb": 82.8,
+      "lastSeen": "2026-12-12T12:40:26.354Z"
     }
   ],
   "running": [
@@ -151,6 +151,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "filler-pops-rtx500-160c526a",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "waiting for a free slot"
+    },
     {
       "id": "b1163-quay-stills-b56753c1",
       "project": "tinytour",
