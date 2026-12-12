@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T23:50:56.463Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 3 queued",
+  "generatedAt": "2026-12-12T00:01:25.144Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "b1115-t400-spike-895049be-r2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 33.4,
-      "lastSeen": "2026-12-11T23:50:54.316Z"
+      "lastSeen": "2026-12-12T00:01:20.199Z"
     },
     {
       "id": "kickr",
@@ -50,13 +50,13 @@
         "nvidia"
       ],
       "diskFreeGb": 147.7,
-      "lastSeen": "2026-12-11T23:50:52.435Z"
+      "lastSeen": "2026-12-12T00:01:23.836Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "pl-gate-10f24f3",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 63.3,
-      "lastSeen": "2026-12-11T23:50:36.310Z"
+      "diskFreeGb": 63.1,
+      "lastSeen": "2026-12-12T00:01:23.345Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,13 +97,13 @@
         "nvidia"
       ],
       "diskFreeGb": 366.2,
-      "lastSeen": "2026-12-11T23:50:52.465Z"
+      "lastSeen": "2026-12-12T00:01:23.862Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1081-junctions-gpu",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -124,24 +124,18 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 79.5,
-      "lastSeen": "2026-12-11T23:50:33.082Z"
+      "diskFreeGb": 75,
+      "lastSeen": "2026-12-12T00:01:24.708Z"
     }
   ],
   "running": [
     {
-      "id": "b1115-t400-spike-895049be-r2",
+      "id": "b1081-junctions-gpu",
       "project": "tinytour",
-      "machine": "i5-hub"
+      "machine": "win-dev"
     }
   ],
   "waiting": [
-    {
-      "id": "b1142-p1000-bench-r2",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with pl-gate-10f24f3; other machines will not take it"
-    },
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
       "project": "tinytour",
