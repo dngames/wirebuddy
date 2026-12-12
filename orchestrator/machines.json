@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T08:50:07.558Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 3 queued",
+  "generatedAt": "2026-12-12T09:00:39.399Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.7,
-      "lastSeen": "2026-12-12T08:50:07.195Z"
+      "lastSeen": "2026-12-12T09:00:38.575Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 145.7,
-      "lastSeen": "2026-12-12T08:49:53.682Z"
+      "lastSeen": "2026-12-12T09:00:25.073Z"
     },
     {
       "id": "p1-gpu-1",
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54.9,
-      "lastSeen": "2026-12-12T08:50:04.840Z"
+      "diskFreeGb": 54.6,
+      "lastSeen": "2026-12-12T09:00:35.899Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,13 +97,13 @@
         "nvidia"
       ],
       "diskFreeGb": 366.2,
-      "lastSeen": "2026-12-12T08:49:55.762Z"
+      "lastSeen": "2026-12-12T09:00:26.488Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1114-cavern-062-stills-r2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -124,11 +124,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 93.8,
-      "lastSeen": "2026-12-12T08:50:00.391Z"
+      "diskFreeGb": 83.6,
+      "lastSeen": "2026-12-12T09:00:36.494Z"
     }
   ],
   "running": [
+    {
+      "id": "b1114-cavern-062-stills-r2",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
     {
       "id": "b1143-post-chain-p1000",
       "project": "tinytour",
@@ -136,6 +141,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "b1111-tube-life-5f6e243d",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Pinned to win-dev, which is busy with b1114-cavern-062-stills-r2; other machines will not take it"
+    },
     {
       "id": "b1137-cloud-strip-5c17f8d6",
       "project": "tinytour",
