@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T22:58:50.334Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-12T23:09:18.374Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "filler-units-022d98cf",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.3,
-      "lastSeen": "2026-12-12T22:58:48.359Z"
+      "lastSeen": "2026-12-12T23:09:00.480Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 148.8,
-      "lastSeen": "2026-12-12T22:58:49.228Z"
+      "lastSeen": "2026-12-12T23:08:50.093Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59.2,
-      "lastSeen": "2026-12-12T22:58:39.606Z"
+      "lastSeen": "2026-12-12T23:09:10.505Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,14 +97,14 @@
         "nvidia"
       ],
       "diskFreeGb": 373.4,
-      "lastSeen": "2026-12-12T22:58:39.644Z"
+      "lastSeen": "2026-12-12T23:09:10.494Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
+      "currentJobId": "REL-20261212225838-d56e",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -124,8 +124,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 76.3,
-      "lastSeen": "2026-12-12T22:58:49.714Z"
+      "diskFreeGb": 84,
+      "lastSeen": "2026-12-12T23:09:15.690Z"
     }
   ],
   "running": [
@@ -133,11 +133,6 @@
       "id": "REL-20261212225838-d56e",
       "project": "tinytour",
       "machine": "win-dev"
-    },
-    {
-      "id": "filler-units-022d98cf",
-      "project": "tinytour",
-      "machine": "i5-hub"
     }
   ],
   "waiting": [
