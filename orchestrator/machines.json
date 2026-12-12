@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T10:03:16.239Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 3 queued",
+  "generatedAt": "2026-12-12T10:07:50.031Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 8 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.7,
-      "lastSeen": "2026-12-12T10:02:54.293Z"
+      "lastSeen": "2026-12-12T10:07:26.705Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 145.7,
-      "lastSeen": "2026-12-12T10:02:54.285Z"
+      "lastSeen": "2026-12-12T10:07:26.695Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 54.6,
-      "lastSeen": "2026-12-12T10:03:15.130Z"
+      "lastSeen": "2026-12-12T10:07:45.751Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,12 +97,12 @@
         "nvidia"
       ],
       "diskFreeGb": 366.2,
-      "lastSeen": "2026-12-12T10:03:10.964Z"
+      "lastSeen": "2026-12-12T10:07:45.023Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "b1111-tube-life-5f6e243d",
+      "currentJobId": "owner-stills-b590-octa",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -112,8 +112,7 @@
         "cpu-test",
         "wireshark",
         "pcap-capture",
-        "gatekeeper",
-        "local-llm"
+        "gatekeeper"
       ],
       "os": "windows",
       "shell": "bash",
@@ -124,23 +123,53 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 79.8,
-      "lastSeen": "2026-12-12T10:03:15.765Z"
+      "diskFreeGb": 85.6,
+      "lastSeen": "2026-12-12T10:07:46.167Z"
     }
   ],
   "running": [
     {
+      "id": "owner-stills-b590-octa",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
       "id": "b1137-cloud-strip-7955e714",
       "project": "tinytour",
       "machine": "p1-gpu-1"
-    },
-    {
-      "id": "b1111-tube-life-5f6e243d",
-      "project": "tinytour",
-      "machine": "win-dev"
     }
   ],
   "waiting": [
+    {
+      "id": "b1125-cavern-late-list",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with b1137-cloud-strip-7955e714; other machines will not take it"
+    },
+    {
+      "id": "owner-stills-b591-b",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Pinned to win-dev, which is busy with owner-stills-b590-octa; other machines will not take it"
+    },
+    {
+      "id": "owner-stills-b591-a",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Pinned to win-dev, which is busy with owner-stills-b590-octa; other machines will not take it"
+    },
+    {
+      "id": "owner-stills-b472-blades",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with b1137-cloud-strip-7955e714; other machines will not take it"
+    },
+    {
+      "id": "owner-stills-b473-leaves",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with b1137-cloud-strip-7955e714; other machines will not take it"
+    },
     {
       "id": "b1125-cavern-gaps-base",
       "project": "tinytour",
