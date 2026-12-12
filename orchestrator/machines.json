@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T00:01:25.144Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
+  "generatedAt": "2026-12-12T00:12:11.265Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,13 +25,13 @@
         "nvidia"
       ],
       "diskFreeGb": 33.4,
-      "lastSeen": "2026-12-12T00:01:20.199Z"
+      "lastSeen": "2026-12-12T00:11:51.803Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-pops-rtx500-1d5e38af",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,14 +49,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 147.7,
-      "lastSeen": "2026-12-12T00:01:23.836Z"
+      "diskFreeGb": 139.7,
+      "lastSeen": "2026-12-12T00:12:10.182Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-far-near-free-a9bde22e",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 63.1,
-      "lastSeen": "2026-12-12T00:01:23.345Z"
+      "diskFreeGb": 55.2,
+      "lastSeen": "2026-12-12T00:12:09.379Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 366.2,
-      "lastSeen": "2026-12-12T00:01:23.862Z"
+      "lastSeen": "2026-12-12T00:12:00.660Z"
     },
     {
       "id": "win-dev",
@@ -124,11 +124,21 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 75,
-      "lastSeen": "2026-12-12T00:01:24.708Z"
+      "diskFreeGb": 56.7,
+      "lastSeen": "2026-12-12T00:12:07.092Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-pops-rtx500-1d5e38af",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
+    {
+      "id": "filler-far-near-free-a9bde22e",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "b1081-junctions-gpu",
       "project": "tinytour",
