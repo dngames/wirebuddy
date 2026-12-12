@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T13:32:23.737Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 6 queued",
+  "generatedAt": "2026-12-12T13:42:34.199Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 6 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,13 +25,13 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-12T13:32:19.135Z"
+      "lastSeen": "2026-12-12T13:42:30.128Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "filler-pops-rtx500-d6b2b804",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,13 +49,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 145.4,
-      "lastSeen": "2026-12-12T13:32:20.201Z"
+      "diskFreeGb": 147.1,
+      "lastSeen": "2026-12-12T13:42:06.431Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "pic-p1000-probe",
+      "currentJobId": "b1166-cnt-b0610-02cdbd16",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54.1,
-      "lastSeen": "2026-12-12T13:32:21.486Z"
+      "diskFreeGb": 54.2,
+      "lastSeen": "2026-12-12T13:42:30.987Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,13 +97,13 @@
         "nvidia"
       ],
       "diskFreeGb": 373.4,
-      "lastSeen": "2026-12-12T13:32:19.667Z"
+      "lastSeen": "2026-12-12T13:42:12.588Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "b1163-quay-before-fd061e199",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -124,25 +124,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 82,
-      "lastSeen": "2026-12-12T13:32:20.576Z"
+      "diskFreeGb": 89.2,
+      "lastSeen": "2026-12-12T13:42:14.993Z"
     }
   ],
   "running": [
     {
-      "id": "filler-pops-rtx500-d6b2b804",
-      "project": "tinytour",
-      "machine": "kickr"
-    },
-    {
-      "id": "pic-p1000-probe",
+      "id": "b1166-cnt-b0610-02cdbd16",
       "project": "tinytour",
       "machine": "p1-gpu-1"
-    },
-    {
-      "id": "b1163-quay-before-fd061e199",
-      "project": "tinytour",
-      "machine": "win-dev"
     },
     {
       "id": "filler-units-c106bbd6",
@@ -152,28 +142,28 @@
   ],
   "waiting": [
     {
-      "id": "b1166-cnt-b0610-02cdbd16",
+      "id": "owner-stills-b473-still-r4",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with pic-p1000-probe; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1166-cnt-b0610-02cdbd16; other machines will not take it"
     },
     {
       "id": "b1165-rock-shading-6365acb6",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with pic-p1000-probe; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1166-cnt-b0610-02cdbd16; other machines will not take it"
     },
     {
       "id": "b1125-r3-late-list",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with pic-p1000-probe; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1166-cnt-b0610-02cdbd16; other machines will not take it"
     },
     {
       "id": "b1125-r3-gaps",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with pic-p1000-probe; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1166-cnt-b0610-02cdbd16; other machines will not take it"
     },
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
