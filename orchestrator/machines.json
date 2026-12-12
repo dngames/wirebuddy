@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T00:54:27.347Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
+  "generatedAt": "2026-12-12T01:04:38.810Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,13 +25,13 @@
         "nvidia"
       ],
       "diskFreeGb": 33.4,
-      "lastSeen": "2026-12-12T00:54:26.833Z"
+      "lastSeen": "2026-12-12T01:04:37.940Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-pops-rtx500-cab0438c",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,8 +49,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 147.7,
-      "lastSeen": "2026-12-12T00:54:19.928Z"
+      "diskFreeGb": 140.5,
+      "lastSeen": "2026-12-12T01:04:35.921Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 63.2,
-      "lastSeen": "2026-12-12T00:54:15.974Z"
+      "lastSeen": "2026-12-12T01:04:22.855Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,13 +97,13 @@
         "nvidia"
       ],
       "diskFreeGb": 366.2,
-      "lastSeen": "2026-12-12T00:54:20.011Z"
+      "lastSeen": "2026-12-12T01:04:30.791Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-rtx500-cab0438c",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -124,11 +124,21 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 83.5,
-      "lastSeen": "2026-12-12T00:53:58.033Z"
+      "diskFreeGb": 83.2,
+      "lastSeen": "2026-12-12T01:04:33.907Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-photos-rtx500-cab0438c",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
+      "id": "filler-pops-rtx500-cab0438c",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
     {
       "id": "filler-units-i5-1d5e38af",
       "project": "tinytour",
