@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T10:53:22.226Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 12 queued",
+  "generatedAt": "2026-12-12T11:06:00.947Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 11 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-units-i5-fd061e19",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-12T10:53:16.099Z"
+      "lastSeen": "2026-12-12T11:05:57.885Z"
     },
     {
       "id": "kickr",
@@ -49,13 +49,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 145.2,
-      "lastSeen": "2026-12-12T10:52:56.897Z"
+      "diskFreeGb": 147.8,
+      "lastSeen": "2026-12-12T11:05:51.399Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1166-vale-pop-b0610-5dd133ec",
+      "currentJobId": "b1166-vale-pop-b0620-791a345f",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -74,13 +74,13 @@
         "nvidia"
       ],
       "diskFreeGb": 54.6,
-      "lastSeen": "2026-12-12T10:53:17.770Z"
+      "lastSeen": "2026-12-12T11:05:55.112Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b1123-sunken-ship-build-61abeb7c-r2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 358.7,
-      "lastSeen": "2026-12-12T10:53:20.720Z"
+      "diskFreeGb": 366.1,
+      "lastSeen": "2026-12-12T11:05:43.067Z"
     },
     {
       "id": "win-dev",
@@ -125,19 +125,19 @@
         "nvidia"
       ],
       "diskFreeGb": 59.2,
-      "lastSeen": "2026-12-12T10:53:19.617Z"
+      "lastSeen": "2026-12-12T11:05:56.378Z"
     }
   ],
   "running": [
     {
-      "id": "b1166-vale-pop-b0610-5dd133ec",
+      "id": "filler-units-i5-fd061e19",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
+      "machine": "i5-hub"
     },
     {
-      "id": "b1123-sunken-ship-build-61abeb7c-r2",
+      "id": "b1166-vale-pop-b0620-791a345f",
       "project": "tinytour",
-      "machine": "p1-gpu-2"
+      "machine": "p1-gpu-1"
     },
     {
       "id": "b1161-cavern-bands-stills",
@@ -150,25 +150,19 @@
       "id": "owner-stills-b472-blades-r3",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1166-vale-pop-b0610-5dd133ec; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1166-vale-pop-b0620-791a345f; other machines will not take it"
     },
     {
       "id": "owner-stills-b473-leaves-r3",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1166-vale-pop-b0610-5dd133ec; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1166-vale-pop-b0620-791a345f; other machines will not take it"
     },
     {
       "id": "b1158-harbour-blank-win-dev",
       "project": "tinytour",
       "target": "win-dev",
       "reason": "Pinned to win-dev, which is busy with b1161-cavern-bands-stills; other machines will not take it"
-    },
-    {
-      "id": "b1166-vale-pop-b0620-791a345f",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1166-vale-pop-b0610-5dd133ec; other machines will not take it"
     },
     {
       "id": "owner-stills-b591-b-r2",
@@ -192,7 +186,7 @@
       "id": "b1125-cavern-late-list",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1166-vale-pop-b0610-5dd133ec; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1166-vale-pop-b0620-791a345f; other machines will not take it"
     },
     {
       "id": "owner-stills-b591-b",
@@ -204,7 +198,7 @@
       "id": "b1125-cavern-gaps-base",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1166-vale-pop-b0610-5dd133ec; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1166-vale-pop-b0620-791a345f; other machines will not take it"
     },
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
