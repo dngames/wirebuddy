@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T15:46:42.172Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-12T15:56:43.185Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,13 +25,13 @@
         "nvidia"
       ],
       "diskFreeGb": 33,
-      "lastSeen": "2026-12-12T15:46:40.972Z"
+      "lastSeen": "2026-12-12T15:56:41.983Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "filler-pops-rtx500-e149d4ea",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,14 +49,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 139.3,
-      "lastSeen": "2026-12-12T15:46:30.065Z"
+      "diskFreeGb": 148.8,
+      "lastSeen": "2026-12-12T15:56:33.485Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "owner-stills-b473-fix-r7",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,14 +73,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 53.9,
-      "lastSeen": "2026-12-12T15:46:38.450Z"
+      "diskFreeGb": 62,
+      "lastSeen": "2026-12-12T15:56:20.405Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-p1000-linux-4daf5231",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 373.4,
-      "lastSeen": "2026-12-12T15:46:41.569Z"
+      "diskFreeGb": 365.2,
+      "lastSeen": "2026-12-12T15:56:27.478Z"
     },
     {
       "id": "win-dev",
@@ -125,15 +125,10 @@
         "nvidia"
       ],
       "diskFreeGb": 88.5,
-      "lastSeen": "2026-12-12T15:46:25.821Z"
+      "lastSeen": "2026-12-12T15:56:26.889Z"
     }
   ],
   "running": [
-    {
-      "id": "owner-stills-b473-fix-r7",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
     {
       "id": "filler-units-i5-861de35e",
       "project": "tinytour",
@@ -141,6 +136,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "filler-photos-rtx500-4daf5231",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "waiting for a free slot"
+    },
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
       "project": "tinytour",
