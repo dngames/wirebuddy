@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T17:32:59.225Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 7 queued",
+  "generatedAt": "2026-12-13T17:43:49.611Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 6 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-13T17:32:28.870Z"
+      "lastSeen": "2026-12-13T17:43:47.256Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 150.5,
-      "lastSeen": "2026-12-13T17:32:32.082Z"
+      "lastSeen": "2026-12-13T17:43:34.355Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,12 +74,12 @@
         "nvidia"
       ],
       "diskFreeGb": 49.6,
-      "lastSeen": "2026-12-13T17:32:58.711Z"
+      "lastSeen": "2026-12-13T17:43:44.665Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b679-pic-linux-6e425fc8",
+      "currentJobId": "b679-pic-shaders-6e425fc8",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 364.7,
-      "lastSeen": "2026-12-13T17:32:56.750Z"
+      "diskFreeGb": 364.6,
+      "lastSeen": "2026-12-13T17:43:47.923Z"
     },
     {
       "id": "win-dev",
@@ -125,12 +125,12 @@
         "nvidia"
       ],
       "diskFreeGb": 44.7,
-      "lastSeen": "2026-12-13T17:32:46.648Z"
+      "lastSeen": "2026-12-13T17:43:48.709Z"
     }
   ],
   "running": [
     {
-      "id": "b679-pic-linux-6e425fc8",
+      "id": "b679-pic-shaders-6e425fc8",
       "project": "tinytour",
       "machine": "p1-gpu-2"
     },
@@ -146,12 +146,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "b624-phone-ab-p1-gpu-2-6bf82921",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with b679-pic-linux-6e425fc8; other machines will not take it"
-    },
     {
       "id": "landing-tube-ce3a4c21",
       "project": "tinytour",
