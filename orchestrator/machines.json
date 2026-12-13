@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T07:51:58.944Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 4 queued",
+  "generatedAt": "2026-12-13T08:02:51.958Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.4,
-      "lastSeen": "2026-12-13T07:51:47.862Z"
+      "lastSeen": "2026-12-13T08:02:22.453Z"
     },
     {
       "id": "kickr",
@@ -50,12 +50,12 @@
         "nvidia"
       ],
       "diskFreeGb": 143.6,
-      "lastSeen": "2026-12-13T07:51:56.150Z"
+      "lastSeen": "2026-12-13T08:02:47.427Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-far-near-free-cf7d3c92",
+      "currentJobId": "pl-gate-70428cc",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 52.6,
-      "lastSeen": "2026-12-13T07:51:34.079Z"
+      "diskFreeGb": 59.7,
+      "lastSeen": "2026-12-13T08:02:50.679Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 373.4,
-      "lastSeen": "2026-12-13T07:51:54.191Z"
+      "lastSeen": "2026-12-13T08:02:30.036Z"
     },
     {
       "id": "win-dev",
@@ -124,11 +124,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 60.3,
-      "lastSeen": "2026-12-13T07:51:45.526Z"
+      "diskFreeGb": 60,
+      "lastSeen": "2026-12-13T08:02:25.603Z"
     }
   ],
   "running": [
+    {
+      "id": "pl-gate-70428cc",
+      "project": "peloton",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "measure-costly-kickr-4bbe29d9",
       "project": "tinytour",
@@ -136,12 +141,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "pl-gate-70428cc",
-      "project": "peloton",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with filler-far-near-free-cf7d3c92; other machines will not take it"
-    },
     {
       "id": "machinecheck-kickr-4bbe29d9",
       "project": "tinytour",
