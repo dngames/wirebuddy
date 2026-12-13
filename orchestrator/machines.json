@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T06:38:25.844Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 2 queued",
+  "generatedAt": "2026-12-13T06:49:09.197Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,13 +25,13 @@
         "nvidia"
       ],
       "diskFreeGb": 31.4,
-      "lastSeen": "2026-12-13T06:37:59.715Z"
+      "lastSeen": "2026-12-13T06:49:02.178Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "measure-costly-kickr-4bbe29d9",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,8 +49,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 148.4,
-      "lastSeen": "2026-12-13T06:38:17.303Z"
+      "diskFreeGb": 143.6,
+      "lastSeen": "2026-12-13T06:49:05.119Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59.8,
-      "lastSeen": "2026-12-13T06:38:17.285Z"
+      "lastSeen": "2026-12-13T06:48:50.856Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,12 +97,12 @@
         "nvidia"
       ],
       "diskFreeGb": 373.4,
-      "lastSeen": "2026-12-13T06:38:17.380Z"
+      "lastSeen": "2026-12-13T06:48:43.163Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "REL-20261213062821-4d8b",
+      "currentJobId": "machinecheck-windev-4bbe29d9",
       "activeHeavy": 0,
       "activeLight": 1,
       "capabilities": [
@@ -124,12 +124,29 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 91.7,
-      "lastSeen": "2026-12-13T06:37:56.550Z"
+      "diskFreeGb": 84.4,
+      "lastSeen": "2026-12-13T06:49:07.042Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "machinecheck-windev-4bbe29d9",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
+      "id": "measure-costly-kickr-4bbe29d9",
+      "project": "tinytour",
+      "machine": "kickr"
+    }
+  ],
   "waiting": [
+    {
+      "id": "machinecheck-kickr-4bbe29d9",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with measure-costly-kickr-4bbe29d9; other machines will not take it"
+    },
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
       "project": "tinytour",
