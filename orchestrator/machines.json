@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T20:36:22.605Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 3 queued",
+  "generatedAt": "2026-12-13T20:46:52.262Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 30.6,
-      "lastSeen": "2026-12-13T20:35:57.364Z"
+      "lastSeen": "2026-12-13T20:46:32.482Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 151.4,
-      "lastSeen": "2026-12-13T20:36:07.086Z"
+      "lastSeen": "2026-12-13T20:46:47.688Z"
     },
     {
       "id": "p1-gpu-1",
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 48.9,
-      "lastSeen": "2026-12-13T20:36:22.335Z"
+      "diskFreeGb": 48.1,
+      "lastSeen": "2026-12-13T20:46:49.082Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 373,
-      "lastSeen": "2026-12-13T20:35:54.008Z"
+      "lastSeen": "2026-12-13T20:46:26.551Z"
     },
     {
       "id": "win-dev",
@@ -124,8 +124,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 44.1,
-      "lastSeen": "2026-12-13T20:35:57.380Z"
+      "diskFreeGb": 80.1,
+      "lastSeen": "2026-12-13T20:46:33.878Z"
     }
   ],
   "running": [
@@ -136,6 +136,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "pl-gate-167a56f",
+      "project": "peloton",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with landing-b1170-e7f452c0; other machines will not take it"
+    },
     {
       "id": "b679-pic-win-4425c80a",
       "project": "tinytour",
