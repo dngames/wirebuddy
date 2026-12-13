@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T10:44:01.711Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-13T10:54:57.792Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.1,
-      "lastSeen": "2026-12-13T10:43:51.018Z"
+      "lastSeen": "2026-12-13T10:54:53.322Z"
     },
     {
       "id": "kickr",
@@ -50,13 +50,13 @@
         "nvidia"
       ],
       "diskFreeGb": 150.6,
-      "lastSeen": "2026-12-13T10:43:40.818Z"
+      "lastSeen": "2026-12-13T10:54:53.289Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "pl-hubrunner-23c44cd",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 58.3,
-      "lastSeen": "2026-12-13T10:43:56.764Z"
+      "lastSeen": "2026-12-13T10:54:53.327Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,14 +97,14 @@
         "nvidia"
       ],
       "diskFreeGb": 373.4,
-      "lastSeen": "2026-12-13T10:43:40.811Z"
+      "lastSeen": "2026-12-13T10:54:53.329Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "ps1-parse-windev-2fb251a6",
+      "currentJobId": null,
       "activeHeavy": 0,
-      "activeLight": 1,
+      "activeLight": 0,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -124,22 +124,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 47.2,
-      "lastSeen": "2026-12-13T10:44:01.661Z"
+      "diskFreeGb": 50.4,
+      "lastSeen": "2026-12-13T10:54:30.581Z"
     }
   ],
-  "running": [
-    {
-      "id": "pl-hubrunner-23c44cd",
-      "project": "peloton",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "ps1-parse-windev-2fb251a6",
-      "project": "tinytour",
-      "machine": "win-dev"
-    }
-  ],
+  "running": [],
   "waiting": [
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
