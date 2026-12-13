@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T09:56:39.917Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
+  "generatedAt": "2026-12-13T10:09:50.559Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 5 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.1,
-      "lastSeen": "2026-12-13T09:56:08.486Z"
+      "lastSeen": "2026-12-13T10:09:32.387Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 150.6,
-      "lastSeen": "2026-12-13T09:56:08.483Z"
+      "lastSeen": "2026-12-13T10:09:32.385Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59.4,
-      "lastSeen": "2026-12-13T09:56:39.638Z"
+      "lastSeen": "2026-12-13T10:09:46.610Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,14 +97,14 @@
         "nvidia"
       ],
       "diskFreeGb": 373.4,
-      "lastSeen": "2026-12-13T09:56:20.736Z"
+      "lastSeen": "2026-12-13T10:09:42.731Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
+      "currentJobId": "jobsh-machinecheck-windev-2fb251a6",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -124,11 +124,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 50.9,
-      "lastSeen": "2026-12-13T09:56:30.780Z"
+      "diskFreeGb": 49.8,
+      "lastSeen": "2026-12-13T10:09:44.832Z"
     }
   ],
   "running": [
+    {
+      "id": "jobsh-machinecheck-windev-2fb251a6",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
     {
       "id": "pl-gate-23c44cd",
       "project": "peloton",
@@ -136,6 +141,24 @@
     }
   ],
   "waiting": [
+    {
+      "id": "ps1-parse-windev-2fb251a6",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Pinned to win-dev, which is busy with jobsh-machinecheck-windev-2fb251a6; other machines will not take it"
+    },
+    {
+      "id": "b679-medium-auto-b7be8066",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with pl-gate-23c44cd; other machines will not take it"
+    },
+    {
+      "id": "b1165-rock-shading-6365acb6-b",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with pl-gate-23c44cd; other machines will not take it"
+    },
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
       "project": "tinytour",
