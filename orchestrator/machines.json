@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13T00:13:44.416Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
+  "generatedAt": "2026-12-13T00:24:22.159Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "filler-units-ac3c472d",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.3,
-      "lastSeen": "2026-12-13T00:13:42.604Z"
+      "lastSeen": "2026-12-13T00:24:02.967Z"
     },
     {
       "id": "kickr",
@@ -49,14 +49,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 148.8,
-      "lastSeen": "2026-12-13T00:13:27.491Z"
+      "diskFreeGb": 148.5,
+      "lastSeen": "2026-12-13T00:24:09.759Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "pl-gate-984da30",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59.2,
-      "lastSeen": "2026-12-13T00:13:12.430Z"
+      "lastSeen": "2026-12-13T00:23:57.324Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 373.4,
-      "lastSeen": "2026-12-13T00:13:17.331Z"
+      "lastSeen": "2026-12-13T00:24:11.351Z"
     },
     {
       "id": "win-dev",
@@ -124,17 +124,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 83.9,
-      "lastSeen": "2026-12-13T00:13:37.517Z"
+      "diskFreeGb": 84,
+      "lastSeen": "2026-12-13T00:24:07.684Z"
     }
   ],
-  "running": [
-    {
-      "id": "filler-units-ac3c472d",
-      "project": "tinytour",
-      "machine": "i5-hub"
-    }
-  ],
+  "running": [],
   "waiting": [
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
