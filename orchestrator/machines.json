@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13T13:01:49.836Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 4 queued",
+  "generatedAt": "2026-12-13T13:13:38.557Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 5 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "filler-units-1fabdb04-b",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.1,
-      "lastSeen": "2026-12-13T13:01:47.783Z"
+      "lastSeen": "2026-12-13T13:13:08.863Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 150.6,
-      "lastSeen": "2026-12-13T13:01:30.802Z"
+      "lastSeen": "2026-12-13T13:13:34.270Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 50.8,
-      "lastSeen": "2026-12-13T13:01:46.297Z"
+      "lastSeen": "2026-12-13T13:13:37.678Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 365.7,
-      "lastSeen": "2026-12-13T13:01:49.219Z"
+      "lastSeen": "2026-12-13T13:13:34.115Z"
     },
     {
       "id": "win-dev",
@@ -124,8 +124,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 55.8,
-      "lastSeen": "2026-12-13T13:01:45.868Z"
+      "diskFreeGb": 47,
+      "lastSeen": "2026-12-13T13:13:38.439Z"
     }
   ],
   "running": [
@@ -143,14 +143,15 @@
       "id": "landing-b1170-43cf1f0e",
       "project": "tinytour",
       "machine": "p1-gpu-1"
-    },
-    {
-      "id": "filler-units-1fabdb04-b",
-      "project": "tinytour",
-      "machine": "i5-hub"
     }
   ],
   "waiting": [
+    {
+      "id": "pl-gate-e6d6a93",
+      "project": "peloton",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with landing-b1170-43cf1f0e; other machines will not take it"
+    },
     {
       "id": "b679-pic-orders-6e425fc8",
       "project": "tinytour",
