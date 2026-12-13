@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T06:49:09.197Z",
+  "generatedAt": "2026-12-13T06:59:51.539Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 3 queued",
   "machines": [
     {
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.4,
-      "lastSeen": "2026-12-13T06:49:02.178Z"
+      "lastSeen": "2026-12-13T06:59:33.636Z"
     },
     {
       "id": "kickr",
@@ -49,14 +49,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 143.6,
-      "lastSeen": "2026-12-13T06:49:05.119Z"
+      "diskFreeGb": 143.5,
+      "lastSeen": "2026-12-13T06:59:51.209Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-p1000-win-cf7d3c92",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 59.8,
-      "lastSeen": "2026-12-13T06:48:50.856Z"
+      "diskFreeGb": 52.8,
+      "lastSeen": "2026-12-13T06:59:47.519Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,14 +97,14 @@
         "nvidia"
       ],
       "diskFreeGb": 373.4,
-      "lastSeen": "2026-12-13T06:48:43.163Z"
+      "lastSeen": "2026-12-13T06:59:36.120Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "machinecheck-windev-4bbe29d9",
+      "currentJobId": null,
       "activeHeavy": 0,
-      "activeLight": 1,
+      "activeLight": 0,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -124,15 +124,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 84.4,
-      "lastSeen": "2026-12-13T06:49:07.042Z"
+      "diskFreeGb": 91.2,
+      "lastSeen": "2026-12-13T06:59:36.486Z"
     }
   ],
   "running": [
     {
-      "id": "machinecheck-windev-4bbe29d9",
+      "id": "filler-photos-p1000-win-cf7d3c92",
       "project": "tinytour",
-      "machine": "win-dev"
+      "machine": "p1-gpu-1"
     },
     {
       "id": "measure-costly-kickr-4bbe29d9",
