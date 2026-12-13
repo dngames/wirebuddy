@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T09:01:53.987Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 2 queued",
+  "generatedAt": "2026-12-13T09:12:14.277Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,13 +25,13 @@
         "nvidia"
       ],
       "diskFreeGb": 31.1,
-      "lastSeen": "2026-12-13T09:01:29.812Z"
+      "lastSeen": "2026-12-13T09:12:06.948Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "rerun-alone-kickr-6545e11e",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,14 +49,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 150.9,
-      "lastSeen": "2026-12-13T09:01:40.102Z"
+      "diskFreeGb": 143.2,
+      "lastSeen": "2026-12-13T09:12:13.259Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "pl-gate-b3b4a52",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 59.5,
-      "lastSeen": "2026-12-13T09:01:40.801Z"
+      "diskFreeGb": 59.4,
+      "lastSeen": "2026-12-13T09:12:12.708Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,14 +97,14 @@
         "nvidia"
       ],
       "diskFreeGb": 373.4,
-      "lastSeen": "2026-12-13T09:01:33.399Z"
+      "lastSeen": "2026-12-13T09:12:11.670Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
+      "currentJobId": "ps1-parse-windev-f426fdea",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -124,11 +124,27 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 66.3,
-      "lastSeen": "2026-12-13T09:01:25.343Z"
+      "diskFreeGb": 50.7,
+      "lastSeen": "2026-12-13T09:12:13.629Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "pl-gate-b3b4a52",
+      "project": "peloton",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "rerun-alone-kickr-6545e11e",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
+    {
+      "id": "ps1-parse-windev-f426fdea",
+      "project": "tinytour",
+      "machine": "win-dev"
+    }
+  ],
   "waiting": [
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
