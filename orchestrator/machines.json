@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T06:59:51.539Z",
+  "generatedAt": "2026-12-13T07:10:24.551Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 3 queued",
   "machines": [
     {
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.4,
-      "lastSeen": "2026-12-13T06:59:33.636Z"
+      "lastSeen": "2026-12-13T07:10:04.887Z"
     },
     {
       "id": "kickr",
@@ -50,13 +50,13 @@
         "nvidia"
       ],
       "diskFreeGb": 143.5,
-      "lastSeen": "2026-12-13T06:59:51.209Z"
+      "lastSeen": "2026-12-13T07:10:22.326Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-photos-p1000-win-cf7d3c92",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,14 +73,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 52.8,
-      "lastSeen": "2026-12-13T06:59:47.519Z"
+      "diskFreeGb": 59.8,
+      "lastSeen": "2026-12-13T07:10:04.283Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-p1000-linux-cf7d3c92",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,14 +96,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 373.4,
-      "lastSeen": "2026-12-13T06:59:36.120Z"
+      "diskFreeGb": 365.1,
+      "lastSeen": "2026-12-13T07:09:57.093Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-rtx500-cf7d3c92",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -124,15 +124,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 91.2,
-      "lastSeen": "2026-12-13T06:59:36.486Z"
+      "diskFreeGb": 79.7,
+      "lastSeen": "2026-12-13T07:10:22.713Z"
     }
   ],
   "running": [
     {
-      "id": "filler-photos-p1000-win-cf7d3c92",
+      "id": "filler-photos-rtx500-cf7d3c92",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
+      "machine": "win-dev"
     },
     {
       "id": "measure-costly-kickr-4bbe29d9",
