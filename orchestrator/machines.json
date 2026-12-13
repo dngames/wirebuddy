@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T16:08:26.590Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 2 queued",
+  "generatedAt": "2026-12-13T16:20:22.802Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 5 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-13T16:08:22.050Z"
+      "lastSeen": "2026-12-13T16:20:18.352Z"
     },
     {
       "id": "kickr",
@@ -50,13 +50,13 @@
         "nvidia"
       ],
       "diskFreeGb": 150.5,
-      "lastSeen": "2026-12-13T16:08:02.124Z"
+      "lastSeen": "2026-12-13T16:20:20.353Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "pl-gate-e6d6a93",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 57.3,
-      "lastSeen": "2026-12-13T16:08:13.913Z"
+      "lastSeen": "2026-12-13T16:20:19.049Z"
     },
     {
       "id": "p1-gpu-2",
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 373.3,
-      "lastSeen": "2026-12-13T16:08:24.775Z"
+      "diskFreeGb": 373.2,
+      "lastSeen": "2026-12-13T16:20:01.341Z"
     },
     {
       "id": "win-dev",
@@ -124,8 +124,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 45.8,
-      "lastSeen": "2026-12-13T16:08:02.139Z"
+      "diskFreeGb": 45,
+      "lastSeen": "2026-12-13T16:19:56.000Z"
     }
   ],
   "running": [
@@ -135,22 +135,30 @@
       "machine": "i5-hub"
     },
     {
-      "id": "REL-20261213145912-b4dd",
-      "project": "tinytour",
-      "machine": "win-dev"
-    },
-    {
       "id": "pl-gate-e6d6a93",
       "project": "peloton",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "b679-pic-cost-6e425fc8",
-      "project": "tinytour",
       "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
+    {
+      "id": "b679-pic-diag-6e425fc8",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with pl-gate-e6d6a93; other machines will not take it"
+    },
+    {
+      "id": "pl-gate-2108baa",
+      "project": "peloton",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with pl-gate-e6d6a93; other machines will not take it"
+    },
+    {
+      "id": "b679-pic-cost-6e425fc8",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with pl-gate-e6d6a93; other machines will not take it"
+    },
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
       "project": "tinytour",
