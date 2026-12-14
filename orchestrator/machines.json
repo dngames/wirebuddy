@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T12:39:00.354Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 4 queued",
+  "generatedAt": "2026-12-14T12:50:25.680Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,13 +25,13 @@
         "nvidia"
       ],
       "diskFreeGb": 32.9,
-      "lastSeen": "2026-12-14T12:38:56.118Z"
+      "lastSeen": "2026-12-14T12:50:22.386Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "workflow-1186-223ad55d-check",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,8 +49,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 146.3,
-      "lastSeen": "2026-12-14T12:38:57.953Z"
+      "diskFreeGb": 153.3,
+      "lastSeen": "2026-12-14T12:50:14.412Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,12 +74,12 @@
         "nvidia"
       ],
       "diskFreeGb": 52.6,
-      "lastSeen": "2026-12-14T12:38:59.592Z"
+      "lastSeen": "2026-12-14T12:50:25.546Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "J-1797251160478-4999",
+      "currentJobId": "workflow-1214-a19cda72-load",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 372.8,
-      "lastSeen": "2026-12-14T12:38:57.948Z"
+      "diskFreeGb": 365.3,
+      "lastSeen": "2026-12-14T12:50:21.800Z"
     },
     {
       "id": "win-dev",
@@ -124,19 +124,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 82.1,
-      "lastSeen": "2026-12-14T12:38:31.731Z"
+      "diskFreeGb": 82,
+      "lastSeen": "2026-12-14T12:50:10.534Z"
     }
   ],
   "running": [
     {
-      "id": "workflow-1186-223ad55d-check",
+      "id": "workflow-1214-a19cda72-load",
       "project": "tinytour",
-      "machine": "kickr"
-    },
-    {
-      "id": "J-1797251160478-4999",
-      "project": "peloton",
       "machine": "p1-gpu-2"
     },
     {
@@ -151,12 +146,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "J-1797251936455-43b8",
-      "project": "peloton",
-      "target": "win-dev",
-      "reason": "waiting for a free slot"
-    },
     {
       "id": "b1125-sea-stutter-gpu-8cfd8168",
       "project": "tinytour",
