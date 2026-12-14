@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T16:09:56.176Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 7 queued",
+  "generatedAt": "2026-12-14T16:12:20.652Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 7 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.7,
-      "lastSeen": "2026-12-14T16:09:36.832Z"
+      "lastSeen": "2026-12-14T16:12:07.333Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 153.3,
-      "lastSeen": "2026-12-14T16:09:44.025Z"
+      "lastSeen": "2026-12-14T16:12:14.363Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 50.7,
-      "lastSeen": "2026-12-14T16:09:52.119Z"
+      "lastSeen": "2026-12-14T16:12:17.346Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,14 +97,14 @@
         "nvidia"
       ],
       "diskFreeGb": 364.8,
-      "lastSeen": "2026-12-14T16:09:53.974Z"
+      "lastSeen": "2026-12-14T16:12:18.972Z"
     },
     {
       "id": "win-dev",
       "mode": "light",
-      "currentJobId": null,
+      "currentJobId": "workflow-004-520b0139",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -124,11 +124,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 118.9,
-      "lastSeen": "2026-12-14T16:09:30.218Z"
+      "diskFreeGb": 118.8,
+      "lastSeen": "2026-12-14T16:12:16.054Z"
     }
   ],
   "running": [
+    {
+      "id": "workflow-004-520b0139",
+      "project": "peloton",
+      "machine": "win-dev"
+    },
     {
       "id": "workflow-749-596ec3fc-five",
       "project": "tinytour",
@@ -187,7 +192,7 @@
   "groups": [],
   "hub": {
     "commit": "85b2aaf7a85872c7b0e3eac4024ed89ac88655a4",
-    "lastGood": "80bce2ac37ba0a9f95ae2c6485f90d2cc085db00",
+    "lastGood": "85b2aaf7a85872c7b0e3eac4024ed89ac88655a4",
     "lastUpdate": {
       "from": "80bce2ac37ba0a9f95ae2c6485f90d2cc085db00",
       "to": "85b2aaf7a85872c7b0e3eac4024ed89ac88655a4",
