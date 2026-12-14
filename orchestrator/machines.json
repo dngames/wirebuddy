@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T22:06:06.033Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 5 running, 10 queued",
+  "generatedAt": "2026-12-14T22:17:49.060Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 7 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-14T22:06:02.653Z"
+      "lastSeen": "2026-12-14T22:17:33.415Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 143.9,
-      "lastSeen": "2026-12-14T22:06:03.849Z"
+      "lastSeen": "2026-12-14T22:17:44.976Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b734-2-woodland-vale-b",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,13 +79,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 46.2,
-      "lastSeen": "2026-12-14T22:06:02.599Z"
+      "diskFreeGb": 57.4,
+      "lastSeen": "2026-12-14T22:17:32.307Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b578-2-tourmalet-b",
+      "currentJobId": "workflow-1197-replay-ca70fe25",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -102,15 +102,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 351,
-      "lastSeen": "2026-12-14T22:06:02.227Z"
+      "diskFreeGb": 359.4,
+      "lastSeen": "2026-12-14T22:17:48.002Z"
     },
     {
       "id": "win-dev",
-      "mode": "light",
-      "currentJobId": "workflow-1231-aeea7c6b-load",
+      "mode": "paused",
+      "currentJobId": null,
       "activeHeavy": 0,
-      "activeLight": 1,
+      "activeLight": 0,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -132,29 +132,19 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 66.3,
-      "lastSeen": "2026-12-14T22:06:05.665Z"
+      "diskFreeGb": 66.4,
+      "lastSeen": "2026-12-14T22:17:40.317Z"
     }
   ],
   "running": [
-    {
-      "id": "workflow-1231-aeea7c6b-load",
-      "project": "peloton",
-      "machine": "win-dev"
-    },
     {
       "id": "landing-b1238-0f0dc38a",
       "project": "tinytour",
       "machine": "i5-hub"
     },
     {
-      "id": "b734-2-woodland-vale-b",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "b578-2-tourmalet-b",
-      "project": "tinytour",
+      "id": "workflow-1197-replay-ca70fe25",
+      "project": "peloton",
       "machine": "p1-gpu-2"
     },
     {
@@ -164,6 +154,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "gate-066-d692b8b6-rest-kickr",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with gate-066-d692b8b6-costly-kickr; other machines will not take it"
+    },
     {
       "id": "landing-b590-ef40e897",
       "project": "tinytour",
@@ -177,52 +173,28 @@
       "reason": "Pinned to i5-hub, which is busy with landing-b1238-0f0dc38a; other machines will not take it"
     },
     {
-      "id": "workflow-1193-2932f542-linux",
-      "project": "peloton",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with b578-2-tourmalet-b; other machines will not take it"
-    },
-    {
       "id": "workflow-1197-replay-372a88fe",
       "project": "peloton",
       "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with b578-2-tourmalet-b; other machines will not take it"
-    },
-    {
-      "id": "workflow-1197-replay-ca70fe25",
-      "project": "peloton",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with b578-2-tourmalet-b; other machines will not take it"
-    },
-    {
-      "id": "b590-crown-96d89d0c",
-      "project": "tinytour",
-      "target": "",
-      "reason": "waiting for a free slot"
-    },
-    {
-      "id": "workflow-stall-e4e50097-source",
-      "project": "peloton",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with b578-2-tourmalet-b; other machines will not take it"
+      "reason": "Pinned to p1-gpu-2, which is busy with workflow-1197-replay-ca70fe25; other machines will not take it"
     },
     {
       "id": "gate-0652-211eba7c-win-dev",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Target machine \"win-dev\" is in mode \"light\""
+      "reason": "Target machine \"win-dev\" is in mode \"paused\""
     },
     {
       "id": "gate-0652-22483083-win-dev",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Target machine \"win-dev\" is in mode \"light\""
+      "reason": "Target machine \"win-dev\" is in mode \"paused\""
     },
     {
       "id": "b1125-sea-stutter-gpu-8cfd8168",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Target machine \"win-dev\" is in mode \"light\""
+      "reason": "Target machine \"win-dev\" is in mode \"paused\""
     }
   ],
   "groups": [],
