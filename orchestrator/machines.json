@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T08:18:35.948Z",
+  "generatedAt": "2026-12-14T08:25:03.774Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
   "machines": [
     {
@@ -12,7 +12,8 @@
         "baker",
         "cpu-test",
         "gpu-lowref",
-        "gatekeeper"
+        "gatekeeper",
+        "local-llm"
       ],
       "os": "windows",
       "shell": "bash",
@@ -24,11 +25,11 @@
         "nvidia"
       ],
       "diskFreeGb": 31.5,
-      "lastSeen": "2026-12-14T08:18:30.142Z"
+      "lastSeen": "2026-12-14T08:24:56.032Z"
     },
     {
       "id": "kickr",
-      "mode": "full",
+      "mode": "light",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -49,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 153.5,
-      "lastSeen": "2026-12-14T08:18:15.909Z"
+      "lastSeen": "2026-12-14T08:24:46.044Z"
     },
     {
       "id": "p1-gpu-1",
@@ -73,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 61.8,
-      "lastSeen": "2026-12-14T08:18:15.911Z"
+      "lastSeen": "2026-12-14T08:24:46.186Z"
     },
     {
       "id": "p1-gpu-2",
@@ -96,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 364.7,
-      "lastSeen": "2026-12-14T08:18:34.392Z"
+      "lastSeen": "2026-12-14T08:24:59.439Z"
     },
     {
       "id": "win-dev",
@@ -122,8 +123,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 68.9,
-      "lastSeen": "2026-12-14T08:18:31.059Z"
+      "diskFreeGb": 64.5,
+      "lastSeen": "2026-12-14T08:25:01.678Z"
     }
   ],
   "running": [
@@ -154,11 +155,11 @@
   ],
   "groups": [],
   "hub": {
-    "commit": "d3f17f0ff038cf214ee87530f3a27f03529b9b3d",
+    "commit": "2e1935b1fbe6d7022e467ee0b0dc167976c5b50b",
     "lastUpdate": {
-      "from": "711bda46935a9ee2c81ebfb7b7460f91616a805e",
-      "to": "d3f17f0ff038cf214ee87530f3a27f03529b9b3d",
-      "atMs": 1797231347829
+      "from": "d3f17f0ff038cf214ee87530f3a27f03529b9b3d",
+      "to": "2e1935b1fbe6d7022e467ee0b0dc167976c5b50b",
+      "atMs": 1797236535618
     },
     "pendingUpdate": null
   }
