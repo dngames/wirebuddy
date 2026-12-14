@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T08:05:17.647Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
+  "generatedAt": "2026-12-14T08:18:35.948Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -24,13 +24,13 @@
         "nvidia"
       ],
       "diskFreeGb": 31.5,
-      "lastSeen": "2026-12-14T08:05:05.276Z"
+      "lastSeen": "2026-12-14T08:18:30.142Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "J-1797235461265-558e",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -48,14 +48,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 154,
-      "lastSeen": "2026-12-14T08:05:15.316Z"
+      "diskFreeGb": 153.5,
+      "lastSeen": "2026-12-14T08:18:15.909Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "pl-gate-b54b550",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,7 +73,7 @@
         "nvidia"
       ],
       "diskFreeGb": 61.8,
-      "lastSeen": "2026-12-14T08:05:17.192Z"
+      "lastSeen": "2026-12-14T08:18:15.911Z"
     },
     {
       "id": "p1-gpu-2",
@@ -96,13 +96,13 @@
         "nvidia"
       ],
       "diskFreeGb": 364.7,
-      "lastSeen": "2026-12-14T08:05:14.302Z"
+      "lastSeen": "2026-12-14T08:18:34.392Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-rtx500-f0db8b4b-b",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -122,20 +122,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 71.7,
-      "lastSeen": "2026-12-14T08:05:16.887Z"
+      "diskFreeGb": 68.9,
+      "lastSeen": "2026-12-14T08:18:31.059Z"
     }
   ],
   "running": [
     {
-      "id": "J-1797235461265-558e",
-      "project": "peloton",
-      "machine": "kickr"
-    },
-    {
-      "id": "pl-gate-b54b550",
-      "project": "peloton",
-      "machine": "p1-gpu-1"
+      "id": "filler-photos-rtx500-f0db8b4b-b",
+      "project": "tinytour",
+      "machine": "win-dev"
     },
     {
       "id": "b624-phone-ab-p1-gpu-2-6bf82921-b",
