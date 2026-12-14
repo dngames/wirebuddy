@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T10:22:16.517Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 5 queued",
+  "generatedAt": "2026-12-14T10:32:41.233Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.5,
-      "lastSeen": "2026-12-14T10:21:48.008Z"
+      "lastSeen": "2026-12-14T10:32:19.520Z"
     },
     {
       "id": "kickr",
@@ -50,12 +50,12 @@
         "nvidia"
       ],
       "diskFreeGb": 153.5,
-      "lastSeen": "2026-12-14T10:21:48.006Z"
+      "lastSeen": "2026-12-14T10:32:19.204Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "hotfix-tube-vw-2528b4f6",
+      "currentJobId": "hotfix-tube-fix3-c80771cf",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 52.4,
-      "lastSeen": "2026-12-14T10:22:16.001Z"
+      "lastSeen": "2026-12-14T10:32:39.312Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 372.8,
-      "lastSeen": "2026-12-14T10:21:47.951Z"
+      "lastSeen": "2026-12-14T10:32:19.169Z"
     },
     {
       "id": "win-dev",
@@ -125,12 +125,12 @@
         "nvidia"
       ],
       "diskFreeGb": 106.5,
-      "lastSeen": "2026-12-14T10:21:48.144Z"
+      "lastSeen": "2026-12-14T10:32:19.883Z"
     }
   ],
   "running": [
     {
-      "id": "hotfix-tube-vw-2528b4f6",
+      "id": "hotfix-tube-fix3-c80771cf",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     }
@@ -140,19 +140,13 @@
       "id": "hotfix-tube-fix5-a784eeea",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with hotfix-tube-vw-2528b4f6; other machines will not take it"
-    },
-    {
-      "id": "hotfix-tube-fix3-c80771cf",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with hotfix-tube-vw-2528b4f6; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with hotfix-tube-fix3-c80771cf; other machines will not take it"
     },
     {
       "id": "hotfix-0651-47d09e4f",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with hotfix-tube-vw-2528b4f6; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with hotfix-tube-fix3-c80771cf; other machines will not take it"
     },
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
