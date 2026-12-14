@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T13:24:38.811Z",
+  "generatedAt": "2026-12-14T13:27:08.692Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
   "machines": [
     {
@@ -25,13 +25,13 @@
         "nvidia"
       ],
       "diskFreeGb": 32.8,
-      "lastSeen": "2026-12-14T13:24:38.592Z"
+      "lastSeen": "2026-12-14T13:27:05.205Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "workflow-gate-b7d07a58",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 153.3,
-      "lastSeen": "2026-12-14T13:24:29.632Z"
+      "lastSeen": "2026-12-14T13:27:05.408Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,13 +74,13 @@
         "nvidia"
       ],
       "diskFreeGb": 52.6,
-      "lastSeen": "2026-12-14T13:24:38.588Z"
+      "lastSeen": "2026-12-14T13:27:03.746Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "workflow-landing-889e11ba",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,15 +96,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 365.2,
-      "lastSeen": "2026-12-14T13:24:34.474Z"
+      "diskFreeGb": 372.8,
+      "lastSeen": "2026-12-14T13:27:02.636Z"
     },
     {
       "id": "win-dev",
       "mode": "light",
-      "currentJobId": null,
+      "currentJobId": "J-1797254761531-14ca",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -125,14 +125,14 @@
         "nvidia"
       ],
       "diskFreeGb": 74.7,
-      "lastSeen": "2026-12-14T13:24:24.538Z"
+      "lastSeen": "2026-12-14T13:26:59.988Z"
     }
   ],
   "running": [
     {
-      "id": "workflow-landing-889e11ba",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
+      "id": "workflow-gate-b7d07a58",
+      "project": "peloton",
+      "machine": "kickr"
     },
     {
       "id": "landing-rc0652-85330866",
@@ -168,7 +168,7 @@
   "groups": [],
   "hub": {
     "commit": "80bce2ac37ba0a9f95ae2c6485f90d2cc085db00",
-    "lastGood": "5528530c4df24b791a79843640a3365b0a4e9287",
+    "lastGood": "80bce2ac37ba0a9f95ae2c6485f90d2cc085db00",
     "lastUpdate": {
       "from": "5528530c4df24b791a79843640a3365b0a4e9287",
       "to": "80bce2ac37ba0a9f95ae2c6485f90d2cc085db00",
