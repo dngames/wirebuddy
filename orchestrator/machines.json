@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-14T14:06:12.043Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 3 queued",
+  "generatedAt": "2026-12-14T14:16:53.155Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "landing-rc0652-85330866",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.8,
-      "lastSeen": "2026-12-14T14:05:45.888Z"
+      "lastSeen": "2026-12-14T14:16:40.717Z"
     },
     {
       "id": "kickr",
@@ -50,12 +50,12 @@
         "nvidia"
       ],
       "diskFreeGb": 145.7,
-      "lastSeen": "2026-12-14T14:06:10.433Z"
+      "lastSeen": "2026-12-14T14:16:51.397Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "J-1797256986763-3973",
+      "currentJobId": "workflow-1188-c2cbbc33-load",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 60.1,
-      "lastSeen": "2026-12-14T14:06:10.747Z"
+      "lastSeen": "2026-12-14T14:16:50.495Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 373.4,
-      "lastSeen": "2026-12-14T14:06:06.620Z"
+      "lastSeen": "2026-12-14T14:16:34.145Z"
     },
     {
       "id": "win-dev",
@@ -125,12 +125,12 @@
         "nvidia"
       ],
       "diskFreeGb": 59.8,
-      "lastSeen": "2026-12-14T14:06:07.814Z"
+      "lastSeen": "2026-12-14T14:16:37.537Z"
     }
   ],
   "running": [
     {
-      "id": "J-1797256986763-3973",
+      "id": "workflow-1188-c2cbbc33-load",
       "project": "peloton",
       "machine": "p1-gpu-1"
     },
@@ -141,6 +141,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "workflow-1202-1cd92603-load",
+      "project": "peloton",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with workflow-1188-c2cbbc33-load; other machines will not take it"
+    },
     {
       "id": "J-1797255336044-66ab",
       "project": "peloton",
