@@ -1,19 +1,21 @@
 {
-  "generatedAt": "2026-12-14T19:41:59.297Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 19 queued",
+  "generatedAt": "2026-12-14T19:44:20.491Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 19 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "workflow-681-ee12787b-dry",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
         "cpu-test",
         "gpu-lowref",
         "gatekeeper",
-        "local-llm"
+        "local-llm",
+        "release-qualification-v1",
+        "release-qualification-v1-node-v22.23.2-win32-x64"
       ],
       "os": "windows",
       "shell": "bash",
@@ -25,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-14T19:41:55.785Z"
+      "lastSeen": "2026-12-14T19:44:02.122Z"
     },
     {
       "id": "kickr",
@@ -52,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 144.7,
-      "lastSeen": "2026-12-14T19:41:56.604Z"
+      "lastSeen": "2026-12-14T19:44:16.847Z"
     },
     {
       "id": "p1-gpu-1",
@@ -78,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 50,
-      "lastSeen": "2026-12-14T19:41:58.276Z"
+      "lastSeen": "2026-12-14T19:44:18.569Z"
     },
     {
       "id": "p1-gpu-2",
@@ -100,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 352.2,
-      "lastSeen": "2026-12-14T19:41:56.888Z"
+      "diskFreeGb": 352,
+      "lastSeen": "2026-12-14T19:44:16.870Z"
     },
     {
       "id": "win-dev",
@@ -130,8 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 105.1,
-      "lastSeen": "2026-12-14T19:41:57.394Z"
+      "diskFreeGb": 105.6,
+      "lastSeen": "2026-12-14T19:43:57.688Z"
     }
   ],
   "running": [
@@ -149,11 +151,6 @@
       "id": "live-v0.65.2-p1-gpu-2-b",
       "project": "tinytour",
       "machine": "p1-gpu-2"
-    },
-    {
-      "id": "workflow-681-ee12787b-dry",
-      "project": "tinytour",
-      "machine": "i5-hub"
     }
   ],
   "waiting": [
