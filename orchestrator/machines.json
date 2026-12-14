@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T16:52:24.159Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 8 queued",
+  "generatedAt": "2026-12-14T17:02:25.510Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 7 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-14T16:52:23.000Z"
+      "lastSeen": "2026-12-14T17:02:23.986Z"
     },
     {
       "id": "kickr",
@@ -50,12 +50,12 @@
         "nvidia"
       ],
       "diskFreeGb": 145.8,
-      "lastSeen": "2026-12-14T16:52:20.600Z"
+      "lastSeen": "2026-12-14T17:02:21.603Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b739-alpine-stills-8ceebf58",
+      "currentJobId": "b739-alpine-34ad2d08",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -74,12 +74,12 @@
         "nvidia"
       ],
       "diskFreeGb": 52.1,
-      "lastSeen": "2026-12-14T16:52:22.417Z"
+      "lastSeen": "2026-12-14T17:02:24.298Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "workflow-1197-replay-d40ef802",
+      "currentJobId": "b739-budget-main-596ec3fc",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 373.4,
-      "lastSeen": "2026-12-14T16:52:23.891Z"
+      "diskFreeGb": 365.9,
+      "lastSeen": "2026-12-14T17:02:23.179Z"
     },
     {
       "id": "win-dev",
@@ -124,12 +124,17 @@
         "nvidia"
       ],
       "diskFreeGb": 118.4,
-      "lastSeen": "2026-12-14T16:52:11.658Z"
+      "lastSeen": "2026-12-14T17:02:03.464Z"
     }
   ],
   "running": [
     {
-      "id": "b739-alpine-stills-8ceebf58",
+      "id": "b739-budget-main-596ec3fc",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
+    {
+      "id": "b739-alpine-34ad2d08",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     },
@@ -139,11 +144,6 @@
       "machine": "i5-hub"
     },
     {
-      "id": "workflow-1197-replay-d40ef802",
-      "project": "peloton",
-      "machine": "p1-gpu-2"
-    },
-    {
       "id": "gate-066-ee12787b-kickr",
       "project": "tinytour",
       "machine": "kickr"
@@ -151,28 +151,22 @@
   ],
   "waiting": [
     {
+      "id": "workflow-gate-cc5b7468",
+      "project": "peloton",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with b739-alpine-34ad2d08; other machines will not take it"
+    },
+    {
       "id": "workflow-stall-858c0a1b",
       "project": "peloton",
       "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with workflow-1197-replay-d40ef802; other machines will not take it"
+      "reason": "Pinned to p1-gpu-2, which is busy with b739-budget-main-596ec3fc; other machines will not take it"
     },
     {
       "id": "workflow-1197-replay-e4aa5a71",
       "project": "peloton",
       "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with workflow-1197-replay-d40ef802; other machines will not take it"
-    },
-    {
-      "id": "workflow-report-7d23198b-alone",
-      "project": "peloton",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b739-alpine-stills-8ceebf58; other machines will not take it"
-    },
-    {
-      "id": "workflow-landing-ae0af63f",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with workflow-1197-replay-d40ef802; other machines will not take it"
+      "reason": "Pinned to p1-gpu-2, which is busy with b739-budget-main-596ec3fc; other machines will not take it"
     },
     {
       "id": "gate-066-ee12787b-win-dev",
