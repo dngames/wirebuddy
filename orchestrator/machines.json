@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T15:25:55.655Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 7 queued",
+  "generatedAt": "2026-12-14T15:36:11.562Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 7 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,13 +25,13 @@
         "nvidia"
       ],
       "diskFreeGb": 32.8,
-      "lastSeen": "2026-12-14T15:25:35.869Z"
+      "lastSeen": "2026-12-14T15:36:07.116Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-pops-rtx500-f0db8b4b-g",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,13 +49,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 153.3,
-      "lastSeen": "2026-12-14T15:25:43.553Z"
+      "diskFreeGb": 150,
+      "lastSeen": "2026-12-14T15:36:09.713Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "workflow-landing-ef0baffc-build",
+      "currentJobId": "workflow-1202-4f76c1ac-native",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 50.7,
-      "lastSeen": "2026-12-14T15:25:54.645Z"
+      "diskFreeGb": 59.8,
+      "lastSeen": "2026-12-14T15:36:09.511Z"
     },
     {
       "id": "p1-gpu-2",
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 365.7,
-      "lastSeen": "2026-12-14T15:25:53.706Z"
+      "diskFreeGb": 365.8,
+      "lastSeen": "2026-12-14T15:36:08.752Z"
     },
     {
       "id": "win-dev",
@@ -124,14 +124,19 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 59.2,
-      "lastSeen": "2026-12-14T15:25:34.262Z"
+      "diskFreeGb": 55,
+      "lastSeen": "2026-12-14T15:35:45.864Z"
     }
   ],
   "running": [
     {
-      "id": "workflow-landing-ef0baffc-build",
+      "id": "filler-pops-rtx500-f0db8b4b-g",
       "project": "tinytour",
+      "machine": "kickr"
+    },
+    {
+      "id": "workflow-1202-4f76c1ac-native",
+      "project": "peloton",
       "machine": "p1-gpu-1"
     },
     {
@@ -142,16 +147,16 @@
   ],
   "waiting": [
     {
+      "id": "workflow-004-93531038",
+      "project": "peloton",
+      "target": "win-dev",
+      "reason": "waiting for a free slot"
+    },
+    {
       "id": "workflow-1204-58f88df9-native",
       "project": "peloton",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with workflow-landing-ef0baffc-build; other machines will not take it"
-    },
-    {
-      "id": "workflow-1202-4f76c1ac-native",
-      "project": "peloton",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with workflow-landing-ef0baffc-build; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with workflow-1202-4f76c1ac-native; other machines will not take it"
     },
     {
       "id": "workflow-1197-short-3d7f6710",
