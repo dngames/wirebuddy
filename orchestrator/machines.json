@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T10:11:54.723Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 4 queued",
+  "generatedAt": "2026-12-14T10:22:16.517Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 5 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.5,
-      "lastSeen": "2026-12-14T10:11:46.342Z"
+      "lastSeen": "2026-12-14T10:21:48.008Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 153.5,
-      "lastSeen": "2026-12-14T10:11:46.267Z"
+      "lastSeen": "2026-12-14T10:21:48.006Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 52.4,
-      "lastSeen": "2026-12-14T10:11:50.019Z"
+      "lastSeen": "2026-12-14T10:22:16.001Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 372.8,
-      "lastSeen": "2026-12-14T10:11:46.276Z"
+      "lastSeen": "2026-12-14T10:21:47.951Z"
     },
     {
       "id": "win-dev",
@@ -125,7 +125,7 @@
         "nvidia"
       ],
       "diskFreeGb": 106.5,
-      "lastSeen": "2026-12-14T10:11:46.729Z"
+      "lastSeen": "2026-12-14T10:21:48.144Z"
     }
   ],
   "running": [
@@ -136,6 +136,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "hotfix-tube-fix5-a784eeea",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with hotfix-tube-vw-2528b4f6; other machines will not take it"
+    },
     {
       "id": "hotfix-tube-fix3-c80771cf",
       "project": "tinytour",
