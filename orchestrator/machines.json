@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T15:12:40.272Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 8 queued",
+  "generatedAt": "2026-12-14T15:25:55.655Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 7 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.8,
-      "lastSeen": "2026-12-14T15:12:21.415Z"
+      "lastSeen": "2026-12-14T15:25:35.869Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 153.3,
-      "lastSeen": "2026-12-14T15:12:27.143Z"
+      "lastSeen": "2026-12-14T15:25:43.553Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 50.7,
-      "lastSeen": "2026-12-14T15:12:36.106Z"
+      "lastSeen": "2026-12-14T15:25:54.645Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,14 +97,14 @@
         "nvidia"
       ],
       "diskFreeGb": 365.7,
-      "lastSeen": "2026-12-14T15:12:38.701Z"
+      "lastSeen": "2026-12-14T15:25:53.706Z"
     },
     {
       "id": "win-dev",
       "mode": "light",
-      "currentJobId": "workflow-004-0408f555",
+      "currentJobId": null,
       "activeHeavy": 0,
-      "activeLight": 1,
+      "activeLight": 0,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -124,16 +124,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 59.3,
-      "lastSeen": "2026-12-14T15:12:37.269Z"
+      "diskFreeGb": 59.2,
+      "lastSeen": "2026-12-14T15:25:34.262Z"
     }
   ],
   "running": [
-    {
-      "id": "workflow-004-0408f555",
-      "project": "peloton",
-      "machine": "win-dev"
-    },
     {
       "id": "workflow-landing-ef0baffc-build",
       "project": "tinytour",
@@ -151,12 +146,6 @@
       "project": "peloton",
       "target": "p1-gpu-1",
       "reason": "Pinned to p1-gpu-1, which is busy with workflow-landing-ef0baffc-build; other machines will not take it"
-    },
-    {
-      "id": "workflow-1046-5d1a468b",
-      "project": "peloton",
-      "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with workflow-004-0408f555; other machines will not take it"
     },
     {
       "id": "workflow-1202-4f76c1ac-native",
