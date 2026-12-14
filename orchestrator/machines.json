@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T08:54:51.734Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 2 queued",
+  "generatedAt": "2026-12-14T09:06:11.354Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.5,
-      "lastSeen": "2026-12-14T08:54:34.267Z"
+      "lastSeen": "2026-12-14T09:05:47.104Z"
     },
     {
       "id": "kickr",
@@ -50,13 +50,13 @@
         "nvidia"
       ],
       "diskFreeGb": 153.5,
-      "lastSeen": "2026-12-14T08:54:32.866Z"
+      "lastSeen": "2026-12-14T09:05:49.666Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "hotfix-0651-8d632288",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 61.8,
-      "lastSeen": "2026-12-14T08:54:25.385Z"
+      "diskFreeGb": 53.3,
+      "lastSeen": "2026-12-14T09:06:07.412Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 373,
-      "lastSeen": "2026-12-14T08:54:26.810Z"
+      "lastSeen": "2026-12-14T09:05:48.948Z"
     },
     {
       "id": "win-dev",
@@ -124,12 +124,30 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 64.8,
-      "lastSeen": "2026-12-14T08:54:45.410Z"
+      "diskFreeGb": 100.6,
+      "lastSeen": "2026-12-14T09:06:02.281Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "hotfix-0651-8d632288",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    }
+  ],
   "waiting": [
+    {
+      "id": "hotfix-tube-vw-7b65543e",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with hotfix-0651-8d632288; other machines will not take it"
+    },
+    {
+      "id": "hotfix-0651-47d09e4f",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with hotfix-0651-8d632288; other machines will not take it"
+    },
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
       "project": "tinytour",
