@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-14T21:43:27.671Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 9 queued",
+  "generatedAt": "2026-12-14T22:06:06.033Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 5 running, 10 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "landing-b1238-0f0dc38a",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-14T21:43:24.450Z"
+      "lastSeen": "2026-12-14T22:06:02.653Z"
     },
     {
       "id": "kickr",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 143.8,
-      "lastSeen": "2026-12-14T21:43:26.857Z"
+      "diskFreeGb": 143.9,
+      "lastSeen": "2026-12-14T22:06:03.849Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "gate-066-d692b8b6-rest-p1-gpu-1",
+      "currentJobId": "b734-2-woodland-vale-b",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 44.2,
-      "lastSeen": "2026-12-14T21:43:26.140Z"
+      "diskFreeGb": 46.2,
+      "lastSeen": "2026-12-14T22:06:02.599Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,13 +102,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 351.3,
-      "lastSeen": "2026-12-14T21:43:27.134Z"
+      "diskFreeGb": 351,
+      "lastSeen": "2026-12-14T22:06:02.227Z"
     },
     {
       "id": "win-dev",
       "mode": "light",
-      "currentJobId": "workflow-1231-75e44b95-load",
+      "currentJobId": "workflow-1231-aeea7c6b-load",
       "activeHeavy": 0,
       "activeLight": 1,
       "capabilities": [
@@ -132,25 +132,30 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 66.8,
-      "lastSeen": "2026-12-14T21:43:25.528Z"
+      "diskFreeGb": 66.3,
+      "lastSeen": "2026-12-14T22:06:05.665Z"
     }
   ],
   "running": [
     {
-      "id": "workflow-1231-75e44b95-load",
+      "id": "workflow-1231-aeea7c6b-load",
       "project": "peloton",
       "machine": "win-dev"
+    },
+    {
+      "id": "landing-b1238-0f0dc38a",
+      "project": "tinytour",
+      "machine": "i5-hub"
+    },
+    {
+      "id": "b734-2-woodland-vale-b",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
     },
     {
       "id": "b578-2-tourmalet-b",
       "project": "tinytour",
       "machine": "p1-gpu-2"
-    },
-    {
-      "id": "gate-066-d692b8b6-rest-p1-gpu-1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     },
     {
       "id": "gate-066-d692b8b6-costly-kickr",
@@ -160,6 +165,30 @@
   ],
   "waiting": [
     {
+      "id": "landing-b590-ef40e897",
+      "project": "tinytour",
+      "target": "i5-hub",
+      "reason": "Pinned to i5-hub, which is busy with landing-b1238-0f0dc38a; other machines will not take it"
+    },
+    {
+      "id": "workflow-1050-d8c5bbbe",
+      "project": "peloton",
+      "target": "i5-hub",
+      "reason": "Pinned to i5-hub, which is busy with landing-b1238-0f0dc38a; other machines will not take it"
+    },
+    {
+      "id": "workflow-1193-2932f542-linux",
+      "project": "peloton",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with b578-2-tourmalet-b; other machines will not take it"
+    },
+    {
+      "id": "workflow-1197-replay-372a88fe",
+      "project": "peloton",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with b578-2-tourmalet-b; other machines will not take it"
+    },
+    {
       "id": "workflow-1197-replay-ca70fe25",
       "project": "peloton",
       "target": "p1-gpu-2",
@@ -167,24 +196,6 @@
     },
     {
       "id": "b590-crown-96d89d0c",
-      "project": "tinytour",
-      "target": "",
-      "reason": "waiting for a free slot"
-    },
-    {
-      "id": "b734-2-woodland-vale-b",
-      "project": "tinytour",
-      "target": "",
-      "reason": "waiting for a free slot"
-    },
-    {
-      "id": "b621-2-pic-cliff-b",
-      "project": "tinytour",
-      "target": "",
-      "reason": "waiting for a free slot"
-    },
-    {
-      "id": "b559-2-high-ground-b",
       "project": "tinytour",
       "target": "",
       "reason": "waiting for a free slot"
