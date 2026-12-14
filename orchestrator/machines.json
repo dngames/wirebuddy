@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T19:31:00.454Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 15 queued",
+  "generatedAt": "2026-12-14T19:41:59.297Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 19 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,12 +25,12 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-14T19:30:58.778Z"
+      "lastSeen": "2026-12-14T19:41:55.785Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b1123-s2-gpu-834016f8",
+      "currentJobId": "b739-alpine-0ad93788-b",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -51,8 +51,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 146.7,
-      "lastSeen": "2026-12-14T19:30:56.327Z"
+      "diskFreeGb": 144.7,
+      "lastSeen": "2026-12-14T19:41:56.604Z"
     },
     {
       "id": "p1-gpu-1",
@@ -78,7 +78,7 @@
         "nvidia"
       ],
       "diskFreeGb": 50,
-      "lastSeen": "2026-12-14T19:30:57.101Z"
+      "lastSeen": "2026-12-14T19:41:58.276Z"
     },
     {
       "id": "p1-gpu-2",
@@ -100,8 +100,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 353.3,
-      "lastSeen": "2026-12-14T19:30:56.850Z"
+      "diskFreeGb": 352.2,
+      "lastSeen": "2026-12-14T19:41:56.888Z"
     },
     {
       "id": "win-dev",
@@ -131,12 +131,12 @@
         "nvidia"
       ],
       "diskFreeGb": 105.1,
-      "lastSeen": "2026-12-14T19:30:49.314Z"
+      "lastSeen": "2026-12-14T19:41:57.394Z"
     }
   ],
   "running": [
     {
-      "id": "b1123-s2-gpu-834016f8",
+      "id": "b739-alpine-0ad93788-b",
       "project": "tinytour",
       "machine": "kickr"
     },
@@ -157,6 +157,36 @@
     }
   ],
   "waiting": [
+    {
+      "id": "b1233-cap-pop-gpu-1",
+      "project": "tinytour",
+      "target": "",
+      "reason": "waiting for a free slot"
+    },
+    {
+      "id": "b734-2-woodland-vale",
+      "project": "tinytour",
+      "target": "",
+      "reason": "waiting for a free slot"
+    },
+    {
+      "id": "b621-2-pic-cliff",
+      "project": "tinytour",
+      "target": "",
+      "reason": "waiting for a free slot"
+    },
+    {
+      "id": "b578-2-tourmalet",
+      "project": "tinytour",
+      "target": "",
+      "reason": "waiting for a free slot"
+    },
+    {
+      "id": "b559-2-high-ground",
+      "project": "tinytour",
+      "target": "",
+      "reason": "waiting for a free slot"
+    },
     {
       "id": "b1107-gate-road-line-gpu-2",
       "project": "tinytour",
@@ -209,13 +239,7 @@
       "id": "workflow-1214-1449ff86-kickr",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with b1123-s2-gpu-834016f8; other machines will not take it"
-    },
-    {
-      "id": "b739-alpine-0ad93788-b",
-      "project": "tinytour",
-      "target": "",
-      "reason": "waiting for a free slot"
+      "reason": "Pinned to kickr, which is busy with b739-alpine-0ad93788-b; other machines will not take it"
     },
     {
       "id": "workflow-stall-e4e50097-source",
