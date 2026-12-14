@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T10:44:01.606Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 4 queued",
+  "generatedAt": "2026-12-14T10:46:51.769Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 6 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,11 +25,11 @@
         "nvidia"
       ],
       "diskFreeGb": 31.5,
-      "lastSeen": "2026-12-14T10:43:52.273Z"
+      "lastSeen": "2026-12-14T10:46:23.889Z"
     },
     {
       "id": "kickr",
-      "mode": "light",
+      "mode": "full",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 153.5,
-      "lastSeen": "2026-12-14T10:43:51.773Z"
+      "lastSeen": "2026-12-14T10:46:22.399Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 52.4,
-      "lastSeen": "2026-12-14T10:44:00.338Z"
+      "lastSeen": "2026-12-14T10:46:50.608Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,11 +97,11 @@
         "nvidia"
       ],
       "diskFreeGb": 372.8,
-      "lastSeen": "2026-12-14T10:43:51.231Z"
+      "lastSeen": "2026-12-14T10:46:23.214Z"
     },
     {
       "id": "win-dev",
-      "mode": "full",
+      "mode": "light",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -124,8 +124,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 105.8,
-      "lastSeen": "2026-12-14T10:43:52.321Z"
+      "diskFreeGb": 105.7,
+      "lastSeen": "2026-12-14T10:46:24.081Z"
     }
   ],
   "running": [
@@ -136,6 +136,18 @@
     }
   ],
   "waiting": [
+    {
+      "id": "J-1797245203164-ab31",
+      "project": "peloton",
+      "target": "p1-gpu-2",
+      "reason": "waiting for a free slot"
+    },
+    {
+      "id": "J-1797245198941-18aa",
+      "project": "peloton",
+      "target": "i5-hub",
+      "reason": "waiting for a free slot"
+    },
     {
       "id": "hotfix-tube-fix5-a784eeea",
       "project": "tinytour",
