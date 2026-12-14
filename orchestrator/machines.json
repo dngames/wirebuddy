@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-14T23:33:08.163Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 4 queued",
+  "generatedAt": "2026-12-14T23:56:47.104Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "workflow-1048-556757df-win",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-14T23:33:07.453Z"
+      "lastSeen": "2026-12-14T23:56:42.448Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 143.8,
-      "lastSeen": "2026-12-14T23:33:05.145Z"
+      "lastSeen": "2026-12-14T23:56:42.190Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 56.4,
-      "lastSeen": "2026-12-14T23:33:07.249Z"
+      "diskFreeGb": 55.9,
+      "lastSeen": "2026-12-14T23:56:30.372Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "workflow-supplement-928314af",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 360,
-      "lastSeen": "2026-12-14T23:32:37.379Z"
+      "lastSeen": "2026-12-14T23:56:18.013Z"
     },
     {
       "id": "win-dev",
@@ -119,7 +119,6 @@
         "wireshark",
         "pcap-capture",
         "gatekeeper",
-        "local-llm",
         "release-qualification-v1",
         "release-qualification-v1-node-v22.23.5-win32-x64"
       ],
@@ -132,11 +131,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 47,
-      "lastSeen": "2026-12-14T23:32:38.708Z"
+      "diskFreeGb": 53.3,
+      "lastSeen": "2026-12-14T23:56:23.473Z"
     }
   ],
   "running": [
+    {
+      "id": "workflow-1048-556757df-win",
+      "project": "peloton",
+      "machine": "i5-hub"
+    },
     {
       "id": "gate-066-0864167b-costly-kickr",
       "project": "tinytour",
@@ -171,12 +175,12 @@
   ],
   "groups": [],
   "hub": {
-    "commit": "863e87ae0ef5cfd79a333c6ba7865312e795a335",
-    "lastGood": "863e87ae0ef5cfd79a333c6ba7865312e795a335",
+    "commit": "928314aff7fd583f98e74f1d3f74168f5516e172",
+    "lastGood": "928314aff7fd583f98e74f1d3f74168f5516e172",
     "lastUpdate": {
-      "from": "cc5b746853502679a790450e505050553b1bcf42",
-      "to": "863e87ae0ef5cfd79a333c6ba7865312e795a335",
-      "atMs": 1797269482160
+      "from": "863e87ae0ef5cfd79a333c6ba7865312e795a335",
+      "to": "928314aff7fd583f98e74f1d3f74168f5516e172",
+      "atMs": 1797292196138
     },
     "pendingUpdate": null
   }
