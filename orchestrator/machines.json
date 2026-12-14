@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T07:18:44.634Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
+  "generatedAt": "2026-12-14T07:42:04.905Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -12,8 +12,7 @@
         "baker",
         "cpu-test",
         "gpu-lowref",
-        "gatekeeper",
-        "local-llm"
+        "gatekeeper"
       ],
       "os": "windows",
       "shell": "bash",
@@ -24,8 +23,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 30.5,
-      "lastSeen": "2026-12-14T07:18:27.322Z"
+      "diskFreeGb": 31.5,
+      "lastSeen": "2026-12-14T07:41:52.625Z"
     },
     {
       "id": "kickr",
@@ -50,13 +49,13 @@
         "nvidia"
       ],
       "diskFreeGb": 153.7,
-      "lastSeen": "2026-12-14T07:18:34.257Z"
+      "lastSeen": "2026-12-14T07:41:55.883Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "pl-gate-7583576",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -74,7 +73,7 @@
         "nvidia"
       ],
       "diskFreeGb": 61.8,
-      "lastSeen": "2026-12-14T07:18:39.918Z"
+      "lastSeen": "2026-12-14T07:42:00.635Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +96,7 @@
         "nvidia"
       ],
       "diskFreeGb": 364.7,
-      "lastSeen": "2026-12-14T07:18:39.870Z"
+      "lastSeen": "2026-12-14T07:42:04.182Z"
     },
     {
       "id": "win-dev",
@@ -112,8 +111,7 @@
         "cpu-test",
         "wireshark",
         "pcap-capture",
-        "gatekeeper",
-        "local-llm"
+        "gatekeeper"
       ],
       "os": "windows",
       "shell": "bash",
@@ -124,11 +122,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 72.8,
-      "lastSeen": "2026-12-14T07:18:14.689Z"
+      "diskFreeGb": 71.9,
+      "lastSeen": "2026-12-14T07:41:49.509Z"
     }
   ],
   "running": [
+    {
+      "id": "pl-gate-7583576",
+      "project": "peloton",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "b624-phone-ab-p1-gpu-2-6bf82921-b",
       "project": "tinytour",
