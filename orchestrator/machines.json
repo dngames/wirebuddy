@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T21:26:47.988Z",
+  "generatedAt": "2026-12-14T21:43:27.671Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 9 queued",
   "machines": [
     {
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-14T21:26:24.475Z"
+      "lastSeen": "2026-12-14T21:43:24.450Z"
     },
     {
       "id": "kickr",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 143.9,
-      "lastSeen": "2026-12-14T21:26:45.434Z"
+      "diskFreeGb": 143.8,
+      "lastSeen": "2026-12-14T21:43:26.857Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,13 +79,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 47.4,
-      "lastSeen": "2026-12-14T21:26:47.874Z"
+      "diskFreeGb": 44.2,
+      "lastSeen": "2026-12-14T21:43:26.140Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b1107-gate-road-line-gpu-2",
+      "currentJobId": "b578-2-tourmalet-b",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 351.3,
-      "lastSeen": "2026-12-14T21:26:44.418Z"
+      "lastSeen": "2026-12-14T21:43:27.134Z"
     },
     {
       "id": "win-dev",
@@ -132,8 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 67.2,
-      "lastSeen": "2026-12-14T21:26:45.397Z"
+      "diskFreeGb": 66.8,
+      "lastSeen": "2026-12-14T21:43:25.528Z"
     }
   ],
   "running": [
@@ -141,6 +141,11 @@
       "id": "workflow-1231-75e44b95-load",
       "project": "peloton",
       "machine": "win-dev"
+    },
+    {
+      "id": "b578-2-tourmalet-b",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
     },
     {
       "id": "gate-066-d692b8b6-rest-p1-gpu-1",
@@ -151,14 +156,15 @@
       "id": "gate-066-d692b8b6-costly-kickr",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "b1107-gate-road-line-gpu-2",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
     }
   ],
   "waiting": [
+    {
+      "id": "workflow-1197-replay-ca70fe25",
+      "project": "peloton",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with b578-2-tourmalet-b; other machines will not take it"
+    },
     {
       "id": "b590-crown-96d89d0c",
       "project": "tinytour",
@@ -184,16 +190,10 @@
       "reason": "waiting for a free slot"
     },
     {
-      "id": "b578-2-tourmalet-b",
-      "project": "tinytour",
-      "target": "",
-      "reason": "waiting for a free slot"
-    },
-    {
       "id": "workflow-stall-e4e50097-source",
       "project": "peloton",
       "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with b1107-gate-road-line-gpu-2; other machines will not take it"
+      "reason": "Pinned to p1-gpu-2, which is busy with b578-2-tourmalet-b; other machines will not take it"
     },
     {
       "id": "gate-0652-211eba7c-win-dev",
