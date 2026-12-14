@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T12:18:08.513Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 4 queued",
+  "generatedAt": "2026-12-14T12:28:23.466Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -24,8 +24,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 31.9,
-      "lastSeen": "2026-12-14T12:18:04.039Z"
+      "diskFreeGb": 32.9,
+      "lastSeen": "2026-12-14T12:28:19.986Z"
     },
     {
       "id": "kickr",
@@ -50,12 +50,12 @@
         "nvidia"
       ],
       "diskFreeGb": 153.3,
-      "lastSeen": "2026-12-14T12:17:57.227Z"
+      "lastSeen": "2026-12-14T12:27:58.716Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "hotfix-tube-fix5-a784eeea",
+      "currentJobId": "hotfix-0651-47d09e4f",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -73,13 +73,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 52.4,
-      "lastSeen": "2026-12-14T12:18:08.109Z"
+      "diskFreeGb": 53.1,
+      "lastSeen": "2026-12-14T12:28:18.519Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "J-1797250608582-c335",
+      "currentJobId": "J-1797251160478-4999",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 372.8,
-      "lastSeen": "2026-12-14T12:17:39.802Z"
+      "lastSeen": "2026-12-14T12:28:22.275Z"
     },
     {
       "id": "win-dev",
@@ -124,34 +124,39 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 89.9,
-      "lastSeen": "2026-12-14T12:17:40.246Z"
+      "diskFreeGb": 87.1,
+      "lastSeen": "2026-12-14T12:28:11.749Z"
     }
   ],
   "running": [
+    {
+      "id": "J-1797251160478-4999",
+      "project": "peloton",
+      "machine": "p1-gpu-2"
+    },
     {
       "id": "landing-rc0652-85330866",
       "project": "tinytour",
       "machine": "i5-hub"
     },
     {
-      "id": "hotfix-tube-fix5-a784eeea",
+      "id": "hotfix-0651-47d09e4f",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
     {
+      "id": "filler-pops-rtx500-f0db8b4b-f",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "waiting for a free slot"
+    },
+    {
       "id": "b1125-sea-stutter-gpu-8cfd8168",
       "project": "tinytour",
       "target": "win-dev",
       "reason": "Target machine \"win-dev\" is in mode \"light\""
-    },
-    {
-      "id": "hotfix-0651-47d09e4f",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with hotfix-tube-fix5-a784eeea; other machines will not take it"
     },
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
