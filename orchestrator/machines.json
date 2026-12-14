@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T09:50:35.699Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 3 queued",
+  "generatedAt": "2026-12-14T10:01:07.434Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.5,
-      "lastSeen": "2026-12-14T09:50:19.894Z"
+      "lastSeen": "2026-12-14T10:00:38.218Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 153.5,
-      "lastSeen": "2026-12-14T09:50:19.889Z"
+      "lastSeen": "2026-12-14T10:00:38.175Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 52.4,
-      "lastSeen": "2026-12-14T09:50:33.209Z"
+      "lastSeen": "2026-12-14T10:01:04.036Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,13 +97,13 @@
         "nvidia"
       ],
       "diskFreeGb": 372.8,
-      "lastSeen": "2026-12-14T09:50:24.044Z"
+      "lastSeen": "2026-12-14T10:00:38.498Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "filler-routes-vw-file-f0db8b4b",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -124,16 +124,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 104.3,
-      "lastSeen": "2026-12-14T09:50:35.106Z"
+      "diskFreeGb": 106.5,
+      "lastSeen": "2026-12-14T10:00:38.778Z"
     }
   ],
   "running": [
-    {
-      "id": "filler-routes-vw-file-f0db8b4b",
-      "project": "tinytour",
-      "machine": "win-dev"
-    },
     {
       "id": "hotfix-tube-vw-2528b4f6",
       "project": "tinytour",
