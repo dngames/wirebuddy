@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-14T22:29:23.790Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 10 queued",
+  "generatedAt": "2026-12-14T22:46:35.171Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 8 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "landing-b1238-0f0dc38a",
+      "currentJobId": "landing-b590-ef40e897",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-14T22:29:19.691Z"
+      "lastSeen": "2026-12-14T22:46:32.079Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "gate-066-d692b8b6-costly-kickr",
+      "currentJobId": "gate-066-d692b8b6-rest-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 143.9,
-      "lastSeen": "2026-12-14T22:29:21.081Z"
+      "diskFreeGb": 144,
+      "lastSeen": "2026-12-14T22:46:32.044Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-routes-vale-mountain-f0db8b4b",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,13 +79,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 52.7,
-      "lastSeen": "2026-12-14T22:29:21.680Z"
+      "diskFreeGb": 55.8,
+      "lastSeen": "2026-12-14T22:45:52.948Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "workflow-1197-replay-ca70fe25",
+      "currentJobId": "b604-066-gpu-4284a836-b",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 359.4,
-      "lastSeen": "2026-12-14T22:29:22.855Z"
+      "diskFreeGb": 350.8,
+      "lastSeen": "2026-12-14T22:46:33.313Z"
     },
     {
       "id": "win-dev",
@@ -132,38 +132,33 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 58.7,
-      "lastSeen": "2026-12-14T22:29:22.465Z"
+      "diskFreeGb": 57.1,
+      "lastSeen": "2026-12-14T22:46:17.976Z"
     }
   ],
   "running": [
     {
-      "id": "filler-routes-vale-mountain-f0db8b4b",
+      "id": "b604-066-gpu-4284a836-b",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "landing-b1238-0f0dc38a",
-      "project": "tinytour",
-      "machine": "i5-hub"
-    },
-    {
-      "id": "workflow-1197-replay-ca70fe25",
-      "project": "peloton",
       "machine": "p1-gpu-2"
     },
     {
-      "id": "gate-066-d692b8b6-costly-kickr",
+      "id": "gate-066-d692b8b6-rest-kickr",
       "project": "tinytour",
       "machine": "kickr"
+    },
+    {
+      "id": "landing-b590-ef40e897",
+      "project": "tinytour",
+      "machine": "i5-hub"
     }
   ],
   "waiting": [
     {
-      "id": "workflow-1193-44372ad6",
+      "id": "workflow-1042-fad89580",
       "project": "peloton",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with filler-routes-vale-mountain-f0db8b4b; other machines will not take it"
+      "target": "i5-hub",
+      "reason": "Pinned to i5-hub, which is busy with landing-b590-ef40e897; other machines will not take it"
     },
     {
       "id": "workflow-1231-1ea7b56e-load",
@@ -175,31 +170,19 @@
       "id": "workflow-stall-e4e50097-tree",
       "project": "peloton",
       "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with workflow-1197-replay-ca70fe25; other machines will not take it"
-    },
-    {
-      "id": "gate-066-d692b8b6-rest-kickr",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with gate-066-d692b8b6-costly-kickr; other machines will not take it"
-    },
-    {
-      "id": "landing-b590-ef40e897",
-      "project": "tinytour",
-      "target": "i5-hub",
-      "reason": "Pinned to i5-hub, which is busy with landing-b1238-0f0dc38a; other machines will not take it"
+      "reason": "Pinned to p1-gpu-2, which is busy with b604-066-gpu-4284a836-b; other machines will not take it"
     },
     {
       "id": "workflow-1050-d8c5bbbe",
       "project": "peloton",
       "target": "i5-hub",
-      "reason": "Pinned to i5-hub, which is busy with landing-b1238-0f0dc38a; other machines will not take it"
+      "reason": "Pinned to i5-hub, which is busy with landing-b590-ef40e897; other machines will not take it"
     },
     {
       "id": "workflow-1197-replay-372a88fe",
       "project": "peloton",
       "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with workflow-1197-replay-ca70fe25; other machines will not take it"
+      "reason": "Pinned to p1-gpu-2, which is busy with b604-066-gpu-4284a836-b; other machines will not take it"
     },
     {
       "id": "gate-0652-211eba7c-win-dev",
