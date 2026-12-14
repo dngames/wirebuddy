@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T15:47:08.851Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 5 queued",
+  "generatedAt": "2026-12-14T16:00:06.295Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 6 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.7,
-      "lastSeen": "2026-12-14T15:46:41.978Z"
+      "lastSeen": "2026-12-14T15:59:46.480Z"
     },
     {
       "id": "kickr",
@@ -49,14 +49,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 153.3,
-      "lastSeen": "2026-12-14T15:46:48.063Z"
+      "diskFreeGb": 153.4,
+      "lastSeen": "2026-12-14T15:59:56.455Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "workflow-749-596ec3fc-five",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -73,8 +73,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 59.8,
-      "lastSeen": "2026-12-14T15:46:42.222Z"
+      "diskFreeGb": 51.6,
+      "lastSeen": "2026-12-14T16:00:06.101Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,12 +97,12 @@
         "nvidia"
       ],
       "diskFreeGb": 364.8,
-      "lastSeen": "2026-12-14T15:47:08.806Z"
+      "lastSeen": "2026-12-14T16:00:03.907Z"
     },
     {
       "id": "win-dev",
       "mode": "light",
-      "currentJobId": "workflow-004-e2b72c96",
+      "currentJobId": "workflow-021-80bce2ac",
       "activeHeavy": 0,
       "activeLight": 1,
       "capabilities": [
@@ -124,15 +124,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 59.2,
-      "lastSeen": "2026-12-14T15:47:06.498Z"
+      "diskFreeGb": 58.7,
+      "lastSeen": "2026-12-14T16:00:05.695Z"
     }
   ],
   "running": [
     {
-      "id": "workflow-004-e2b72c96",
+      "id": "workflow-021-80bce2ac",
       "project": "peloton",
       "machine": "win-dev"
+    },
+    {
+      "id": "workflow-749-596ec3fc-five",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
     },
     {
       "id": "gate-0652-211eba7c-p1-gpu-2",
@@ -141,6 +146,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "J-1797263505468-036c",
+      "project": "peloton",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with gate-0652-211eba7c-p1-gpu-2; other machines will not take it"
+    },
     {
       "id": "workflow-1197-short-3d7f6710",
       "project": "peloton",
