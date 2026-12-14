@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T19:54:58.626Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 19 queued",
+  "generatedAt": "2026-12-14T20:05:44.270Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 18 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-14T19:54:33.319Z"
+      "lastSeen": "2026-12-14T20:05:34.616Z"
     },
     {
       "id": "kickr",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 144.6,
-      "lastSeen": "2026-12-14T19:54:57.857Z"
+      "diskFreeGb": 144.5,
+      "lastSeen": "2026-12-14T20:05:43.915Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,12 +80,12 @@
         "nvidia"
       ],
       "diskFreeGb": 50.1,
-      "lastSeen": "2026-12-14T19:54:54.496Z"
+      "lastSeen": "2026-12-14T20:05:40.523Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "live-v0.65.2-p1-gpu-2-b",
+      "currentJobId": "b249-066-gpu-9f1fdee5",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 351.5,
-      "lastSeen": "2026-12-14T19:54:56.907Z"
+      "diskFreeGb": 351.4,
+      "lastSeen": "2026-12-14T20:05:42.766Z"
     },
     {
       "id": "win-dev",
@@ -133,10 +133,15 @@
         "nvidia"
       ],
       "diskFreeGb": 105,
-      "lastSeen": "2026-12-14T19:54:28.550Z"
+      "lastSeen": "2026-12-14T20:05:30.001Z"
     }
   ],
   "running": [
+    {
+      "id": "b249-066-gpu-9f1fdee5",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
     {
       "id": "b739-alpine-0ad93788-b",
       "project": "tinytour",
@@ -146,11 +151,6 @@
       "id": "gate-066-863b3bfb-costly-p1-gpu-1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
-    },
-    {
-      "id": "live-v0.65.2-p1-gpu-2-b",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
     }
   ],
   "waiting": [
@@ -227,12 +227,6 @@
       "reason": "waiting for a free slot"
     },
     {
-      "id": "b249-066-gpu-9f1fdee5",
-      "project": "tinytour",
-      "target": "",
-      "reason": "waiting for a free slot"
-    },
-    {
       "id": "workflow-1214-1449ff86-kickr",
       "project": "tinytour",
       "target": "kickr",
@@ -242,7 +236,7 @@
       "id": "workflow-stall-e4e50097-source",
       "project": "peloton",
       "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with live-v0.65.2-p1-gpu-2-b; other machines will not take it"
+      "reason": "Pinned to p1-gpu-2, which is busy with b249-066-gpu-9f1fdee5; other machines will not take it"
     },
     {
       "id": "workflow-749-b53e6980-windows",
