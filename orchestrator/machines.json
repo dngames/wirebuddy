@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T10:46:51.769Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 6 queued",
+  "generatedAt": "2026-12-14T10:57:14.609Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 6 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -24,14 +24,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 31.5,
-      "lastSeen": "2026-12-14T10:46:23.889Z"
+      "diskFreeGb": 31.4,
+      "lastSeen": "2026-12-14T10:56:53.438Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-pops-rtx500-f0db8b4b-d",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,8 +49,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 153.5,
-      "lastSeen": "2026-12-14T10:46:22.399Z"
+      "diskFreeGb": 149.5,
+      "lastSeen": "2026-12-14T10:57:11.161Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 52.4,
-      "lastSeen": "2026-12-14T10:46:50.608Z"
+      "lastSeen": "2026-12-14T10:57:11.471Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 372.8,
-      "lastSeen": "2026-12-14T10:46:23.214Z"
+      "lastSeen": "2026-12-14T10:56:55.704Z"
     },
     {
       "id": "win-dev",
@@ -124,11 +124,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 105.7,
-      "lastSeen": "2026-12-14T10:46:24.081Z"
+      "diskFreeGb": 97.9,
+      "lastSeen": "2026-12-14T10:56:59.683Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-pops-rtx500-f0db8b4b-d",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
     {
       "id": "hotfix-tube-fix3-c80771cf",
       "project": "tinytour",
@@ -137,16 +142,16 @@
   ],
   "waiting": [
     {
-      "id": "J-1797245203164-ab31",
+      "id": "J-1797245815688-3a80",
       "project": "peloton",
       "target": "p1-gpu-2",
       "reason": "waiting for a free slot"
     },
     {
-      "id": "J-1797245198941-18aa",
+      "id": "J-1797245792158-7266",
       "project": "peloton",
-      "target": "i5-hub",
-      "reason": "waiting for a free slot"
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with filler-pops-rtx500-f0db8b4b-d; other machines will not take it"
     },
     {
       "id": "hotfix-tube-fix5-a784eeea",
