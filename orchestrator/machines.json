@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T15:36:11.562Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 7 queued",
+  "generatedAt": "2026-12-14T15:47:08.851Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 5 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -24,14 +24,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 32.8,
-      "lastSeen": "2026-12-14T15:36:07.116Z"
+      "diskFreeGb": 32.7,
+      "lastSeen": "2026-12-14T15:46:41.978Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "filler-pops-rtx500-f0db8b4b-g",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,14 +49,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 150,
-      "lastSeen": "2026-12-14T15:36:09.713Z"
+      "diskFreeGb": 153.3,
+      "lastSeen": "2026-12-14T15:46:48.063Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "workflow-1202-4f76c1ac-native",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59.8,
-      "lastSeen": "2026-12-14T15:36:09.511Z"
+      "lastSeen": "2026-12-14T15:46:42.222Z"
     },
     {
       "id": "p1-gpu-2",
@@ -96,15 +96,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 365.8,
-      "lastSeen": "2026-12-14T15:36:08.752Z"
+      "diskFreeGb": 364.8,
+      "lastSeen": "2026-12-14T15:47:08.806Z"
     },
     {
       "id": "win-dev",
       "mode": "light",
-      "currentJobId": null,
+      "currentJobId": "workflow-004-e2b72c96",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -124,20 +124,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 55,
-      "lastSeen": "2026-12-14T15:35:45.864Z"
+      "diskFreeGb": 59.2,
+      "lastSeen": "2026-12-14T15:47:06.498Z"
     }
   ],
   "running": [
     {
-      "id": "filler-pops-rtx500-f0db8b4b-g",
-      "project": "tinytour",
-      "machine": "kickr"
-    },
-    {
-      "id": "workflow-1202-4f76c1ac-native",
+      "id": "workflow-004-e2b72c96",
       "project": "peloton",
-      "machine": "p1-gpu-1"
+      "machine": "win-dev"
     },
     {
       "id": "gate-0652-211eba7c-p1-gpu-2",
@@ -146,18 +141,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "workflow-004-93531038",
-      "project": "peloton",
-      "target": "win-dev",
-      "reason": "waiting for a free slot"
-    },
-    {
-      "id": "workflow-1204-58f88df9-native",
-      "project": "peloton",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with workflow-1202-4f76c1ac-native; other machines will not take it"
-    },
     {
       "id": "workflow-1197-short-3d7f6710",
       "project": "peloton",
