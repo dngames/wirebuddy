@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T04:30:39.685Z",
+  "generatedAt": "2026-12-14T04:41:37.165Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
   "machines": [
     {
@@ -25,13 +25,13 @@
         "nvidia"
       ],
       "diskFreeGb": 30.6,
-      "lastSeen": "2026-12-14T04:30:17.947Z"
+      "lastSeen": "2026-12-14T04:41:17.762Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "filler-pops-rtx500-f0db8b4b-b",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,8 +49,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 146.4,
-      "lastSeen": "2026-12-14T04:30:39.216Z"
+      "diskFreeGb": 153.6,
+      "lastSeen": "2026-12-14T04:41:21.808Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,13 +74,13 @@
         "nvidia"
       ],
       "diskFreeGb": 62.6,
-      "lastSeen": "2026-12-14T04:30:16.372Z"
+      "lastSeen": "2026-12-14T04:41:25.608Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-far-near-scripted-f0db8b4b-b",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 373,
-      "lastSeen": "2026-12-14T04:30:12.750Z"
+      "diskFreeGb": 365.6,
+      "lastSeen": "2026-12-14T04:41:35.638Z"
     },
     {
       "id": "win-dev",
@@ -124,15 +124,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 36.8,
-      "lastSeen": "2026-12-14T04:30:12.761Z"
+      "diskFreeGb": 36.5,
+      "lastSeen": "2026-12-14T04:41:26.428Z"
     }
   ],
   "running": [
     {
-      "id": "filler-pops-rtx500-f0db8b4b-b",
+      "id": "filler-far-near-scripted-f0db8b4b-b",
       "project": "tinytour",
-      "machine": "kickr"
+      "machine": "p1-gpu-2"
     }
   ],
   "waiting": [
