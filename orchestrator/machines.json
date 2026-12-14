@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T04:24:52.435Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 2 queued",
+  "generatedAt": "2026-12-14T04:30:39.685Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,13 +25,13 @@
         "nvidia"
       ],
       "diskFreeGb": 30.6,
-      "lastSeen": "2026-12-14T04:24:23.018Z"
+      "lastSeen": "2026-12-14T04:30:17.947Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-pops-rtx500-f0db8b4b-b",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -49,8 +49,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 153.6,
-      "lastSeen": "2026-12-14T04:24:22.775Z"
+      "diskFreeGb": 146.4,
+      "lastSeen": "2026-12-14T04:30:39.216Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 62.6,
-      "lastSeen": "2026-12-14T04:24:22.773Z"
+      "lastSeen": "2026-12-14T04:30:16.372Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 373,
-      "lastSeen": "2026-12-14T04:24:22.753Z"
+      "lastSeen": "2026-12-14T04:30:12.750Z"
     },
     {
       "id": "win-dev",
@@ -124,11 +124,17 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 40.1,
-      "lastSeen": "2026-12-14T04:24:22.931Z"
+      "diskFreeGb": 36.8,
+      "lastSeen": "2026-12-14T04:30:12.761Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "filler-pops-rtx500-f0db8b4b-b",
+      "project": "tinytour",
+      "machine": "kickr"
+    }
+  ],
   "waiting": [
     {
       "id": "b1117-ultralow-pops-6e5a9ba5",
@@ -145,7 +151,7 @@
   ],
   "groups": [],
   "hub": {
-    "commit": "0b34957822480de315c727a263133ef9742d7196",
+    "commit": "711bda46935a9ee2c81ebfb7b7460f91616a805e",
     "lastUpdate": {
       "from": "d60bdbe8c218380aaabfef388a36d53a2c9f84c9",
       "to": "ca86bb8e6f0aa8f424ee3bc597db693871a58e8d",
