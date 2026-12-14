@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T12:01:16.078Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
+  "generatedAt": "2026-12-14T12:07:47.207Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -24,14 +24,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 31.8,
-      "lastSeen": "2026-12-14T12:01:12.254Z"
+      "diskFreeGb": 31.9,
+      "lastSeen": "2026-12-14T12:07:42.895Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "J-1797249495243-c30b",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 153.3,
-      "lastSeen": "2026-12-14T12:01:11.582Z"
+      "lastSeen": "2026-12-14T12:07:36.178Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 52.4,
-      "lastSeen": "2026-12-14T12:01:11.541Z"
+      "lastSeen": "2026-12-14T12:07:47.077Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,7 +97,7 @@
         "nvidia"
       ],
       "diskFreeGb": 372.8,
-      "lastSeen": "2026-12-14T12:01:12.886Z"
+      "lastSeen": "2026-12-14T12:07:42.941Z"
     },
     {
       "id": "win-dev",
@@ -125,15 +125,10 @@
         "nvidia"
       ],
       "diskFreeGb": 90,
-      "lastSeen": "2026-12-14T12:00:50.071Z"
+      "lastSeen": "2026-12-14T12:07:32.818Z"
     }
   ],
   "running": [
-    {
-      "id": "J-1797249495243-c30b",
-      "project": "peloton",
-      "machine": "kickr"
-    },
     {
       "id": "J-1797249101961-2d12",
       "project": "peloton",
@@ -172,7 +167,7 @@
   ],
   "groups": [],
   "hub": {
-    "commit": "e9f6a083ca8b8dfe5802f8bf426cdac80d152853",
+    "commit": "5528530c4df24b791a79843640a3365b0a4e9287",
     "lastUpdate": {
       "from": "2e1935b1fbe6d7022e467ee0b0dc167976c5b50b",
       "to": "e9f6a083ca8b8dfe5802f8bf426cdac80d152853",
