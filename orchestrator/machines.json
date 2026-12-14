@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T13:37:27.955Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 3 queued",
+  "generatedAt": "2026-12-14T13:55:53.767Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 5 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -24,8 +24,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 32.8,
-      "lastSeen": "2026-12-14T13:37:25.005Z"
+      "diskFreeGb": 32.9,
+      "lastSeen": "2026-12-14T13:55:50.667Z"
     },
     {
       "id": "kickr",
@@ -49,14 +49,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 145.9,
-      "lastSeen": "2026-12-14T13:37:27.461Z"
+      "diskFreeGb": 145.8,
+      "lastSeen": "2026-12-14T13:55:49.300Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "workflow-gate-4755764a",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -74,13 +74,13 @@
         "nvidia"
       ],
       "diskFreeGb": 60.1,
-      "lastSeen": "2026-12-14T13:37:11.649Z"
+      "lastSeen": "2026-12-14T13:55:52.666Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "J-1797255703016-a068",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -97,14 +97,14 @@
         "nvidia"
       ],
       "diskFreeGb": 373.4,
-      "lastSeen": "2026-12-14T13:37:07.326Z"
+      "lastSeen": "2026-12-14T13:55:52.258Z"
     },
     {
       "id": "win-dev",
       "mode": "light",
-      "currentJobId": null,
+      "currentJobId": "J-1797256283740-7a09",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -124,11 +124,26 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 74.3,
-      "lastSeen": "2026-12-14T13:37:15.625Z"
+      "diskFreeGb": 60.1,
+      "lastSeen": "2026-12-14T13:55:48.812Z"
     }
   ],
   "running": [
+    {
+      "id": "workflow-gate-4755764a",
+      "project": "peloton",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "J-1797256283740-7a09",
+      "project": "peloton",
+      "machine": "win-dev"
+    },
+    {
+      "id": "J-1797255703016-a068",
+      "project": "peloton",
+      "machine": "p1-gpu-2"
+    },
     {
       "id": "gate-0652-22483083-kickr",
       "project": "tinytour",
