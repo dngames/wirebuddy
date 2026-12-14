@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T18:10:36.228Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 6 queued",
+  "generatedAt": "2026-12-14T18:22:08.258Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 6 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-14T18:10:35.503Z"
+      "lastSeen": "2026-12-14T18:22:06.822Z"
     },
     {
       "id": "kickr",
@@ -52,12 +52,12 @@
         "nvidia"
       ],
       "diskFreeGb": 146.4,
-      "lastSeen": "2026-12-14T18:10:36.212Z"
+      "lastSeen": "2026-12-14T18:22:06.839Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "gate-066-2ced7279-rest-p1-gpu-1",
+      "currentJobId": "b1123-s2-gpu-5687d96d",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -77,14 +77,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 48.6,
-      "lastSeen": "2026-12-14T18:10:32.046Z"
+      "diskFreeGb": 52,
+      "lastSeen": "2026-12-14T18:22:05.623Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "live-v0.65.2-p1-gpu-2-b",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -100,8 +100,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 373.3,
-      "lastSeen": "2026-12-14T18:10:31.534Z"
+      "diskFreeGb": 357.3,
+      "lastSeen": "2026-12-14T18:22:06.828Z"
     },
     {
       "id": "win-dev",
@@ -130,13 +130,18 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 117.9,
-      "lastSeen": "2026-12-14T18:10:12.642Z"
+      "diskFreeGb": 117.6,
+      "lastSeen": "2026-12-14T18:22:07.704Z"
     }
   ],
   "running": [
     {
-      "id": "gate-066-2ced7279-rest-p1-gpu-1",
+      "id": "live-v0.65.2-p1-gpu-2-b",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
+    {
+      "id": "b1123-s2-gpu-5687d96d",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     },
@@ -153,13 +158,13 @@
   ],
   "waiting": [
     {
-      "id": "b739-alpine-0ad93788",
-      "project": "tinytour",
-      "target": "",
-      "reason": "waiting for a free slot"
+      "id": "workflow-stall-e4e50097-source",
+      "project": "peloton",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with live-v0.65.2-p1-gpu-2-b; other machines will not take it"
     },
     {
-      "id": "b1123-s2-gpu-5687d96d",
+      "id": "b739-alpine-0ad93788",
       "project": "tinytour",
       "target": "",
       "reason": "waiting for a free slot"
@@ -168,7 +173,7 @@
       "id": "workflow-749-b53e6980-windows",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with gate-066-2ced7279-rest-p1-gpu-1; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1123-s2-gpu-5687d96d; other machines will not take it"
     },
     {
       "id": "gate-0652-211eba7c-win-dev",
