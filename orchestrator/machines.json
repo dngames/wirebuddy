@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T08:25:03.774Z",
+  "generatedAt": "2026-12-14T08:31:27.153Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
   "machines": [
     {
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.5,
-      "lastSeen": "2026-12-14T08:24:56.032Z"
+      "lastSeen": "2026-12-14T08:30:57.480Z"
     },
     {
       "id": "kickr",
@@ -50,13 +50,13 @@
         "nvidia"
       ],
       "diskFreeGb": 153.5,
-      "lastSeen": "2026-12-14T08:24:46.044Z"
+      "lastSeen": "2026-12-14T08:31:17.239Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "J-1797236857093-2ac8",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 61.8,
-      "lastSeen": "2026-12-14T08:24:46.186Z"
+      "lastSeen": "2026-12-14T08:31:22.436Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,13 +97,13 @@
         "nvidia"
       ],
       "diskFreeGb": 364.7,
-      "lastSeen": "2026-12-14T08:24:59.439Z"
+      "lastSeen": "2026-12-14T08:31:24.448Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "filler-photos-rtx500-f0db8b4b-b",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -112,7 +112,8 @@
         "cpu-test",
         "wireshark",
         "pcap-capture",
-        "gatekeeper"
+        "gatekeeper",
+        "local-llm"
       ],
       "os": "windows",
       "shell": "bash",
@@ -123,15 +124,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 64.5,
-      "lastSeen": "2026-12-14T08:25:01.678Z"
+      "diskFreeGb": 71.6,
+      "lastSeen": "2026-12-14T08:31:09.795Z"
     }
   ],
   "running": [
     {
-      "id": "filler-photos-rtx500-f0db8b4b-b",
-      "project": "tinytour",
-      "machine": "win-dev"
+      "id": "J-1797236857093-2ac8",
+      "project": "peloton",
+      "machine": "p1-gpu-1"
     },
     {
       "id": "b624-phone-ab-p1-gpu-2-6bf82921-b",
