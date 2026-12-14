@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-14T11:07:57.513Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 4 queued",
+  "generatedAt": "2026-12-14T11:18:15.198Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 6 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "landing-rc0652-85330866",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -24,13 +24,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 31.4,
-      "lastSeen": "2026-12-14T11:07:56.092Z"
+      "diskFreeGb": 31.2,
+      "lastSeen": "2026-12-14T11:18:12.704Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "J-1797246403360-7d92",
+      "currentJobId": "J-1797246689774-c818",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 153.3,
-      "lastSeen": "2026-12-14T11:07:56.219Z"
+      "lastSeen": "2026-12-14T11:18:14.542Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,7 +74,7 @@
         "nvidia"
       ],
       "diskFreeGb": 52.4,
-      "lastSeen": "2026-12-14T11:07:57.349Z"
+      "lastSeen": "2026-12-14T11:18:13.236Z"
     },
     {
       "id": "p1-gpu-2",
@@ -97,14 +97,14 @@
         "nvidia"
       ],
       "diskFreeGb": 372.8,
-      "lastSeen": "2026-12-14T11:07:54.524Z"
+      "lastSeen": "2026-12-14T11:18:14.454Z"
     },
     {
       "id": "win-dev",
       "mode": "light",
-      "currentJobId": null,
+      "currentJobId": "J-1797247034282-aae9",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -124,15 +124,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 88.8,
-      "lastSeen": "2026-12-14T11:07:31.851Z"
+      "diskFreeGb": 90.4,
+      "lastSeen": "2026-12-14T11:17:48.332Z"
     }
   ],
   "running": [
     {
-      "id": "J-1797246403360-7d92",
+      "id": "J-1797246689774-c818",
       "project": "peloton",
       "machine": "kickr"
+    },
+    {
+      "id": "landing-rc0652-85330866",
+      "project": "tinytour",
+      "machine": "i5-hub"
     },
     {
       "id": "J-1797246366263-62f6",
@@ -146,6 +151,18 @@
     }
   ],
   "waiting": [
+    {
+      "id": "J-1797247034282-aae9",
+      "project": "peloton",
+      "target": "win-dev",
+      "reason": "waiting for a free slot"
+    },
+    {
+      "id": "filler-pops-rtx500-f0db8b4b-e",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with J-1797246689774-c818; other machines will not take it"
+    },
     {
       "id": "hotfix-tube-fix5-a784eeea",
       "project": "tinytour",
