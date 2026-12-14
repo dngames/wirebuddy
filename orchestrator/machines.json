@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T17:23:58.858Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 6 queued",
+  "generatedAt": "2026-12-14T17:35:39.836Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,20 +25,22 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-14T17:23:56.018Z"
+      "lastSeen": "2026-12-14T17:35:37.184Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "gate-066-ee12787b-kickr",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
         "baker",
         "cpu-test",
         "gatekeeper",
-        "local-llm"
+        "local-llm",
+        "release-qualification-v1",
+        "release-qualification-v1-node-v22.24.0-win32-x64"
       ],
       "os": "windows",
       "shell": "bash",
@@ -49,20 +51,22 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 145.8,
-      "lastSeen": "2026-12-14T17:23:58.587Z"
+      "diskFreeGb": 153.4,
+      "lastSeen": "2026-12-14T17:35:38.694Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "workflow-gate-863e87ae",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
         "baker",
         "cpu-test",
-        "gatekeeper"
+        "gatekeeper",
+        "release-qualification-v1",
+        "release-qualification-v1-node-v22.23.5-win32-x64"
       ],
       "os": "windows",
       "shell": "bash",
@@ -74,13 +78,13 @@
         "nvidia"
       ],
       "diskFreeGb": 59.5,
-      "lastSeen": "2026-12-14T17:23:56.071Z"
+      "lastSeen": "2026-12-14T17:35:19.142Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "workflow-1197-replay-e4aa5a71",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -97,7 +101,7 @@
         "nvidia"
       ],
       "diskFreeGb": 373.3,
-      "lastSeen": "2026-12-14T17:23:55.434Z"
+      "lastSeen": "2026-12-14T17:35:31.132Z"
     },
     {
       "id": "win-dev",
@@ -113,7 +117,9 @@
         "wireshark",
         "pcap-capture",
         "gatekeeper",
-        "local-llm"
+        "local-llm",
+        "release-qualification-v1",
+        "release-qualification-v1-node-v22.23.5-win32-x64"
       ],
       "os": "windows",
       "shell": "bash",
@@ -124,51 +130,18 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 118.2,
-      "lastSeen": "2026-12-14T17:23:49.761Z"
+      "diskFreeGb": 118.4,
+      "lastSeen": "2026-12-14T17:35:09.757Z"
     }
   ],
   "running": [
     {
-      "id": "workflow-gate-863e87ae",
-      "project": "peloton",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "workflow-1197-replay-e4aa5a71",
-      "project": "peloton",
-      "machine": "p1-gpu-2"
-    },
-    {
       "id": "workflow-681-ee12787b-dry",
       "project": "tinytour",
       "machine": "i5-hub"
-    },
-    {
-      "id": "gate-066-ee12787b-kickr",
-      "project": "tinytour",
-      "machine": "kickr"
     }
   ],
   "waiting": [
-    {
-      "id": "workflow-landing-0a99c7b2",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with workflow-1197-replay-e4aa5a71; other machines will not take it"
-    },
-    {
-      "id": "workflow-stall-858c0a1b-hostgit",
-      "project": "peloton",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with workflow-1197-replay-e4aa5a71; other machines will not take it"
-    },
-    {
-      "id": "gate-066-ee12787b-win-dev",
-      "project": "tinytour",
-      "target": "win-dev",
-      "reason": "Target machine \"win-dev\" is in mode \"light\""
-    },
     {
       "id": "gate-0652-211eba7c-win-dev",
       "project": "tinytour",
@@ -190,12 +163,12 @@
   ],
   "groups": [],
   "hub": {
-    "commit": "cc5b746853502679a790450e505050553b1bcf42",
-    "lastGood": "cc5b746853502679a790450e505050553b1bcf42",
+    "commit": "863e87ae0ef5cfd79a333c6ba7865312e795a335",
+    "lastGood": "863e87ae0ef5cfd79a333c6ba7865312e795a335",
     "lastUpdate": {
-      "from": "4582d6bcd5fffaddc26b4c43ffbc07f9ceabd00f",
-      "to": "cc5b746853502679a790450e505050553b1bcf42",
-      "atMs": 1797268814045
+      "from": "cc5b746853502679a790450e505050553b1bcf42",
+      "to": "863e87ae0ef5cfd79a333c6ba7865312e795a335",
+      "atMs": 1797269482160
     },
     "pendingUpdate": null
   }
