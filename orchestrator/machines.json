@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T05:06:11.935Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
+  "generatedAt": "2026-12-14T05:16:30.569Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,7 +25,7 @@
         "nvidia"
       ],
       "diskFreeGb": 30.6,
-      "lastSeen": "2026-12-14T05:06:08.182Z"
+      "lastSeen": "2026-12-14T05:16:29.906Z"
     },
     {
       "id": "kickr",
@@ -50,7 +50,7 @@
         "nvidia"
       ],
       "diskFreeGb": 153.6,
-      "lastSeen": "2026-12-14T05:05:54.653Z"
+      "lastSeen": "2026-12-14T05:16:26.125Z"
     },
     {
       "id": "p1-gpu-1",
@@ -74,13 +74,13 @@
         "nvidia"
       ],
       "diskFreeGb": 62.6,
-      "lastSeen": "2026-12-14T05:05:58.839Z"
+      "lastSeen": "2026-12-14T05:16:30.398Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b624-phone-ab-p1-gpu-2-6bf82921-b",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -96,8 +96,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 372.9,
-      "lastSeen": "2026-12-14T05:06:02.696Z"
+      "diskFreeGb": 364.7,
+      "lastSeen": "2026-12-14T05:16:29.503Z"
     },
     {
       "id": "win-dev",
@@ -124,11 +124,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 36.4,
-      "lastSeen": "2026-12-14T05:06:01.215Z"
+      "diskFreeGb": 36.5,
+      "lastSeen": "2026-12-14T05:16:03.019Z"
     }
   ],
   "running": [
+    {
+      "id": "b624-phone-ab-p1-gpu-2-6bf82921-b",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
     {
       "id": "release-units-94e7122b",
       "project": "tinytour",
