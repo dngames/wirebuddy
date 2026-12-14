@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T17:35:39.836Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 3 queued",
+  "generatedAt": "2026-12-14T17:46:03.770Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 5 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -25,13 +25,13 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-14T17:35:37.184Z"
+      "lastSeen": "2026-12-14T17:46:03.705Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "gate-066-2ced7279-costly-kickr",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -51,14 +51,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 153.4,
-      "lastSeen": "2026-12-14T17:35:38.694Z"
+      "diskFreeGb": 146.5,
+      "lastSeen": "2026-12-14T17:46:03.717Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "gate-066-2ced7279-rest-p1-gpu-1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -77,14 +77,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 59.5,
-      "lastSeen": "2026-12-14T17:35:19.142Z"
+      "diskFreeGb": 52,
+      "lastSeen": "2026-12-14T17:46:01.819Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "workflow-landing-75065a77",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -100,8 +100,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 373.3,
-      "lastSeen": "2026-12-14T17:35:31.132Z"
+      "diskFreeGb": 365.8,
+      "lastSeen": "2026-12-14T17:45:59.196Z"
     },
     {
       "id": "win-dev",
@@ -130,11 +130,26 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 118.4,
-      "lastSeen": "2026-12-14T17:35:09.757Z"
+      "diskFreeGb": 110.1,
+      "lastSeen": "2026-12-14T17:46:01.844Z"
     }
   ],
   "running": [
+    {
+      "id": "workflow-landing-75065a77",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
+    {
+      "id": "gate-066-2ced7279-rest-p1-gpu-1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "gate-066-2ced7279-costly-kickr",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
     {
       "id": "workflow-681-ee12787b-dry",
       "project": "tinytour",
@@ -142,6 +157,18 @@
     }
   ],
   "waiting": [
+    {
+      "id": "workflow-749-b53e6980-windows",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with gate-066-2ced7279-rest-p1-gpu-1; other machines will not take it"
+    },
+    {
+      "id": "gate-066-2ced7279-rest-win-dev",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Target machine \"win-dev\" is in mode \"light\""
+    },
     {
       "id": "gate-0652-211eba7c-win-dev",
       "project": "tinytour",
