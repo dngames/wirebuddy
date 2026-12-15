@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T07:07:44.480Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 5 queued",
+  "generatedAt": "2026-12-15T07:19:05.780Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.7,
-      "lastSeen": "2026-12-15T07:07:40.111Z"
+      "lastSeen": "2026-12-15T07:19:01.722Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 141.9,
-      "lastSeen": "2026-12-15T07:07:43.201Z"
+      "lastSeen": "2026-12-15T07:19:03.915Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "workflow-gate-0c0998e4",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54.3,
-      "lastSeen": "2026-12-15T07:07:44.272Z"
+      "diskFreeGb": 54.4,
+      "lastSeen": "2026-12-15T07:18:39.664Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 372.9,
-      "lastSeen": "2026-12-15T07:07:19.238Z"
+      "lastSeen": "2026-12-15T07:19:00.673Z"
     },
     {
       "id": "win-dev",
@@ -132,16 +132,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 49,
-      "lastSeen": "2026-12-15T07:07:17.628Z"
+      "diskFreeGb": 48.9,
+      "lastSeen": "2026-12-15T07:18:49.167Z"
     }
   ],
   "running": [
-    {
-      "id": "workflow-gate-0c0998e4",
-      "project": "peloton",
-      "machine": "p1-gpu-1"
-    },
     {
       "id": "release-units-0864167b-b",
       "project": "tinytour",
@@ -154,12 +149,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "workflow-inbox-0c0998e4-rollback",
-      "project": "peloton",
-      "target": "p1-gpu-2",
-      "reason": "waiting for a free slot"
-    },
     {
       "id": "workflow-mixed-0c0998e4-i5",
       "project": "peloton",
