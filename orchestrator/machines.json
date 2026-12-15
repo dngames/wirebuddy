@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T10:05:54.604Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
+  "generatedAt": "2026-12-15T10:15:57.045Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-15T10:05:51.141Z"
+      "lastSeen": "2026-12-15T10:15:56.172Z"
     },
     {
       "id": "kickr",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 141,
-      "lastSeen": "2026-12-15T10:05:51.200Z"
+      "diskFreeGb": 140.9,
+      "lastSeen": "2026-12-15T10:15:56.137Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "workflow-compare-d5162895",
+      "currentJobId": "workflow-gate-d5162895",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 62.9,
-      "lastSeen": "2026-12-15T10:05:36.885Z"
+      "diskFreeGb": 63,
+      "lastSeen": "2026-12-15T10:15:56.778Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 352.5,
-      "lastSeen": "2026-12-15T10:05:51.237Z"
+      "diskFreeGb": 351.2,
+      "lastSeen": "2026-12-15T10:15:55.661Z"
     },
     {
       "id": "win-dev",
@@ -133,10 +133,15 @@
         "nvidia"
       ],
       "diskFreeGb": 46.7,
-      "lastSeen": "2026-12-15T10:05:42.250Z"
+      "lastSeen": "2026-12-15T10:15:48.114Z"
     }
   ],
   "running": [
+    {
+      "id": "workflow-gate-d5162895",
+      "project": "peloton",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "release-units-f860596d-b",
       "project": "tinytour",
@@ -155,10 +160,10 @@
   ],
   "waiting": [
     {
-      "id": "workflow-mixed-d5162895-p1",
+      "id": "workflow-supplement-d5162895",
       "project": "peloton",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with workflow-compare-d5162895; other machines will not take it"
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with live-v0.66.0-p1-gpu-2; other machines will not take it"
     },
     {
       "id": "gate-067-f860596d-rest-kickr",
