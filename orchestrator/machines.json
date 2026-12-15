@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T09:44:21.095Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-15T09:54:36.467Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-15T09:44:08.808Z"
+      "lastSeen": "2026-12-15T09:54:26.525Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-pops-rtx500-f0db8b4b-j",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 148.7,
-      "lastSeen": "2026-12-15T09:43:55.219Z"
+      "diskFreeGb": 140.4,
+      "lastSeen": "2026-12-15T09:54:32.184Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b590-ride-85df0edc",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 63,
-      "lastSeen": "2026-12-15T09:44:11.888Z"
+      "diskFreeGb": 54.8,
+      "lastSeen": "2026-12-15T09:54:35.820Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 355.1,
-      "lastSeen": "2026-12-15T09:44:20.558Z"
+      "diskFreeGb": 353.5,
+      "lastSeen": "2026-12-15T09:54:35.547Z"
     },
     {
       "id": "win-dev",
@@ -132,11 +132,21 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 47.1,
-      "lastSeen": "2026-12-15T09:44:05.814Z"
+      "diskFreeGb": 47,
+      "lastSeen": "2026-12-15T09:54:08.055Z"
     }
   ],
   "running": [
+    {
+      "id": "b590-ride-85df0edc",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "filler-pops-rtx500-f0db8b4b-j",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
     {
       "id": "live-v0.66.0-p1-gpu-2",
       "project": "tinytour",
