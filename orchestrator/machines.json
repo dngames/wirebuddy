@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T11:39:28.547Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 4 queued",
+  "generatedAt": "2026-12-15T12:58:01.462Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-15T11:39:24.583Z"
+      "lastSeen": "2026-12-15T12:57:49.405Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "gate-067-f860596d-rest-kickr",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 148.4,
-      "lastSeen": "2026-12-15T11:39:25.589Z"
+      "diskFreeGb": 139,
+      "lastSeen": "2026-12-15T12:57:59.933Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b590-after-a7a74e97",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 62.7,
-      "lastSeen": "2026-12-15T11:39:25.118Z"
+      "diskFreeGb": 54.5,
+      "lastSeen": "2026-12-15T12:57:57.514Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "release-units-f860596d-c",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 352.1,
-      "lastSeen": "2026-12-15T11:39:26.423Z"
+      "diskFreeGb": 359.6,
+      "lastSeen": "2026-12-15T12:57:48.799Z"
     },
     {
       "id": "win-dev",
@@ -132,35 +132,28 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 30.7,
-      "lastSeen": "2026-12-15T11:39:23.255Z"
+      "diskFreeGb": 30.1,
+      "lastSeen": "2026-12-15T12:57:49.802Z"
     }
   ],
   "running": [
     {
-      "id": "release-units-f860596d-c",
+      "id": "b590-after-a7a74e97",
       "project": "tinytour",
-      "machine": "p1-gpu-2"
-    }
-  ],
-  "waiting": [
-    {
-      "id": "b590-film-b5f804d5",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
-    },
-    {
-      "id": "workflow-capacity-2ed6d670-paired",
-      "project": "peloton",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with release-units-f860596d-c; other machines will not take it"
+      "machine": "p1-gpu-1"
     },
     {
       "id": "gate-067-f860596d-rest-kickr",
       "project": "tinytour",
-      "target": "kickr",
-      "reason": "waiting for a free slot"
+      "machine": "kickr"
+    }
+  ],
+  "waiting": [
+    {
+      "id": "b590-retest-a7a74e97",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with b590-after-a7a74e97; other machines will not take it"
     },
     {
       "id": "b1125-sea-stutter-gpu-8cfd8168",
