@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T02:32:05.304Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 4 queued",
+  "generatedAt": "2026-12-15T02:37:54.055Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.5,
-      "lastSeen": "2026-12-15T02:31:56.163Z"
+      "lastSeen": "2026-12-15T02:37:52.915Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 143.3,
-      "lastSeen": "2026-12-15T02:32:01.736Z"
+      "lastSeen": "2026-12-15T02:37:52.223Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "workflow-gate-aa6929ce",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 55.2,
-      "lastSeen": "2026-12-15T02:32:02.861Z"
+      "lastSeen": "2026-12-15T02:37:36.424Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "workflow-capacity-3c20005e-completions",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 372.9,
-      "lastSeen": "2026-12-15T02:32:01.092Z"
+      "lastSeen": "2026-12-15T02:37:32.465Z"
     },
     {
       "id": "win-dev",
@@ -133,20 +133,10 @@
         "nvidia"
       ],
       "diskFreeGb": 50.5,
-      "lastSeen": "2026-12-15T02:31:53.465Z"
+      "lastSeen": "2026-12-15T02:37:33.802Z"
     }
   ],
   "running": [
-    {
-      "id": "workflow-capacity-3c20005e-completions",
-      "project": "peloton",
-      "machine": "p1-gpu-2"
-    },
-    {
-      "id": "workflow-gate-aa6929ce",
-      "project": "peloton",
-      "machine": "p1-gpu-1"
-    },
     {
       "id": "landing-b1123-ceca84b8",
       "project": "tinytour",
@@ -181,12 +171,12 @@
   ],
   "groups": [],
   "hub": {
-    "commit": "127c41ba66267835a1064aa0d8613fd4e6cdc620",
+    "commit": "aa6929ce46b11b0e76fe64f7bf11dcdad346bf6a",
     "lastGood": "127c41ba66267835a1064aa0d8613fd4e6cdc620",
     "lastUpdate": {
-      "from": "cd94badab35ef302110f8babcd43e4030dddee7f",
-      "to": "127c41ba66267835a1064aa0d8613fd4e6cdc620",
-      "atMs": 1797299731453
+      "from": "127c41ba66267835a1064aa0d8613fd4e6cdc620",
+      "to": "aa6929ce46b11b0e76fe64f7bf11dcdad346bf6a",
+      "atMs": 1797302191661
     },
     "pendingUpdate": null
   }
