@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T00:53:08.559Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 3 queued",
+  "generatedAt": "2026-12-15T01:03:38.832Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.5,
-      "lastSeen": "2026-12-15T00:53:07.038Z"
+      "lastSeen": "2026-12-15T01:03:15.311Z"
     },
     {
       "id": "kickr",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 142.1,
-      "lastSeen": "2026-12-15T00:53:07.021Z"
+      "diskFreeGb": 141.6,
+      "lastSeen": "2026-12-15T01:03:38.232Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-p1000-win-f0db8b4b-b",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 55.7,
-      "lastSeen": "2026-12-15T00:52:55.370Z"
+      "diskFreeGb": 47,
+      "lastSeen": "2026-12-15T01:03:36.982Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 372.9,
-      "lastSeen": "2026-12-15T00:53:00.348Z"
+      "lastSeen": "2026-12-15T01:03:31.450Z"
     },
     {
       "id": "win-dev",
@@ -133,10 +133,15 @@
         "nvidia"
       ],
       "diskFreeGb": 50.7,
-      "lastSeen": "2026-12-15T00:52:49.770Z"
+      "lastSeen": "2026-12-15T01:03:23.919Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-photos-p1000-win-f0db8b4b-b",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "gate-066-0864167b-rest-kickr",
       "project": "tinytour",
@@ -144,6 +149,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "workflow-mixed-cec93958",
+      "project": "peloton",
+      "target": "i5-hub",
+      "reason": "waiting for a free slot"
+    },
     {
       "id": "gate-0652-211eba7c-win-dev",
       "project": "tinytour",
