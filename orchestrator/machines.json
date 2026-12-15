@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T05:27:50.136Z",
+  "generatedAt": "2026-12-15T05:38:39.694Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 3 queued",
   "machines": [
     {
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 32.8,
-      "lastSeen": "2026-12-15T05:27:43.101Z"
+      "lastSeen": "2026-12-15T05:38:31.172Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-pops-rtx500-f0db8b4b-i",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 150.8,
-      "lastSeen": "2026-12-15T05:27:22.511Z"
+      "diskFreeGb": 142.4,
+      "lastSeen": "2026-12-15T05:38:29.796Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "workflow-gate-a1f5b426",
+      "currentJobId": "workflow-005-9876ca20-p1-20",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54.3,
-      "lastSeen": "2026-12-15T05:27:47.283Z"
+      "diskFreeGb": 54.4,
+      "lastSeen": "2026-12-15T05:38:35.156Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 372.9,
-      "lastSeen": "2026-12-15T05:27:25.575Z"
+      "lastSeen": "2026-12-15T05:38:31.157Z"
     },
     {
       "id": "win-dev",
@@ -133,12 +133,12 @@
         "nvidia"
       ],
       "diskFreeGb": 49.2,
-      "lastSeen": "2026-12-15T05:27:49.021Z"
+      "lastSeen": "2026-12-15T05:38:20.443Z"
     }
   ],
   "running": [
     {
-      "id": "workflow-gate-a1f5b426",
+      "id": "workflow-005-9876ca20-p1-20",
       "project": "peloton",
       "machine": "p1-gpu-1"
     }
