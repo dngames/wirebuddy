@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T06:13:27.906Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-15T06:23:55.933Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.8,
-      "lastSeen": "2026-12-15T06:13:15.231Z"
+      "lastSeen": "2026-12-15T06:23:52.275Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 142.2,
-      "lastSeen": "2026-12-15T06:13:24.535Z"
+      "lastSeen": "2026-12-15T06:23:55.726Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "workflow-gate-5aa54a1f",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54.4,
-      "lastSeen": "2026-12-15T06:13:24.724Z"
+      "diskFreeGb": 54.3,
+      "lastSeen": "2026-12-15T06:23:55.552Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 372.9,
-      "lastSeen": "2026-12-15T06:13:26.195Z"
+      "lastSeen": "2026-12-15T06:23:51.255Z"
     },
     {
       "id": "win-dev",
@@ -133,10 +133,15 @@
         "nvidia"
       ],
       "diskFreeGb": 49,
-      "lastSeen": "2026-12-15T06:13:01.447Z"
+      "lastSeen": "2026-12-15T06:23:34.549Z"
     }
   ],
   "running": [
+    {
+      "id": "workflow-gate-5aa54a1f",
+      "project": "peloton",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "release-units-0864167b",
       "project": "tinytour",
@@ -150,10 +155,10 @@
   ],
   "waiting": [
     {
-      "id": "workflow-1233-5aa54a1f-p1-20",
+      "id": "workflow-supplement-5aa54a1f",
       "project": "peloton",
-      "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with workflow-capacity-32cd1f42-paired; other machines will not take it"
     },
     {
       "id": "b1125-sea-stutter-gpu-8cfd8168",
