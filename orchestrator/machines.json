@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T08:12:17.750Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 4 queued",
+  "generatedAt": "2026-12-15T08:22:42.249Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.5,
-      "lastSeen": "2026-12-15T08:12:12.671Z"
+      "lastSeen": "2026-12-15T08:22:39.074Z"
     },
     {
       "id": "kickr",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 143.6,
-      "lastSeen": "2026-12-15T08:12:14.597Z"
+      "diskFreeGb": 140.1,
+      "lastSeen": "2026-12-15T08:22:40.504Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 63.2,
-      "lastSeen": "2026-12-15T08:12:16.122Z"
+      "lastSeen": "2026-12-15T08:22:42.065Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 372.2,
-      "lastSeen": "2026-12-15T08:12:05.696Z"
+      "lastSeen": "2026-12-15T08:22:22.238Z"
     },
     {
       "id": "win-dev",
@@ -132,8 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 48.2,
-      "lastSeen": "2026-12-15T08:11:51.416Z"
+      "diskFreeGb": 48.3,
+      "lastSeen": "2026-12-15T08:22:23.241Z"
     }
   ],
   "running": [
@@ -154,12 +154,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "workflow-1045-1047-96f1d047",
-      "project": "peloton",
-      "target": "p1-gpu-2",
-      "reason": "waiting for a free slot"
-    },
     {
       "id": "workflow-1193-0aad4ec3-icons",
       "project": "peloton",
