@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T02:10:01.994Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 9 queued",
+  "generatedAt": "2026-12-15T02:20:43.221Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 5 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.5,
-      "lastSeen": "2026-12-15T02:10:00.670Z"
+      "lastSeen": "2026-12-15T02:20:38.825Z"
     },
     {
       "id": "kickr",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 143.4,
-      "lastSeen": "2026-12-15T02:09:59.569Z"
+      "diskFreeGb": 143.3,
+      "lastSeen": "2026-12-15T02:20:40.623Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "workflow-gate-bf055fd6",
+      "currentJobId": "workflow-002-f371586d",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -80,12 +80,12 @@
         "nvidia"
       ],
       "diskFreeGb": 55.2,
-      "lastSeen": "2026-12-15T02:10:00.001Z"
+      "lastSeen": "2026-12-15T02:20:41.307Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "workflow-capacity-04b533a4-paired",
+      "currentJobId": "workflow-supplement-bf055fd6",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 372.9,
-      "lastSeen": "2026-12-15T02:09:59.739Z"
+      "lastSeen": "2026-12-15T02:20:14.255Z"
     },
     {
       "id": "win-dev",
@@ -132,13 +132,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 50.8,
-      "lastSeen": "2026-12-15T02:09:51.491Z"
+      "diskFreeGb": 50.7,
+      "lastSeen": "2026-12-15T02:20:22.466Z"
     }
   ],
   "running": [
     {
-      "id": "workflow-gate-bf055fd6",
+      "id": "workflow-002-f371586d",
       "project": "peloton",
       "machine": "p1-gpu-1"
     },
@@ -151,49 +151,20 @@
       "id": "landing-b1237-274c8580",
       "project": "tinytour",
       "machine": "i5-hub"
-    },
-    {
-      "id": "workflow-capacity-04b533a4-paired",
-      "project": "peloton",
-      "machine": "p1-gpu-2"
     }
   ],
   "waiting": [
     {
-      "id": "workflow-1045-1fc15983",
-      "project": "peloton",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with workflow-gate-bf055fd6; other machines will not take it"
-    },
-    {
-      "id": "workflow-005-ea698c86",
-      "project": "peloton",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with workflow-gate-bf055fd6; other machines will not take it"
-    },
-    {
-      "id": "workflow-supplement-bf055fd6",
+      "id": "workflow-002-f371586d-ui",
       "project": "peloton",
       "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with workflow-capacity-04b533a4-paired; other machines will not take it"
+      "reason": "Pinned to p1-gpu-2, which is busy with workflow-supplement-bf055fd6; other machines will not take it"
     },
     {
       "id": "landing-b739-0ad93788",
       "project": "tinytour",
       "target": "kickr",
       "reason": "Pinned to kickr, which is busy with landing-b1123-ceca84b8; other machines will not take it"
-    },
-    {
-      "id": "workflow-mixed-bf055fd6",
-      "project": "peloton",
-      "target": "i5-hub",
-      "reason": "Pinned to i5-hub, which is busy with landing-b1237-274c8580; other machines will not take it"
-    },
-    {
-      "id": "workflow-1045-d3e7a56e",
-      "project": "peloton",
-      "target": "i5-hub",
-      "reason": "Pinned to i5-hub, which is busy with landing-b1237-274c8580; other machines will not take it"
     },
     {
       "id": "gate-0652-211eba7c-win-dev",
