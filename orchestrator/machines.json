@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T04:33:00.720Z",
+  "generatedAt": "2026-12-15T04:43:46.278Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
   "machines": [
     {
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 33,
-      "lastSeen": "2026-12-15T04:32:58.195Z"
+      "lastSeen": "2026-12-15T04:43:43.472Z"
     },
     {
       "id": "kickr",
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 142.5,
-      "lastSeen": "2026-12-15T04:32:58.438Z"
+      "lastSeen": "2026-12-15T04:43:44.448Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "workflow-1197-660b8d8a-machines",
+      "currentJobId": "workflow-gate-0edef80b",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,13 +79,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54.4,
-      "lastSeen": "2026-12-15T04:33:00.100Z"
+      "diskFreeGb": 54.3,
+      "lastSeen": "2026-12-15T04:43:44.485Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "workflow-1197-62fb949d-machines-linux",
+      "currentJobId": "workflow-capacity-b41f8468-builds",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 372.9,
-      "lastSeen": "2026-12-15T04:32:56.236Z"
+      "lastSeen": "2026-12-15T04:43:46.118Z"
     },
     {
       "id": "win-dev",
@@ -132,18 +132,18 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 49.3,
-      "lastSeen": "2026-12-15T04:32:51.879Z"
+      "diskFreeGb": 49.2,
+      "lastSeen": "2026-12-15T04:43:22.564Z"
     }
   ],
   "running": [
     {
-      "id": "workflow-1197-62fb949d-machines-linux",
+      "id": "workflow-capacity-b41f8468-builds",
       "project": "peloton",
       "machine": "p1-gpu-2"
     },
     {
-      "id": "workflow-1197-660b8d8a-machines",
+      "id": "workflow-gate-0edef80b",
       "project": "peloton",
       "machine": "p1-gpu-1"
     },
