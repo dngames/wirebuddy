@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T03:11:17.579Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 5 queued",
+  "generatedAt": "2026-12-15T03:22:09.960Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "workflow-1197-090d1ae6-clean",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 33,
-      "lastSeen": "2026-12-15T03:11:17.483Z"
+      "lastSeen": "2026-12-15T03:21:57.435Z"
     },
     {
       "id": "kickr",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 143.3,
-      "lastSeen": "2026-12-15T03:11:15.831Z"
+      "diskFreeGb": 142.5,
+      "lastSeen": "2026-12-15T03:22:06.891Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 55.2,
-      "lastSeen": "2026-12-15T03:10:49.765Z"
+      "lastSeen": "2026-12-15T03:22:04.410Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 372.9,
-      "lastSeen": "2026-12-15T03:11:02.135Z"
+      "lastSeen": "2026-12-15T03:22:03.323Z"
     },
     {
       "id": "win-dev",
@@ -132,16 +132,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 50.5,
-      "lastSeen": "2026-12-15T03:10:47.845Z"
+      "diskFreeGb": 50.3,
+      "lastSeen": "2026-12-15T03:22:00.157Z"
     }
   ],
   "running": [
-    {
-      "id": "workflow-1197-090d1ae6-clean",
-      "project": "peloton",
-      "machine": "i5-hub"
-    },
     {
       "id": "landing-b1123-ceca84b8",
       "project": "tinytour",
@@ -149,12 +144,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "workflow-mixed-5e96b9ec-p1",
-      "project": "peloton",
-      "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
-    },
     {
       "id": "landing-b739-0ad93788",
       "project": "tinytour",
