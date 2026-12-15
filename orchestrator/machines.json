@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T03:32:38.802Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 5 queued",
+  "generatedAt": "2026-12-15T03:34:30.224Z",
+  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 1 running, 5 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 33,
-      "lastSeen": "2026-12-15T03:32:26.299Z"
+      "lastSeen": "2026-12-15T03:34:27.111Z"
     },
     {
       "id": "kickr",
@@ -54,11 +54,11 @@
         "nvidia"
       ],
       "diskFreeGb": 142.5,
-      "lastSeen": "2026-12-15T03:32:38.315Z"
+      "lastSeen": "2026-12-15T03:34:28.145Z"
     },
     {
       "id": "p1-gpu-1",
-      "mode": "full",
+      "mode": "offline",
       "currentJobId": "filler-far-near-free-f0db8b4b-b",
       "activeHeavy": 1,
       "activeLight": 0,
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 372.9,
-      "lastSeen": "2026-12-15T03:32:29.984Z"
+      "lastSeen": "2026-12-15T03:34:00.768Z"
     },
     {
       "id": "win-dev",
@@ -133,7 +133,7 @@
         "nvidia"
       ],
       "diskFreeGb": 50.4,
-      "lastSeen": "2026-12-15T03:32:32.243Z"
+      "lastSeen": "2026-12-15T03:34:02.446Z"
     }
   ],
   "running": [
@@ -148,7 +148,7 @@
       "id": "workflow-005-3be2a6ba",
       "project": "peloton",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with filler-far-near-free-f0db8b4b-b; other machines will not take it"
+      "reason": "Target machine \"p1-gpu-1\" is offline"
     },
     {
       "id": "landing-b739-0ad93788",
