@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T03:22:09.960Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 4 queued",
+  "generatedAt": "2026-12-15T03:32:38.802Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 5 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 33,
-      "lastSeen": "2026-12-15T03:21:57.435Z"
+      "lastSeen": "2026-12-15T03:32:26.299Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 142.5,
-      "lastSeen": "2026-12-15T03:22:06.891Z"
+      "lastSeen": "2026-12-15T03:32:38.315Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-far-near-free-f0db8b4b-b",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 55.2,
-      "lastSeen": "2026-12-15T03:22:04.410Z"
+      "diskFreeGb": 50.2,
+      "lastSeen": "2026-12-15T03:30:40.365Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 372.9,
-      "lastSeen": "2026-12-15T03:22:03.323Z"
+      "lastSeen": "2026-12-15T03:32:29.984Z"
     },
     {
       "id": "win-dev",
@@ -132,8 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 50.3,
-      "lastSeen": "2026-12-15T03:22:00.157Z"
+      "diskFreeGb": 50.4,
+      "lastSeen": "2026-12-15T03:32:32.243Z"
     }
   ],
   "running": [
@@ -144,6 +144,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "workflow-005-3be2a6ba",
+      "project": "peloton",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with filler-far-near-free-f0db8b4b-b; other machines will not take it"
+    },
     {
       "id": "landing-b739-0ad93788",
       "project": "tinytour",
