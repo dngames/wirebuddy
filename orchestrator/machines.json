@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T00:35:31.406Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 5 queued",
+  "generatedAt": "2026-12-15T00:46:01.195Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 32.5,
-      "lastSeen": "2026-12-15T00:35:27.104Z"
+      "lastSeen": "2026-12-15T00:45:31.749Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "gate-066-0864167b-costly-kickr",
+      "currentJobId": "gate-066-0864167b-rest-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 143.9,
-      "lastSeen": "2026-12-15T00:35:27.318Z"
+      "lastSeen": "2026-12-15T00:45:56.341Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 55.7,
-      "lastSeen": "2026-12-15T00:35:01.731Z"
+      "lastSeen": "2026-12-15T00:45:40.846Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "workflow-supplement-cd94bada",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 372.9,
-      "lastSeen": "2026-12-15T00:35:28.446Z"
+      "lastSeen": "2026-12-15T00:45:57.665Z"
     },
     {
       "id": "win-dev",
@@ -132,35 +132,18 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 50.9,
-      "lastSeen": "2026-12-15T00:35:28.424Z"
+      "diskFreeGb": 50.8,
+      "lastSeen": "2026-12-15T00:45:31.429Z"
     }
   ],
   "running": [
     {
-      "id": "workflow-supplement-cd94bada",
-      "project": "peloton",
-      "machine": "p1-gpu-2"
-    },
-    {
-      "id": "gate-066-0864167b-costly-kickr",
+      "id": "gate-066-0864167b-rest-kickr",
       "project": "tinytour",
       "machine": "kickr"
     }
   ],
   "waiting": [
-    {
-      "id": "workflow-gate-cd94bada",
-      "project": "peloton",
-      "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
-    },
-    {
-      "id": "gate-066-0864167b-rest-kickr",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with gate-066-0864167b-costly-kickr; other machines will not take it"
-    },
     {
       "id": "gate-0652-211eba7c-win-dev",
       "project": "tinytour",
