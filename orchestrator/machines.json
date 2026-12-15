@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T03:09:36.473Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 5 queued",
+  "generatedAt": "2026-12-15T03:11:17.579Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 5 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "workflow-1197-090d1ae6-clean",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 33,
-      "lastSeen": "2026-12-15T03:09:11.811Z"
+      "lastSeen": "2026-12-15T03:11:17.483Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 143.3,
-      "lastSeen": "2026-12-15T03:09:35.630Z"
+      "lastSeen": "2026-12-15T03:11:15.831Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "workflow-005-11003b17",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 55.2,
-      "lastSeen": "2026-12-15T03:09:29.528Z"
+      "lastSeen": "2026-12-15T03:10:49.765Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 372.9,
-      "lastSeen": "2026-12-15T03:09:32.041Z"
+      "lastSeen": "2026-12-15T03:11:02.135Z"
     },
     {
       "id": "win-dev",
@@ -132,11 +132,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 50.4,
-      "lastSeen": "2026-12-15T03:09:17.553Z"
+      "diskFreeGb": 50.5,
+      "lastSeen": "2026-12-15T03:10:47.845Z"
     }
   ],
   "running": [
+    {
+      "id": "workflow-1197-090d1ae6-clean",
+      "project": "peloton",
+      "machine": "i5-hub"
+    },
     {
       "id": "landing-b1123-ceca84b8",
       "project": "tinytour",
@@ -145,9 +150,9 @@
   ],
   "waiting": [
     {
-      "id": "workflow-1197-090d1ae6-clean",
+      "id": "workflow-mixed-5e96b9ec-p1",
       "project": "peloton",
-      "target": "i5-hub",
+      "target": "p1-gpu-1",
       "reason": "waiting for a free slot"
     },
     {
@@ -178,7 +183,7 @@
   "groups": [],
   "hub": {
     "commit": "6faf22ef70035c932a3b3dd109b9bc9a63b62198",
-    "lastGood": "aa6929ce46b11b0e76fe64f7bf11dcdad346bf6a",
+    "lastGood": "6faf22ef70035c932a3b3dd109b9bc9a63b62198",
     "lastUpdate": {
       "from": "aa6929ce46b11b0e76fe64f7bf11dcdad346bf6a",
       "to": "6faf22ef70035c932a3b3dd109b9bc9a63b62198",
