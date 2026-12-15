@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T23:45:50.041Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
+  "generatedAt": "2026-12-15T23:56:19.393Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 30.1,
-      "lastSeen": "2026-12-15T23:45:28.007Z"
+      "lastSeen": "2026-12-15T23:56:00.544Z"
     },
     {
       "id": "kickr",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 137.5,
-      "lastSeen": "2026-12-15T23:45:48.044Z"
+      "diskFreeGb": 135.5,
+      "lastSeen": "2026-12-15T23:56:14.619Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-routes-vw-coast-f0db8b4b-g",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 52.6,
-      "lastSeen": "2026-12-15T23:45:48.640Z"
+      "diskFreeGb": 59.8,
+      "lastSeen": "2026-12-15T23:55:50.568Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 356.6,
-      "lastSeen": "2026-12-15T23:45:45.807Z"
+      "diskFreeGb": 356,
+      "lastSeen": "2026-12-15T23:56:15.830Z"
     },
     {
       "id": "win-dev",
@@ -132,8 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 15.1,
-      "lastSeen": "2026-12-15T23:45:29.260Z"
+      "diskFreeGb": 14.9,
+      "lastSeen": "2026-12-15T23:56:01.991Z"
     }
   ],
   "running": [
@@ -141,11 +141,6 @@
       "id": "live-v0.68.0-p1-gpu-2-c",
       "project": "tinytour",
       "machine": "p1-gpu-2"
-    },
-    {
-      "id": "filler-routes-vw-coast-f0db8b4b-g",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     },
     {
       "id": "gate-069-0bcdf6e9-rest-kickr",
