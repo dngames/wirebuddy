@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T08:46:36.297Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
+  "generatedAt": "2026-12-15T08:58:38.189Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.5,
-      "lastSeen": "2026-12-15T08:46:24.598Z"
+      "lastSeen": "2026-12-15T08:58:22.892Z"
     },
     {
       "id": "kickr",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 139.9,
-      "lastSeen": "2026-12-15T08:46:34.049Z"
+      "diskFreeGb": 137.8,
+      "lastSeen": "2026-12-15T08:58:35.214Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b590-pines-win-9fc16df3",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 63.3,
-      "lastSeen": "2026-12-15T08:46:32.983Z"
+      "diskFreeGb": 55,
+      "lastSeen": "2026-12-15T08:58:37.139Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "live-v0.66.0-p1-gpu-2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 372.2,
-      "lastSeen": "2026-12-15T08:46:24.886Z"
+      "diskFreeGb": 356.4,
+      "lastSeen": "2026-12-15T08:58:35.296Z"
     },
     {
       "id": "win-dev",
@@ -132,11 +132,21 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 47.8,
-      "lastSeen": "2026-12-15T08:46:26.575Z"
+      "diskFreeGb": 47.4,
+      "lastSeen": "2026-12-15T08:58:34.946Z"
     }
   ],
   "running": [
+    {
+      "id": "b590-pines-win-9fc16df3",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "live-v0.66.0-p1-gpu-2",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
     {
       "id": "gate-067-252bc650-rest-kickr",
       "project": "tinytour",
@@ -144,6 +154,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "b590-pines-aligned-9fc16df3",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with live-v0.66.0-p1-gpu-2; other machines will not take it"
+    },
     {
       "id": "release-units-252bc650",
       "project": "tinytour",
@@ -159,12 +175,12 @@
   ],
   "groups": [],
   "hub": {
-    "commit": "5aa54a1fdca8deca512ab5e7cc4c49e829fd5ebf",
+    "commit": "86bb2fdce12818c1c628f3f5ae64510e5fc6e770",
     "lastGood": "5aa54a1fdca8deca512ab5e7cc4c49e829fd5ebf",
     "lastUpdate": {
-      "from": "d6e601141df6ce67f462ad5341f371be93bdb8ec",
-      "to": "5aa54a1fdca8deca512ab5e7cc4c49e829fd5ebf",
-      "atMs": 1797317523691
+      "from": "5aa54a1fdca8deca512ab5e7cc4c49e829fd5ebf",
+      "to": "86bb2fdce12818c1c628f3f5ae64510e5fc6e770",
+      "atMs": 1797324984580
     },
     "pendingUpdate": null
   }
