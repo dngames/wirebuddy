@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T20:29:06.848Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
+  "generatedAt": "2026-12-15T20:39:48.227Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -26,8 +26,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 30.1,
-      "lastSeen": "2026-12-15T20:28:43.065Z"
+      "diskFreeGb": 30.2,
+      "lastSeen": "2026-12-15T20:39:45.183Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 145.2,
-      "lastSeen": "2026-12-15T20:28:46.228Z"
+      "lastSeen": "2026-12-15T20:39:42.601Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 62.3,
-      "lastSeen": "2026-12-15T20:28:52.210Z"
+      "lastSeen": "2026-12-15T20:39:23.754Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-far-near-scripted-f0db8b4b-g",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 346.4,
-      "lastSeen": "2026-12-15T20:29:05.417Z"
+      "diskFreeGb": 353.7,
+      "lastSeen": "2026-12-15T20:39:31.844Z"
     },
     {
       "id": "win-dev",
@@ -133,23 +133,11 @@
         "nvidia"
       ],
       "diskFreeGb": 36.8,
-      "lastSeen": "2026-12-15T20:28:58.444Z"
+      "lastSeen": "2026-12-15T20:39:29.942Z"
     }
   ],
-  "running": [
-    {
-      "id": "filler-far-near-scripted-f0db8b4b-g",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    }
-  ],
+  "running": [],
   "waiting": [
-    {
-      "id": "filler-pops-rtx500-f0db8b4b-m",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "waiting for a free slot"
-    },
     {
       "id": "b1125-sea-stutter-gpu-8cfd8168",
       "project": "tinytour",
