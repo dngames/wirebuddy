@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T13:08:41.823Z",
+  "generatedAt": "2026-12-15T13:22:36.157Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
   "machines": [
     {
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-15T13:08:27.954Z"
+      "lastSeen": "2026-12-15T13:22:18.028Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "gate-067-f860596d-rest-kickr",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 139,
-      "lastSeen": "2026-12-15T13:08:41.076Z"
+      "diskFreeGb": 148.2,
+      "lastSeen": "2026-12-15T13:22:10.506Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 54.5,
-      "lastSeen": "2026-12-15T13:08:38.506Z"
+      "lastSeen": "2026-12-15T13:22:34.648Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-own-looks-f0db8b4b-d",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 359,
-      "lastSeen": "2026-12-15T13:08:35.123Z"
+      "diskFreeGb": 351.5,
+      "lastSeen": "2026-12-15T13:22:34.157Z"
     },
     {
       "id": "win-dev",
@@ -132,20 +132,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 30.2,
-      "lastSeen": "2026-12-15T13:08:32.107Z"
+      "diskFreeGb": 30.1,
+      "lastSeen": "2026-12-15T13:22:15.534Z"
     }
   ],
   "running": [
     {
+      "id": "filler-routes-own-looks-f0db8b4b-d",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
+    {
       "id": "b590-after-a7a74e97",
       "project": "tinytour",
       "machine": "p1-gpu-1"
-    },
-    {
-      "id": "gate-067-f860596d-rest-kickr",
-      "project": "tinytour",
-      "machine": "kickr"
     }
   ],
   "waiting": [
