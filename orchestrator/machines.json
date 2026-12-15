@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-15T14:59:17.352Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
+  "generatedAt": "2026-12-15T15:12:52.936Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "landing-b991-fab4218d-b",
+      "currentJobId": "landing-b991-fab4218d-c",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-15T14:59:15.802Z"
+      "lastSeen": "2026-12-15T15:12:51.559Z"
     },
     {
       "id": "kickr",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 140.4,
-      "lastSeen": "2026-12-15T14:59:15.084Z"
+      "diskFreeGb": 140.5,
+      "lastSeen": "2026-12-15T15:12:51.408Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,12 +80,12 @@
         "nvidia"
       ],
       "diskFreeGb": 62.4,
-      "lastSeen": "2026-12-15T14:58:50.369Z"
+      "lastSeen": "2026-12-15T15:12:48.174Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "release-units-359b26d0-b",
+      "currentJobId": "live-v0.67.0-p1-gpu-2",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 351.3,
-      "lastSeen": "2026-12-15T14:59:17.213Z"
+      "diskFreeGb": 351.2,
+      "lastSeen": "2026-12-15T15:12:52.013Z"
     },
     {
       "id": "win-dev",
@@ -132,18 +132,18 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 38.4,
-      "lastSeen": "2026-12-15T14:58:54.969Z"
+      "diskFreeGb": 31,
+      "lastSeen": "2026-12-15T15:12:23.509Z"
     }
   ],
   "running": [
     {
-      "id": "landing-b991-fab4218d-b",
+      "id": "landing-b991-fab4218d-c",
       "project": "tinytour",
       "machine": "i5-hub"
     },
     {
-      "id": "release-units-359b26d0-b",
+      "id": "live-v0.67.0-p1-gpu-2",
       "project": "tinytour",
       "machine": "p1-gpu-2"
     },
@@ -154,12 +154,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "live-v0.67.0-p1-gpu-2",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with release-units-359b26d0-b; other machines will not take it"
-    },
     {
       "id": "gate-068-359b26d0-rest-kickr",
       "project": "tinytour",
