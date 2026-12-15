@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T03:34:30.224Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 1 running, 5 queued",
+  "generatedAt": "2026-12-15T03:38:51.602Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "workflow-005-3be2a6ba-i5",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 33,
-      "lastSeen": "2026-12-15T03:34:27.111Z"
+      "lastSeen": "2026-12-15T03:38:47.746Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 142.5,
-      "lastSeen": "2026-12-15T03:34:28.145Z"
+      "lastSeen": "2026-12-15T03:38:48.613Z"
     },
     {
       "id": "p1-gpu-1",
-      "mode": "offline",
-      "currentJobId": "filler-far-near-free-f0db8b4b-b",
-      "activeHeavy": 1,
+      "mode": "full",
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 50.2,
-      "lastSeen": "2026-12-15T03:30:40.365Z"
+      "diskFreeGb": 54.8,
+      "lastSeen": "2026-12-15T03:38:33.805Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "workflow-1203-f1f32e33",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 372.9,
-      "lastSeen": "2026-12-15T03:34:00.768Z"
+      "lastSeen": "2026-12-15T03:38:31.415Z"
     },
     {
       "id": "win-dev",
@@ -132,11 +132,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 50.4,
-      "lastSeen": "2026-12-15T03:34:02.446Z"
+      "diskFreeGb": 50.3,
+      "lastSeen": "2026-12-15T03:38:32.932Z"
     }
   ],
   "running": [
+    {
+      "id": "workflow-005-3be2a6ba-i5",
+      "project": "peloton",
+      "machine": "i5-hub"
+    },
     {
       "id": "landing-b1123-ceca84b8",
       "project": "tinytour",
@@ -144,12 +149,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "workflow-005-3be2a6ba",
-      "project": "peloton",
-      "target": "p1-gpu-1",
-      "reason": "Target machine \"p1-gpu-1\" is offline"
-    },
     {
       "id": "landing-b739-0ad93788",
       "project": "tinytour",
