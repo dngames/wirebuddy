@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T00:28:20.710Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 5 queued",
+  "generatedAt": "2026-12-15T00:33:38.497Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "workflow-mixed-cd94bada",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.5,
-      "lastSeen": "2026-12-15T00:28:05.983Z"
+      "lastSeen": "2026-12-15T00:33:25.386Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 143.9,
-      "lastSeen": "2026-12-15T00:28:16.622Z"
+      "lastSeen": "2026-12-15T00:33:37.185Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 55.7,
-      "lastSeen": "2026-12-15T00:28:08.166Z"
+      "lastSeen": "2026-12-15T00:33:31.521Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "workflow-1048-cd94bada",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 373,
-      "lastSeen": "2026-12-15T00:27:51.553Z"
+      "diskFreeGb": 372.3,
+      "lastSeen": "2026-12-15T00:33:11.309Z"
     },
     {
       "id": "win-dev",
@@ -119,6 +119,7 @@
         "wireshark",
         "pcap-capture",
         "gatekeeper",
+        "local-llm",
         "release-qualification-v1",
         "release-qualification-v1-node-v22.23.5-win32-x64"
       ],
@@ -132,7 +133,7 @@
         "nvidia"
       ],
       "diskFreeGb": 50.8,
-      "lastSeen": "2026-12-15T00:28:19.664Z"
+      "lastSeen": "2026-12-15T00:33:27.967Z"
     }
   ],
   "running": [
@@ -143,12 +144,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "filler-routes-vale-coast-f0db8b4b-b",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "waiting for a free slot"
-    },
     {
       "id": "gate-066-0864167b-rest-kickr",
       "project": "tinytour",
@@ -176,12 +171,12 @@
   ],
   "groups": [],
   "hub": {
-    "commit": "928314aff7fd583f98e74f1d3f74168f5516e172",
+    "commit": "2c5c570857f99b50ee1774441716f1b08e648d7c",
     "lastGood": "928314aff7fd583f98e74f1d3f74168f5516e172",
     "lastUpdate": {
-      "from": "863e87ae0ef5cfd79a333c6ba7865312e795a335",
-      "to": "928314aff7fd583f98e74f1d3f74168f5516e172",
-      "atMs": 1797292196138
+      "from": "928314aff7fd583f98e74f1d3f74168f5516e172",
+      "to": "2c5c570857f99b50ee1774441716f1b08e648d7c",
+      "atMs": 1797294712470
     },
     "pendingUpdate": null
   }
