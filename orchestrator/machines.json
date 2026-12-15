@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T03:01:55.966Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 4 queued",
+  "generatedAt": "2026-12-15T03:09:36.473Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 5 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 33,
-      "lastSeen": "2026-12-15T03:01:40.665Z"
+      "lastSeen": "2026-12-15T03:09:11.811Z"
     },
     {
       "id": "kickr",
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 143.3,
-      "lastSeen": "2026-12-15T03:01:54.798Z"
+      "lastSeen": "2026-12-15T03:09:35.630Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "workflow-gate-6faf22ef",
+      "currentJobId": "workflow-005-11003b17",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 55.2,
-      "lastSeen": "2026-12-15T03:01:53.432Z"
+      "lastSeen": "2026-12-15T03:09:29.528Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 372.9,
-      "lastSeen": "2026-12-15T03:01:53.171Z"
+      "lastSeen": "2026-12-15T03:09:32.041Z"
     },
     {
       "id": "win-dev",
@@ -133,15 +133,10 @@
         "nvidia"
       ],
       "diskFreeGb": 50.4,
-      "lastSeen": "2026-12-15T03:01:40.400Z"
+      "lastSeen": "2026-12-15T03:09:17.553Z"
     }
   ],
   "running": [
-    {
-      "id": "workflow-gate-6faf22ef",
-      "project": "peloton",
-      "machine": "p1-gpu-1"
-    },
     {
       "id": "landing-b1123-ceca84b8",
       "project": "tinytour",
@@ -149,6 +144,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "workflow-1197-090d1ae6-clean",
+      "project": "peloton",
+      "target": "i5-hub",
+      "reason": "waiting for a free slot"
+    },
     {
       "id": "landing-b739-0ad93788",
       "project": "tinytour",
@@ -176,12 +177,12 @@
   ],
   "groups": [],
   "hub": {
-    "commit": "aa6929ce46b11b0e76fe64f7bf11dcdad346bf6a",
+    "commit": "6faf22ef70035c932a3b3dd109b9bc9a63b62198",
     "lastGood": "aa6929ce46b11b0e76fe64f7bf11dcdad346bf6a",
     "lastUpdate": {
-      "from": "127c41ba66267835a1064aa0d8613fd4e6cdc620",
-      "to": "aa6929ce46b11b0e76fe64f7bf11dcdad346bf6a",
-      "atMs": 1797302191661
+      "from": "aa6929ce46b11b0e76fe64f7bf11dcdad346bf6a",
+      "to": "6faf22ef70035c932a3b3dd109b9bc9a63b62198",
+      "atMs": 1797304052787
     },
     "pendingUpdate": null
   }
