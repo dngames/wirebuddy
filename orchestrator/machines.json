@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T14:34:13.828Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-15T14:45:58.926Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-15T14:33:47.239Z"
+      "lastSeen": "2026-12-15T14:45:48.595Z"
     },
     {
       "id": "kickr",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 140.5,
-      "lastSeen": "2026-12-15T14:34:11.587Z"
+      "diskFreeGb": 140.4,
+      "lastSeen": "2026-12-15T14:45:57.694Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-far-near-free-f0db8b4b-d",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 62.6,
-      "lastSeen": "2026-12-15T14:33:47.350Z"
+      "diskFreeGb": 54.6,
+      "lastSeen": "2026-12-15T14:45:54.316Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 351.4,
-      "lastSeen": "2026-12-15T14:34:11.517Z"
+      "diskFreeGb": 351.3,
+      "lastSeen": "2026-12-15T14:45:56.553Z"
     },
     {
       "id": "win-dev",
@@ -132,11 +132,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 25.5,
-      "lastSeen": "2026-12-15T14:34:12.594Z"
+      "diskFreeGb": 22.8,
+      "lastSeen": "2026-12-15T14:45:34.735Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-far-near-free-f0db8b4b-d",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "release-units-359b26d0-b",
       "project": "tinytour",
@@ -149,6 +154,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "live-v0.67.0-p1-gpu-2",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with release-units-359b26d0-b; other machines will not take it"
+    },
     {
       "id": "gate-068-359b26d0-rest-kickr",
       "project": "tinytour",
