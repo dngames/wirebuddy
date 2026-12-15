@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T14:45:58.926Z",
+  "generatedAt": "2026-12-15T14:59:17.352Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "landing-b991-fab4218d-b",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-15T14:45:48.595Z"
+      "lastSeen": "2026-12-15T14:59:15.802Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 140.4,
-      "lastSeen": "2026-12-15T14:45:57.694Z"
+      "lastSeen": "2026-12-15T14:59:15.084Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-far-near-free-f0db8b4b-d",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54.6,
-      "lastSeen": "2026-12-15T14:45:54.316Z"
+      "diskFreeGb": 62.4,
+      "lastSeen": "2026-12-15T14:58:50.369Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 351.3,
-      "lastSeen": "2026-12-15T14:45:56.553Z"
+      "lastSeen": "2026-12-15T14:59:17.213Z"
     },
     {
       "id": "win-dev",
@@ -132,15 +132,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 22.8,
-      "lastSeen": "2026-12-15T14:45:34.735Z"
+      "diskFreeGb": 38.4,
+      "lastSeen": "2026-12-15T14:58:54.969Z"
     }
   ],
   "running": [
     {
-      "id": "filler-far-near-free-f0db8b4b-d",
+      "id": "landing-b991-fab4218d-b",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
+      "machine": "i5-hub"
     },
     {
       "id": "release-units-359b26d0-b",
