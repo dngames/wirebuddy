@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T20:18:50.131Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 1 queued",
+  "generatedAt": "2026-12-15T20:29:06.848Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 30.1,
-      "lastSeen": "2026-12-15T20:18:40.599Z"
+      "lastSeen": "2026-12-15T20:28:43.065Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 145.2,
-      "lastSeen": "2026-12-15T20:18:44.658Z"
+      "lastSeen": "2026-12-15T20:28:46.228Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 62.3,
-      "lastSeen": "2026-12-15T20:18:20.581Z"
+      "lastSeen": "2026-12-15T20:28:52.210Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-far-near-scripted-f0db8b4b-g",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 353.8,
-      "lastSeen": "2026-12-15T20:18:29.245Z"
+      "diskFreeGb": 346.4,
+      "lastSeen": "2026-12-15T20:29:05.417Z"
     },
     {
       "id": "win-dev",
@@ -133,11 +133,23 @@
         "nvidia"
       ],
       "diskFreeGb": 36.8,
-      "lastSeen": "2026-12-15T20:18:26.797Z"
+      "lastSeen": "2026-12-15T20:28:58.444Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "filler-far-near-scripted-f0db8b4b-g",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    }
+  ],
   "waiting": [
+    {
+      "id": "filler-pops-rtx500-f0db8b4b-m",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "waiting for a free slot"
+    },
     {
       "id": "b1125-sea-stutter-gpu-8cfd8168",
       "project": "tinytour",
