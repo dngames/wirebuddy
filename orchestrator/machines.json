@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T08:33:19.006Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 5 queued",
+  "generatedAt": "2026-12-15T08:46:36.297Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.5,
-      "lastSeen": "2026-12-15T08:33:08.264Z"
+      "lastSeen": "2026-12-15T08:46:24.598Z"
     },
     {
       "id": "kickr",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 140.1,
-      "lastSeen": "2026-12-15T08:33:17.095Z"
+      "diskFreeGb": 139.9,
+      "lastSeen": "2026-12-15T08:46:34.049Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 63.3,
-      "lastSeen": "2026-12-15T08:33:08.171Z"
+      "lastSeen": "2026-12-15T08:46:32.983Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 372.2,
-      "lastSeen": "2026-12-15T08:32:53.730Z"
+      "lastSeen": "2026-12-15T08:46:24.886Z"
     },
     {
       "id": "win-dev",
@@ -132,8 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 40.2,
-      "lastSeen": "2026-12-15T08:32:55.279Z"
+      "diskFreeGb": 47.8,
+      "lastSeen": "2026-12-15T08:46:26.575Z"
     }
   ],
   "running": [
@@ -144,24 +144,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "workflow-mixed-86bb2fdc-linux",
-      "project": "peloton",
-      "target": "p1-gpu-2",
-      "reason": "waiting for a free slot"
-    },
-    {
-      "id": "workflow-supplement-86bb2fdc",
-      "project": "peloton",
-      "target": "p1-gpu-2",
-      "reason": "waiting for a free slot"
-    },
-    {
-      "id": "workflow-gate-86bb2fdc",
-      "project": "peloton",
-      "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
-    },
     {
       "id": "release-units-252bc650",
       "project": "tinytour",
