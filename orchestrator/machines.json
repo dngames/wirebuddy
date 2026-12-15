@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T10:28:43.563Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
+  "generatedAt": "2026-12-15T10:38:56.404Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "release-units-f860596d-b",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-15T10:28:42.973Z"
+      "lastSeen": "2026-12-15T10:38:51.675Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 140.8,
-      "lastSeen": "2026-12-15T10:28:42.362Z"
+      "lastSeen": "2026-12-15T10:38:52.958Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vw-coast-f0db8b4b-c",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,13 +79,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 63,
-      "lastSeen": "2026-12-15T10:28:27.195Z"
+      "diskFreeGb": 55.9,
+      "lastSeen": "2026-12-15T10:38:53.813Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "live-v0.66.0-p1-gpu-2",
+      "currentJobId": "workflow-1042-overlap-32cd1f42",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 351.3,
-      "lastSeen": "2026-12-15T10:28:40.689Z"
+      "diskFreeGb": 359.6,
+      "lastSeen": "2026-12-15T10:38:51.657Z"
     },
     {
       "id": "win-dev",
@@ -132,34 +132,28 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 46.5,
-      "lastSeen": "2026-12-15T10:28:42.435Z"
+      "diskFreeGb": 46.4,
+      "lastSeen": "2026-12-15T10:38:53.333Z"
     }
   ],
   "running": [
     {
-      "id": "release-units-f860596d-b",
+      "id": "filler-routes-vw-coast-f0db8b4b-c",
       "project": "tinytour",
-      "machine": "i5-hub"
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "workflow-1042-overlap-32cd1f42",
+      "project": "peloton",
+      "machine": "p1-gpu-2"
     },
     {
       "id": "gate-067-f860596d-costly-kickr",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "live-v0.66.0-p1-gpu-2",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
     }
   ],
   "waiting": [
-    {
-      "id": "workflow-supplement-d5162895",
-      "project": "peloton",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with live-v0.66.0-p1-gpu-2; other machines will not take it"
-    },
     {
       "id": "gate-067-f860596d-rest-kickr",
       "project": "tinytour",
