@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T22:22:14.552Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
+  "generatedAt": "2026-12-15T22:32:24.407Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 30.1,
-      "lastSeen": "2026-12-15T22:21:58.231Z"
+      "lastSeen": "2026-12-15T22:32:02.085Z"
     },
     {
       "id": "kickr",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 137.4,
-      "lastSeen": "2026-12-15T22:22:12.401Z"
+      "diskFreeGb": 137.3,
+      "lastSeen": "2026-12-15T22:32:23.543Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-routes-vw-coast-f0db8b4b-f",
+      "currentJobId": "workflow-gate-b9387c9c",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 53.8,
-      "lastSeen": "2026-12-15T22:22:11.695Z"
+      "diskFreeGb": 60.5,
+      "lastSeen": "2026-12-15T22:32:20.694Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 364.3,
-      "lastSeen": "2026-12-15T22:22:13.222Z"
+      "lastSeen": "2026-12-15T22:32:23.258Z"
     },
     {
       "id": "win-dev",
@@ -132,14 +132,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 22.8,
-      "lastSeen": "2026-12-15T22:22:02.187Z"
+      "diskFreeGb": 22.7,
+      "lastSeen": "2026-12-15T22:32:13.394Z"
     }
   ],
   "running": [
     {
-      "id": "filler-routes-vw-coast-f0db8b4b-f",
-      "project": "tinytour",
+      "id": "workflow-gate-b9387c9c",
+      "project": "peloton",
       "machine": "p1-gpu-1"
     },
     {
@@ -154,6 +154,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "workflow-supplement-b9387c9c",
+      "project": "peloton",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with release-units-0bcdf6e9-b; other machines will not take it"
+    },
     {
       "id": "gate-069-0bcdf6e9-rest-kickr",
       "project": "tinytour",
