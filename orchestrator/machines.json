@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T23:24:51.834Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
+  "generatedAt": "2026-12-15T23:35:49.778Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 30.1,
-      "lastSeen": "2026-12-15T23:24:41.224Z"
+      "lastSeen": "2026-12-15T23:35:25.286Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 137.5,
-      "lastSeen": "2026-12-15T23:24:48.566Z"
+      "lastSeen": "2026-12-15T23:35:39.450Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vw-coast-f0db8b4b-g",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 60.3,
-      "lastSeen": "2026-12-15T23:24:50.291Z"
+      "diskFreeGb": 52.6,
+      "lastSeen": "2026-12-15T23:35:47.727Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vale-coast-f0db8b4b-f",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 365.1,
-      "lastSeen": "2026-12-15T23:24:26.231Z"
+      "diskFreeGb": 356.9,
+      "lastSeen": "2026-12-15T23:35:47.683Z"
     },
     {
       "id": "win-dev",
@@ -132,15 +132,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 14.8,
-      "lastSeen": "2026-12-15T23:24:37.418Z"
+      "diskFreeGb": 15.2,
+      "lastSeen": "2026-12-15T23:35:25.601Z"
     }
   ],
   "running": [
     {
-      "id": "gate-069-0bcdf6e9-costly-kickr",
+      "id": "filler-routes-vale-coast-f0db8b4b-f",
       "project": "tinytour",
-      "machine": "kickr"
+      "machine": "p1-gpu-2"
+    },
+    {
+      "id": "filler-routes-vw-coast-f0db8b4b-g",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
@@ -149,12 +154,6 @@
       "project": "tinytour",
       "target": "kickr",
       "reason": "Pinned to kickr, which is busy with gate-069-0bcdf6e9-costly-kickr; other machines will not take it"
-    },
-    {
-      "id": "b1125-sea-stutter-gpu-8cfd8168",
-      "project": "tinytour",
-      "target": "win-dev",
-      "reason": "Target machine \"win-dev\" is in mode \"light\""
     }
   ],
   "groups": [],
