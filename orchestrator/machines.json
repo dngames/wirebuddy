@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T13:58:37.565Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-15T14:10:57.163Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-15T13:58:11.034Z"
+      "lastSeen": "2026-12-15T14:10:37.791Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 148.2,
-      "lastSeen": "2026-12-15T13:58:10.455Z"
+      "lastSeen": "2026-12-15T14:10:36.524Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b590-paired-a7a74e97",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 62.7,
-      "lastSeen": "2026-12-15T13:58:26.981Z"
+      "diskFreeGb": 54.4,
+      "lastSeen": "2026-12-15T14:10:53.356Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,11 +103,11 @@
         "nvidia"
       ],
       "diskFreeGb": 351.5,
-      "lastSeen": "2026-12-15T13:58:34.793Z"
+      "lastSeen": "2026-12-15T14:10:54.280Z"
     },
     {
       "id": "win-dev",
-      "mode": "paused",
+      "mode": "light",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -132,11 +132,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 29.3,
-      "lastSeen": "2026-12-15T13:58:30.887Z"
+      "diskFreeGb": 18.7,
+      "lastSeen": "2026-12-15T14:10:41.770Z"
     }
   ],
   "running": [
+    {
+      "id": "b590-paired-a7a74e97",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "filler-routes-own-looks-f0db8b4b-d",
       "project": "tinytour",
@@ -148,7 +153,7 @@
       "id": "b1125-sea-stutter-gpu-8cfd8168",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Target machine \"win-dev\" is in mode \"paused\""
+      "reason": "Target machine \"win-dev\" is in mode \"light\""
     }
   ],
   "groups": [],
