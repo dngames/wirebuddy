@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T04:53:52.861Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
+  "generatedAt": "2026-12-15T04:55:38.075Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -26,8 +26,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 33,
-      "lastSeen": "2026-12-15T04:53:50.186Z"
+      "diskFreeGb": 32.1,
+      "lastSeen": "2026-12-15T04:55:35.398Z"
     },
     {
       "id": "kickr",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 142.4,
-      "lastSeen": "2026-12-15T04:53:50.568Z"
+      "diskFreeGb": 142.3,
+      "lastSeen": "2026-12-15T04:55:35.771Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 54.4,
-      "lastSeen": "2026-12-15T04:53:38.606Z"
+      "lastSeen": "2026-12-15T04:55:26.450Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "workflow-005-ba77eb79",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 372.9,
-      "lastSeen": "2026-12-15T04:53:51.914Z"
+      "lastSeen": "2026-12-15T04:55:33.934Z"
     },
     {
       "id": "win-dev",
@@ -133,15 +133,10 @@
         "nvidia"
       ],
       "diskFreeGb": 49.2,
-      "lastSeen": "2026-12-15T04:53:23.462Z"
+      "lastSeen": "2026-12-15T04:55:30.754Z"
     }
   ],
   "running": [
-    {
-      "id": "workflow-005-ba77eb79",
-      "project": "peloton",
-      "machine": "p1-gpu-2"
-    },
     {
       "id": "workflow-gate-d6e60114",
       "project": "peloton",
@@ -175,12 +170,12 @@
   ],
   "groups": [],
   "hub": {
-    "commit": "1d4d570bdff9aab41e0c2ffee8a18664340a9c0c",
+    "commit": "0edef80b85daa803081e8333ad165d6abad84724",
     "lastGood": "1d4d570bdff9aab41e0c2ffee8a18664340a9c0c",
     "lastUpdate": {
-      "from": "6faf22ef70035c932a3b3dd109b9bc9a63b62198",
-      "to": "1d4d570bdff9aab41e0c2ffee8a18664340a9c0c",
-      "atMs": 1797308320247
+      "from": "1d4d570bdff9aab41e0c2ffee8a18664340a9c0c",
+      "to": "0edef80b85daa803081e8333ad165d6abad84724",
+      "atMs": 1797310465812
     },
     "pendingUpdate": null
   }
