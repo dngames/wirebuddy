@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T14:10:57.163Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-15T14:21:22.978Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-15T14:10:37.791Z"
+      "lastSeen": "2026-12-15T14:21:18.294Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-pops-rtx500-f0db8b4b-k",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 148.2,
-      "lastSeen": "2026-12-15T14:10:36.524Z"
+      "diskFreeGb": 139.6,
+      "lastSeen": "2026-12-15T14:20:59.413Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 54.4,
-      "lastSeen": "2026-12-15T14:10:53.356Z"
+      "lastSeen": "2026-12-15T14:21:19.360Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-routes-own-looks-f0db8b4b-d",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 351.5,
-      "lastSeen": "2026-12-15T14:10:54.280Z"
+      "diskFreeGb": 359,
+      "lastSeen": "2026-12-15T14:21:02.755Z"
     },
     {
       "id": "win-dev",
@@ -132,8 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 18.7,
-      "lastSeen": "2026-12-15T14:10:41.770Z"
+      "diskFreeGb": 17.7,
+      "lastSeen": "2026-12-15T14:20:59.013Z"
     }
   ],
   "running": [
@@ -141,11 +141,6 @@
       "id": "b590-paired-a7a74e97",
       "project": "tinytour",
       "machine": "p1-gpu-1"
-    },
-    {
-      "id": "filler-routes-own-looks-f0db8b4b-d",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
     }
   ],
   "waiting": [
