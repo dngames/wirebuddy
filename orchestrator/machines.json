@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T00:07:18.080Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 4 queued",
+  "generatedAt": "2026-12-15T00:17:58.651Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "workflow-1042-0df86a66",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -26,8 +26,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-15T00:07:05.534Z"
+      "diskFreeGb": 32.5,
+      "lastSeen": "2026-12-15T00:17:28.729Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 143.9,
-      "lastSeen": "2026-12-15T00:07:13.397Z"
+      "lastSeen": "2026-12-15T00:17:54.305Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "workflow-gate-2c5c5708",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 55.7,
-      "lastSeen": "2026-12-15T00:06:58.868Z"
+      "lastSeen": "2026-12-15T00:17:53.702Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 360,
-      "lastSeen": "2026-12-15T00:06:56.222Z"
+      "lastSeen": "2026-12-15T00:17:35.760Z"
     },
     {
       "id": "win-dev",
@@ -131,11 +131,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 51.1,
-      "lastSeen": "2026-12-15T00:07:06.715Z"
+      "diskFreeGb": 50.9,
+      "lastSeen": "2026-12-15T00:17:47.824Z"
     }
   ],
   "running": [
+    {
+      "id": "workflow-gate-2c5c5708",
+      "project": "peloton",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "gate-066-0864167b-costly-kickr",
       "project": "tinytour",
