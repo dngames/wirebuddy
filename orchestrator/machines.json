@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T20:06:01.570Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-16T20:16:06.144Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34.4,
-      "lastSeen": "2026-12-16T20:05:54.888Z"
+      "lastSeen": "2026-12-16T20:15:57.282Z"
     },
     {
       "id": "kickr",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 148.6,
-      "lastSeen": "2026-12-16T20:05:41.390Z"
+      "diskFreeGb": 150.1,
+      "lastSeen": "2026-12-16T20:15:43.692Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 57.4,
-      "lastSeen": "2026-12-16T20:05:51.427Z"
+      "lastSeen": "2026-12-16T20:15:53.122Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-routes-own-looks-f0db8b4b-k",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,14 +102,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 364.2,
-      "lastSeen": "2026-12-16T20:05:57.950Z"
+      "diskFreeGb": 371.7,
+      "lastSeen": "2026-12-16T20:15:46.217Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "filler-routes-vw-file-f0db8b4b-g",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,22 +132,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 283.6,
-      "lastSeen": "2026-12-16T20:06:00.870Z"
+      "diskFreeGb": 283.9,
+      "lastSeen": "2026-12-16T20:15:50.518Z"
     }
   ],
-  "running": [
-    {
-      "id": "filler-routes-vw-file-f0db8b4b-g",
-      "project": "tinytour",
-      "machine": "win-dev"
-    },
-    {
-      "id": "filler-routes-own-looks-f0db8b4b-k",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    }
-  ],
+  "running": [],
   "waiting": [],
   "groups": [],
   "hub": {
