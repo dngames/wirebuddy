@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T07:51:09.359Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
+  "generatedAt": "2026-12-16T08:01:41.497Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 6 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2026-12-16T07:50:50.449Z"
+      "lastSeen": "2026-12-16T08:01:23.520Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 136.4,
-      "lastSeen": "2026-12-16T07:51:05.343Z"
+      "lastSeen": "2026-12-16T08:01:41.209Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 48.5,
-      "lastSeen": "2026-12-16T07:51:07.564Z"
+      "diskFreeGb": 47.7,
+      "lastSeen": "2026-12-16T08:01:38.885Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 364.1,
-      "lastSeen": "2026-12-16T07:51:05.254Z"
+      "diskFreeGb": 364,
+      "lastSeen": "2026-12-16T08:01:40.303Z"
     },
     {
       "id": "win-dev",
@@ -134,7 +134,7 @@
       ],
       "diskFreeGb": 0.8,
       "lowDisk": true,
-      "lastSeen": "2026-12-16T07:51:08.449Z"
+      "lastSeen": "2026-12-16T08:01:12.864Z"
     }
   ],
   "running": [
@@ -155,6 +155,24 @@
     }
   ],
   "waiting": [
+    {
+      "id": "workflow-supplement-4-e5238d57",
+      "project": "peloton",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with release-units-df5cbbae-b; other machines will not take it"
+    },
+    {
+      "id": "workflow-mixed-e5238d57",
+      "project": "peloton",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with gate-070-df5cbbae-rest-p1; other machines will not take it"
+    },
+    {
+      "id": "workflow-gate-e5238d57",
+      "project": "peloton",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with gate-070-df5cbbae-rest-p1; other machines will not take it"
+    },
     {
       "id": "workflow-capacity-win16-3cab873e",
       "project": "peloton",
