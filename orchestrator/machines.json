@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T21:25:22.060Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
+  "generatedAt": "2026-12-16T21:35:28.505Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34.4,
-      "lastSeen": "2026-12-16T21:25:19.281Z"
+      "lastSeen": "2026-12-16T21:35:25.486Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 150.1,
-      "lastSeen": "2026-12-16T21:25:01.892Z"
+      "lastSeen": "2026-12-16T21:35:04.939Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,13 +79,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 52.2,
-      "lastSeen": "2026-12-16T21:25:21.551Z"
+      "diskFreeGb": 51.5,
+      "lastSeen": "2026-12-16T21:35:27.638Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "release-units-3b649cfd-b",
+      "currentJobId": "b1130-bay-gaps-gpu-b586c8a0",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 364,
-      "lastSeen": "2026-12-16T21:25:19.163Z"
+      "diskFreeGb": 363.2,
+      "lastSeen": "2026-12-16T21:34:58.167Z"
     },
     {
       "id": "win-dev",
@@ -133,7 +133,7 @@
         "nvidia"
       ],
       "diskFreeGb": 250.9,
-      "lastSeen": "2026-12-16T21:25:18.021Z"
+      "lastSeen": "2026-12-16T21:35:24.249Z"
     }
   ],
   "running": [
@@ -148,29 +148,12 @@
       "machine": "i5-hub"
     },
     {
-      "id": "release-units-3b649cfd-b",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
-    {
       "id": "gate-071-3b649cfd-rest-p1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
-    {
-      "id": "b1254-v071-ownroute-p1-gpu-2",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with release-units-3b649cfd-b; other machines will not take it"
-    },
-    {
-      "id": "b1130-bay-gaps-gpu-b586c8a0",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with release-units-3b649cfd-b; other machines will not take it"
-    },
     {
       "id": "gate-071-3b649cfd-costly-kickr",
       "project": "tinytour",
