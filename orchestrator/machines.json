@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T20:47:30.274Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-16T21:03:53.175Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "landing-b754-23ee9dce",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34.4,
-      "lastSeen": "2026-12-16T20:47:03.826Z"
+      "lastSeen": "2026-12-16T21:03:52.104Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 150.1,
-      "lastSeen": "2026-12-16T20:47:19.042Z"
+      "lastSeen": "2026-12-16T21:03:52.299Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 48.7,
-      "lastSeen": "2026-12-16T20:47:26.877Z"
+      "diskFreeGb": 52.2,
+      "lastSeen": "2026-12-16T21:03:48.517Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,13 +103,13 @@
         "nvidia"
       ],
       "diskFreeGb": 364,
-      "lastSeen": "2026-12-16T20:47:29.037Z"
+      "lastSeen": "2026-12-16T21:03:49.052Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "realook3d-v071-windev",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,11 +132,21 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 283.9,
-      "lastSeen": "2026-12-16T20:47:25.068Z"
+      "diskFreeGb": 251.8,
+      "lastSeen": "2026-12-16T21:03:51.099Z"
     }
   ],
   "running": [
+    {
+      "id": "landing-b754-23ee9dce",
+      "project": "tinytour",
+      "machine": "i5-hub"
+    },
+    {
+      "id": "realook3d-v071-windev",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
     {
       "id": "release-units-3b649cfd-b",
       "project": "tinytour",
@@ -149,6 +159,18 @@
     }
   ],
   "waiting": [
+    {
+      "id": "gate-071-3b649cfd-costly-windev",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Pinned to win-dev, which is busy with realook3d-v071-windev; other machines will not take it"
+    },
+    {
+      "id": "b1130-bay-gaps-gpu-b586c8a0",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with release-units-3b649cfd-b; other machines will not take it"
+    },
     {
       "id": "gate-071-3b649cfd-costly-kickr",
       "project": "tinytour",
