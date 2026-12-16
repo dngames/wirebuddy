@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T17:33:40.174Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 0 queued",
+  "generatedAt": "2026-12-16T17:41:59.293Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2026-12-16T17:33:11.783Z"
+      "lastSeen": "2026-12-16T17:41:38.500Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 148.1,
-      "lastSeen": "2026-12-16T17:33:11.176Z"
+      "lastSeen": "2026-12-16T17:41:57.536Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "chain-gate-3d1b0f0fd4",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 57.4,
-      "lastSeen": "2026-12-16T17:33:38.462Z"
+      "lastSeen": "2026-12-16T17:41:47.874Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 359.4,
-      "lastSeen": "2026-12-16T17:33:20.591Z"
+      "lastSeen": "2026-12-16T17:41:41.102Z"
     },
     {
       "id": "win-dev",
@@ -132,26 +132,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 284.3,
-      "lastSeen": "2026-12-16T17:33:36.015Z"
+      "diskFreeGb": 284.2,
+      "lastSeen": "2026-12-16T17:41:51.492Z"
     }
   ],
-  "running": [
-    {
-      "id": "chain-gate-3d1b0f0fd4",
-      "project": "peloton",
-      "machine": "p1-gpu-1"
-    }
-  ],
+  "running": [],
   "waiting": [],
   "groups": [],
   "hub": {
-    "commit": "bdb25f7dc0ef0626bff7fb1b1640311bb89a0848",
+    "commit": "3d1b0f0fd420d7582b712bd5ec7b7dd86908bf73",
     "lastGood": "bdb25f7dc0ef0626bff7fb1b1640311bb89a0848",
     "lastUpdate": {
-      "from": "700f823ce10f03a496e15e44c5c6a79a03b76c62",
-      "to": "bdb25f7dc0ef0626bff7fb1b1640311bb89a0848",
-      "atMs": 1797437367806
+      "from": "bdb25f7dc0ef0626bff7fb1b1640311bb89a0848",
+      "to": "3d1b0f0fd420d7582b712bd5ec7b7dd86908bf73",
+      "atMs": 1797442842919
     },
     "pendingUpdate": null
   }
