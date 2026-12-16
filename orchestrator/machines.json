@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T13:42:58.220Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 1 queued",
+  "generatedAt": "2026-12-16T13:55:39.973Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2026-12-16T13:42:49.035Z"
+      "lastSeen": "2026-12-16T13:55:15.384Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 140.5,
-      "lastSeen": "2026-12-16T13:42:56.907Z"
+      "lastSeen": "2026-12-16T13:55:37.301Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,13 +79,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 47.5,
-      "lastSeen": "2026-12-16T13:42:56.428Z"
+      "diskFreeGb": 47.4,
+      "lastSeen": "2026-12-16T13:55:37.182Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "live-v0.70.0-p1-gpu-2",
+      "currentJobId": "release-units-09e6a25f-b",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 351.3,
-      "lastSeen": "2026-12-16T13:42:57.350Z"
+      "diskFreeGb": 351.8,
+      "lastSeen": "2026-12-16T13:55:35.276Z"
     },
     {
       "id": "win-dev",
@@ -132,8 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 283.9,
-      "lastSeen": "2026-12-16T13:42:56.398Z"
+      "diskFreeGb": 281.6,
+      "lastSeen": "2026-12-16T13:55:39.340Z"
     }
   ],
   "running": [
@@ -141,6 +141,11 @@
       "id": "filler-routes-vw-file-f0db8b4b-e",
       "project": "tinytour",
       "machine": "win-dev"
+    },
+    {
+      "id": "release-units-09e6a25f-b",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
     },
     {
       "id": "gate-071-09e6a25f-rest-p1",
@@ -151,21 +156,9 @@
       "id": "gate-071-09e6a25f-costly-kickr",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "live-v0.70.0-p1-gpu-2",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
     }
   ],
-  "waiting": [
-    {
-      "id": "release-units-09e6a25f-b",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with live-v0.70.0-p1-gpu-2; other machines will not take it"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "70b62011e2f13c5900eb48c65cc92ddd773c0f94",
