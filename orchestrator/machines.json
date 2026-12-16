@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T23:56:19.393Z",
+  "generatedAt": "2026-12-16T00:21:43.853Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
   "machines": [
     {
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 30.1,
-      "lastSeen": "2026-12-15T23:56:00.544Z"
+      "lastSeen": "2026-12-16T00:21:23.496Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 135.5,
-      "lastSeen": "2026-12-15T23:56:14.619Z"
+      "lastSeen": "2026-12-16T00:21:43.236Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59.8,
-      "lastSeen": "2026-12-15T23:55:50.568Z"
+      "lastSeen": "2026-12-16T00:21:13.963Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,14 +102,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 356,
-      "lastSeen": "2026-12-15T23:56:15.830Z"
+      "diskFreeGb": 355,
+      "lastSeen": "2026-12-16T00:21:42.167Z"
     },
     {
       "id": "win-dev",
-      "mode": "light",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "mode": "full",
+      "currentJobId": "b1125-sea-stutter-gpu-8cfd8168",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,8 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 14.9,
-      "lastSeen": "2026-12-15T23:56:01.991Z"
+      "diskFreeGb": 10.5,
+      "lastSeen": "2026-12-16T00:21:40.469Z"
     }
   ],
   "running": [
