@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T16:34:54.822Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-16T16:44:57.699Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2026-12-16T16:34:32.286Z"
+      "lastSeen": "2026-12-16T16:44:33.957Z"
     },
     {
       "id": "kickr",
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 148.1,
-      "lastSeen": "2026-12-16T16:34:31.937Z"
+      "lastSeen": "2026-12-16T16:44:33.491Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "realook3d-v070-p1",
+      "currentJobId": "realook3d-v071-p1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 49,
-      "lastSeen": "2026-12-16T16:34:52.749Z"
+      "lastSeen": "2026-12-16T16:44:53.978Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 359.4,
-      "lastSeen": "2026-12-16T16:34:41.662Z"
+      "lastSeen": "2026-12-16T16:44:43.067Z"
     },
     {
       "id": "win-dev",
@@ -133,24 +133,17 @@
         "nvidia"
       ],
       "diskFreeGb": 284.3,
-      "lastSeen": "2026-12-16T16:34:26.770Z"
+      "lastSeen": "2026-12-16T16:44:29.120Z"
     }
   ],
   "running": [
     {
-      "id": "realook3d-v070-p1",
+      "id": "realook3d-v071-p1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     }
   ],
-  "waiting": [
-    {
-      "id": "realook3d-v071-p1",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with realook3d-v070-p1; other machines will not take it"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "bdb25f7dc0ef0626bff7fb1b1640311bb89a0848",
