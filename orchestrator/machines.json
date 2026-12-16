@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:54:59.027Z",
+  "generatedAt": "2026-12-16T22:05:22.877Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
   "machines": [
     {
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34.4,
-      "lastSeen": "2026-12-16T21:54:58.759Z"
+      "lastSeen": "2026-12-16T22:05:18.794Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 150.1,
-      "lastSeen": "2026-12-16T21:54:33.618Z"
+      "lastSeen": "2026-12-16T22:05:19.099Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "gate-071-3b649cfd-rest-p1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 49.1,
-      "lastSeen": "2026-12-16T21:54:55.384Z"
+      "diskFreeGb": 61.1,
+      "lastSeen": "2026-12-16T22:05:17.450Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1254-v071-ownroute-p1-gpu-2d",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 371.6,
-      "lastSeen": "2026-12-16T21:54:42.240Z"
+      "diskFreeGb": 363,
+      "lastSeen": "2026-12-16T22:05:22.329Z"
     },
     {
       "id": "win-dev",
@@ -132,11 +132,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 250.5,
-      "lastSeen": "2026-12-16T21:54:56.733Z"
+      "diskFreeGb": 243.7,
+      "lastSeen": "2026-12-16T22:05:18.683Z"
     }
   ],
   "running": [
+    {
+      "id": "b1254-v071-ownroute-p1-gpu-2d",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
     {
       "id": "gate-071-3b649cfd-costly-windev",
       "project": "tinytour",
@@ -146,11 +151,6 @@
       "id": "landing-b754-23ee9dce",
       "project": "tinytour",
       "machine": "i5-hub"
-    },
-    {
-      "id": "gate-071-3b649cfd-rest-p1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
