@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T15:58:30.214Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
+  "generatedAt": "2026-12-16T16:02:59.445Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,11 +27,11 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2026-12-16T15:58:00.709Z"
+      "lastSeen": "2026-12-16T16:02:38.344Z"
     },
     {
       "id": "kickr",
-      "mode": "full",
+      "mode": "light",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 148.1,
-      "lastSeen": "2026-12-16T15:58:03.202Z"
+      "lastSeen": "2026-12-16T16:02:38.289Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 57.4,
-      "lastSeen": "2026-12-16T15:58:27.039Z"
+      "lastSeen": "2026-12-16T16:02:57.854Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 352,
-      "lastSeen": "2026-12-16T15:58:25.788Z"
+      "diskFreeGb": 351.9,
+      "lastSeen": "2026-12-16T16:02:56.143Z"
     },
     {
       "id": "win-dev",
@@ -133,7 +133,7 @@
         "nvidia"
       ],
       "diskFreeGb": 284.5,
-      "lastSeen": "2026-12-16T15:58:05.807Z"
+      "lastSeen": "2026-12-16T16:02:49.548Z"
     }
   ],
   "running": [
@@ -153,7 +153,20 @@
       "machine": "p1-gpu-2"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "realook3c-v071-p1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with graph-gate-bdb25f7dc0; other machines will not take it"
+    },
+    {
+      "id": "realook3c-v070-p1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with graph-gate-bdb25f7dc0; other machines will not take it"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "700f823ce10f03a496e15e44c5c6a79a03b76c62",
