@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T15:35:20.988Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-16T15:47:49.463Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2026-12-16T15:35:16.386Z"
+      "lastSeen": "2026-12-16T15:47:23.689Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "graph-gate-a0cacf94df",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 148.1,
-      "lastSeen": "2026-12-16T15:34:53.067Z"
+      "lastSeen": "2026-12-16T15:47:47.578Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-routes-vale-mountain-f0db8b4b-k",
+      "currentJobId": "realook3b-v070-p1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 50.2,
-      "lastSeen": "2026-12-16T15:35:16.666Z"
+      "diskFreeGb": 49.1,
+      "lastSeen": "2026-12-16T15:47:47.121Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 351.9,
-      "lastSeen": "2026-12-16T15:35:20.693Z"
+      "lastSeen": "2026-12-16T15:47:45.831Z"
     },
     {
       "id": "win-dev",
@@ -132,13 +132,18 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 284.5,
-      "lastSeen": "2026-12-16T15:35:18.435Z"
+      "diskFreeGb": 279.5,
+      "lastSeen": "2026-12-16T15:47:23.788Z"
     }
   ],
   "running": [
     {
-      "id": "filler-routes-vale-mountain-f0db8b4b-k",
+      "id": "graph-gate-a0cacf94df",
+      "project": "peloton",
+      "machine": "kickr"
+    },
+    {
+      "id": "realook3b-v070-p1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     },
@@ -148,7 +153,14 @@
       "machine": "p1-gpu-2"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "realook3b-v071-p1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with realook3b-v070-p1; other machines will not take it"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "700f823ce10f03a496e15e44c5c6a79a03b76c62",
