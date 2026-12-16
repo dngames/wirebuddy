@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T01:54:52.605Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-16T02:13:15.996Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 30.1,
-      "lastSeen": "2026-12-16T01:54:42.104Z"
+      "lastSeen": "2026-12-16T02:12:54.370Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 144.7,
-      "lastSeen": "2026-12-16T01:54:49.993Z"
+      "lastSeen": "2026-12-16T02:12:54.478Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "gate-069-0bcdf6e9-rest-p1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,13 +79,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 59.2,
-      "lastSeen": "2026-12-16T01:54:43.519Z"
+      "diskFreeGb": 49.5,
+      "lastSeen": "2026-12-16T02:13:13.935Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-far-near-scripted-f0db8b4b-h",
+      "currentJobId": "filler-routes-own-looks-f0db8b4b-g",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 350.7,
-      "lastSeen": "2026-12-16T01:54:52.166Z"
+      "diskFreeGb": 351.2,
+      "lastSeen": "2026-12-16T02:13:15.749Z"
     },
     {
       "id": "win-dev",
@@ -132,20 +132,25 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 18.8,
-      "lastSeen": "2026-12-16T01:54:47.540Z"
+      "diskFreeGb": 15.3,
+      "lastSeen": "2026-12-16T02:13:13.607Z"
     }
   ],
   "running": [
     {
+      "id": "filler-routes-own-looks-f0db8b4b-g",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
+    {
+      "id": "gate-069-0bcdf6e9-rest-p1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
       "id": "filler-routes-vale-sea-f0db8b4b-b",
       "project": "tinytour",
       "machine": "win-dev"
-    },
-    {
-      "id": "filler-far-near-scripted-f0db8b4b-h",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
     }
   ],
   "waiting": [],
