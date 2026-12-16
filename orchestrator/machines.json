@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T05:18:09.096Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 0 queued",
+  "generatedAt": "2026-12-16T05:28:31.142Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2026-12-16T05:17:40.626Z"
+      "lastSeen": "2026-12-16T05:28:13.344Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 144.6,
-      "lastSeen": "2026-12-16T05:17:49.536Z"
+      "lastSeen": "2026-12-16T05:28:21.316Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 58.3,
-      "lastSeen": "2026-12-16T05:17:49.127Z"
+      "lastSeen": "2026-12-16T05:28:21.235Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,14 +102,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 358.7,
-      "lastSeen": "2026-12-16T05:17:48.996Z"
+      "diskFreeGb": 371.9,
+      "lastSeen": "2026-12-16T05:28:21.255Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "filler-routes-vale-sea-f0db8b4b-c",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,17 +132,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 11.8,
-      "lastSeen": "2026-12-16T05:18:04.269Z"
+      "diskFreeGb": 18.1,
+      "lastSeen": "2026-12-16T05:28:21.876Z"
     }
   ],
-  "running": [
-    {
-      "id": "filler-routes-vale-sea-f0db8b4b-c",
-      "project": "tinytour",
-      "machine": "win-dev"
-    }
-  ],
+  "running": [],
   "waiting": [],
   "groups": [],
   "hub": {
