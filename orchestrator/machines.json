@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T11:34:52.295Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 0 queued",
+  "generatedAt": "2026-12-16T11:45:28.390Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2026-12-16T11:34:48.404Z"
+      "lastSeen": "2026-12-16T11:45:20.504Z"
     },
     {
       "id": "kickr",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 140.6,
-      "lastSeen": "2026-12-16T11:34:49.605Z"
+      "diskFreeGb": 140.5,
+      "lastSeen": "2026-12-16T11:45:25.612Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 48.5,
-      "lastSeen": "2026-12-16T11:34:49.326Z"
+      "diskFreeGb": 48.4,
+      "lastSeen": "2026-12-16T11:45:25.449Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,14 +103,14 @@
         "nvidia"
       ],
       "diskFreeGb": 356.6,
-      "lastSeen": "2026-12-16T11:34:47.450Z"
+      "lastSeen": "2026-12-16T11:45:27.474Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "REL-20261216110118-aa72",
+      "currentJobId": null,
       "activeHeavy": 0,
-      "activeLight": 1,
+      "activeLight": 0,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -133,7 +133,7 @@
         "nvidia"
       ],
       "diskFreeGb": 19.2,
-      "lastSeen": "2026-12-16T11:34:47.635Z"
+      "lastSeen": "2026-12-16T11:45:09.923Z"
     }
   ],
   "running": [
@@ -151,14 +151,16 @@
       "id": "gate-071-68252a3e-costly-kickr",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "REL-20261216110118-aa72",
-      "project": "tinytour",
-      "machine": "win-dev"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "live-v0.70.0-p1-gpu-2",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with release-units-68252a3e-b; other machines will not take it"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "70b62011e2f13c5900eb48c65cc92ddd773c0f94",
