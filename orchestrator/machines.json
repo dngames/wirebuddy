@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T23:01:02.779Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-16T23:11:33.940Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "landing-b754-23ee9dce",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34.4,
-      "lastSeen": "2026-12-16T23:00:59.737Z"
+      "lastSeen": "2026-12-16T23:11:16.614Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 150.3,
-      "lastSeen": "2026-12-16T23:00:44.267Z"
+      "lastSeen": "2026-12-16T23:11:15.697Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 63.2,
-      "lastSeen": "2026-12-16T23:00:43.902Z"
+      "lastSeen": "2026-12-16T23:11:15.251Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,13 +103,13 @@
         "nvidia"
       ],
       "diskFreeGb": 371.6,
-      "lastSeen": "2026-12-16T23:00:44.560Z"
+      "lastSeen": "2026-12-16T23:11:08.724Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "gate-071-3b649cfd-costly-windev",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,29 +132,12 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 248.5,
-      "lastSeen": "2026-12-16T23:01:02.399Z"
+      "diskFreeGb": 256.1,
+      "lastSeen": "2026-12-16T23:11:23.447Z"
     }
   ],
-  "running": [
-    {
-      "id": "gate-071-3b649cfd-costly-windev",
-      "project": "tinytour",
-      "machine": "win-dev"
-    },
-    {
-      "id": "landing-b754-23ee9dce",
-      "project": "tinytour",
-      "machine": "i5-hub"
-    }
-  ],
+  "running": [],
   "waiting": [
-    {
-      "id": "filler-far-near-scripted-f0db8b4b-m",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "waiting for a free slot"
-    },
     {
       "id": "gate-071-3b649cfd-costly-kickr",
       "project": "tinytour",
