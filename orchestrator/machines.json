@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:32:23.422Z",
+  "generatedAt": "2026-12-16T15:35:20.988Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
   "machines": [
     {
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2026-12-16T15:31:52.523Z"
+      "lastSeen": "2026-12-16T15:35:16.386Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 148.1,
-      "lastSeen": "2026-12-16T15:31:58.115Z"
+      "lastSeen": "2026-12-16T15:34:53.067Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 50.2,
-      "lastSeen": "2026-12-16T15:32:21.392Z"
+      "lastSeen": "2026-12-16T15:35:16.666Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 351.9,
-      "lastSeen": "2026-12-16T15:32:20.664Z"
+      "lastSeen": "2026-12-16T15:35:20.693Z"
     },
     {
       "id": "win-dev",
@@ -132,8 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 278.9,
-      "lastSeen": "2026-12-16T15:32:20.599Z"
+      "diskFreeGb": 284.5,
+      "lastSeen": "2026-12-16T15:35:18.435Z"
     }
   ],
   "running": [
@@ -151,12 +151,12 @@
   "waiting": [],
   "groups": [],
   "hub": {
-    "commit": "70b62011e2f13c5900eb48c65cc92ddd773c0f94",
-    "lastGood": "70b62011e2f13c5900eb48c65cc92ddd773c0f94",
+    "commit": "700f823ce10f03a496e15e44c5c6a79a03b76c62",
+    "lastGood": "700f823ce10f03a496e15e44c5c6a79a03b76c62",
     "lastUpdate": {
-      "from": "b9387c9caa4bcafc43f46f506121727d1f3e4447",
-      "to": "70b62011e2f13c5900eb48c65cc92ddd773c0f94",
-      "atMs": 1797376789653
+      "from": "70b62011e2f13c5900eb48c65cc92ddd773c0f94",
+      "to": "700f823ce10f03a496e15e44c5c6a79a03b76c62",
+      "atMs": 1797435184493
     },
     "pendingUpdate": null
   }
