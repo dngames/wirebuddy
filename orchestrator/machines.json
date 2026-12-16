@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T16:02:59.445Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
+  "generatedAt": "2026-12-16T16:10:53.724Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2026-12-16T16:02:38.344Z"
+      "lastSeen": "2026-12-16T16:10:24.748Z"
     },
     {
       "id": "kickr",
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 148.1,
-      "lastSeen": "2026-12-16T16:02:38.289Z"
+      "lastSeen": "2026-12-16T16:10:24.118Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "graph-gate-bdb25f7dc0",
+      "currentJobId": "realook3c-v070-p1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 57.4,
-      "lastSeen": "2026-12-16T16:02:57.854Z"
+      "diskFreeGb": 49.1,
+      "lastSeen": "2026-12-16T16:10:51.412Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-routes-own-looks-f0db8b4b-j",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 351.9,
-      "lastSeen": "2026-12-16T16:02:56.143Z"
+      "diskFreeGb": 359.4,
+      "lastSeen": "2026-12-16T16:10:36.854Z"
     },
     {
       "id": "win-dev",
@@ -132,25 +132,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 284.5,
-      "lastSeen": "2026-12-16T16:02:49.548Z"
+      "diskFreeGb": 284.4,
+      "lastSeen": "2026-12-16T16:10:38.847Z"
     }
   ],
   "running": [
     {
-      "id": "graph-gate-bdb25f7dc0",
-      "project": "peloton",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "realook3b-v071-p1",
+      "id": "realook3c-v070-p1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
-    },
-    {
-      "id": "filler-routes-own-looks-f0db8b4b-j",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
     }
   ],
   "waiting": [
@@ -158,23 +148,23 @@
       "id": "realook3c-v071-p1",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with graph-gate-bdb25f7dc0; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with realook3c-v070-p1; other machines will not take it"
     },
     {
-      "id": "realook3c-v070-p1",
+      "id": "realook3b-v071-p1",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with graph-gate-bdb25f7dc0; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with realook3c-v070-p1; other machines will not take it"
     }
   ],
   "groups": [],
   "hub": {
-    "commit": "700f823ce10f03a496e15e44c5c6a79a03b76c62",
+    "commit": "bdb25f7dc0ef0626bff7fb1b1640311bb89a0848",
     "lastGood": "700f823ce10f03a496e15e44c5c6a79a03b76c62",
     "lastUpdate": {
-      "from": "70b62011e2f13c5900eb48c65cc92ddd773c0f94",
-      "to": "700f823ce10f03a496e15e44c5c6a79a03b76c62",
-      "atMs": 1797435184493
+      "from": "700f823ce10f03a496e15e44c5c6a79a03b76c62",
+      "to": "bdb25f7dc0ef0626bff7fb1b1640311bb89a0848",
+      "atMs": 1797437367806
     },
     "pendingUpdate": null
   }
