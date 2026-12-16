@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T16:10:53.724Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
+  "generatedAt": "2026-12-16T16:13:48.167Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2026-12-16T16:10:24.748Z"
+      "lastSeen": "2026-12-16T16:13:25.498Z"
     },
     {
       "id": "kickr",
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 148.1,
-      "lastSeen": "2026-12-16T16:10:24.118Z"
+      "lastSeen": "2026-12-16T16:13:24.763Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "realook3c-v070-p1",
+      "currentJobId": "realook3b-v071-p1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 49.1,
-      "lastSeen": "2026-12-16T16:10:51.412Z"
+      "diskFreeGb": 50,
+      "lastSeen": "2026-12-16T16:13:44.328Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 359.4,
-      "lastSeen": "2026-12-16T16:10:36.854Z"
+      "lastSeen": "2026-12-16T16:13:37.329Z"
     },
     {
       "id": "win-dev",
@@ -133,12 +133,12 @@
         "nvidia"
       ],
       "diskFreeGb": 284.4,
-      "lastSeen": "2026-12-16T16:10:38.847Z"
+      "lastSeen": "2026-12-16T16:13:40.174Z"
     }
   ],
   "running": [
     {
-      "id": "realook3c-v070-p1",
+      "id": "realook3b-v071-p1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     }
@@ -148,19 +148,13 @@
       "id": "realook3c-v071-p1",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with realook3c-v070-p1; other machines will not take it"
-    },
-    {
-      "id": "realook3b-v071-p1",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with realook3c-v070-p1; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with realook3b-v071-p1; other machines will not take it"
     }
   ],
   "groups": [],
   "hub": {
     "commit": "bdb25f7dc0ef0626bff7fb1b1640311bb89a0848",
-    "lastGood": "700f823ce10f03a496e15e44c5c6a79a03b76c62",
+    "lastGood": "bdb25f7dc0ef0626bff7fb1b1640311bb89a0848",
     "lastUpdate": {
       "from": "700f823ce10f03a496e15e44c5c6a79a03b76c62",
       "to": "bdb25f7dc0ef0626bff7fb1b1640311bb89a0848",
