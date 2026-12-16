@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T12:08:58.431Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
+  "generatedAt": "2026-12-16T12:19:08.298Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2026-12-16T12:08:37.939Z"
+      "lastSeen": "2026-12-16T12:18:56.828Z"
     },
     {
       "id": "kickr",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 140.4,
-      "lastSeen": "2026-12-16T12:08:57.546Z"
+      "diskFreeGb": 140.6,
+      "lastSeen": "2026-12-16T12:19:03.476Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,13 +79,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 48.2,
-      "lastSeen": "2026-12-16T12:08:58.300Z"
+      "diskFreeGb": 48,
+      "lastSeen": "2026-12-16T12:19:04.463Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "release-units-68252a3e-b",
+      "currentJobId": "live-v0.70.0-p1-gpu-2",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 356.7,
-      "lastSeen": "2026-12-16T12:08:32.717Z"
+      "diskFreeGb": 355.9,
+      "lastSeen": "2026-12-16T12:19:06.649Z"
     },
     {
       "id": "win-dev",
@@ -132,8 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 136.1,
-      "lastSeen": "2026-12-16T12:08:55.559Z"
+      "diskFreeGb": 258.8,
+      "lastSeen": "2026-12-16T12:19:06.470Z"
     }
   ],
   "running": [
@@ -141,6 +141,11 @@
       "id": "filler-photos-rtx500-f0db8b4b-f",
       "project": "tinytour",
       "machine": "win-dev"
+    },
+    {
+      "id": "live-v0.70.0-p1-gpu-2",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
     },
     {
       "id": "gate-071-68252a3e-rest-p1",
@@ -153,14 +158,7 @@
       "machine": "kickr"
     }
   ],
-  "waiting": [
-    {
-      "id": "live-v0.70.0-p1-gpu-2",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with release-units-68252a3e-b; other machines will not take it"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "70b62011e2f13c5900eb48c65cc92ddd773c0f94",
