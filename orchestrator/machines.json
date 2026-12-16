@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T20:37:10.106Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 0 queued",
+  "generatedAt": "2026-12-16T20:47:30.274Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34.4,
-      "lastSeen": "2026-12-16T20:37:01.674Z"
+      "lastSeen": "2026-12-16T20:47:03.826Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 150.1,
-      "lastSeen": "2026-12-16T20:36:47.427Z"
+      "lastSeen": "2026-12-16T20:47:19.042Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "gate-071-3b649cfd-rest-p1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 57.4,
-      "lastSeen": "2026-12-16T20:36:55.695Z"
+      "diskFreeGb": 48.7,
+      "lastSeen": "2026-12-16T20:47:26.877Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "release-units-3b649cfd-b",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 371.7,
-      "lastSeen": "2026-12-16T20:36:48.419Z"
+      "diskFreeGb": 364,
+      "lastSeen": "2026-12-16T20:47:29.037Z"
     },
     {
       "id": "win-dev",
@@ -133,11 +133,29 @@
         "nvidia"
       ],
       "diskFreeGb": 283.9,
-      "lastSeen": "2026-12-16T20:36:53.627Z"
+      "lastSeen": "2026-12-16T20:47:25.068Z"
     }
   ],
-  "running": [],
-  "waiting": [],
+  "running": [
+    {
+      "id": "release-units-3b649cfd-b",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
+    {
+      "id": "gate-071-3b649cfd-rest-p1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    }
+  ],
+  "waiting": [
+    {
+      "id": "gate-071-3b649cfd-costly-kickr",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "Target machine \"kickr\" is in mode \"light\""
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "3d1b0f0fd420d7582b712bd5ec7b7dd86908bf73",
