@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T06:50:29.350Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-16T07:00:59.275Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2026-12-16T06:50:01.252Z"
+      "lastSeen": "2026-12-16T07:00:33.032Z"
     },
     {
       "id": "kickr",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 144.7,
-      "lastSeen": "2026-12-16T06:50:06.074Z"
+      "diskFreeGb": 143.9,
+      "lastSeen": "2026-12-16T07:00:50.818Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vale-mountain-f0db8b4b-i",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 58.3,
-      "lastSeen": "2026-12-16T06:50:27.342Z"
+      "diskFreeGb": 50.9,
+      "lastSeen": "2026-12-16T07:00:33.606Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 364.4,
-      "lastSeen": "2026-12-16T06:50:27.888Z"
+      "lastSeen": "2026-12-16T07:00:57.961Z"
     },
     {
       "id": "win-dev",
@@ -133,7 +133,7 @@
         "nvidia"
       ],
       "diskFreeGb": 17.3,
-      "lastSeen": "2026-12-16T06:50:19.280Z"
+      "lastSeen": "2026-12-16T07:00:50.937Z"
     }
   ],
   "running": [
@@ -143,14 +143,7 @@
       "machine": "p1-gpu-2"
     }
   ],
-  "waiting": [
-    {
-      "id": "filler-pops-rtx500-f0db8b4b-p",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "waiting for a free slot"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "70b62011e2f13c5900eb48c65cc92ddd773c0f94",
