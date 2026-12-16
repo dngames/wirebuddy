@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:21:43.853Z",
+  "generatedAt": "2026-12-16T00:39:23.198Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
   "machines": [
     {
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 30.1,
-      "lastSeen": "2026-12-16T00:21:23.496Z"
+      "lastSeen": "2026-12-16T00:39:08.631Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "gate-069-0bcdf6e9-rest-kickr",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 135.5,
-      "lastSeen": "2026-12-16T00:21:43.236Z"
+      "diskFreeGb": 144.7,
+      "lastSeen": "2026-12-16T00:39:04.605Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-pops-rtx500-f0db8b4b-n",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 59.8,
-      "lastSeen": "2026-12-16T00:21:13.963Z"
+      "diskFreeGb": 51.3,
+      "lastSeen": "2026-12-16T00:39:18.941Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,14 +102,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 355,
-      "lastSeen": "2026-12-16T00:21:42.167Z"
+      "diskFreeGb": 354.8,
+      "lastSeen": "2026-12-16T00:39:21.983Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "b1125-sea-stutter-gpu-8cfd8168",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,20 +132,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 10.5,
-      "lastSeen": "2026-12-16T00:21:40.469Z"
+      "diskFreeGb": 18.3,
+      "lastSeen": "2026-12-16T00:39:00.681Z"
     }
   ],
   "running": [
     {
+      "id": "filler-pops-rtx500-f0db8b4b-n",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
       "id": "live-v0.68.0-p1-gpu-2-c",
       "project": "tinytour",
       "machine": "p1-gpu-2"
-    },
-    {
-      "id": "gate-069-0bcdf6e9-rest-kickr",
-      "project": "tinytour",
-      "machine": "kickr"
     }
   ],
   "waiting": [],
