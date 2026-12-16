@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T01:47:32.246Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 0 queued",
+  "generatedAt": "2026-12-16T01:54:52.605Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 30.1,
-      "lastSeen": "2026-12-16T01:47:30.635Z"
+      "lastSeen": "2026-12-16T01:54:42.104Z"
     },
     {
       "id": "kickr",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 144.8,
-      "lastSeen": "2026-12-16T01:47:13.513Z"
+      "diskFreeGb": 144.7,
+      "lastSeen": "2026-12-16T01:54:49.993Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 59.2,
-      "lastSeen": "2026-12-16T01:47:30.691Z"
+      "lastSeen": "2026-12-16T01:54:43.519Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-far-near-scripted-f0db8b4b-h",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,14 +102,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 358.7,
-      "lastSeen": "2026-12-16T01:47:30.415Z"
+      "diskFreeGb": 350.7,
+      "lastSeen": "2026-12-16T01:54:52.166Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vale-sea-f0db8b4b-b",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,12 +132,22 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 6.7,
-      "lowDisk": true,
-      "lastSeen": "2026-12-16T01:46:56.596Z"
+      "diskFreeGb": 18.8,
+      "lastSeen": "2026-12-16T01:54:47.540Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "filler-routes-vale-sea-f0db8b4b-b",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
+      "id": "filler-far-near-scripted-f0db8b4b-h",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    }
+  ],
   "waiting": [],
   "groups": [],
   "hub": {
