@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T12:19:08.298Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 0 queued",
+  "generatedAt": "2026-12-16T12:30:17.039Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2026-12-16T12:18:56.828Z"
+      "lastSeen": "2026-12-16T12:30:06.991Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "gate-071-68252a3e-costly-kickr",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 140.6,
-      "lastSeen": "2026-12-16T12:19:03.476Z"
+      "diskFreeGb": 148.1,
+      "lastSeen": "2026-12-16T12:29:55.608Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 48,
-      "lastSeen": "2026-12-16T12:19:04.463Z"
+      "lastSeen": "2026-12-16T12:30:15.580Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,14 +102,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 355.9,
-      "lastSeen": "2026-12-16T12:19:06.649Z"
+      "diskFreeGb": 355,
+      "lastSeen": "2026-12-16T12:30:16.931Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "filler-photos-rtx500-f0db8b4b-f",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,16 +132,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 258.8,
-      "lastSeen": "2026-12-16T12:19:06.470Z"
+      "diskFreeGb": 274.2,
+      "lastSeen": "2026-12-16T12:29:59.560Z"
     }
   ],
   "running": [
-    {
-      "id": "filler-photos-rtx500-f0db8b4b-f",
-      "project": "tinytour",
-      "machine": "win-dev"
-    },
     {
       "id": "live-v0.70.0-p1-gpu-2",
       "project": "tinytour",
@@ -151,11 +146,6 @@
       "id": "gate-071-68252a3e-rest-p1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
-    },
-    {
-      "id": "gate-071-68252a3e-costly-kickr",
-      "project": "tinytour",
-      "machine": "kickr"
     }
   ],
   "waiting": [],
