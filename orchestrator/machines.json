@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T22:14:23.554Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
+  "generatedAt": "2026-12-17T22:24:39.831Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 30.9,
-      "lastSeen": "2026-12-17T22:14:03.982Z"
+      "lastSeen": "2026-12-17T22:24:36.625Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 131.6,
-      "lastSeen": "2026-12-17T22:14:23.203Z"
+      "lastSeen": "2026-12-17T22:24:39.163Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 52.1,
-      "lastSeen": "2026-12-17T22:14:20.532Z"
+      "lastSeen": "2026-12-17T22:24:36.544Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 355.2,
-      "lastSeen": "2026-12-17T22:14:22.647Z"
+      "lastSeen": "2026-12-17T22:24:37.665Z"
     },
     {
       "id": "win-dev",
@@ -132,8 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 144,
-      "lastSeen": "2026-12-17T22:14:06.761Z"
+      "diskFreeGb": 136.9,
+      "lastSeen": "2026-12-17T22:24:38.078Z"
     }
   ],
   "running": [
@@ -153,7 +153,20 @@
       "machine": "p1-gpu-2"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "b590-ride-b6579053-d",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with live-v0.71.0-p1-gpu-2; other machines will not take it"
+    },
+    {
+      "id": "landing-b1261-636890bd-kickr",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with b722-vale-free-gpu-f4b48635; other machines will not take it"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "3d1b0f0fd420d7582b712bd5ec7b7dd86908bf73",
