@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:52:22.576Z",
+  "generatedAt": "2026-12-17T14:02:24.161Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
   "machines": [
     {
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.4,
-      "lastSeen": "2026-12-17T13:52:05.258Z"
+      "lastSeen": "2026-12-17T14:02:07.061Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 146.5,
-      "lastSeen": "2026-12-17T13:52:17.439Z"
+      "lastSeen": "2026-12-17T14:02:18.715Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 53.3,
-      "lastSeen": "2026-12-17T13:52:21.306Z"
+      "diskFreeGb": 53.2,
+      "lastSeen": "2026-12-17T14:02:22.260Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 364.1,
-      "lastSeen": "2026-12-17T13:52:19.002Z"
+      "diskFreeGb": 364,
+      "lastSeen": "2026-12-17T14:02:19.055Z"
     },
     {
       "id": "win-dev",
@@ -132,8 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 210.6,
-      "lastSeen": "2026-12-17T13:52:10.733Z"
+      "diskFreeGb": 209.8,
+      "lastSeen": "2026-12-17T14:02:12.689Z"
     }
   ],
   "running": [
