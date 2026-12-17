@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T07:01:58.371Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
+  "generatedAt": "2026-12-17T07:12:13.539Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.2,
-      "lastSeen": "2026-12-17T07:01:35.989Z"
+      "lastSeen": "2026-12-17T07:12:08.725Z"
     },
     {
       "id": "kickr",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 137.9,
-      "lastSeen": "2026-12-17T07:01:53.394Z"
+      "diskFreeGb": 137.8,
+      "lastSeen": "2026-12-17T07:12:09.431Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-routes-vw-coast-f0db8b4b-p",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54,
-      "lastSeen": "2026-12-17T07:01:53.814Z"
+      "diskFreeGb": 61.4,
+      "lastSeen": "2026-12-17T07:12:03.571Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 362.9,
-      "lastSeen": "2026-12-17T07:01:56.984Z"
+      "diskFreeGb": 363.2,
+      "lastSeen": "2026-12-17T07:11:52.076Z"
     },
     {
       "id": "win-dev",
@@ -133,20 +133,10 @@
         "nvidia"
       ],
       "diskFreeGb": 231.9,
-      "lastSeen": "2026-12-17T07:01:45.024Z"
+      "lastSeen": "2026-12-17T07:11:49.534Z"
     }
   ],
   "running": [
-    {
-      "id": "filler-routes-vw-coast-f0db8b4b-p",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "b974-watch-pipelines-p2-6e2087a5",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
     {
       "id": "gate-071-5fe598bc-rest-kickr",
       "project": "tinytour",
@@ -154,6 +144,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "landing-b011-957027c9-kickr",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with gate-071-5fe598bc-rest-kickr; other machines will not take it"
+    },
     {
       "id": "b1254-diagnose-report-p1-gpu-2",
       "project": "tinytour",
