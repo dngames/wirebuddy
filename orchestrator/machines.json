@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T06:17:49.289Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-17T06:28:32.106Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.2,
-      "lastSeen": "2026-12-17T06:17:45.492Z"
+      "lastSeen": "2026-12-17T06:28:17.343Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 148,
-      "lastSeen": "2026-12-17T06:17:25.774Z"
+      "lastSeen": "2026-12-17T06:28:27.348Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vale-mountain-f0db8b4b-o",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 61.4,
-      "lastSeen": "2026-12-17T06:17:44.197Z"
+      "diskFreeGb": 54,
+      "lastSeen": "2026-12-17T06:28:30.529Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-routes-own-looks-f0db8b4b-m",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 364.1,
-      "lastSeen": "2026-12-17T06:17:48.528Z"
+      "diskFreeGb": 371.6,
+      "lastSeen": "2026-12-17T06:28:13.631Z"
     },
     {
       "id": "win-dev",
@@ -133,16 +133,10 @@
         "nvidia"
       ],
       "diskFreeGb": 251.9,
-      "lastSeen": "2026-12-17T06:17:28.122Z"
+      "lastSeen": "2026-12-17T06:28:29.975Z"
     }
   ],
-  "running": [
-    {
-      "id": "filler-routes-own-looks-f0db8b4b-m",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    }
-  ],
+  "running": [],
   "waiting": [
     {
       "id": "gate-071-3b649cfd-costly-kickr",
