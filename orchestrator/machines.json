@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T12:17:50.207Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
+  "generatedAt": "2026-12-17T12:27:59.635Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.4,
-      "lastSeen": "2026-12-17T12:17:46.969Z"
+      "lastSeen": "2026-12-17T12:27:49.159Z"
     },
     {
       "id": "kickr",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 137.1,
-      "lastSeen": "2026-12-17T12:17:49.912Z"
+      "diskFreeGb": 134.6,
+      "lastSeen": "2026-12-17T12:27:55.969Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 53.5,
-      "lastSeen": "2026-12-17T12:17:47.545Z"
+      "diskFreeGb": 53.4,
+      "lastSeen": "2026-12-17T12:27:58.574Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "release-units-6296ce6e-b",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 363.9,
-      "lastSeen": "2026-12-17T12:17:45.738Z"
+      "diskFreeGb": 371.6,
+      "lastSeen": "2026-12-17T12:27:51.528Z"
     },
     {
       "id": "win-dev",
@@ -132,8 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 210.8,
-      "lastSeen": "2026-12-17T12:17:28.029Z"
+      "diskFreeGb": 210.7,
+      "lastSeen": "2026-12-17T12:27:59.134Z"
     }
   ],
   "running": [
@@ -143,17 +143,18 @@
       "machine": "p1-gpu-1"
     },
     {
-      "id": "release-units-6296ce6e-b",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
-    {
       "id": "gate-071-6296ce6e-rest-kickr",
       "project": "tinytour",
       "machine": "kickr"
     }
   ],
   "waiting": [
+    {
+      "id": "b722-vale-free-gpu-d7cf1c62",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Target machine \"win-dev\" is in mode \"light\""
+    },
     {
       "id": "b590-ride-b6579053-b",
       "project": "tinytour",
