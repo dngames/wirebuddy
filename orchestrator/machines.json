@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T23:04:26.985Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
+  "generatedAt": "2026-12-17T23:19:13.231Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "table-b990-6d63532b-i5",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 30.9,
-      "lastSeen": "2026-12-17T23:04:11.245Z"
+      "lastSeen": "2026-12-17T23:19:08.903Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 132.3,
-      "lastSeen": "2026-12-17T23:04:25.800Z"
+      "lastSeen": "2026-12-17T23:19:11.357Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,13 +79,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 52.1,
-      "lastSeen": "2026-12-17T23:04:25.757Z"
+      "diskFreeGb": 50.3,
+      "lastSeen": "2026-12-17T23:19:08.453Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "live-v0.71.0-p1-gpu-2",
+      "currentJobId": "b590-ride-b6579053-d",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 352.2,
-      "lastSeen": "2026-12-17T23:04:22.875Z"
+      "diskFreeGb": 352.9,
+      "lastSeen": "2026-12-17T23:19:08.841Z"
     },
     {
       "id": "win-dev",
@@ -132,11 +132,21 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 119.1,
-      "lastSeen": "2026-12-17T23:04:10.246Z"
+      "diskFreeGb": 119,
+      "lastSeen": "2026-12-17T23:18:51.468Z"
     }
   ],
   "running": [
+    {
+      "id": "table-b990-6d63532b-i5",
+      "project": "tinytour",
+      "machine": "i5-hub"
+    },
+    {
+      "id": "b590-ride-b6579053-d",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
     {
       "id": "landing-b1261-636890bd-kickr",
       "project": "tinytour",
@@ -146,27 +156,9 @@
       "id": "landing-b754-004d50d3-p1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
-    },
-    {
-      "id": "live-v0.71.0-p1-gpu-2",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
     }
   ],
-  "waiting": [
-    {
-      "id": "table-b990-6d63532b-i5",
-      "project": "tinytour",
-      "target": "i5-hub",
-      "reason": "waiting for a free slot"
-    },
-    {
-      "id": "b590-ride-b6579053-d",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with live-v0.71.0-p1-gpu-2; other machines will not take it"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "3d1b0f0fd420d7582b712bd5ec7b7dd86908bf73",
