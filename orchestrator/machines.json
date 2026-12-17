@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T03:06:24.282Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 2 queued",
+  "generatedAt": "2026-12-17T03:16:44.247Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.4,
-      "lastSeen": "2026-12-17T03:06:23.534Z"
+      "lastSeen": "2026-12-17T03:16:39.419Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 148.4,
-      "lastSeen": "2026-12-17T03:06:20.122Z"
+      "lastSeen": "2026-12-17T03:16:21.401Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "gate-071-5fe598bc-rest-p1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 51.5,
-      "lastSeen": "2026-12-17T03:06:19.888Z"
+      "diskFreeGb": 61.8,
+      "lastSeen": "2026-12-17T03:16:17.721Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,14 +102,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 363.9,
-      "lastSeen": "2026-12-17T03:06:23.930Z"
+      "diskFreeGb": 363,
+      "lastSeen": "2026-12-17T03:16:44.030Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "filler-routes-vw-file-f0db8b4b-i",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,21 +132,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 245.8,
-      "lastSeen": "2026-12-17T03:06:20.192Z"
+      "diskFreeGb": 253.2,
+      "lastSeen": "2026-12-17T03:16:17.750Z"
     }
   ],
   "running": [
-    {
-      "id": "filler-routes-vw-file-f0db8b4b-i",
-      "project": "tinytour",
-      "machine": "win-dev"
-    },
-    {
-      "id": "gate-071-5fe598bc-rest-p1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
     {
       "id": "gate-071-5fe598bc-costly-i5",
       "project": "tinytour",
