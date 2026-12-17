@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T23:30:48.100Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
+  "generatedAt": "2026-12-17T23:41:16.585Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 30.9,
-      "lastSeen": "2026-12-17T23:30:45.794Z"
+      "lastSeen": "2026-12-17T23:41:12.313Z"
     },
     {
       "id": "kickr",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 132.3,
-      "lastSeen": "2026-12-17T23:30:47.294Z"
+      "diskFreeGb": 132.4,
+      "lastSeen": "2026-12-17T23:41:13.360Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 50.3,
-      "lastSeen": "2026-12-17T23:30:47.232Z"
+      "lastSeen": "2026-12-17T23:41:12.603Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-own-looks-f0db8b4b-p",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 360.4,
-      "lastSeen": "2026-12-17T23:30:37.471Z"
+      "diskFreeGb": 352.9,
+      "lastSeen": "2026-12-17T23:41:13.099Z"
     },
     {
       "id": "win-dev",
@@ -132,11 +132,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 109.8,
-      "lastSeen": "2026-12-17T23:30:32.904Z"
+      "diskFreeGb": 118.2,
+      "lastSeen": "2026-12-17T23:41:04.157Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-routes-own-looks-f0db8b4b-p",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
     {
       "id": "table-b990-6d63532b-i5",
       "project": "tinytour",
@@ -153,7 +158,14 @@
       "machine": "p1-gpu-1"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "b590-ride-b6579053-e",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with landing-b1261-636890bd-kickr; other machines will not take it"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "3d1b0f0fd420d7582b712bd5ec7b7dd86908bf73",
