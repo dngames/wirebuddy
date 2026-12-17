@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T01:53:15.629Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
+  "generatedAt": "2026-12-17T02:03:40.108Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "gate-071-5fe598bc-costly-i5",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.4,
-      "lastSeen": "2026-12-17T01:53:15.164Z"
+      "lastSeen": "2026-12-17T02:03:37.308Z"
     },
     {
       "id": "kickr",
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 148.4,
-      "lastSeen": "2026-12-17T01:53:09.847Z"
+      "lastSeen": "2026-12-17T02:03:11.482Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "realook4-v071-p1",
+      "currentJobId": "gate-071-5fe598bc-rest-p1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 53.6,
-      "lastSeen": "2026-12-17T01:53:12.068Z"
+      "diskFreeGb": 54.2,
+      "lastSeen": "2026-12-17T02:03:37.924Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 363.9,
-      "lastSeen": "2026-12-17T01:53:13.455Z"
+      "lastSeen": "2026-12-17T02:03:38.518Z"
     },
     {
       "id": "win-dev",
@@ -132,11 +132,21 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 244.9,
-      "lastSeen": "2026-12-17T01:53:11.854Z"
+      "diskFreeGb": 244.8,
+      "lastSeen": "2026-12-17T02:03:37.724Z"
     }
   ],
   "running": [
+    {
+      "id": "gate-071-5fe598bc-rest-p1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "gate-071-5fe598bc-costly-i5",
+      "project": "tinytour",
+      "machine": "i5-hub"
+    },
     {
       "id": "b581-pic-gpu-3d8d29fc",
       "project": "tinytour",
@@ -146,14 +156,15 @@
       "id": "landing-b754-23ee9dce-p2",
       "project": "tinytour",
       "machine": "p1-gpu-2"
-    },
-    {
-      "id": "realook4-v071-p1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
+    {
+      "id": "release-units-5fe598bc-b",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with landing-b754-23ee9dce-p2; other machines will not take it"
+    },
     {
       "id": "gate-071-3b649cfd-costly-kickr",
       "project": "tinytour",
