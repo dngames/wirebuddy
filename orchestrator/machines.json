@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T14:57:15.015Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
+  "generatedAt": "2026-12-17T15:07:37.555Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.4,
-      "lastSeen": "2026-12-17T14:56:50.113Z"
+      "lastSeen": "2026-12-17T15:07:22.583Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 146.5,
-      "lastSeen": "2026-12-17T14:56:58.510Z"
+      "lastSeen": "2026-12-17T15:07:30.280Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "landing-b1261-d7f29883-p1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 52.4,
-      "lastSeen": "2026-12-17T14:57:14.273Z"
+      "diskFreeGb": 60.6,
+      "lastSeen": "2026-12-17T15:07:13.622Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 371.5,
-      "lastSeen": "2026-12-17T14:57:11.190Z"
+      "lastSeen": "2026-12-17T15:07:34.829Z"
     },
     {
       "id": "win-dev",
@@ -132,29 +132,17 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 212.3,
-      "lastSeen": "2026-12-17T14:56:54.461Z"
+      "diskFreeGb": 212.6,
+      "lastSeen": "2026-12-17T15:07:25.933Z"
     }
   ],
-  "running": [
-    {
-      "id": "landing-b1261-d7f29883-p1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    }
-  ],
+  "running": [],
   "waiting": [
     {
       "id": "b722-vale-free-gpu-d7cf1c62",
       "project": "tinytour",
       "target": "win-dev",
       "reason": "Target machine \"win-dev\" is in mode \"light\""
-    },
-    {
-      "id": "b590-ride-b6579053-b",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with landing-b1261-d7f29883-p1; other machines will not take it"
     }
   ],
   "groups": [],
