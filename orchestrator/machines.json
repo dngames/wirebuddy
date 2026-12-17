@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T18:50:57.272Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 6 queued",
+  "generatedAt": "2026-12-17T19:01:44.849Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 5 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.3,
-      "lastSeen": "2026-12-17T18:50:28.479Z"
+      "lastSeen": "2026-12-17T19:01:30.968Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 141,
-      "lastSeen": "2026-12-17T18:50:43.972Z"
+      "lastSeen": "2026-12-17T19:01:15.331Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-routes-vw-coast-f0db8b4b-s",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,13 +79,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 52.7,
-      "lastSeen": "2026-12-17T18:50:52.816Z"
+      "diskFreeGb": 60.1,
+      "lastSeen": "2026-12-17T19:01:36.930Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "landing-b754-9f7f9576-p2",
+      "currentJobId": "ctl-b011-cases-6296ce6e",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -102,15 +102,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 362.1,
-      "lastSeen": "2026-12-17T18:50:52.327Z"
+      "diskFreeGb": 362.9,
+      "lastSeen": "2026-12-17T19:01:44.013Z"
     },
     {
       "id": "win-dev",
       "mode": "light",
-      "currentJobId": null,
+      "currentJobId": "REL-20261217185753-0189",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -133,17 +133,17 @@
         "nvidia"
       ],
       "diskFreeGb": 183.7,
-      "lastSeen": "2026-12-17T18:50:28.839Z"
+      "lastSeen": "2026-12-17T19:01:40.100Z"
     }
   ],
   "running": [
     {
-      "id": "filler-routes-vw-coast-f0db8b4b-s",
+      "id": "REL-20261217185753-0189",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
+      "machine": "win-dev"
     },
     {
-      "id": "landing-b754-9f7f9576-p2",
+      "id": "ctl-b011-cases-6296ce6e",
       "project": "tinytour",
       "machine": "p1-gpu-2"
     }
@@ -153,31 +153,25 @@
       "id": "landing-b1261-1d8ba6cd-p2",
       "project": "tinytour",
       "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with landing-b754-9f7f9576-p2; other machines will not take it"
+      "reason": "Pinned to p1-gpu-2, which is busy with ctl-b011-cases-6296ce6e; other machines will not take it"
     },
     {
       "id": "ctl-b1261-units-d7f29883",
       "project": "tinytour",
       "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with landing-b754-9f7f9576-p2; other machines will not take it"
+      "reason": "Pinned to p1-gpu-2, which is busy with ctl-b011-cases-6296ce6e; other machines will not take it"
     },
     {
       "id": "ctl-b011-cases-e256ce85",
       "project": "tinytour",
       "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with landing-b754-9f7f9576-p2; other machines will not take it"
-    },
-    {
-      "id": "ctl-b011-cases-6296ce6e",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with landing-b754-9f7f9576-p2; other machines will not take it"
+      "reason": "Pinned to p1-gpu-2, which is busy with ctl-b011-cases-6296ce6e; other machines will not take it"
     },
     {
       "id": "b590-ride-b6579053-c",
       "project": "tinytour",
       "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with landing-b754-9f7f9576-p2; other machines will not take it"
+      "reason": "Pinned to p1-gpu-2, which is busy with ctl-b011-cases-6296ce6e; other machines will not take it"
     },
     {
       "id": "b722-vale-free-gpu-d7cf1c62",
