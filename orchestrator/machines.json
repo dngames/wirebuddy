@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T01:32:00.838Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-17T01:42:46.112Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -26,8 +26,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 34.3,
-      "lastSeen": "2026-12-17T01:31:40.992Z"
+      "diskFreeGb": 32.4,
+      "lastSeen": "2026-12-17T01:42:43.188Z"
     },
     {
       "id": "kickr",
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 150.3,
-      "lastSeen": "2026-12-17T01:31:37.008Z"
+      "lastSeen": "2026-12-17T01:42:38.515Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-routes-vw-coast-f0db8b4b-n",
+      "currentJobId": "realook4-v070-p1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 55.2,
-      "lastSeen": "2026-12-17T01:31:56.954Z"
+      "diskFreeGb": 53.8,
+      "lastSeen": "2026-12-17T01:42:44.767Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "landing-b754-23ee9dce-p2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 371.6,
-      "lastSeen": "2026-12-17T01:31:37.497Z"
+      "diskFreeGb": 364,
+      "lastSeen": "2026-12-17T01:42:43.356Z"
     },
     {
       "id": "win-dev",
@@ -132,18 +132,35 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 253.9,
-      "lastSeen": "2026-12-17T01:31:59.104Z"
+      "diskFreeGb": 253.7,
+      "lastSeen": "2026-12-17T01:42:30.752Z"
     }
   ],
   "running": [
     {
-      "id": "filler-routes-vw-coast-f0db8b4b-n",
+      "id": "landing-b754-23ee9dce-p2",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
+    {
+      "id": "realook4-v070-p1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
+    {
+      "id": "b581-pic-gpu-3d8d29fc",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "waiting for a free slot"
+    },
+    {
+      "id": "realook4-v071-p1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with realook4-v070-p1; other machines will not take it"
+    },
     {
       "id": "gate-071-3b649cfd-costly-kickr",
       "project": "tinytour",
