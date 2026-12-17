@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T08:11:56.286Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-17T08:28:02.461Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 32.2,
-      "lastSeen": "2026-12-17T08:11:39.195Z"
+      "lastSeen": "2026-12-17T08:27:46.980Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "landing-b011-957027c9-kickr",
+      "currentJobId": "landing-b754-8ec76dcb-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 138.7,
-      "lastSeen": "2026-12-17T08:11:53.340Z"
+      "diskFreeGb": 141.2,
+      "lastSeen": "2026-12-17T08:28:01.532Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 61.3,
-      "lastSeen": "2026-12-17T08:11:27.875Z"
+      "lastSeen": "2026-12-17T08:27:39.296Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 371.5,
-      "lastSeen": "2026-12-17T08:11:49.186Z"
+      "lastSeen": "2026-12-17T08:27:56.973Z"
     },
     {
       "id": "win-dev",
@@ -132,25 +132,18 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 231.2,
-      "lastSeen": "2026-12-17T08:11:54.178Z"
+      "diskFreeGb": 231.1,
+      "lastSeen": "2026-12-17T08:27:42.530Z"
     }
   ],
   "running": [
     {
-      "id": "landing-b011-957027c9-kickr",
+      "id": "landing-b754-8ec76dcb-kickr",
       "project": "tinytour",
       "machine": "kickr"
     }
   ],
-  "waiting": [
-    {
-      "id": "landing-b754-8ec76dcb-kickr",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with landing-b011-957027c9-kickr; other machines will not take it"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "3d1b0f0fd420d7582b712bd5ec7b7dd86908bf73",
