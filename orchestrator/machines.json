@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T06:28:32.106Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 1 queued",
+  "generatedAt": "2026-12-17T06:33:35.070Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 32.2,
-      "lastSeen": "2026-12-17T06:28:17.343Z"
+      "lastSeen": "2026-12-17T06:33:18.382Z"
     },
     {
       "id": "kickr",
-      "mode": "light",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "mode": "full",
+      "currentJobId": "gate-071-3b649cfd-costly-kickr",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 148,
-      "lastSeen": "2026-12-17T06:28:27.348Z"
+      "diskFreeGb": 147.7,
+      "lastSeen": "2026-12-17T06:33:33.195Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-routes-vale-mountain-f0db8b4b-o",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54,
-      "lastSeen": "2026-12-17T06:28:30.529Z"
+      "diskFreeGb": 61.4,
+      "lastSeen": "2026-12-17T06:33:32.788Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 371.6,
-      "lastSeen": "2026-12-17T06:28:13.631Z"
+      "lastSeen": "2026-12-17T06:33:14.987Z"
     },
     {
       "id": "win-dev",
@@ -133,18 +133,17 @@
         "nvidia"
       ],
       "diskFreeGb": 251.9,
-      "lastSeen": "2026-12-17T06:28:29.975Z"
+      "lastSeen": "2026-12-17T06:33:30.753Z"
     }
   ],
-  "running": [],
-  "waiting": [
+  "running": [
     {
       "id": "gate-071-3b649cfd-costly-kickr",
       "project": "tinytour",
-      "target": "kickr",
-      "reason": "Target machine \"kickr\" is in mode \"light\""
+      "machine": "kickr"
     }
   ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "3d1b0f0fd420d7582b712bd5ec7b7dd86908bf73",
