@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T03:48:33.749Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
+  "generatedAt": "2026-12-17T03:58:41.647Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.2,
-      "lastSeen": "2026-12-17T03:48:14.077Z"
+      "lastSeen": "2026-12-17T03:58:15.774Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 148.4,
-      "lastSeen": "2026-12-17T03:48:26.391Z"
+      "lastSeen": "2026-12-17T03:58:27.756Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,12 +80,12 @@
         "nvidia"
       ],
       "diskFreeGb": 61.4,
-      "lastSeen": "2026-12-17T03:48:17.939Z"
+      "lastSeen": "2026-12-17T03:58:19.945Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "landing-b754-23ee9dce-p2",
+      "currentJobId": "release-units-5fe598bc-b",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 362.2,
-      "lastSeen": "2026-12-17T03:48:29.172Z"
+      "diskFreeGb": 363.9,
+      "lastSeen": "2026-12-17T03:58:39.391Z"
     },
     {
       "id": "win-dev",
@@ -133,23 +133,17 @@
         "nvidia"
       ],
       "diskFreeGb": 253.2,
-      "lastSeen": "2026-12-17T03:48:23.235Z"
+      "lastSeen": "2026-12-17T03:58:24.720Z"
     }
   ],
   "running": [
     {
-      "id": "landing-b754-23ee9dce-p2",
+      "id": "release-units-5fe598bc-b",
       "project": "tinytour",
       "machine": "p1-gpu-2"
     }
   ],
   "waiting": [
-    {
-      "id": "release-units-5fe598bc-b",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with landing-b754-23ee9dce-p2; other machines will not take it"
-    },
     {
       "id": "gate-071-3b649cfd-costly-kickr",
       "project": "tinytour",
