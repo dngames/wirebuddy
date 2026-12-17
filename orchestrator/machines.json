@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T22:03:45.304Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-17T22:14:23.554Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 30.9,
-      "lastSeen": "2026-12-17T22:03:31.770Z"
+      "lastSeen": "2026-12-17T22:14:03.982Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b722-vale-free-gpu-f4b48635",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 140.2,
-      "lastSeen": "2026-12-17T22:03:34.835Z"
+      "diskFreeGb": 131.6,
+      "lastSeen": "2026-12-17T22:14:23.203Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 52.1,
-      "lastSeen": "2026-12-17T22:03:44.350Z"
+      "lastSeen": "2026-12-17T22:14:20.532Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 355.5,
-      "lastSeen": "2026-12-17T22:03:42.618Z"
+      "diskFreeGb": 355.2,
+      "lastSeen": "2026-12-17T22:14:22.647Z"
     },
     {
       "id": "win-dev",
@@ -132,11 +132,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 151.1,
-      "lastSeen": "2026-12-17T22:03:35.028Z"
+      "diskFreeGb": 144,
+      "lastSeen": "2026-12-17T22:14:06.761Z"
     }
   ],
   "running": [
+    {
+      "id": "b722-vale-free-gpu-f4b48635",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
     {
       "id": "landing-b754-004d50d3-p1",
       "project": "tinytour",
@@ -148,14 +153,7 @@
       "machine": "p1-gpu-2"
     }
   ],
-  "waiting": [
-    {
-      "id": "b722-vale-free-gpu-d7cf1c62",
-      "project": "tinytour",
-      "target": "win-dev",
-      "reason": "Target machine \"win-dev\" is in mode \"light\""
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "3d1b0f0fd420d7582b712bd5ec7b7dd86908bf73",
