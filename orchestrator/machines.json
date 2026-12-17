@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T21:10:28.015Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 5 queued",
+  "generatedAt": "2026-12-17T21:20:57.105Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "landing-b754-cc0e7b01-i5",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 30.9,
-      "lastSeen": "2026-12-17T21:10:26.452Z"
+      "lastSeen": "2026-12-17T21:20:48.857Z"
     },
     {
       "id": "kickr",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 140.9,
-      "lastSeen": "2026-12-17T21:10:09.154Z"
+      "diskFreeGb": 140.4,
+      "lastSeen": "2026-12-17T21:20:49.564Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 60.1,
-      "lastSeen": "2026-12-17T21:10:06.911Z"
+      "lastSeen": "2026-12-17T21:20:39.192Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 362.9,
-      "lastSeen": "2026-12-17T21:10:27.801Z"
+      "lastSeen": "2026-12-17T21:20:52.884Z"
     },
     {
       "id": "win-dev",
@@ -132,16 +132,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 161.4,
-      "lastSeen": "2026-12-17T21:10:21.807Z"
+      "diskFreeGb": 161.5,
+      "lastSeen": "2026-12-17T21:20:53.110Z"
     }
   ],
   "running": [
-    {
-      "id": "landing-b754-cc0e7b01-i5",
-      "project": "tinytour",
-      "machine": "i5-hub"
-    },
     {
       "id": "landing-b1261-1d8ba6cd-p2",
       "project": "tinytour",
@@ -149,18 +144,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "ctl-pause-case-i5",
-      "project": "tinytour",
-      "target": "i5-hub",
-      "reason": "Pinned to i5-hub, which is busy with landing-b754-cc0e7b01-i5; other machines will not take it"
-    },
-    {
-      "id": "ctl-b1261-units-d7f29883-r2",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with landing-b1261-1d8ba6cd-p2; other machines will not take it"
-    },
     {
       "id": "live-v0.71.0-p1-gpu-2",
       "project": "tinytour",
