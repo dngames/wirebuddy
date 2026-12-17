@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T06:41:22.945Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 3 queued",
+  "generatedAt": "2026-12-17T06:51:51.946Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 32.2,
-      "lastSeen": "2026-12-17T06:40:54.882Z"
+      "lastSeen": "2026-12-17T06:51:33.845Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "gate-071-3b649cfd-costly-kickr",
+      "currentJobId": "gate-071-5fe598bc-rest-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 140,
-      "lastSeen": "2026-12-17T06:41:18.943Z"
+      "diskFreeGb": 139.7,
+      "lastSeen": "2026-12-17T06:51:47.354Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vw-coast-f0db8b4b-p",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 61.4,
-      "lastSeen": "2026-12-17T06:41:06.991Z"
+      "diskFreeGb": 54,
+      "lastSeen": "2026-12-17T06:51:47.860Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 363,
-      "lastSeen": "2026-12-17T06:41:21.868Z"
+      "diskFreeGb": 362.9,
+      "lastSeen": "2026-12-17T06:51:46.977Z"
     },
     {
       "id": "win-dev",
@@ -132,18 +132,23 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 241.1,
-      "lastSeen": "2026-12-17T06:41:06.805Z"
+      "diskFreeGb": 232.7,
+      "lastSeen": "2026-12-17T06:51:43.979Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-routes-vw-coast-f0db8b4b-p",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "b974-watch-pipelines-p2-6e2087a5",
       "project": "tinytour",
       "machine": "p1-gpu-2"
     },
     {
-      "id": "gate-071-3b649cfd-costly-kickr",
+      "id": "gate-071-5fe598bc-rest-kickr",
       "project": "tinytour",
       "machine": "kickr"
     }
@@ -159,13 +164,7 @@
       "id": "landing-b754-23ee9dce-kickr",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with gate-071-3b649cfd-costly-kickr; other machines will not take it"
-    },
-    {
-      "id": "gate-071-5fe598bc-rest-kickr",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with gate-071-3b649cfd-costly-kickr; other machines will not take it"
+      "reason": "Pinned to kickr, which is busy with gate-071-5fe598bc-rest-kickr; other machines will not take it"
     }
   ],
   "groups": [],
