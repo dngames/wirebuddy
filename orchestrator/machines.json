@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T22:35:51.766Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
+  "generatedAt": "2026-12-17T22:48:40.611Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 30.9,
-      "lastSeen": "2026-12-17T22:35:40.249Z"
+      "lastSeen": "2026-12-17T22:48:32.205Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b722-vale-free-gpu-f4b48635",
+      "currentJobId": "landing-b1261-636890bd-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 131.8,
-      "lastSeen": "2026-12-17T22:35:50.195Z"
+      "diskFreeGb": 132.4,
+      "lastSeen": "2026-12-17T22:48:38.865Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 52.1,
-      "lastSeen": "2026-12-17T22:35:47.492Z"
+      "lastSeen": "2026-12-17T22:48:38.826Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 354.9,
-      "lastSeen": "2026-12-17T22:35:47.712Z"
+      "diskFreeGb": 353.7,
+      "lastSeen": "2026-12-17T22:48:37.808Z"
     },
     {
       "id": "win-dev",
@@ -132,13 +132,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 122.2,
-      "lastSeen": "2026-12-17T22:35:40.985Z"
+      "diskFreeGb": 124.7,
+      "lastSeen": "2026-12-17T22:48:35.143Z"
     }
   ],
   "running": [
     {
-      "id": "b722-vale-free-gpu-f4b48635",
+      "id": "landing-b1261-636890bd-kickr",
       "project": "tinytour",
       "machine": "kickr"
     },
@@ -159,12 +159,6 @@
       "project": "tinytour",
       "target": "p1-gpu-2",
       "reason": "Pinned to p1-gpu-2, which is busy with live-v0.71.0-p1-gpu-2; other machines will not take it"
-    },
-    {
-      "id": "landing-b1261-636890bd-kickr",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with b722-vale-free-gpu-f4b48635; other machines will not take it"
     }
   ],
   "groups": [],
