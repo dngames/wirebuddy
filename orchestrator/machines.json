@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T00:23:03.167Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
+  "generatedAt": "2026-12-18T00:33:35.153Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 30.9,
-      "lastSeen": "2026-12-18T00:22:58.526Z"
+      "lastSeen": "2026-12-18T00:33:34.965Z"
     },
     {
       "id": "kickr",
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 131.5,
-      "lastSeen": "2026-12-18T00:22:58.962Z"
+      "lastSeen": "2026-12-18T00:33:31.889Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "ctl-b754-cases-main-p1",
+      "currentJobId": "filler-routes-vw-coast-f0db8b4b-t",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 49.6,
-      "lastSeen": "2026-12-18T00:22:37.962Z"
+      "diskFreeGb": 50.1,
+      "lastSeen": "2026-12-18T00:33:30.935Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 352.9,
-      "lastSeen": "2026-12-18T00:22:58.295Z"
+      "lastSeen": "2026-12-18T00:33:33.338Z"
     },
     {
       "id": "win-dev",
@@ -133,10 +133,15 @@
         "nvidia"
       ],
       "diskFreeGb": 118.1,
-      "lastSeen": "2026-12-18T00:22:40.839Z"
+      "lastSeen": "2026-12-18T00:33:12.501Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-routes-vw-coast-f0db8b4b-t",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "filler-routes-own-looks-f0db8b4b-p",
       "project": "tinytour",
@@ -154,12 +159,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "filler-routes-vw-coast-f0db8b4b-t",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with ctl-b754-cases-main-p1; other machines will not take it"
-    },
     {
       "id": "b590-ride-b6579053-e",
       "project": "tinytour",
