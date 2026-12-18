@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T18:09:43.019Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-18T18:20:18.028Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "sweep-072-deterministic-i5c",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -26,14 +26,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 32.1,
-      "lastSeen": "2026-12-18T18:09:40.398Z"
+      "diskFreeGb": 32,
+      "lastSeen": "2026-12-18T18:20:13.230Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "landing-b990-b29dc5bc-kickr",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 139.9,
-      "lastSeen": "2026-12-18T18:09:37.920Z"
+      "diskFreeGb": 130.4,
+      "lastSeen": "2026-12-18T18:20:15.036Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 50.3,
-      "lastSeen": "2026-12-18T18:09:39.527Z"
+      "lastSeen": "2026-12-18T18:20:15.758Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 362.6,
-      "lastSeen": "2026-12-18T18:09:39.687Z"
+      "lastSeen": "2026-12-18T18:20:15.383Z"
     },
     {
       "id": "win-dev",
@@ -132,11 +132,21 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 50.6,
-      "lastSeen": "2026-12-18T18:09:15.610Z"
+      "diskFreeGb": 50.8,
+      "lastSeen": "2026-12-18T18:19:49.221Z"
     }
   ],
   "running": [
+    {
+      "id": "sweep-072-deterministic-i5c",
+      "project": "tinytour",
+      "machine": "i5-hub"
+    },
+    {
+      "id": "landing-b990-b29dc5bc-kickr",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
     {
       "id": "landing-b1261-990a6702-p1",
       "project": "tinytour",
