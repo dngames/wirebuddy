@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T00:02:27.791Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
+  "generatedAt": "2026-12-18T00:12:35.113Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 30.9,
-      "lastSeen": "2026-12-18T00:02:25.630Z"
+      "lastSeen": "2026-12-18T00:12:32.052Z"
     },
     {
       "id": "kickr",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 132.3,
-      "lastSeen": "2026-12-18T00:02:25.388Z"
+      "diskFreeGb": 131.5,
+      "lastSeen": "2026-12-18T00:12:32.092Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "ctl-b754-cases-main-p1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 58.6,
-      "lastSeen": "2026-12-18T00:02:25.503Z"
+      "diskFreeGb": 49.6,
+      "lastSeen": "2026-12-18T00:12:31.983Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 352.9,
-      "lastSeen": "2026-12-18T00:02:23.203Z"
+      "lastSeen": "2026-12-18T00:12:33.247Z"
     },
     {
       "id": "win-dev",
@@ -133,10 +133,15 @@
         "nvidia"
       ],
       "diskFreeGb": 118.1,
-      "lastSeen": "2026-12-18T00:02:07.649Z"
+      "lastSeen": "2026-12-18T00:12:09.286Z"
     }
   ],
   "running": [
+    {
+      "id": "ctl-b754-cases-main-p1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "filler-routes-own-looks-f0db8b4b-p",
       "project": "tinytour",
@@ -154,6 +159,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "filler-routes-vw-coast-f0db8b4b-t",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with ctl-b754-cases-main-p1; other machines will not take it"
+    },
     {
       "id": "b590-ride-b6579053-e",
       "project": "tinytour",
