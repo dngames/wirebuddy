@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T07:58:27.671Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-18T08:09:11.635Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 30.9,
-      "lastSeen": "2026-12-18T07:58:23.892Z"
+      "lastSeen": "2026-12-18T08:08:55.990Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 140.4,
-      "lastSeen": "2026-12-18T07:58:08.576Z"
+      "lastSeen": "2026-12-18T08:09:09.486Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59.5,
-      "lastSeen": "2026-12-18T07:58:06.073Z"
+      "lastSeen": "2026-12-18T08:09:08.946Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,13 +103,13 @@
         "nvidia"
       ],
       "diskFreeGb": 363.7,
-      "lastSeen": "2026-12-18T07:58:24.244Z"
+      "lastSeen": "2026-12-18T08:09:09.301Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "landing-b754-bbfe4bcb-win",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,25 +132,23 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 97.1,
-      "lastSeen": "2026-12-18T07:58:23.515Z"
+      "diskFreeGb": 90,
+      "lastSeen": "2026-12-18T08:09:10.290Z"
     }
   ],
   "running": [
+    {
+      "id": "landing-b754-bbfe4bcb-win",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
     {
       "id": "filler-routes-own-looks-f0db8b4b-r",
       "project": "tinytour",
       "machine": "p1-gpu-2"
     }
   ],
-  "waiting": [
-    {
-      "id": "landing-b754-bbfe4bcb-kickr",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Target machine \"kickr\" is in mode \"paused\""
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "3d1b0f0fd420d7582b712bd5ec7b7dd86908bf73",
