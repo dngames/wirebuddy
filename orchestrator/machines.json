@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T03:46:56.233Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
+  "generatedAt": "2026-12-18T03:57:47.312Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 30.9,
-      "lastSeen": "2026-12-18T03:46:31.026Z"
+      "lastSeen": "2026-12-18T03:57:33.159Z"
     },
     {
       "id": "kickr",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 130.8,
-      "lastSeen": "2026-12-18T03:46:53.652Z"
+      "diskFreeGb": 130.9,
+      "lastSeen": "2026-12-18T03:57:44.797Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-routes-vw-coast-f0db8b4b-u",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 49.7,
-      "lastSeen": "2026-12-18T03:46:54.504Z"
+      "diskFreeGb": 57,
+      "lastSeen": "2026-12-18T03:57:23.593Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 352.8,
-      "lastSeen": "2026-12-18T03:46:52.393Z"
+      "diskFreeGb": 352.9,
+      "lastSeen": "2026-12-18T03:57:42.448Z"
     },
     {
       "id": "win-dev",
@@ -133,7 +133,7 @@
         "nvidia"
       ],
       "diskFreeGb": 109.9,
-      "lastSeen": "2026-12-18T03:46:38.404Z"
+      "lastSeen": "2026-12-18T03:57:39.921Z"
     }
   ],
   "running": [
@@ -141,11 +141,6 @@
       "id": "filler-routes-own-looks-f0db8b4b-q",
       "project": "tinytour",
       "machine": "p1-gpu-2"
-    },
-    {
-      "id": "filler-routes-vw-coast-f0db8b4b-u",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     },
     {
       "id": "landing-b990-3da24187-kickr",
