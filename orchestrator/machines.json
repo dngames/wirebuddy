@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T11:01:41.759Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-18T11:12:40.363Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 30.9,
-      "lastSeen": "2026-12-18T11:01:39.322Z"
+      "lastSeen": "2026-12-18T11:12:12.661Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 140.2,
-      "lastSeen": "2026-12-18T11:01:20.769Z"
+      "lastSeen": "2026-12-18T11:12:23.532Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "landing-b1261-5c8e5dff-p1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 50.6,
-      "lastSeen": "2026-12-18T11:01:40.421Z"
+      "diskFreeGb": 59,
+      "lastSeen": "2026-12-18T11:12:35.207Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,13 +103,13 @@
         "nvidia"
       ],
       "diskFreeGb": 371.2,
-      "lastSeen": "2026-12-18T11:01:12.499Z"
+      "lastSeen": "2026-12-18T11:12:15.562Z"
     },
     {
       "id": "win-dev",
       "mode": "draining",
-      "currentJobId": "landing-b754-bbfe4bcb-win",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,23 +132,18 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 70.9,
-      "lastSeen": "2026-12-18T11:01:36.892Z"
+      "diskFreeGb": 79.3,
+      "lastSeen": "2026-12-18T11:12:29.121Z"
     }
   ],
-  "running": [
-    {
-      "id": "landing-b1261-5c8e5dff-p1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "landing-b754-bbfe4bcb-win",
-      "project": "tinytour",
-      "machine": "win-dev"
-    }
-  ],
+  "running": [],
   "waiting": [
+    {
+      "id": "ctl-b754-bakes-main-win",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Target machine \"win-dev\" is in mode \"draining\""
+    },
     {
       "id": "ctl-b754-two-reds-main-win",
       "project": "tinytour",
