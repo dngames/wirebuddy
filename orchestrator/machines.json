@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T01:04:38.328Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-18T01:14:50.414Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 30.9,
-      "lastSeen": "2026-12-18T01:04:30.128Z"
+      "lastSeen": "2026-12-18T01:14:32.168Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "landing-b754-004d50d3-kickr",
+      "currentJobId": "landing-b754-e828d9a1-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 131.1,
-      "lastSeen": "2026-12-18T01:04:35.639Z"
+      "lastSeen": "2026-12-18T01:14:50.397Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 57.5,
-      "lastSeen": "2026-12-18T01:04:10.520Z"
+      "lastSeen": "2026-12-18T01:14:42.049Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-far-near-scripted-f0db8b4b-r",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 352.3,
-      "lastSeen": "2026-12-18T01:04:36.138Z"
+      "diskFreeGb": 360.3,
+      "lastSeen": "2026-12-18T01:14:32.889Z"
     },
     {
       "id": "win-dev",
@@ -132,23 +132,31 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 117.8,
-      "lastSeen": "2026-12-18T01:04:16.662Z"
+      "diskFreeGb": 110.7,
+      "lastSeen": "2026-12-18T01:14:48.155Z"
     }
   ],
   "running": [
     {
-      "id": "filler-far-near-scripted-f0db8b4b-r",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
-    {
-      "id": "landing-b754-004d50d3-kickr",
+      "id": "landing-b754-e828d9a1-kickr",
       "project": "tinytour",
       "machine": "kickr"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "landing-b1261-7fe68ec7-kickr",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with landing-b754-e828d9a1-kickr; other machines will not take it"
+    },
+    {
+      "id": "landing-b990-63ce1514-kickr",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with landing-b754-e828d9a1-kickr; other machines will not take it"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "3d1b0f0fd420d7582b712bd5ec7b7dd86908bf73",
