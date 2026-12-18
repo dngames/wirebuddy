@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T21:35:09.512Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
+  "generatedAt": "2026-12-18T21:45:38.606Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 32.5,
-      "lastSeen": "2026-12-18T21:34:48.023Z"
+      "lastSeen": "2026-12-18T21:45:20.276Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "landing-b754-a856fb44-kickr",
+      "currentJobId": "landing-b1261-147ad8d7-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 132.5,
-      "lastSeen": "2026-12-18T21:35:08.227Z"
+      "diskFreeGb": 132.9,
+      "lastSeen": "2026-12-18T21:45:35.277Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 70.2,
-      "lastSeen": "2026-12-18T21:34:42.895Z"
+      "diskFreeGb": 69.7,
+      "lastSeen": "2026-12-18T21:45:14.669Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 371.1,
-      "lastSeen": "2026-12-18T21:34:50.024Z"
+      "lastSeen": "2026-12-18T21:45:21.300Z"
     },
     {
       "id": "win-dev",
@@ -133,12 +133,12 @@
         "nvidia"
       ],
       "diskFreeGb": 40.5,
-      "lastSeen": "2026-12-18T21:35:07.396Z"
+      "lastSeen": "2026-12-18T21:45:38.277Z"
     }
   ],
   "running": [
     {
-      "id": "landing-b754-a856fb44-kickr",
+      "id": "landing-b1261-147ad8d7-kickr",
       "project": "tinytour",
       "machine": "kickr"
     }
@@ -148,13 +148,7 @@
       "id": "landing-b990-b29dc5bc-kickr2",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with landing-b754-a856fb44-kickr; other machines will not take it"
-    },
-    {
-      "id": "landing-b1261-147ad8d7-kickr",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with landing-b754-a856fb44-kickr; other machines will not take it"
+      "reason": "Pinned to kickr, which is busy with landing-b1261-147ad8d7-kickr; other machines will not take it"
     }
   ],
   "groups": [],
