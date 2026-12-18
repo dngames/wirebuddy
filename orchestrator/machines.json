@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T18:30:30.233Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 0 queued",
+  "generatedAt": "2026-12-18T18:40:33.189Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "sweep-072-deterministic-i5c",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32,
-      "lastSeen": "2026-12-18T18:30:29.587Z"
+      "lastSeen": "2026-12-18T18:40:13.593Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 130.2,
-      "lastSeen": "2026-12-18T18:30:25.465Z"
+      "lastSeen": "2026-12-18T18:40:31.390Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 50.3,
-      "lastSeen": "2026-12-18T18:30:26.691Z"
+      "lastSeen": "2026-12-18T18:40:32.587Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "landing-b754-60b9ee02-p2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 361.8,
-      "lastSeen": "2026-12-18T18:30:29.833Z"
+      "diskFreeGb": 371.1,
+      "lastSeen": "2026-12-18T18:40:06.540Z"
     },
     {
       "id": "win-dev",
@@ -132,16 +132,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 50.5,
-      "lastSeen": "2026-12-18T18:30:20.756Z"
+      "diskFreeGb": 42.2,
+      "lastSeen": "2026-12-18T18:40:21.454Z"
     }
   ],
   "running": [
-    {
-      "id": "sweep-072-deterministic-i5c",
-      "project": "tinytour",
-      "machine": "i5-hub"
-    },
     {
       "id": "landing-b990-b29dc5bc-kickr",
       "project": "tinytour",
@@ -151,11 +146,6 @@
       "id": "landing-b1261-990a6702-p1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
-    },
-    {
-      "id": "landing-b754-60b9ee02-p2",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
     }
   ],
   "waiting": [],
