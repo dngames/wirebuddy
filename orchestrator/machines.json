@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T13:02:34.568Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 2 queued",
+  "generatedAt": "2026-12-18T13:12:50.837Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 30.9,
-      "lastSeen": "2026-12-18T13:02:13.246Z"
+      "lastSeen": "2026-12-18T13:12:45.454Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 140.1,
-      "lastSeen": "2026-12-18T13:02:22.435Z"
+      "lastSeen": "2026-12-18T13:12:24.240Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "landing-b754-60b9ee02-p1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 58.7,
-      "lastSeen": "2026-12-18T13:02:06.593Z"
+      "diskFreeGb": 51.4,
+      "lastSeen": "2026-12-18T13:12:48.390Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 371.2,
-      "lastSeen": "2026-12-18T13:02:19.209Z"
+      "lastSeen": "2026-12-18T13:12:40.955Z"
     },
     {
       "id": "win-dev",
@@ -132,23 +132,23 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 80.3,
-      "lastSeen": "2026-12-18T13:02:20.700Z"
+      "diskFreeGb": 80.2,
+      "lastSeen": "2026-12-18T13:12:21.672Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "landing-b754-60b9ee02-p1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    }
+  ],
   "waiting": [
     {
-      "id": "landing-b1261-5c8e5dff-win",
+      "id": "landing-b1261-5c8e5dff-p1b",
       "project": "tinytour",
-      "target": "win-dev",
-      "reason": "Target machine \"win-dev\" is in mode \"draining\""
-    },
-    {
-      "id": "landing-b754-60b9ee02-win",
-      "project": "tinytour",
-      "target": "win-dev",
-      "reason": "Target machine \"win-dev\" is in mode \"draining\""
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with landing-b754-60b9ee02-p1; other machines will not take it"
     }
   ],
   "groups": [],
