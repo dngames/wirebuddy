@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T18:40:33.189Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-18T18:50:44.736Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32,
-      "lastSeen": "2026-12-18T18:40:13.593Z"
+      "lastSeen": "2026-12-18T18:50:15.939Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 130.2,
-      "lastSeen": "2026-12-18T18:40:31.390Z"
+      "lastSeen": "2026-12-18T18:50:42.289Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 50.3,
-      "lastSeen": "2026-12-18T18:40:32.587Z"
+      "lastSeen": "2026-12-18T18:50:43.521Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 371.1,
-      "lastSeen": "2026-12-18T18:40:06.540Z"
+      "lastSeen": "2026-12-18T18:50:23.406Z"
     },
     {
       "id": "win-dev",
@@ -133,7 +133,7 @@
         "nvidia"
       ],
       "diskFreeGb": 42.2,
-      "lastSeen": "2026-12-18T18:40:21.454Z"
+      "lastSeen": "2026-12-18T18:50:22.248Z"
     }
   ],
   "running": [
@@ -148,7 +148,14 @@
       "machine": "p1-gpu-1"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "landing-b754-a856fb44-kickr",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with landing-b990-b29dc5bc-kickr; other machines will not take it"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "3d1b0f0fd420d7582b712bd5ec7b7dd86908bf73",
