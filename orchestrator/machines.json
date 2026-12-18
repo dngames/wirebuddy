@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T07:08:47.909Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 0 queued",
+  "generatedAt": "2026-12-18T07:19:30.904Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 30.9,
-      "lastSeen": "2026-12-18T07:08:43.940Z"
+      "lastSeen": "2026-12-18T07:19:16.255Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "landing-b754-bbfe4bcb-kickr",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 137.9,
-      "lastSeen": "2026-12-18T07:08:21.325Z"
+      "diskFreeGb": 133.1,
+      "lastSeen": "2026-12-18T07:19:27.664Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vale-mountain-f0db8b4b-v",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 59.9,
-      "lastSeen": "2026-12-18T07:08:33.260Z"
+      "diskFreeGb": 52.1,
+      "lastSeen": "2026-12-18T07:19:30.836Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 371.2,
-      "lastSeen": "2026-12-18T07:08:38.658Z"
+      "lastSeen": "2026-12-18T07:19:10.301Z"
     },
     {
       "id": "win-dev",
@@ -132,11 +132,22 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 96.5,
-      "lastSeen": "2026-12-18T07:08:45.824Z"
+      "diskFreeGb": 98.6,
+      "lastSeen": "2026-12-18T07:19:17.398Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "filler-routes-vale-mountain-f0db8b4b-v",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "landing-b754-bbfe4bcb-kickr",
+      "project": "tinytour",
+      "machine": "kickr"
+    }
+  ],
   "waiting": [],
   "groups": [],
   "hub": {
