@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T07:40:20.462Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-18T07:58:27.671Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 30.9,
-      "lastSeen": "2026-12-18T07:39:50.650Z"
+      "lastSeen": "2026-12-18T07:58:23.892Z"
     },
     {
       "id": "kickr",
-      "mode": "full",
-      "currentJobId": "landing-b754-bbfe4bcb-kickr",
-      "activeHeavy": 1,
+      "mode": "paused",
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 132.8,
-      "lastSeen": "2026-12-18T07:40:19.583Z"
+      "diskFreeGb": 140.4,
+      "lastSeen": "2026-12-18T07:58:08.576Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59.5,
-      "lastSeen": "2026-12-18T07:40:03.572Z"
+      "lastSeen": "2026-12-18T07:58:06.073Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,11 +103,11 @@
         "nvidia"
       ],
       "diskFreeGb": 363.7,
-      "lastSeen": "2026-12-18T07:40:19.154Z"
+      "lastSeen": "2026-12-18T07:58:24.244Z"
     },
     {
       "id": "win-dev",
-      "mode": "light",
+      "mode": "full",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -133,7 +133,7 @@
         "nvidia"
       ],
       "diskFreeGb": 97.1,
-      "lastSeen": "2026-12-18T07:39:50.575Z"
+      "lastSeen": "2026-12-18T07:58:23.515Z"
     }
   ],
   "running": [
@@ -141,14 +141,16 @@
       "id": "filler-routes-own-looks-f0db8b4b-r",
       "project": "tinytour",
       "machine": "p1-gpu-2"
-    },
+    }
+  ],
+  "waiting": [
     {
       "id": "landing-b754-bbfe4bcb-kickr",
       "project": "tinytour",
-      "machine": "kickr"
+      "target": "kickr",
+      "reason": "Target machine \"kickr\" is in mode \"paused\""
     }
   ],
-  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "3d1b0f0fd420d7582b712bd5ec7b7dd86908bf73",
