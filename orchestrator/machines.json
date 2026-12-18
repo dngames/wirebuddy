@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T03:36:35.448Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
+  "generatedAt": "2026-12-18T03:46:56.233Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 30.9,
-      "lastSeen": "2026-12-18T03:36:29.276Z"
+      "lastSeen": "2026-12-18T03:46:31.026Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "landing-b990-e75f6ffd-kickr",
+      "currentJobId": "landing-b990-3da24187-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 130.9,
-      "lastSeen": "2026-12-18T03:36:06.845Z"
+      "diskFreeGb": 130.8,
+      "lastSeen": "2026-12-18T03:46:53.652Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 56,
-      "lastSeen": "2026-12-18T03:36:33.523Z"
+      "diskFreeGb": 49.7,
+      "lastSeen": "2026-12-18T03:46:54.504Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-own-looks-f0db8b4b-q",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 360.3,
-      "lastSeen": "2026-12-18T03:36:07.055Z"
+      "diskFreeGb": 352.8,
+      "lastSeen": "2026-12-18T03:46:52.393Z"
     },
     {
       "id": "win-dev",
@@ -133,28 +133,38 @@
         "nvidia"
       ],
       "diskFreeGb": 109.9,
-      "lastSeen": "2026-12-18T03:36:07.109Z"
+      "lastSeen": "2026-12-18T03:46:38.404Z"
     }
   ],
   "running": [
     {
+      "id": "filler-routes-own-looks-f0db8b4b-q",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
+    {
       "id": "filler-routes-vw-coast-f0db8b4b-u",
       "project": "tinytour",
       "machine": "p1-gpu-1"
+    },
+    {
+      "id": "landing-b990-3da24187-kickr",
+      "project": "tinytour",
+      "machine": "kickr"
     }
   ],
   "waiting": [
     {
-      "id": "landing-b990-3da24187-kickr",
+      "id": "ctl-b754-cases2-main-kickr",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with landing-b990-e75f6ffd-kickr; other machines will not take it"
+      "reason": "Pinned to kickr, which is busy with landing-b990-3da24187-kickr; other machines will not take it"
     },
     {
       "id": "landing-b1261-7fe68ec7-kickr",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with landing-b990-e75f6ffd-kickr; other machines will not take it"
+      "reason": "Pinned to kickr, which is busy with landing-b990-3da24187-kickr; other machines will not take it"
     }
   ],
   "groups": [],
