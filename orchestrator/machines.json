@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T19:11:31.886Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-18T19:22:09.673Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 32,
-      "lastSeen": "2026-12-18T19:11:20.369Z"
+      "lastSeen": "2026-12-18T19:21:52.305Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "landing-b990-b29dc5bc-kickr",
+      "currentJobId": "landing-b754-a856fb44-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 129.4,
-      "lastSeen": "2026-12-18T19:11:27.312Z"
+      "diskFreeGb": 130,
+      "lastSeen": "2026-12-18T19:22:06.913Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 48.8,
-      "lastSeen": "2026-12-18T19:11:30.696Z"
+      "diskFreeGb": 61.7,
+      "lastSeen": "2026-12-18T19:22:04.872Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 371.1,
-      "lastSeen": "2026-12-18T19:11:17.965Z"
+      "lastSeen": "2026-12-18T19:22:02.786Z"
     },
     {
       "id": "win-dev",
@@ -132,13 +132,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 41.8,
-      "lastSeen": "2026-12-18T19:11:24.259Z"
+      "diskFreeGb": 40.8,
+      "lastSeen": "2026-12-18T19:21:55.259Z"
     }
   ],
   "running": [
     {
-      "id": "landing-b990-b29dc5bc-kickr",
+      "id": "landing-b754-a856fb44-kickr",
       "project": "tinytour",
       "machine": "kickr"
     },
@@ -148,14 +148,7 @@
       "machine": "p1-gpu-1"
     }
   ],
-  "waiting": [
-    {
-      "id": "landing-b754-a856fb44-kickr",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with landing-b990-b29dc5bc-kickr; other machines will not take it"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "3d1b0f0fd420d7582b712bd5ec7b7dd86908bf73",
