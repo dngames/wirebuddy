@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T20:13:36.510Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-18T20:24:04.011Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.5,
-      "lastSeen": "2026-12-18T20:13:32.507Z"
+      "lastSeen": "2026-12-18T20:23:34.171Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 130,
-      "lastSeen": "2026-12-18T20:13:32.021Z"
+      "lastSeen": "2026-12-18T20:24:03.193Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vale-mountain-f0db8b4b-x",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 70.1,
-      "lastSeen": "2026-12-18T20:13:11.708Z"
+      "diskFreeGb": 63.1,
+      "lastSeen": "2026-12-18T20:24:03.232Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 363.6,
-      "lastSeen": "2026-12-18T20:13:34.103Z"
+      "lastSeen": "2026-12-18T20:23:59.157Z"
     },
     {
       "id": "win-dev",
@@ -133,10 +133,15 @@
         "nvidia"
       ],
       "diskFreeGb": 40.5,
-      "lastSeen": "2026-12-18T20:13:29.959Z"
+      "lastSeen": "2026-12-18T20:24:00.801Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-routes-vale-mountain-f0db8b4b-x",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "filler-routes-own-looks-f0db8b4b-u",
       "project": "tinytour",
