@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:33:22.600Z",
+  "generatedAt": "2026-12-18T11:44:24.044Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 0 queued",
   "machines": [
     {
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 30.9,
-      "lastSeen": "2026-12-18T11:33:21.871Z"
+      "lastSeen": "2026-12-18T11:43:56.550Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 140.2,
-      "lastSeen": "2026-12-18T11:33:01.148Z"
+      "lastSeen": "2026-12-18T11:44:05.523Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-routes-vw-coast-f0db8b4b-w",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 51.4,
-      "lastSeen": "2026-12-18T11:33:19.110Z"
+      "diskFreeGb": 58.8,
+      "lastSeen": "2026-12-18T11:44:10.545Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-own-looks-f0db8b4b-s",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 371.1,
-      "lastSeen": "2026-12-18T11:32:52.593Z"
+      "diskFreeGb": 363.7,
+      "lastSeen": "2026-12-18T11:44:20.116Z"
     },
     {
       "id": "win-dev",
@@ -133,14 +133,14 @@
         "nvidia"
       ],
       "diskFreeGb": 79.1,
-      "lastSeen": "2026-12-18T11:33:04.283Z"
+      "lastSeen": "2026-12-18T11:44:08.216Z"
     }
   ],
   "running": [
     {
-      "id": "filler-routes-vw-coast-f0db8b4b-w",
+      "id": "filler-routes-own-looks-f0db8b4b-s",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
+      "machine": "p1-gpu-2"
     }
   ],
   "waiting": [],
