@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T04:48:42.366Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
+  "generatedAt": "2026-12-18T04:58:53.974Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 30.9,
-      "lastSeen": "2026-12-18T04:48:12.815Z"
+      "lastSeen": "2026-12-18T04:58:44.901Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "ctl-b754-cases2-main-kickr",
+      "currentJobId": "landing-b1261-7fe68ec7-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 130.1,
-      "lastSeen": "2026-12-18T04:48:41.427Z"
+      "diskFreeGb": 130.7,
+      "lastSeen": "2026-12-18T04:58:49.184Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 56.5,
-      "lastSeen": "2026-12-18T04:48:38.645Z"
+      "lastSeen": "2026-12-18T04:58:40.025Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 371.2,
-      "lastSeen": "2026-12-18T04:48:15.236Z"
+      "lastSeen": "2026-12-18T04:58:26.993Z"
     },
     {
       "id": "win-dev",
@@ -133,30 +133,17 @@
         "nvidia"
       ],
       "diskFreeGb": 109.7,
-      "lastSeen": "2026-12-18T04:48:17.381Z"
+      "lastSeen": "2026-12-18T04:58:49.114Z"
     }
   ],
   "running": [
     {
-      "id": "ctl-b754-cases2-main-kickr",
+      "id": "landing-b1261-7fe68ec7-kickr",
       "project": "tinytour",
       "machine": "kickr"
     }
   ],
-  "waiting": [
-    {
-      "id": "filler-routes-vale-coast-f0db8b4b-q",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "waiting for a free slot"
-    },
-    {
-      "id": "landing-b1261-7fe68ec7-kickr",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with ctl-b754-cases2-main-kickr; other machines will not take it"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "3d1b0f0fd420d7582b712bd5ec7b7dd86908bf73",
