@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T10:52:35.730Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 1 queued",
+  "generatedAt": "2026-12-19T10:58:08.184Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.5,
-      "lastSeen": "2026-12-19T10:52:11.939Z"
+      "lastSeen": "2026-12-19T10:57:43.107Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 135.6,
-      "lastSeen": "2026-12-19T10:52:13.870Z"
+      "lastSeen": "2026-12-19T10:57:44.583Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 70.1,
-      "lastSeen": "2026-12-19T10:52:11.874Z"
+      "lastSeen": "2026-12-19T10:57:43.088Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,13 +103,13 @@
         "nvidia"
       ],
       "diskFreeGb": 378.4,
-      "lastSeen": "2026-12-19T10:52:31.466Z"
+      "lastSeen": "2026-12-19T10:58:02.648Z"
     },
     {
       "id": "win-dev",
-      "mode": "paused",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "mode": "full",
+      "currentJobId": "landing-072-3bba207b-ada",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,17 +132,23 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 38,
-      "lastSeen": "2026-12-19T10:52:12.076Z"
+      "diskFreeGb": 36,
+      "lastSeen": "2026-12-19T10:58:07.719Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "landing-072-3bba207b-ada",
+      "project": "tinytour",
+      "machine": "win-dev"
+    }
+  ],
   "waiting": [
     {
       "id": "filler-routes-vale-sea-f0db8b4b-k",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Target machine \"win-dev\" is in mode \"paused\""
+      "reason": "Pinned to win-dev, which is busy with landing-072-3bba207b-ada; other machines will not take it"
     }
   ],
   "groups": [],
