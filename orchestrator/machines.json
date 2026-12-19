@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T23:26:03.122Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-19T23:36:57.001Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 27.6,
-      "lastSeen": "2026-12-19T23:25:38.456Z"
+      "lastSeen": "2026-12-19T23:36:40.628Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "landing-072-a7e3ac8f-kickr",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 129.9,
-      "lastSeen": "2026-12-19T23:26:01.155Z"
+      "diskFreeGb": 138.9,
+      "lastSeen": "2026-12-19T23:36:53.245Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 70.8,
-      "lastSeen": "2026-12-19T23:25:57.494Z"
+      "lastSeen": "2026-12-19T23:36:29.240Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,12 +103,12 @@
         "nvidia"
       ],
       "diskFreeGb": 378.4,
-      "lastSeen": "2026-12-19T23:25:58.604Z"
+      "lastSeen": "2026-12-19T23:36:30.370Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "landing-072-a7e3ac8f-ada",
+      "currentJobId": "landing-072-205a51df-ada",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -132,18 +132,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 28.3,
-      "lastSeen": "2026-12-19T23:26:00.080Z"
+      "diskFreeGb": 31.7,
+      "lastSeen": "2026-12-19T23:36:52.257Z"
     }
   ],
   "running": [
     {
-      "id": "landing-072-a7e3ac8f-kickr",
-      "project": "tinytour",
-      "machine": "kickr"
-    },
-    {
-      "id": "landing-072-a7e3ac8f-ada",
+      "id": "landing-072-205a51df-ada",
       "project": "tinytour",
       "machine": "win-dev"
     }
