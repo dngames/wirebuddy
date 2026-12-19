@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T13:10:29.172Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-19T13:21:04.214Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.5,
-      "lastSeen": "2026-12-19T13:10:17.493Z"
+      "lastSeen": "2026-12-19T13:20:49.416Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 135.6,
-      "lastSeen": "2026-12-19T13:10:15.641Z"
+      "lastSeen": "2026-12-19T13:20:47.287Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 70.1,
-      "lastSeen": "2026-12-19T13:10:15.382Z"
+      "lastSeen": "2026-12-19T13:20:47.255Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,13 +103,13 @@
         "nvidia"
       ],
       "diskFreeGb": 378.4,
-      "lastSeen": "2026-12-19T13:10:05.806Z"
+      "lastSeen": "2026-12-19T13:20:37.480Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "landing-072-3bba207b-ada",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,25 +132,12 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 29.1,
-      "lastSeen": "2026-12-19T13:10:27.274Z"
+      "diskFreeGb": 38.1,
+      "lastSeen": "2026-12-19T13:20:55.407Z"
     }
   ],
-  "running": [
-    {
-      "id": "landing-072-3bba207b-ada",
-      "project": "tinytour",
-      "machine": "win-dev"
-    }
-  ],
-  "waiting": [
-    {
-      "id": "filler-routes-vale-sea-f0db8b4b-k",
-      "project": "tinytour",
-      "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with landing-072-3bba207b-ada; other machines will not take it"
-    }
-  ],
+  "running": [],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "3d1b0f0fd420d7582b712bd5ec7b7dd86908bf73",
