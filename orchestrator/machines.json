@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-20T04:16:39.451Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 3 running, 6 queued",
+  "generatedAt": "2026-12-20T04:27:09.235Z",
+  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 4 running, 6 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "filler-units-i5-r2-f0db8b4b-b",
+      "currentJobId": "b1322-spec-a26fb6bc-i5",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.7,
-      "lastSeen": "2026-12-20T04:16:35.969Z"
+      "lastSeen": "2026-12-20T04:27:05.540Z"
     },
     {
       "id": "kickr",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 131,
-      "lastSeen": "2026-12-20T04:16:35.042Z"
+      "diskFreeGb": 128.1,
+      "lastSeen": "2026-12-20T04:27:06.588Z"
     },
     {
       "id": "p1-gpu-1",
@@ -85,8 +85,8 @@
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1322-desktop-a26fb6bc-linux",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 378.3,
-      "lastSeen": "2026-12-20T04:16:11.308Z"
+      "diskFreeGb": 369.8,
+      "lastSeen": "2026-12-20T04:27:08.760Z"
     },
     {
       "id": "win-dev",
@@ -132,15 +132,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 16.2,
-      "lastSeen": "2026-12-20T04:16:36.495Z"
+      "diskFreeGb": 11.8,
+      "lastSeen": "2026-12-20T04:27:07.428Z"
     }
   ],
   "running": [
     {
-      "id": "filler-units-i5-r2-f0db8b4b-b",
+      "id": "b1322-spec-a26fb6bc-i5",
       "project": "tinytour",
       "machine": "i5-hub"
+    },
+    {
+      "id": "b1322-desktop-a26fb6bc-linux",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
     },
     {
       "id": "landing-072-r8-b95b9aaf-ada",
