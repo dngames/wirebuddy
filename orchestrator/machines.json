@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T03:08:42.308Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 1 queued",
+  "generatedAt": "2026-12-20T03:19:22.330Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1305-verified-c8264550-i5",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 27.6,
-      "lastSeen": "2026-12-20T03:08:14.127Z"
+      "lastSeen": "2026-12-20T03:19:19.016Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b1317-filter-8fed8a68-kickr",
+      "currentJobId": "b1317-filter-783959e5-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 130.4,
-      "lastSeen": "2026-12-20T03:08:40.530Z"
+      "lastSeen": "2026-12-20T03:19:18.643Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1317-filter-8fed8a68-p1",
+      "currentJobId": "b1317-filter-783959e5-p1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 62.4,
-      "lastSeen": "2026-12-20T03:08:40.566Z"
+      "lastSeen": "2026-12-20T03:19:21.225Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-pops-rtx500-4dc0d9d3-recovery",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 369.7,
-      "lastSeen": "2026-12-20T03:08:40.074Z"
+      "diskFreeGb": 378.3,
+      "lastSeen": "2026-12-20T03:19:21.065Z"
     },
     {
       "id": "win-dev",
@@ -132,25 +132,25 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 12.9,
-      "lastSeen": "2026-12-20T03:08:39.980Z"
+      "diskFreeGb": 14.5,
+      "lastSeen": "2026-12-20T03:19:19.979Z"
     }
   ],
   "running": [
     {
-      "id": "filler-pops-rtx500-4dc0d9d3-recovery",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
-    {
-      "id": "b1317-filter-8fed8a68-kickr",
+      "id": "b1317-filter-783959e5-kickr",
       "project": "tinytour",
       "machine": "kickr"
     },
     {
-      "id": "b1317-filter-8fed8a68-p1",
+      "id": "b1317-filter-783959e5-p1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
+    },
+    {
+      "id": "b1305-verified-c8264550-i5",
+      "project": "tinytour",
+      "machine": "i5-hub"
     },
     {
       "id": "landing-072-205a51df-ada",
@@ -160,10 +160,16 @@
   ],
   "waiting": [
     {
+      "id": "b1308-alpe-7315-d29e45e4",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with b1317-filter-783959e5-p1; other machines will not take it"
+    },
+    {
       "id": "filler-routes-vw-coast-7603429b-recovery",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1317-filter-8fed8a68-p1; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1317-filter-783959e5-p1; other machines will not take it"
     }
   ],
   "groups": [],
