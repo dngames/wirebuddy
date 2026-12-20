@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:44:33.213Z",
+  "generatedAt": "2026-12-20T22:55:36.900Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
   "machines": [
     {
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 29,
-      "lastSeen": "2026-12-20T22:44:29.343Z"
+      "lastSeen": "2026-12-20T22:55:35.392Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b1334-wall-393b6037-kickr",
+      "currentJobId": "b1273-fullgame-58c37a57-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 124.5,
-      "lastSeen": "2026-12-20T22:44:30.212Z"
+      "diskFreeGb": 124.3,
+      "lastSeen": "2026-12-20T22:55:35.783Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "v073-vale-focus-937616ac-p1",
+      "currentJobId": "b1325-meadow-02920390-p1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 57.6,
-      "lastSeen": "2026-12-20T22:44:30.327Z"
+      "diskFreeGb": 57.5,
+      "lastSeen": "2026-12-20T22:55:33.473Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 370.9,
-      "lastSeen": "2026-12-20T22:44:29.454Z"
+      "lastSeen": "2026-12-20T22:55:34.546Z"
     },
     {
       "id": "win-dev",
@@ -133,19 +133,19 @@
         "nvidia"
       ],
       "diskFreeGb": 73.6,
-      "lastSeen": "2026-12-20T22:44:11.140Z"
+      "lastSeen": "2026-12-20T22:55:16.544Z"
     }
   ],
   "running": [
     {
-      "id": "v073-vale-focus-937616ac-p1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "b1334-wall-393b6037-kickr",
+      "id": "b1273-fullgame-58c37a57-kickr",
       "project": "tinytour",
       "machine": "kickr"
+    },
+    {
+      "id": "b1325-meadow-02920390-p1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
     },
     {
       "id": "filler-units-i5-r2-9a9a0dce",
