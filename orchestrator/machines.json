@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-20T03:40:07.415Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
+  "generatedAt": "2026-12-20T03:46:50.370Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "b1317-072-r8-b95b9aaf",
+      "currentJobId": "b1295-equalised-96c09329-i5",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.7,
-      "lastSeen": "2026-12-20T03:39:51.997Z"
+      "lastSeen": "2026-12-20T03:46:46.278Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 131.2,
-      "lastSeen": "2026-12-20T03:40:06.653Z"
+      "lastSeen": "2026-12-20T03:46:47.206Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 63.3,
-      "lastSeen": "2026-12-20T03:40:04.185Z"
+      "lastSeen": "2026-12-20T03:46:49.832Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 378.3,
-      "lastSeen": "2026-12-20T03:39:41.911Z"
+      "lastSeen": "2026-12-20T03:46:42.465Z"
     },
     {
       "id": "win-dev",
@@ -132,11 +132,17 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 21.1,
-      "lastSeen": "2026-12-20T03:40:03.314Z"
+      "diskFreeGb": 4.6,
+      "lowDisk": true,
+      "lastSeen": "2026-12-20T03:46:48.881Z"
     }
   ],
   "running": [
+    {
+      "id": "b1295-equalised-96c09329-i5",
+      "project": "tinytour",
+      "machine": "i5-hub"
+    },
     {
       "id": "landing-072-r8-b95b9aaf-ada",
       "project": "tinytour",
@@ -153,7 +159,26 @@
       "machine": "p1-gpu-1"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "b1319-cover-2c4e9983",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with filler-routes-vw-coast-7603429b-recovery; other machines will not take it"
+    },
+    {
+      "id": "b1320-alpe-motion-aefcf34b",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with filler-routes-vw-coast-7603429b-recovery; other machines will not take it"
+    },
+    {
+      "id": "b1308-visibility-bends-969f6d35",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with filler-routes-vw-coast-7603429b-recovery; other machines will not take it"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "3d1b0f0fd420d7582b712bd5ec7b7dd86908bf73",
