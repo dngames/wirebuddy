@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T10:41:27.828Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 3 running, 8 queued",
+  "generatedAt": "2026-12-20T10:54:34.056Z",
+  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 3 running, 7 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 29,
-      "lastSeen": "2026-12-20T10:41:24.885Z"
+      "lastSeen": "2026-12-20T10:54:31.558Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "next073-sky-forest-5bd2b263-kickr",
+      "currentJobId": "next073-alpe-motion-5bd2b263-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 127.6,
-      "lastSeen": "2026-12-20T10:41:25.994Z"
+      "diskFreeGb": 128.4,
+      "lastSeen": "2026-12-20T10:54:33.387Z"
     },
     {
       "id": "p1-gpu-1",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 370.6,
-      "lastSeen": "2026-12-20T10:41:25.675Z"
+      "lastSeen": "2026-12-20T10:54:31.480Z"
     },
     {
       "id": "win-dev",
@@ -132,13 +132,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 81.5,
-      "lastSeen": "2026-12-20T10:41:26.098Z"
+      "diskFreeGb": 77.6,
+      "lastSeen": "2026-12-20T10:54:32.104Z"
     }
   ],
   "running": [
     {
-      "id": "next073-sky-forest-5bd2b263-kickr",
+      "id": "next073-alpe-motion-5bd2b263-kickr",
       "project": "tinytour",
       "machine": "kickr"
     },
@@ -154,12 +154,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "next073-alpe-motion-5bd2b263-kickr",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with next073-sky-forest-5bd2b263-kickr; other machines will not take it"
-    },
     {
       "id": "next073-checks-5bd2b263-p1",
       "project": "tinytour",
