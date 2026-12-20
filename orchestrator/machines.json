@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T22:23:00.749Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
+  "generatedAt": "2026-12-20T22:33:52.194Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 29,
-      "lastSeen": "2026-12-20T22:22:56.590Z"
+      "lastSeen": "2026-12-20T22:33:47.934Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v073-vale-race-9a9a0dce-kickr",
+      "currentJobId": "b1333-vale-all-a493666c-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 123.6,
-      "lastSeen": "2026-12-20T22:22:56.664Z"
+      "diskFreeGb": 124.5,
+      "lastSeen": "2026-12-20T22:33:49.370Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-routes-vw-coast-7603429b-recovery",
+      "currentJobId": "b1334-vale-split-ff4e1742-p1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 53.6,
-      "lastSeen": "2026-12-20T22:22:55.795Z"
+      "diskFreeGb": 60.4,
+      "lastSeen": "2026-12-20T22:33:51.935Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 370.9,
-      "lastSeen": "2026-12-20T22:22:59.324Z"
+      "lastSeen": "2026-12-20T22:33:49.438Z"
     },
     {
       "id": "win-dev",
@@ -132,39 +132,33 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 74,
-      "lastSeen": "2026-12-20T22:22:37.392Z"
+      "diskFreeGb": 73.7,
+      "lastSeen": "2026-12-20T22:33:39.467Z"
     }
   ],
   "running": [
+    {
+      "id": "b1333-vale-all-a493666c-kickr",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
+    {
+      "id": "b1334-vale-split-ff4e1742-p1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "filler-units-i5-r2-9a9a0dce",
       "project": "tinytour",
       "machine": "i5-hub"
     },
     {
-      "id": "v073-vale-race-9a9a0dce-kickr",
-      "project": "tinytour",
-      "machine": "kickr"
-    },
-    {
       "id": "v073-atlas-chrome-218bd372-p2",
       "project": "tinytour",
       "machine": "p1-gpu-2"
-    },
-    {
-      "id": "filler-routes-vw-coast-7603429b-recovery",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
-    {
-      "id": "b1334-vale-split-ff4e1742-p1",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with filler-routes-vw-coast-7603429b-recovery; other machines will not take it"
-    },
     {
       "id": "v073-atlas-vale-9a9a0dce-p2",
       "project": "tinytour",
