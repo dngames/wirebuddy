@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T05:18:01.703Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 4 running, 7 queued",
+  "generatedAt": "2026-12-20T05:28:44.879Z",
+  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 4 running, 8 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.7,
-      "lastSeen": "2026-12-20T05:18:00.037Z"
+      "lastSeen": "2026-12-20T05:28:40.971Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 127.9,
-      "lastSeen": "2026-12-20T05:17:57.312Z"
+      "lastSeen": "2026-12-20T05:28:43.678Z"
     },
     {
       "id": "p1-gpu-1",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 370.7,
-      "lastSeen": "2026-12-20T05:18:01.539Z"
+      "lastSeen": "2026-12-20T05:28:41.596Z"
     },
     {
       "id": "win-dev",
@@ -132,9 +132,9 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 3.7,
+      "diskFreeGb": 1.2,
       "lowDisk": true,
-      "lastSeen": "2026-12-20T05:17:57.288Z"
+      "lastSeen": "2026-12-20T05:28:44.072Z"
     }
   ],
   "running": [
@@ -160,6 +160,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "landing-072-r8-b95b9aaf-kickr",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with landing-072-r7-c86ba459-serial; other machines will not take it"
+    },
     {
       "id": "b730-fft-317d5920-p1",
       "project": "tinytour",
