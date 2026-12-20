@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T16:33:35.265Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 2 running, 10 queued",
+  "generatedAt": "2026-12-20T16:43:58.534Z",
+  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 2 running, 9 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 29.2,
-      "lastSeen": "2026-12-20T16:33:33.301Z"
+      "lastSeen": "2026-12-20T16:43:54.282Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "gate-072-bb901ebc-rest-kickr",
+      "currentJobId": "b484-recovery-b86b979e-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 124.3,
-      "lastSeen": "2026-12-20T16:33:31.202Z"
+      "diskFreeGb": 126,
+      "lastSeen": "2026-12-20T16:43:57.052Z"
     },
     {
       "id": "p1-gpu-1",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 377.8,
-      "lastSeen": "2026-12-20T16:33:26.437Z"
+      "lastSeen": "2026-12-20T16:43:44.538Z"
     },
     {
       "id": "win-dev",
@@ -132,13 +132,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 71.7,
-      "lastSeen": "2026-12-20T16:33:13.261Z"
+      "diskFreeGb": 71.5,
+      "lastSeen": "2026-12-20T16:43:44.402Z"
     }
   ],
   "running": [
     {
-      "id": "gate-072-bb901ebc-rest-kickr",
+      "id": "b484-recovery-b86b979e-kickr",
       "project": "tinytour",
       "machine": "kickr"
     },
@@ -150,28 +150,22 @@
   ],
   "waiting": [
     {
-      "id": "b484-recovery-b86b979e-kickr",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with gate-072-bb901ebc-rest-kickr; other machines will not take it"
-    },
-    {
       "id": "next073-crest-e3c41278-kickr",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with gate-072-bb901ebc-rest-kickr; other machines will not take it"
+      "reason": "Pinned to kickr, which is busy with b484-recovery-b86b979e-kickr; other machines will not take it"
     },
     {
       "id": "b647-depth-b20336a9-kickr",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with gate-072-bb901ebc-rest-kickr; other machines will not take it"
+      "reason": "Pinned to kickr, which is busy with b484-recovery-b86b979e-kickr; other machines will not take it"
     },
     {
       "id": "b154-stream-a84ef540-kickr",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with gate-072-bb901ebc-rest-kickr; other machines will not take it"
+      "reason": "Pinned to kickr, which is busy with b484-recovery-b86b979e-kickr; other machines will not take it"
     },
     {
       "id": "b730-fft-317d5920-p1",
