@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T21:12:30.449Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 5 queued",
+  "generatedAt": "2026-12-20T21:22:53.343Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 6 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 29,
-      "lastSeen": "2026-12-20T21:12:29.024Z"
+      "lastSeen": "2026-12-20T21:22:50.239Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "workflow-gate-3453f11c",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 133.2,
-      "lastSeen": "2026-12-20T21:12:28.906Z"
+      "diskFreeGb": 133.1,
+      "lastSeen": "2026-12-20T21:22:50.381Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1319-cover-2c4e9983",
+      "currentJobId": "b1320-alpe-motion-aefcf34b",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 61,
-      "lastSeen": "2026-12-20T21:12:27.181Z"
+      "diskFreeGb": 54.4,
+      "lastSeen": "2026-12-20T21:22:51.309Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 370.2,
-      "lastSeen": "2026-12-20T21:12:26.355Z"
+      "lastSeen": "2026-12-20T21:22:51.495Z"
     },
     {
       "id": "win-dev",
@@ -133,10 +133,15 @@
         "nvidia"
       ],
       "diskFreeGb": 75.3,
-      "lastSeen": "2026-12-20T21:12:21.607Z"
+      "lastSeen": "2026-12-20T21:22:26.292Z"
     }
   ],
   "running": [
+    {
+      "id": "workflow-gate-3453f11c",
+      "project": "peloton",
+      "machine": "kickr"
+    },
     {
       "id": "filler-units-i5-r2-f0db8b4b-g",
       "project": "tinytour",
@@ -148,41 +153,47 @@
       "machine": "p1-gpu-2"
     },
     {
-      "id": "b1319-cover-2c4e9983",
+      "id": "b1320-alpe-motion-aefcf34b",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
     {
+      "id": "workflow-supplement-4-3453f11c",
+      "project": "peloton",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with early073-tree-atlases-59c56f7f; other machines will not take it"
+    },
+    {
+      "id": "workflow-mixed-3453f11c",
+      "project": "peloton",
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with workflow-gate-3453f11c; other machines will not take it"
+    },
+    {
       "id": "b730-fft-317d5920-p1",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1319-cover-2c4e9983; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1320-alpe-motion-aefcf34b; other machines will not take it"
     },
     {
       "id": "b1321-grass-efbf1084",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1319-cover-2c4e9983; other machines will not take it"
-    },
-    {
-      "id": "b1320-alpe-motion-aefcf34b",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1319-cover-2c4e9983; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1320-alpe-motion-aefcf34b; other machines will not take it"
     },
     {
       "id": "b1308-visibility-bends-969f6d35",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1319-cover-2c4e9983; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1320-alpe-motion-aefcf34b; other machines will not take it"
     },
     {
       "id": "filler-routes-vw-coast-7603429b-recovery",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1319-cover-2c4e9983; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1320-alpe-motion-aefcf34b; other machines will not take it"
     }
   ],
   "groups": [],
