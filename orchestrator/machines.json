@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T10:54:34.056Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 3 running, 7 queued",
+  "generatedAt": "2026-12-20T11:04:37.051Z",
+  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 1 running, 6 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 29,
-      "lastSeen": "2026-12-20T10:54:31.558Z"
+      "lastSeen": "2026-12-20T11:04:32.146Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "next073-alpe-motion-5bd2b263-kickr",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 128.4,
-      "lastSeen": "2026-12-20T10:54:33.387Z"
+      "diskFreeGb": 135.4,
+      "lastSeen": "2026-12-20T11:04:19.087Z"
     },
     {
       "id": "p1-gpu-1",
@@ -85,7 +85,7 @@
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "next073-alpe-move-1387cc89-p1",
+      "currentJobId": "next073-checks-5bd2b263-p1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 370.6,
-      "lastSeen": "2026-12-20T10:54:31.480Z"
+      "lastSeen": "2026-12-20T11:04:21.265Z"
     },
     {
       "id": "win-dev",
@@ -132,21 +132,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 77.6,
-      "lastSeen": "2026-12-20T10:54:32.104Z"
+      "diskFreeGb": 79.7,
+      "lastSeen": "2026-12-20T11:04:34.438Z"
     }
   ],
   "running": [
-    {
-      "id": "next073-alpe-motion-5bd2b263-kickr",
-      "project": "tinytour",
-      "machine": "kickr"
-    },
-    {
-      "id": "next073-alpe-move-1387cc89-p1",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
     {
       "id": "gate-072-b95b9aaf-costly-i5-hub",
       "project": "tinytour",
@@ -154,12 +144,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "next073-checks-5bd2b263-p1",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with next073-alpe-move-1387cc89-p1; other machines will not take it"
-    },
     {
       "id": "b730-fft-317d5920-p1",
       "project": "tinytour",
