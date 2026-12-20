@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T06:36:11.009Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 3 running, 7 queued",
+  "generatedAt": "2026-12-20T06:40:43.459Z",
+  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 2 running, 7 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-units-i5-r2-f0db8b4b-c",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.7,
-      "lastSeen": "2026-12-20T06:36:06.842Z"
+      "lastSeen": "2026-12-20T06:40:38.557Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 125.2,
-      "lastSeen": "2026-12-20T06:36:07.663Z"
+      "lastSeen": "2026-12-20T06:40:43.092Z"
     },
     {
       "id": "p1-gpu-1",
@@ -85,8 +85,8 @@
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-routes-own-looks-r2-f0db8b4b",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,14 +102,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 370.8,
-      "lastSeen": "2026-12-20T06:36:10.976Z"
+      "diskFreeGb": 378.3,
+      "lastSeen": "2026-12-20T06:40:18.688Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "filler-photos-rtx500-f0db8b4b-m",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,21 +132,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 6.1,
-      "lowDisk": true,
-      "lastSeen": "2026-12-20T06:36:08.587Z"
+      "diskFreeGb": 12.2,
+      "lastSeen": "2026-12-20T06:40:26.882Z"
     }
   ],
   "running": [
     {
-      "id": "filler-photos-rtx500-f0db8b4b-m",
+      "id": "filler-units-i5-r2-f0db8b4b-c",
       "project": "tinytour",
-      "machine": "win-dev"
-    },
-    {
-      "id": "filler-routes-own-looks-r2-f0db8b4b",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
+      "machine": "i5-hub"
     },
     {
       "id": "landing-072-r8-b95b9aaf-kickr",
