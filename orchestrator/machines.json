@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T21:06:05.762Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 2 running, 6 queued",
+  "generatedAt": "2026-12-20T21:12:30.449Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 5 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 29,
-      "lastSeen": "2026-12-20T21:06:03.398Z"
+      "lastSeen": "2026-12-20T21:12:29.024Z"
     },
     {
       "id": "kickr",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 133.1,
-      "lastSeen": "2026-12-20T21:05:57.457Z"
+      "diskFreeGb": 133.2,
+      "lastSeen": "2026-12-20T21:12:28.906Z"
     },
     {
       "id": "p1-gpu-1",
-      "mode": "offline",
-      "currentJobId": "filler-routes-vw-coast-7603429b-recovery",
+      "mode": "full",
+      "currentJobId": "b1319-cover-2c4e9983",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 63.3,
-      "lastSeen": "2026-12-20T03:51:20.256Z"
+      "diskFreeGb": 61,
+      "lastSeen": "2026-12-20T21:12:27.181Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 370.2,
-      "lastSeen": "2026-12-20T21:06:01.337Z"
+      "lastSeen": "2026-12-20T21:12:26.355Z"
     },
     {
       "id": "win-dev",
@@ -132,8 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 75.4,
-      "lastSeen": "2026-12-20T21:05:50.753Z"
+      "diskFreeGb": 75.3,
+      "lastSeen": "2026-12-20T21:12:21.607Z"
     }
   ],
   "running": [
@@ -146,6 +146,11 @@
       "id": "early073-tree-atlases-59c56f7f",
       "project": "tinytour",
       "machine": "p1-gpu-2"
+    },
+    {
+      "id": "b1319-cover-2c4e9983",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
@@ -153,37 +158,31 @@
       "id": "b730-fft-317d5920-p1",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Target machine \"p1-gpu-1\" is offline"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1319-cover-2c4e9983; other machines will not take it"
     },
     {
       "id": "b1321-grass-efbf1084",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Target machine \"p1-gpu-1\" is offline"
-    },
-    {
-      "id": "b1319-cover-2c4e9983",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Target machine \"p1-gpu-1\" is offline"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1319-cover-2c4e9983; other machines will not take it"
     },
     {
       "id": "b1320-alpe-motion-aefcf34b",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Target machine \"p1-gpu-1\" is offline"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1319-cover-2c4e9983; other machines will not take it"
     },
     {
       "id": "b1308-visibility-bends-969f6d35",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Target machine \"p1-gpu-1\" is offline"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1319-cover-2c4e9983; other machines will not take it"
     },
     {
       "id": "filler-routes-vw-coast-7603429b-recovery",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Target machine \"p1-gpu-1\" is offline"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1319-cover-2c4e9983; other machines will not take it"
     }
   ],
   "groups": [],
