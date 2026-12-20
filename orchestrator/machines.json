@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T20:16:40.182Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 3 running, 7 queued",
+  "generatedAt": "2026-12-20T20:22:29.041Z",
+  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 3 running, 6 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 29.2,
-      "lastSeen": "2026-12-20T20:16:39.656Z"
+      "lastSeen": "2026-12-20T20:22:25.316Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "unit-proof-gate-086cc807",
+      "currentJobId": "unit-proof-gate-312ef41b",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 132.8,
-      "lastSeen": "2026-12-20T20:16:35.374Z"
+      "lastSeen": "2026-12-20T20:22:25.464Z"
     },
     {
       "id": "p1-gpu-1",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 370.2,
-      "lastSeen": "2026-12-20T20:16:36.091Z"
+      "lastSeen": "2026-12-20T20:22:26.103Z"
     },
     {
       "id": "win-dev",
@@ -132,20 +132,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 75.4,
-      "lastSeen": "2026-12-20T20:16:37.345Z"
+      "diskFreeGb": 75.3,
+      "lastSeen": "2026-12-20T20:22:21.989Z"
     }
   ],
   "running": [
     {
-      "id": "unit-proof-gate-086cc807",
-      "project": "peloton",
-      "machine": "kickr"
-    },
-    {
       "id": "unit-proof-gate-4056ae04",
       "project": "peloton",
       "machine": "i5-hub"
+    },
+    {
+      "id": "unit-proof-gate-312ef41b",
+      "project": "peloton",
+      "machine": "kickr"
     },
     {
       "id": "early073-tree-atlases-59c56f7f",
@@ -154,12 +154,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "unit-proof-gate-312ef41b",
-      "project": "peloton",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with unit-proof-gate-086cc807; other machines will not take it"
-    },
     {
       "id": "b730-fft-317d5920-p1",
       "project": "tinytour",
@@ -199,12 +193,12 @@
   ],
   "groups": [],
   "hub": {
-    "commit": "3d1b0f0fd420d7582b712bd5ec7b7dd86908bf73",
+    "commit": "086cc807041228c8cf5cd7381041ffaf2ed2eb6c",
     "lastGood": "3d1b0f0fd420d7582b712bd5ec7b7dd86908bf73",
     "lastUpdate": {
-      "from": "bdb25f7dc0ef0626bff7fb1b1640311bb89a0848",
-      "to": "3d1b0f0fd420d7582b712bd5ec7b7dd86908bf73",
-      "atMs": 1797442842919
+      "from": "3d1b0f0fd420d7582b712bd5ec7b7dd86908bf73",
+      "to": "086cc807041228c8cf5cd7381041ffaf2ed2eb6c",
+      "atMs": 1797798082871
     },
     "pendingUpdate": null
   }
