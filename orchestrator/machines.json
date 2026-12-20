@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T14:39:53.883Z",
+  "generatedAt": "2026-12-20T14:50:23.288Z",
   "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 3 running, 9 queued",
   "machines": [
     {
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 28.6,
-      "lastSeen": "2026-12-20T14:39:50.045Z"
+      "lastSeen": "2026-12-20T14:50:20.875Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b484-reload-244cd6b8-kickr",
+      "currentJobId": "landing-072-r9-bb901ebc-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 125.3,
-      "lastSeen": "2026-12-20T14:39:50.885Z"
+      "diskFreeGb": 126.2,
+      "lastSeen": "2026-12-20T14:50:21.846Z"
     },
     {
       "id": "p1-gpu-1",
@@ -85,7 +85,7 @@
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "r9-climbs-bb901ebc-linux",
+      "currentJobId": "r8-climbs-control-b95b9aaf-linux",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 369.4,
-      "lastSeen": "2026-12-20T14:39:49.989Z"
+      "lastSeen": "2026-12-20T14:50:19.210Z"
     },
     {
       "id": "win-dev",
@@ -132,13 +132,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 72.2,
-      "lastSeen": "2026-12-20T14:39:25.956Z"
+      "diskFreeGb": 72.6,
+      "lastSeen": "2026-12-20T14:49:57.270Z"
     }
   ],
   "running": [
     {
-      "id": "r9-climbs-bb901ebc-linux",
+      "id": "r8-climbs-control-b95b9aaf-linux",
       "project": "tinytour",
       "machine": "p1-gpu-2"
     },
@@ -148,29 +148,29 @@
       "machine": "i5-hub"
     },
     {
-      "id": "b484-reload-244cd6b8-kickr",
+      "id": "landing-072-r9-bb901ebc-kickr",
       "project": "tinytour",
       "machine": "kickr"
     }
   ],
   "waiting": [
     {
+      "id": "v072-r9-own-live-bb901ebc",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with r8-climbs-control-b95b9aaf-linux; other machines will not take it"
+    },
+    {
       "id": "b1103-road-bb901ebc-kickr",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with b484-reload-244cd6b8-kickr; other machines will not take it"
-    },
-    {
-      "id": "landing-072-r9-bb901ebc-kickr",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with b484-reload-244cd6b8-kickr; other machines will not take it"
+      "reason": "Pinned to kickr, which is busy with landing-072-r9-bb901ebc-kickr; other machines will not take it"
     },
     {
       "id": "b154-stream-a84ef540-kickr",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with b484-reload-244cd6b8-kickr; other machines will not take it"
+      "reason": "Pinned to kickr, which is busy with landing-072-r9-bb901ebc-kickr; other machines will not take it"
     },
     {
       "id": "b730-fft-317d5920-p1",
