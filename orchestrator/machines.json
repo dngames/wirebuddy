@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T13:36:14.091Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 1 running, 8 queued",
+  "generatedAt": "2026-12-20T13:47:22.914Z",
+  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 2 running, 8 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 28.6,
-      "lastSeen": "2026-12-20T13:35:48.975Z"
+      "lastSeen": "2026-12-20T13:47:21.689Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 125.4,
-      "lastSeen": "2026-12-20T13:36:12.037Z"
+      "lastSeen": "2026-12-20T13:47:18.104Z"
     },
     {
       "id": "p1-gpu-1",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 377.9,
-      "lastSeen": "2026-12-20T13:35:56.322Z"
+      "lastSeen": "2026-12-20T13:46:54.192Z"
     },
     {
       "id": "win-dev",
@@ -133,10 +133,15 @@
         "nvidia"
       ],
       "diskFreeGb": 79.4,
-      "lastSeen": "2026-12-20T13:35:49.822Z"
+      "lastSeen": "2026-12-20T13:47:20.737Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-units-i5-r2-f0db8b4b-d",
+      "project": "tinytour",
+      "machine": "i5-hub"
+    },
     {
       "id": "b484-mips-17301778-kickr",
       "project": "tinytour",
