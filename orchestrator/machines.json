@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T21:50:25.046Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 5 queued",
+  "generatedAt": "2026-12-20T22:01:17.230Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "filler-units-i5-r2-f0db8b4b-g",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 29,
-      "lastSeen": "2026-12-20T21:50:22.930Z"
+      "lastSeen": "2026-12-20T22:00:52.251Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v073-sails-starts-218bd372-kickr",
+      "currentJobId": "v073-rowing-starts-218bd372-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 123.6,
-      "lastSeen": "2026-12-20T21:50:20.753Z"
+      "diskFreeGb": 124.3,
+      "lastSeen": "2026-12-20T22:01:15.865Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1325-orchard-fb1f8e1b-p1",
+      "currentJobId": "b1325-costs-fb1f8e1b-p1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 52.8,
-      "lastSeen": "2026-12-20T21:50:21.837Z"
+      "lastSeen": "2026-12-20T22:01:16.512Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 370.9,
-      "lastSeen": "2026-12-20T21:50:24.187Z"
+      "lastSeen": "2026-12-20T22:01:14.254Z"
     },
     {
       "id": "win-dev",
@@ -132,30 +132,25 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 74.6,
-      "lastSeen": "2026-12-20T21:50:20.545Z"
+      "diskFreeGb": 74.5,
+      "lastSeen": "2026-12-20T22:01:02.177Z"
     }
   ],
   "running": [
+    {
+      "id": "v073-rowing-starts-218bd372-kickr",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
     {
       "id": "v073-atlas-chrome-218bd372-p2",
       "project": "tinytour",
       "machine": "p1-gpu-2"
     },
     {
-      "id": "b1325-orchard-fb1f8e1b-p1",
+      "id": "b1325-costs-fb1f8e1b-p1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
-    },
-    {
-      "id": "v073-sails-starts-218bd372-kickr",
-      "project": "tinytour",
-      "machine": "kickr"
-    },
-    {
-      "id": "filler-units-i5-r2-f0db8b4b-g",
-      "project": "tinytour",
-      "machine": "i5-hub"
     }
   ],
   "waiting": [
@@ -166,28 +161,16 @@
       "reason": "Pinned to p1-gpu-2, which is busy with v073-atlas-chrome-218bd372-p2; other machines will not take it"
     },
     {
-      "id": "v073-rowing-starts-218bd372-kickr",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with v073-sails-starts-218bd372-kickr; other machines will not take it"
-    },
-    {
-      "id": "b1325-costs-fb1f8e1b-p1",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1325-orchard-fb1f8e1b-p1; other machines will not take it"
-    },
-    {
       "id": "b1321-grass-efbf1084",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1325-orchard-fb1f8e1b-p1; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1325-costs-fb1f8e1b-p1; other machines will not take it"
     },
     {
       "id": "filler-routes-vw-coast-7603429b-recovery",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1325-orchard-fb1f8e1b-p1; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1325-costs-fb1f8e1b-p1; other machines will not take it"
     }
   ],
   "groups": [],
