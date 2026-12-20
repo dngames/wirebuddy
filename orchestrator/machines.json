@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T06:23:35.064Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 2 running, 8 queued",
+  "generatedAt": "2026-12-20T06:34:10.705Z",
+  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 2 running, 7 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "v072-r8-bench-b95b9aaf-i5",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 27.7,
-      "lastSeen": "2026-12-20T06:23:31.026Z"
+      "lastSeen": "2026-12-20T06:34:06.396Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "landing-072-r7-c86ba459-serial",
+      "currentJobId": "landing-072-r8-b95b9aaf-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 125.9,
-      "lastSeen": "2026-12-20T06:23:34.995Z"
+      "diskFreeGb": 125.2,
+      "lastSeen": "2026-12-20T06:34:07.540Z"
     },
     {
       "id": "p1-gpu-1",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 378.2,
-      "lastSeen": "2026-12-20T06:23:34.187Z"
+      "lastSeen": "2026-12-20T06:34:05.892Z"
     },
     {
       "id": "win-dev",
@@ -133,28 +133,22 @@
         "nvidia"
       ],
       "diskFreeGb": 12.2,
-      "lastSeen": "2026-12-20T06:23:06.737Z"
+      "lastSeen": "2026-12-20T06:34:08.317Z"
     }
   ],
   "running": [
     {
-      "id": "v072-r8-bench-b95b9aaf-i5",
+      "id": "filler-routes-own-looks-r2-f0db8b4b",
       "project": "tinytour",
-      "machine": "i5-hub"
+      "machine": "p1-gpu-2"
     },
     {
-      "id": "landing-072-r7-c86ba459-serial",
+      "id": "landing-072-r8-b95b9aaf-kickr",
       "project": "tinytour",
       "machine": "kickr"
     }
   ],
   "waiting": [
-    {
-      "id": "landing-072-r8-b95b9aaf-kickr",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with landing-072-r7-c86ba459-serial; other machines will not take it"
-    },
     {
       "id": "b730-fft-317d5920-p1",
       "project": "tinytour",
@@ -165,7 +159,7 @@
       "id": "b1320-motion-second-gpu-aefcf34b",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with landing-072-r7-c86ba459-serial; other machines will not take it"
+      "reason": "Pinned to kickr, which is busy with landing-072-r8-b95b9aaf-kickr; other machines will not take it"
     },
     {
       "id": "b1321-grass-efbf1084",
