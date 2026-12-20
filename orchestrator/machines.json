@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T14:19:07.791Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 2 running, 8 queued",
+  "generatedAt": "2026-12-20T14:29:18.463Z",
+  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 3 running, 7 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 28.6,
-      "lastSeen": "2026-12-20T14:19:05.576Z"
+      "lastSeen": "2026-12-20T14:29:16.713Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b647-small-f6d4bed9-kickr",
+      "currentJobId": "b484-reload-244cd6b8-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 124.5,
-      "lastSeen": "2026-12-20T14:19:07.712Z"
+      "diskFreeGb": 125.4,
+      "lastSeen": "2026-12-20T14:29:14.846Z"
     },
     {
       "id": "p1-gpu-1",
@@ -85,8 +85,8 @@
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-own-looks-r2-f0db8b4b-c",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 377.9,
-      "lastSeen": "2026-12-20T14:19:02.585Z"
+      "diskFreeGb": 370.4,
+      "lastSeen": "2026-12-20T14:29:14.118Z"
     },
     {
       "id": "win-dev",
@@ -132,13 +132,18 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 79.5,
-      "lastSeen": "2026-12-20T14:18:53.667Z"
+      "diskFreeGb": 79.4,
+      "lastSeen": "2026-12-20T14:28:55.008Z"
     }
   ],
   "running": [
     {
-      "id": "b647-small-f6d4bed9-kickr",
+      "id": "filler-routes-own-looks-r2-f0db8b4b-c",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
+    {
+      "id": "b484-reload-244cd6b8-kickr",
       "project": "tinytour",
       "machine": "kickr"
     },
@@ -150,16 +155,10 @@
   ],
   "waiting": [
     {
-      "id": "b484-reload-244cd6b8-kickr",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with b647-small-f6d4bed9-kickr; other machines will not take it"
-    },
-    {
       "id": "b154-stream-a84ef540-kickr",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with b647-small-f6d4bed9-kickr; other machines will not take it"
+      "reason": "Pinned to kickr, which is busy with b484-reload-244cd6b8-kickr; other machines will not take it"
     },
     {
       "id": "b730-fft-317d5920-p1",
