@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T17:36:48.205Z",
+  "generatedAt": "2026-12-20T17:47:12.227Z",
   "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 3 running, 9 queued",
   "machines": [
     {
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 29.2,
-      "lastSeen": "2026-12-20T17:36:44.249Z"
+      "lastSeen": "2026-12-20T17:47:10.366Z"
     },
     {
       "id": "kickr",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 125.1,
-      "lastSeen": "2026-12-20T17:36:45.726Z"
+      "diskFreeGb": 124.3,
+      "lastSeen": "2026-12-20T17:47:11.654Z"
     },
     {
       "id": "p1-gpu-1",
@@ -85,7 +85,7 @@
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b1311-play-6a5711af-linux",
+      "currentJobId": "b1311-play-b0070c35-linux",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 370.2,
-      "lastSeen": "2026-12-20T17:36:43.502Z"
+      "lastSeen": "2026-12-20T17:47:11.789Z"
     },
     {
       "id": "win-dev",
@@ -132,13 +132,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 71.5,
-      "lastSeen": "2026-12-20T17:36:19.064Z"
+      "diskFreeGb": 71.4,
+      "lastSeen": "2026-12-20T17:46:49.964Z"
     }
   ],
   "running": [
     {
-      "id": "b1311-play-6a5711af-linux",
+      "id": "b1311-play-b0070c35-linux",
       "project": "tinytour",
       "machine": "p1-gpu-2"
     },
@@ -155,22 +155,22 @@
   ],
   "waiting": [
     {
-      "id": "b1311-play-b0070c35-linux",
+      "id": "b1331-sails-2fdcc356-kickr",
       "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with b1311-play-6a5711af-linux; other machines will not take it"
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with b647-depth-b20336a9-kickr; other machines will not take it"
     },
     {
       "id": "b1270-play-5c7ee201-linux",
       "project": "tinytour",
       "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with b1311-play-6a5711af-linux; other machines will not take it"
+      "reason": "Pinned to p1-gpu-2, which is busy with b1311-play-b0070c35-linux; other machines will not take it"
     },
     {
       "id": "b1293-play-ed1effad-linux",
       "project": "tinytour",
       "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with b1311-play-6a5711af-linux; other machines will not take it"
+      "reason": "Pinned to p1-gpu-2, which is busy with b1311-play-b0070c35-linux; other machines will not take it"
     },
     {
       "id": "b730-fft-317d5920-p1",
