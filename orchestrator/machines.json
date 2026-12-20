@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T10:20:17.441Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 2 running, 6 queued",
+  "generatedAt": "2026-12-20T10:30:42.458Z",
+  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 2 running, 7 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 29,
-      "lastSeen": "2026-12-20T10:20:12.896Z"
+      "lastSeen": "2026-12-20T10:30:38.990Z"
     },
     {
       "id": "kickr",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 127.2,
-      "lastSeen": "2026-12-20T10:20:17.224Z"
+      "diskFreeGb": 126.4,
+      "lastSeen": "2026-12-20T10:30:28.932Z"
     },
     {
       "id": "p1-gpu-1",
@@ -85,8 +85,8 @@
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "next073-alpe-move-1387cc89-p1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 378.2,
-      "lastSeen": "2026-12-20T10:20:13.716Z"
+      "diskFreeGb": 370.6,
+      "lastSeen": "2026-12-20T10:30:41.257Z"
     },
     {
       "id": "win-dev",
@@ -132,15 +132,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 80.1,
-      "lastSeen": "2026-12-20T10:19:51.879Z"
+      "diskFreeGb": 81.6,
+      "lastSeen": "2026-12-20T10:30:23.133Z"
     }
   ],
   "running": [
     {
-      "id": "gate-072-b95b9aaf-rest-kickr",
+      "id": "next073-alpe-move-1387cc89-p1",
       "project": "tinytour",
-      "machine": "kickr"
+      "machine": "p1-gpu-2"
     },
     {
       "id": "gate-072-b95b9aaf-costly-i5-hub",
@@ -149,6 +149,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "next073-checks-5bd2b263-p1",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with next073-alpe-move-1387cc89-p1; other machines will not take it"
+    },
     {
       "id": "b730-fft-317d5920-p1",
       "project": "tinytour",
