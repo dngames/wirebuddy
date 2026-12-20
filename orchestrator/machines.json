@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T13:04:01.480Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 3 running, 8 queued",
+  "generatedAt": "2026-12-20T13:14:49.755Z",
+  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 3 running, 11 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 28.6,
-      "lastSeen": "2026-12-20T13:04:01.114Z"
+      "lastSeen": "2026-12-20T13:14:47.225Z"
     },
     {
       "id": "kickr",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 127.1,
-      "lastSeen": "2026-12-20T13:03:56.763Z"
+      "diskFreeGb": 126.4,
+      "lastSeen": "2026-12-20T13:14:47.721Z"
     },
     {
       "id": "p1-gpu-1",
@@ -85,7 +85,7 @@
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b118-cliffs-b95b9aaf-linux",
+      "currentJobId": "b118-compare-b95b9aaf-linux",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 370.3,
-      "lastSeen": "2026-12-20T13:04:00.508Z"
+      "lastSeen": "2026-12-20T13:14:45.826Z"
     },
     {
       "id": "win-dev",
@@ -133,12 +133,12 @@
         "nvidia"
       ],
       "diskFreeGb": 81.2,
-      "lastSeen": "2026-12-20T13:03:46.362Z"
+      "lastSeen": "2026-12-20T13:14:47.426Z"
     }
   ],
   "running": [
     {
-      "id": "b118-cliffs-b95b9aaf-linux",
+      "id": "b118-compare-b95b9aaf-linux",
       "project": "tinytour",
       "machine": "p1-gpu-2"
     },
@@ -154,6 +154,24 @@
     }
   ],
   "waiting": [
+    {
+      "id": "b135-pic-7d4b25c4-linux",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with b118-compare-b95b9aaf-linux; other machines will not take it"
+    },
+    {
+      "id": "b154-stream-a84ef540-kickr",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with b647-pines-2d85320e-kickr; other machines will not take it"
+    },
+    {
+      "id": "b1290-sand-967891c7-linux",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with b118-compare-b95b9aaf-linux; other machines will not take it"
+    },
     {
       "id": "b292-inset-d7d37249-kickr",
       "project": "tinytour",
