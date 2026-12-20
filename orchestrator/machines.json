@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T16:03:03.355Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 3 running, 12 queued",
+  "generatedAt": "2026-12-20T16:13:16.525Z",
+  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 2 running, 10 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 29.2,
-      "lastSeen": "2026-12-20T16:03:00.388Z"
+      "lastSeen": "2026-12-20T16:13:16.312Z"
     },
     {
       "id": "kickr",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 126.2,
-      "lastSeen": "2026-12-20T16:03:02.455Z"
+      "diskFreeGb": 124.3,
+      "lastSeen": "2026-12-20T16:13:13.423Z"
     },
     {
       "id": "p1-gpu-1",
@@ -85,8 +85,8 @@
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b135-rebuild-ab0be737-linux",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 369.3,
-      "lastSeen": "2026-12-20T16:03:02.913Z"
+      "diskFreeGb": 377.8,
+      "lastSeen": "2026-12-20T16:13:04.200Z"
     },
     {
       "id": "win-dev",
@@ -133,15 +133,10 @@
         "nvidia"
       ],
       "diskFreeGb": 71.7,
-      "lastSeen": "2026-12-20T16:02:40.396Z"
+      "lastSeen": "2026-12-20T16:13:11.332Z"
     }
   ],
   "running": [
-    {
-      "id": "b135-rebuild-ab0be737-linux",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
     {
       "id": "gate-072-bb901ebc-rest-kickr",
       "project": "tinytour",
@@ -154,18 +149,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "v072-r9-woodland-motion-bb901ebc",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with b135-rebuild-ab0be737-linux; other machines will not take it"
-    },
-    {
-      "id": "b118-stations-1235c6e6-linux",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with b135-rebuild-ab0be737-linux; other machines will not take it"
-    },
     {
       "id": "b484-recovery-b86b979e-kickr",
       "project": "tinytour",
