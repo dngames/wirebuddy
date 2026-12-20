@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T23:49:39.180Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 4 queued",
+  "generatedAt": "2026-12-20T23:59:53.312Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "v073-backend-logsafe-b3594e36-i5",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 29,
-      "lastSeen": "2026-12-20T23:49:35.072Z"
+      "lastSeen": "2026-12-20T23:59:24.051Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v073-journeys-b3594e36-kickr",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 131.6,
-      "lastSeen": "2026-12-20T23:49:18.910Z"
+      "diskFreeGb": 123,
+      "lastSeen": "2026-12-20T23:59:50.531Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,12 +80,12 @@
         "nvidia"
       ],
       "diskFreeGb": 58.4,
-      "lastSeen": "2026-12-20T23:49:37.755Z"
+      "lastSeen": "2026-12-20T23:59:48.665Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "workflow-capacity-de5b5e1f-paired-epoch3",
+      "currentJobId": "v073-atlas-meadow-4d48d00e-p2",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 378.4,
-      "lastSeen": "2026-12-20T23:49:37.786Z"
+      "diskFreeGb": 370.8,
+      "lastSeen": "2026-12-20T23:59:49.261Z"
     },
     {
       "id": "win-dev",
@@ -132,15 +132,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 73.4,
-      "lastSeen": "2026-12-20T23:49:28.205Z"
+      "diskFreeGb": 67.7,
+      "lastSeen": "2026-12-20T23:59:29.365Z"
     }
   ],
   "running": [
     {
-      "id": "v073-backend-logsafe-b3594e36-i5",
+      "id": "v073-journeys-b3594e36-kickr",
       "project": "tinytour",
-      "machine": "i5-hub"
+      "machine": "kickr"
     },
     {
       "id": "v073-atlas-full-b3594e36-p1",
@@ -148,35 +148,23 @@
       "machine": "p1-gpu-1"
     },
     {
-      "id": "workflow-capacity-de5b5e1f-paired-epoch3",
-      "project": "peloton",
+      "id": "v073-atlas-meadow-4d48d00e-p2",
+      "project": "tinytour",
       "machine": "p1-gpu-2"
     }
   ],
   "waiting": [
     {
-      "id": "v073-backend-ready-b3594e36-p1-gpu-2",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with workflow-capacity-de5b5e1f-paired-epoch3; other machines will not take it"
-    },
-    {
-      "id": "v073-atlas-meadow-4d48d00e-p2",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with workflow-capacity-de5b5e1f-paired-epoch3; other machines will not take it"
-    },
-    {
       "id": "v073-atlas-final-937616ac-p2",
       "project": "tinytour",
       "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with workflow-capacity-de5b5e1f-paired-epoch3; other machines will not take it"
+      "reason": "Pinned to p1-gpu-2, which is busy with v073-atlas-meadow-4d48d00e-p2; other machines will not take it"
     },
     {
       "id": "v073-atlas-vale-9a9a0dce-p2",
       "project": "tinytour",
       "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with workflow-capacity-de5b5e1f-paired-epoch3; other machines will not take it"
+      "reason": "Pinned to p1-gpu-2, which is busy with v073-atlas-meadow-4d48d00e-p2; other machines will not take it"
     }
   ],
   "groups": [],
