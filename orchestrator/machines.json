@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T04:05:35.026Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 4 running, 5 queued",
+  "generatedAt": "2026-12-20T04:16:39.451Z",
+  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 3 running, 6 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-units-i5-r2-f0db8b4b-b",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.7,
-      "lastSeen": "2026-12-20T04:05:33.840Z"
+      "lastSeen": "2026-12-20T04:16:35.969Z"
     },
     {
       "id": "kickr",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 131.2,
-      "lastSeen": "2026-12-20T04:05:34.055Z"
+      "diskFreeGb": 131,
+      "lastSeen": "2026-12-20T04:16:35.042Z"
     },
     {
       "id": "p1-gpu-1",
@@ -85,8 +85,8 @@
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "v072-r8-five-b95b9aaf-linux",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 369.8,
-      "lastSeen": "2026-12-20T04:05:31.653Z"
+      "diskFreeGb": 378.3,
+      "lastSeen": "2026-12-20T04:16:11.308Z"
     },
     {
       "id": "win-dev",
@@ -133,14 +133,14 @@
         "nvidia"
       ],
       "diskFreeGb": 16.2,
-      "lastSeen": "2026-12-20T04:05:30.551Z"
+      "lastSeen": "2026-12-20T04:16:36.495Z"
     }
   ],
   "running": [
     {
-      "id": "v072-r8-five-b95b9aaf-linux",
+      "id": "filler-units-i5-r2-f0db8b4b-b",
       "project": "tinytour",
-      "machine": "p1-gpu-2"
+      "machine": "i5-hub"
     },
     {
       "id": "landing-072-r8-b95b9aaf-ada",
@@ -151,11 +151,6 @@
       "id": "landing-072-r7-c86ba459-serial",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "filler-routes-vw-coast-7603429b-recovery",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
@@ -185,6 +180,12 @@
     },
     {
       "id": "b1308-visibility-bends-969f6d35",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Target machine \"p1-gpu-1\" is offline"
+    },
+    {
+      "id": "filler-routes-vw-coast-7603429b-recovery",
       "project": "tinytour",
       "target": "p1-gpu-1",
       "reason": "Target machine \"p1-gpu-1\" is offline"
