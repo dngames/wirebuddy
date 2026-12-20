@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T14:08:29.190Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 3 running, 9 queued",
+  "generatedAt": "2026-12-20T14:19:07.791Z",
+  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 2 running, 8 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 28.6,
-      "lastSeen": "2026-12-20T14:08:24.371Z"
+      "lastSeen": "2026-12-20T14:19:05.576Z"
     },
     {
       "id": "kickr",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 125.3,
-      "lastSeen": "2026-12-20T14:08:26.774Z"
+      "diskFreeGb": 124.5,
+      "lastSeen": "2026-12-20T14:19:07.712Z"
     },
     {
       "id": "p1-gpu-1",
@@ -85,8 +85,8 @@
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b135-draws-8130c872-linux",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 369.4,
-      "lastSeen": "2026-12-20T14:08:29.161Z"
+      "diskFreeGb": 377.9,
+      "lastSeen": "2026-12-20T14:19:02.585Z"
     },
     {
       "id": "win-dev",
@@ -133,7 +133,7 @@
         "nvidia"
       ],
       "diskFreeGb": 79.5,
-      "lastSeen": "2026-12-20T14:08:22.733Z"
+      "lastSeen": "2026-12-20T14:18:53.667Z"
     }
   ],
   "running": [
@@ -143,23 +143,12 @@
       "machine": "kickr"
     },
     {
-      "id": "b135-draws-8130c872-linux",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
-    {
       "id": "filler-units-i5-r2-f0db8b4b-d",
       "project": "tinytour",
       "machine": "i5-hub"
     }
   ],
   "waiting": [
-    {
-      "id": "b118-coordinate-b224df82-linux",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with b135-draws-8130c872-linux; other machines will not take it"
-    },
     {
       "id": "b484-reload-244cd6b8-kickr",
       "project": "tinytour",
