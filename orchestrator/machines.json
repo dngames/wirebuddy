@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T15:42:17.853Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 3 running, 11 queued",
+  "generatedAt": "2026-12-20T15:52:21.076Z",
+  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 1 running, 11 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 29.2,
-      "lastSeen": "2026-12-20T15:42:14.182Z"
+      "lastSeen": "2026-12-20T15:52:05.304Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b1103-road-bb901ebc-kickr",
+      "currentJobId": "b1319-blend-bd733b5e-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 125.3,
-      "lastSeen": "2026-12-20T15:42:13.874Z"
+      "diskFreeGb": 125.6,
+      "lastSeen": "2026-12-20T15:52:20.147Z"
     },
     {
       "id": "p1-gpu-1",
@@ -85,8 +85,8 @@
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "v072-r9-woodland-repeat-bb901ebc",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 369.4,
-      "lastSeen": "2026-12-20T15:42:16.172Z"
+      "diskFreeGb": 377.8,
+      "lastSeen": "2026-12-20T15:52:14.650Z"
     },
     {
       "id": "win-dev",
@@ -132,57 +132,47 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 71.8,
-      "lastSeen": "2026-12-20T15:42:08.626Z"
+      "diskFreeGb": 71.7,
+      "lastSeen": "2026-12-20T15:52:09.479Z"
     }
   ],
   "running": [
     {
-      "id": "filler-units-i5-r2-f0db8b4b-e",
-      "project": "tinytour",
-      "machine": "i5-hub"
-    },
-    {
-      "id": "v072-r9-woodland-repeat-bb901ebc",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
-    {
-      "id": "b1103-road-bb901ebc-kickr",
+      "id": "b1319-blend-bd733b5e-kickr",
       "project": "tinytour",
       "machine": "kickr"
     }
   ],
   "waiting": [
     {
-      "id": "r9-climbs-native-bb901ebc-linux",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with v072-r9-woodland-repeat-bb901ebc; other machines will not take it"
-    },
-    {
-      "id": "b1319-blend-bd733b5e-kickr",
+      "id": "gate-072-bb901ebc-rest-kickr",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with b1103-road-bb901ebc-kickr; other machines will not take it"
+      "reason": "Pinned to kickr, which is busy with b1319-blend-bd733b5e-kickr; other machines will not take it"
+    },
+    {
+      "id": "gate-072-bb901ebc-costly-i5-hub",
+      "project": "tinytour",
+      "target": "i5-hub",
+      "reason": "Pinned to i5-hub, which is busy with filler-units-i5-r2-f0db8b4b-e; other machines will not take it"
     },
     {
       "id": "next073-crest-e3c41278-kickr",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with b1103-road-bb901ebc-kickr; other machines will not take it"
+      "reason": "Pinned to kickr, which is busy with b1319-blend-bd733b5e-kickr; other machines will not take it"
     },
     {
       "id": "b647-depth-b20336a9-kickr",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with b1103-road-bb901ebc-kickr; other machines will not take it"
+      "reason": "Pinned to kickr, which is busy with b1319-blend-bd733b5e-kickr; other machines will not take it"
     },
     {
       "id": "b154-stream-a84ef540-kickr",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with b1103-road-bb901ebc-kickr; other machines will not take it"
+      "reason": "Pinned to kickr, which is busy with b1319-blend-bd733b5e-kickr; other machines will not take it"
     },
     {
       "id": "b730-fft-317d5920-p1",
