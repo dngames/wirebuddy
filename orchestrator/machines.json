@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-20T15:10:51.283Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 3 running, 12 queued",
+  "generatedAt": "2026-12-20T15:21:15.235Z",
+  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 3 running, 16 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "b1115-t400-chromium-bb901ebcd0",
+      "currentJobId": "b1328-types-032d1a78-i5",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 28.6,
-      "lastSeen": "2026-12-20T15:10:48.755Z"
+      "lastSeen": "2026-12-20T15:21:14.956Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 125.3,
-      "lastSeen": "2026-12-20T15:10:48.910Z"
+      "lastSeen": "2026-12-20T15:21:14.984Z"
     },
     {
       "id": "p1-gpu-1",
@@ -85,7 +85,7 @@
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "v072-r9-own-live-bb901ebc",
+      "currentJobId": "next073-shore-e3c41278-linux",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 369.4,
-      "lastSeen": "2026-12-20T15:10:50.821Z"
+      "lastSeen": "2026-12-20T15:21:12.642Z"
     },
     {
       "id": "win-dev",
@@ -133,19 +133,19 @@
         "nvidia"
       ],
       "diskFreeGb": 71.8,
-      "lastSeen": "2026-12-20T15:10:35.151Z"
+      "lastSeen": "2026-12-20T15:21:06.164Z"
     }
   ],
   "running": [
     {
-      "id": "v072-r9-own-live-bb901ebc",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
-    {
-      "id": "b1115-t400-chromium-bb901ebcd0",
+      "id": "b1328-types-032d1a78-i5",
       "project": "tinytour",
       "machine": "i5-hub"
+    },
+    {
+      "id": "next073-shore-e3c41278-linux",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
     },
     {
       "id": "landing-072-r9-bb901ebc-kickr",
@@ -155,22 +155,46 @@
   ],
   "waiting": [
     {
-      "id": "b135-zero-81dad952-linux",
+      "id": "r9-climbs-native-bb901ebc-linux",
       "project": "tinytour",
       "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with v072-r9-own-live-bb901ebc; other machines will not take it"
+      "reason": "Pinned to p1-gpu-2, which is busy with next073-shore-e3c41278-linux; other machines will not take it"
+    },
+    {
+      "id": "v072-r9-woodland-repeat-bb901ebc",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with next073-shore-e3c41278-linux; other machines will not take it"
+    },
+    {
+      "id": "v072-r9-handheld-repeat-bb901ebc",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with next073-shore-e3c41278-linux; other machines will not take it"
+    },
+    {
+      "id": "b1319-blend-bd733b5e-kickr",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with landing-072-r9-bb901ebc-kickr; other machines will not take it"
+    },
+    {
+      "id": "b1290-stones-ccfd7efe-linux",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with next073-shore-e3c41278-linux; other machines will not take it"
+    },
+    {
+      "id": "b1328-rig-032d1a78-linux",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with next073-shore-e3c41278-linux; other machines will not take it"
     },
     {
       "id": "next073-crest-e3c41278-kickr",
       "project": "tinytour",
       "target": "kickr",
       "reason": "Pinned to kickr, which is busy with landing-072-r9-bb901ebc-kickr; other machines will not take it"
-    },
-    {
-      "id": "next073-shore-e3c41278-linux",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with v072-r9-own-live-bb901ebc; other machines will not take it"
     },
     {
       "id": "b647-depth-b20336a9-kickr",
