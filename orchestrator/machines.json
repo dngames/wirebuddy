@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T22:55:36.900Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
+  "generatedAt": "2026-12-20T23:06:01.214Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 29,
-      "lastSeen": "2026-12-20T22:55:35.392Z"
+      "lastSeen": "2026-12-20T23:05:56.444Z"
     },
     {
       "id": "kickr",
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 124.3,
-      "lastSeen": "2026-12-20T22:55:35.783Z"
+      "lastSeen": "2026-12-20T23:05:56.862Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1325-meadow-02920390-p1",
+      "currentJobId": "v073-pic-course-4d48d00e-p1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 57.5,
-      "lastSeen": "2026-12-20T22:55:33.473Z"
+      "lastSeen": "2026-12-20T23:05:57.189Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 370.9,
-      "lastSeen": "2026-12-20T22:55:34.546Z"
+      "lastSeen": "2026-12-20T23:05:59.599Z"
     },
     {
       "id": "win-dev",
@@ -133,19 +133,19 @@
         "nvidia"
       ],
       "diskFreeGb": 73.6,
-      "lastSeen": "2026-12-20T22:55:16.544Z"
+      "lastSeen": "2026-12-20T23:05:55.338Z"
     }
   ],
   "running": [
     {
+      "id": "v073-pic-course-4d48d00e-p1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
       "id": "b1273-fullgame-58c37a57-kickr",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "b1325-meadow-02920390-p1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     },
     {
       "id": "filler-units-i5-r2-9a9a0dce",
@@ -159,6 +159,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "v073-atlas-meadow-4d48d00e-p2",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with v073-atlas-chrome-218bd372-p2; other machines will not take it"
+    },
     {
       "id": "v073-atlas-final-937616ac-p2",
       "project": "tinytour",
