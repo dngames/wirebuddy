@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T17:26:08.982Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 3 running, 10 queued",
+  "generatedAt": "2026-12-20T17:36:48.205Z",
+  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 3 running, 9 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 29.2,
-      "lastSeen": "2026-12-20T17:26:08.260Z"
+      "lastSeen": "2026-12-20T17:36:44.249Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b154-stream-a84ef540-kickr",
+      "currentJobId": "b647-depth-b20336a9-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 124.8,
-      "lastSeen": "2026-12-20T17:26:04.726Z"
+      "diskFreeGb": 125.1,
+      "lastSeen": "2026-12-20T17:36:45.726Z"
     },
     {
       "id": "p1-gpu-1",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 370.2,
-      "lastSeen": "2026-12-20T17:26:08.451Z"
+      "lastSeen": "2026-12-20T17:36:43.502Z"
     },
     {
       "id": "win-dev",
@@ -133,7 +133,7 @@
         "nvidia"
       ],
       "diskFreeGb": 71.5,
-      "lastSeen": "2026-12-20T17:25:48.239Z"
+      "lastSeen": "2026-12-20T17:36:19.064Z"
     }
   ],
   "running": [
@@ -148,7 +148,7 @@
       "machine": "i5-hub"
     },
     {
-      "id": "b154-stream-a84ef540-kickr",
+      "id": "b647-depth-b20336a9-kickr",
       "project": "tinytour",
       "machine": "kickr"
     }
@@ -171,12 +171,6 @@
       "project": "tinytour",
       "target": "p1-gpu-2",
       "reason": "Pinned to p1-gpu-2, which is busy with b1311-play-6a5711af-linux; other machines will not take it"
-    },
-    {
-      "id": "b647-depth-b20336a9-kickr",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with b154-stream-a84ef540-kickr; other machines will not take it"
     },
     {
       "id": "b730-fft-317d5920-p1",
