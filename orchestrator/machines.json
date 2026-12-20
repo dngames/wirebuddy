@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-20T20:05:48.416Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 3 running, 10 queued",
+  "generatedAt": "2026-12-20T20:16:40.182Z",
+  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 3 running, 7 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "filler-units-bb901ebc",
+      "currentJobId": "unit-proof-gate-4056ae04",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 29.2,
-      "lastSeen": "2026-12-20T20:05:46.271Z"
+      "lastSeen": "2026-12-20T20:16:39.656Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "early073-landing-c702235e-kickr",
+      "currentJobId": "unit-proof-gate-086cc807",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 124.7,
-      "lastSeen": "2026-12-20T20:05:44.744Z"
+      "diskFreeGb": 132.8,
+      "lastSeen": "2026-12-20T20:16:35.374Z"
     },
     {
       "id": "p1-gpu-1",
@@ -85,7 +85,7 @@
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "early073-landing-59c56f7f-linux",
+      "currentJobId": "early073-tree-atlases-59c56f7f",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 369.3,
-      "lastSeen": "2026-12-20T20:05:47.230Z"
+      "diskFreeGb": 370.2,
+      "lastSeen": "2026-12-20T20:16:36.091Z"
     },
     {
       "id": "win-dev",
@@ -133,50 +133,32 @@
         "nvidia"
       ],
       "diskFreeGb": 75.4,
-      "lastSeen": "2026-12-20T20:05:35.743Z"
+      "lastSeen": "2026-12-20T20:16:37.345Z"
     }
   ],
   "running": [
     {
-      "id": "filler-units-bb901ebc",
-      "project": "tinytour",
-      "machine": "i5-hub"
-    },
-    {
-      "id": "early073-landing-59c56f7f-linux",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
-    {
-      "id": "early073-landing-c702235e-kickr",
-      "project": "tinytour",
-      "machine": "kickr"
-    }
-  ],
-  "waiting": [
-    {
       "id": "unit-proof-gate-086cc807",
       "project": "peloton",
-      "target": "",
-      "reason": "waiting for a free slot"
+      "machine": "kickr"
     },
     {
       "id": "unit-proof-gate-4056ae04",
       "project": "peloton",
-      "target": "",
-      "reason": "waiting for a free slot"
-    },
-    {
-      "id": "unit-proof-gate-312ef41b",
-      "project": "peloton",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with early073-landing-c702235e-kickr; other machines will not take it"
+      "machine": "i5-hub"
     },
     {
       "id": "early073-tree-atlases-59c56f7f",
       "project": "tinytour",
-      "target": "",
-      "reason": "waiting for a free slot"
+      "machine": "p1-gpu-2"
+    }
+  ],
+  "waiting": [
+    {
+      "id": "unit-proof-gate-312ef41b",
+      "project": "peloton",
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with unit-proof-gate-086cc807; other machines will not take it"
     },
     {
       "id": "b730-fft-317d5920-p1",
