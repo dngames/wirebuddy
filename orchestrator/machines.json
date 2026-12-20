@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T12:43:21.161Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 1 running, 7 queued",
+  "generatedAt": "2026-12-20T12:53:22.441Z",
+  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 1 running, 6 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "gate-072-b95b9aaf-costly-i5-hub",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 29,
-      "lastSeen": "2026-12-20T12:43:16.308Z"
+      "lastSeen": "2026-12-20T12:52:58.414Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1319-slope-13a49744-kickr",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 135.2,
-      "lastSeen": "2026-12-20T12:42:55.612Z"
+      "diskFreeGb": 127.2,
+      "lastSeen": "2026-12-20T12:53:22.087Z"
     },
     {
       "id": "p1-gpu-1",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 377.9,
-      "lastSeen": "2026-12-20T12:43:20.288Z"
+      "lastSeen": "2026-12-20T12:53:14.823Z"
     },
     {
       "id": "win-dev",
@@ -133,23 +133,17 @@
         "nvidia"
       ],
       "diskFreeGb": 81.2,
-      "lastSeen": "2026-12-20T12:43:14.593Z"
+      "lastSeen": "2026-12-20T12:53:15.530Z"
     }
   ],
   "running": [
     {
-      "id": "gate-072-b95b9aaf-costly-i5-hub",
+      "id": "b1319-slope-13a49744-kickr",
       "project": "tinytour",
-      "machine": "i5-hub"
+      "machine": "kickr"
     }
   ],
   "waiting": [
-    {
-      "id": "b1115-vale-touch-fa2672d72f",
-      "project": "tinytour",
-      "target": "i5-hub",
-      "reason": "Pinned to i5-hub, which is busy with gate-072-b95b9aaf-costly-i5-hub; other machines will not take it"
-    },
     {
       "id": "b730-fft-317d5920-p1",
       "project": "tinytour",
