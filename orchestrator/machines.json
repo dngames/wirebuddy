@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T21:43:56.753Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
+  "generatedAt": "2026-12-20T21:48:25.865Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 5 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 29,
-      "lastSeen": "2026-12-20T21:43:52.368Z"
+      "lastSeen": "2026-12-20T21:48:22.770Z"
     },
     {
       "id": "kickr",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 124.6,
-      "lastSeen": "2026-12-20T21:43:55.233Z"
+      "diskFreeGb": 123.9,
+      "lastSeen": "2026-12-20T21:48:25.595Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 52.8,
-      "lastSeen": "2026-12-20T21:43:56.048Z"
+      "lastSeen": "2026-12-20T21:48:21.799Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v073-atlas-chrome-218bd372-p2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 378.5,
-      "lastSeen": "2026-12-20T21:43:53.900Z"
+      "diskFreeGb": 370.9,
+      "lastSeen": "2026-12-20T21:48:24.180Z"
     },
     {
       "id": "win-dev",
@@ -133,10 +133,15 @@
         "nvidia"
       ],
       "diskFreeGb": 74.5,
-      "lastSeen": "2026-12-20T21:43:35.406Z"
+      "lastSeen": "2026-12-20T21:48:20.220Z"
     }
   ],
   "running": [
+    {
+      "id": "v073-atlas-chrome-218bd372-p2",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
     {
       "id": "b1325-orchard-fb1f8e1b-p1",
       "project": "tinytour",
@@ -154,6 +159,18 @@
     }
   ],
   "waiting": [
+    {
+      "id": "workflow-capacity-de5b5e1f-paired-epoch3",
+      "project": "peloton",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with v073-atlas-chrome-218bd372-p2; other machines will not take it"
+    },
+    {
+      "id": "v073-rowing-starts-218bd372-kickr",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with v073-sails-starts-218bd372-kickr; other machines will not take it"
+    },
     {
       "id": "b1325-costs-fb1f8e1b-p1",
       "project": "tinytour",
@@ -175,12 +192,12 @@
   ],
   "groups": [],
   "hub": {
-    "commit": "086cc807041228c8cf5cd7381041ffaf2ed2eb6c",
+    "commit": "3453f11c163a0679b182aabf0c2eebe326f00f7b",
     "lastGood": "086cc807041228c8cf5cd7381041ffaf2ed2eb6c",
     "lastUpdate": {
-      "from": "3d1b0f0fd420d7582b712bd5ec7b7dd86908bf73",
-      "to": "086cc807041228c8cf5cd7381041ffaf2ed2eb6c",
-      "atMs": 1797798082871
+      "from": "086cc807041228c8cf5cd7381041ffaf2ed2eb6c",
+      "to": "3453f11c163a0679b182aabf0c2eebe326f00f7b",
+      "atMs": 1797803236492
     },
     "pendingUpdate": null
   }
