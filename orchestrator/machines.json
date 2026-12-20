@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T03:54:47.230Z",
+  "generatedAt": "2026-12-20T04:05:35.026Z",
   "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 4 running, 5 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "next-072-calobra-9ae5a943-i5",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.7,
-      "lastSeen": "2026-12-20T03:54:43.165Z"
+      "lastSeen": "2026-12-20T04:05:33.840Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 131.2,
-      "lastSeen": "2026-12-20T03:54:43.063Z"
+      "lastSeen": "2026-12-20T04:05:34.055Z"
     },
     {
       "id": "p1-gpu-1",
@@ -85,8 +85,8 @@
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v072-r8-five-b95b9aaf-linux",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 378.3,
-      "lastSeen": "2026-12-20T03:54:18.857Z"
+      "diskFreeGb": 369.8,
+      "lastSeen": "2026-12-20T04:05:31.653Z"
     },
     {
       "id": "win-dev",
@@ -133,14 +133,14 @@
         "nvidia"
       ],
       "diskFreeGb": 16.2,
-      "lastSeen": "2026-12-20T03:54:44.610Z"
+      "lastSeen": "2026-12-20T04:05:30.551Z"
     }
   ],
   "running": [
     {
-      "id": "next-072-calobra-9ae5a943-i5",
+      "id": "v072-r8-five-b95b9aaf-linux",
       "project": "tinytour",
-      "machine": "i5-hub"
+      "machine": "p1-gpu-2"
     },
     {
       "id": "landing-072-r8-b95b9aaf-ada",
@@ -160,10 +160,10 @@
   ],
   "waiting": [
     {
-      "id": "b1319-serial-2c4e9983-linux",
+      "id": "b1320-motion-second-gpu-aefcf34b",
       "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "waiting for a free slot"
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with landing-072-r7-c86ba459-serial; other machines will not take it"
     },
     {
       "id": "b1321-grass-efbf1084",
