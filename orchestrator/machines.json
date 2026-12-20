@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T23:06:01.214Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 4 queued",
+  "generatedAt": "2026-12-20T23:16:15.692Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 5 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "filler-units-i5-r2-9a9a0dce",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 29,
-      "lastSeen": "2026-12-20T23:05:56.444Z"
+      "lastSeen": "2026-12-20T23:15:51.818Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b1273-fullgame-58c37a57-kickr",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 124.3,
-      "lastSeen": "2026-12-20T23:05:56.862Z"
+      "diskFreeGb": 132.6,
+      "lastSeen": "2026-12-20T23:15:50.156Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,12 +80,12 @@
         "nvidia"
       ],
       "diskFreeGb": 57.5,
-      "lastSeen": "2026-12-20T23:05:57.189Z"
+      "lastSeen": "2026-12-20T23:16:13.090Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "v073-atlas-chrome-218bd372-p2",
+      "currentJobId": "workflow-capacity-de5b5e1f-paired-epoch3",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 370.9,
-      "lastSeen": "2026-12-20T23:05:59.599Z"
+      "diskFreeGb": 378.4,
+      "lastSeen": "2026-12-20T23:16:12.617Z"
     },
     {
       "id": "win-dev",
@@ -133,7 +133,7 @@
         "nvidia"
       ],
       "diskFreeGb": 73.6,
-      "lastSeen": "2026-12-20T23:05:55.338Z"
+      "lastSeen": "2026-12-20T23:15:52.405Z"
     }
   ],
   "running": [
@@ -143,45 +143,41 @@
       "machine": "p1-gpu-1"
     },
     {
-      "id": "b1273-fullgame-58c37a57-kickr",
-      "project": "tinytour",
-      "machine": "kickr"
-    },
-    {
-      "id": "filler-units-i5-r2-9a9a0dce",
-      "project": "tinytour",
-      "machine": "i5-hub"
-    },
-    {
-      "id": "v073-atlas-chrome-218bd372-p2",
-      "project": "tinytour",
+      "id": "workflow-capacity-de5b5e1f-paired-epoch3",
+      "project": "peloton",
       "machine": "p1-gpu-2"
     }
   ],
   "waiting": [
     {
+      "id": "v073-backend-ready-b3594e36-p1-gpu-1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with v073-pic-course-4d48d00e-p1; other machines will not take it"
+    },
+    {
+      "id": "v073-backend-ready-b3594e36-p1-gpu-2",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with workflow-capacity-de5b5e1f-paired-epoch3; other machines will not take it"
+    },
+    {
       "id": "v073-atlas-meadow-4d48d00e-p2",
       "project": "tinytour",
       "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with v073-atlas-chrome-218bd372-p2; other machines will not take it"
+      "reason": "Pinned to p1-gpu-2, which is busy with workflow-capacity-de5b5e1f-paired-epoch3; other machines will not take it"
     },
     {
       "id": "v073-atlas-final-937616ac-p2",
       "project": "tinytour",
       "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with v073-atlas-chrome-218bd372-p2; other machines will not take it"
+      "reason": "Pinned to p1-gpu-2, which is busy with workflow-capacity-de5b5e1f-paired-epoch3; other machines will not take it"
     },
     {
       "id": "v073-atlas-vale-9a9a0dce-p2",
       "project": "tinytour",
       "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with v073-atlas-chrome-218bd372-p2; other machines will not take it"
-    },
-    {
-      "id": "workflow-capacity-de5b5e1f-paired-epoch3",
-      "project": "peloton",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with v073-atlas-chrome-218bd372-p2; other machines will not take it"
+      "reason": "Pinned to p1-gpu-2, which is busy with workflow-capacity-de5b5e1f-paired-epoch3; other machines will not take it"
     }
   ],
   "groups": [],
