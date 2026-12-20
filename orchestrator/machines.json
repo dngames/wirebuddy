@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T17:04:59.107Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 3 running, 9 queued",
+  "generatedAt": "2026-12-20T17:15:32.508Z",
+  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 3 running, 10 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 29.2,
-      "lastSeen": "2026-12-20T17:04:56.273Z"
+      "lastSeen": "2026-12-20T17:15:32.279Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b484-recovery-b86b979e-kickr",
+      "currentJobId": "next073-crest-e3c41278-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 125.1,
-      "lastSeen": "2026-12-20T17:04:58.986Z"
+      "lastSeen": "2026-12-20T17:15:29.601Z"
     },
     {
       "id": "p1-gpu-1",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 373,
-      "lastSeen": "2026-12-20T17:04:57.818Z"
+      "diskFreeGb": 370.2,
+      "lastSeen": "2026-12-20T17:15:27.875Z"
     },
     {
       "id": "win-dev",
@@ -133,7 +133,7 @@
         "nvidia"
       ],
       "diskFreeGb": 71.5,
-      "lastSeen": "2026-12-20T17:04:46.281Z"
+      "lastSeen": "2026-12-20T17:15:17.394Z"
     }
   ],
   "running": [
@@ -143,34 +143,40 @@
       "machine": "p1-gpu-2"
     },
     {
-      "id": "b484-recovery-b86b979e-kickr",
-      "project": "tinytour",
-      "machine": "kickr"
-    },
-    {
       "id": "gate-072-bb901ebc-costly-i5-hub",
       "project": "tinytour",
       "machine": "i5-hub"
+    },
+    {
+      "id": "next073-crest-e3c41278-kickr",
+      "project": "tinytour",
+      "machine": "kickr"
     }
   ],
   "waiting": [
     {
-      "id": "next073-crest-e3c41278-kickr",
+      "id": "b1270-play-5c7ee201-linux",
       "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with b484-recovery-b86b979e-kickr; other machines will not take it"
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with b1311-pass-decf2284-linux; other machines will not take it"
+    },
+    {
+      "id": "b1293-play-ed1effad-linux",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with b1311-pass-decf2284-linux; other machines will not take it"
     },
     {
       "id": "b647-depth-b20336a9-kickr",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with b484-recovery-b86b979e-kickr; other machines will not take it"
+      "reason": "Pinned to kickr, which is busy with next073-crest-e3c41278-kickr; other machines will not take it"
     },
     {
       "id": "b154-stream-a84ef540-kickr",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with b484-recovery-b86b979e-kickr; other machines will not take it"
+      "reason": "Pinned to kickr, which is busy with next073-crest-e3c41278-kickr; other machines will not take it"
     },
     {
       "id": "b730-fft-317d5920-p1",
