@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T23:26:51.771Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 4 queued",
+  "generatedAt": "2026-12-20T23:39:28.108Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 5 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 29,
-      "lastSeen": "2026-12-20T23:26:49.077Z"
+      "lastSeen": "2026-12-20T23:39:00.437Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v073-static-b3594e36-kickr",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 132.6,
-      "lastSeen": "2026-12-20T23:26:22.310Z"
+      "diskFreeGb": 125,
+      "lastSeen": "2026-12-20T23:39:24.632Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 65.9,
-      "lastSeen": "2026-12-20T23:26:30.568Z"
+      "lastSeen": "2026-12-20T23:39:15.642Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 378.4,
-      "lastSeen": "2026-12-20T23:26:47.633Z"
+      "lastSeen": "2026-12-20T23:39:27.699Z"
     },
     {
       "id": "win-dev",
@@ -132,15 +132,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 73.5,
-      "lastSeen": "2026-12-20T23:26:24.935Z"
+      "diskFreeGb": 73.4,
+      "lastSeen": "2026-12-20T23:39:26.877Z"
     }
   ],
   "running": [
     {
-      "id": "filler-units-i5-r2-02920390",
+      "id": "v073-static-b3594e36-kickr",
       "project": "tinytour",
-      "machine": "i5-hub"
+      "machine": "kickr"
     },
     {
       "id": "workflow-capacity-de5b5e1f-paired-epoch3",
@@ -149,6 +149,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "v073-pic-backend-b3594e36-i5",
+      "project": "tinytour",
+      "target": "i5-hub",
+      "reason": "Pinned to i5-hub, which is busy with filler-units-i5-r2-02920390; other machines will not take it"
+    },
     {
       "id": "v073-backend-ready-b3594e36-p1-gpu-2",
       "project": "tinytour",
