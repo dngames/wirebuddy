@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T05:48:52.541Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 2 running, 8 queued",
+  "generatedAt": "2026-12-20T05:59:25.499Z",
+  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 4 running, 8 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.7,
-      "lastSeen": "2026-12-20T05:48:47.833Z"
+      "lastSeen": "2026-12-20T05:59:23.911Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 127.1,
-      "lastSeen": "2026-12-20T05:48:50.905Z"
+      "lastSeen": "2026-12-20T05:59:22.237Z"
     },
     {
       "id": "p1-gpu-1",
@@ -85,8 +85,8 @@
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-pops-rtx500-r2-f0db8b4b",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,14 +102,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 378.2,
-      "lastSeen": "2026-12-20T05:48:30.424Z"
+      "diskFreeGb": 372,
+      "lastSeen": "2026-12-20T05:59:22.060Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vale-sea-r2-f0db8b4b",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,11 +132,21 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 12.2,
-      "lastSeen": "2026-12-20T05:48:42.328Z"
+      "diskFreeGb": 11.4,
+      "lastSeen": "2026-12-20T05:59:24.100Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-routes-vale-sea-r2-f0db8b4b",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
+      "id": "filler-pops-rtx500-r2-f0db8b4b",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
     {
       "id": "v072-r8-bench-b95b9aaf-i5",
       "project": "tinytour",
