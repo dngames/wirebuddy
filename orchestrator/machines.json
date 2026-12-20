@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T14:50:23.288Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 3 running, 9 queued",
+  "generatedAt": "2026-12-20T15:00:45.935Z",
+  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 3 running, 10 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 28.6,
-      "lastSeen": "2026-12-20T14:50:20.875Z"
+      "lastSeen": "2026-12-20T15:00:43.077Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 126.2,
-      "lastSeen": "2026-12-20T14:50:21.846Z"
+      "lastSeen": "2026-12-20T15:00:43.113Z"
     },
     {
       "id": "p1-gpu-1",
@@ -85,7 +85,7 @@
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "r8-climbs-control-b95b9aaf-linux",
+      "currentJobId": "b1328-guest-7dfc3df5-linux",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 369.4,
-      "lastSeen": "2026-12-20T14:50:19.210Z"
+      "lastSeen": "2026-12-20T15:00:43.398Z"
     },
     {
       "id": "win-dev",
@@ -132,13 +132,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 72.6,
-      "lastSeen": "2026-12-20T14:49:57.270Z"
+      "diskFreeGb": 71.9,
+      "lastSeen": "2026-12-20T15:00:28.598Z"
     }
   ],
   "running": [
     {
-      "id": "r8-climbs-control-b95b9aaf-linux",
+      "id": "b1328-guest-7dfc3df5-linux",
       "project": "tinytour",
       "machine": "p1-gpu-2"
     },
@@ -155,10 +155,16 @@
   ],
   "waiting": [
     {
+      "id": "b647-depth-b20336a9-kickr",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with landing-072-r9-bb901ebc-kickr; other machines will not take it"
+    },
+    {
       "id": "v072-r9-own-live-bb901ebc",
       "project": "tinytour",
       "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with r8-climbs-control-b95b9aaf-linux; other machines will not take it"
+      "reason": "Pinned to p1-gpu-2, which is busy with b1328-guest-7dfc3df5-linux; other machines will not take it"
     },
     {
       "id": "b1103-road-bb901ebc-kickr",
