@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T23:16:15.692Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 5 queued",
+  "generatedAt": "2026-12-20T23:26:51.771Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-units-i5-r2-02920390",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 29,
-      "lastSeen": "2026-12-20T23:15:51.818Z"
+      "lastSeen": "2026-12-20T23:26:49.077Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 132.6,
-      "lastSeen": "2026-12-20T23:15:50.156Z"
+      "lastSeen": "2026-12-20T23:26:22.310Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "v073-pic-course-4d48d00e-p1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 57.5,
-      "lastSeen": "2026-12-20T23:16:13.090Z"
+      "diskFreeGb": 65.9,
+      "lastSeen": "2026-12-20T23:26:30.568Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 378.4,
-      "lastSeen": "2026-12-20T23:16:12.617Z"
+      "lastSeen": "2026-12-20T23:26:47.633Z"
     },
     {
       "id": "win-dev",
@@ -132,15 +132,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 73.6,
-      "lastSeen": "2026-12-20T23:15:52.405Z"
+      "diskFreeGb": 73.5,
+      "lastSeen": "2026-12-20T23:26:24.935Z"
     }
   ],
   "running": [
     {
-      "id": "v073-pic-course-4d48d00e-p1",
+      "id": "filler-units-i5-r2-02920390",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
+      "machine": "i5-hub"
     },
     {
       "id": "workflow-capacity-de5b5e1f-paired-epoch3",
@@ -149,12 +149,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "v073-backend-ready-b3594e36-p1-gpu-1",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with v073-pic-course-4d48d00e-p1; other machines will not take it"
-    },
     {
       "id": "v073-backend-ready-b3594e36-p1-gpu-2",
       "project": "tinytour",
