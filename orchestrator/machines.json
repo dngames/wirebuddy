@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T01:55:18.166Z",
-  "summary": "4/5 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
+  "generatedAt": "2026-12-21T02:04:13.379Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
-      "mode": "offline",
-      "currentJobId": "filler-units-i5-r2-b3594e36",
+      "mode": "full",
+      "currentJobId": "v073-backend-a13656b3-i5",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 28.9,
-      "lastSeen": "2026-12-21T00:58:14.554Z"
+      "lastSeen": "2026-12-21T02:04:08.878Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "post073-game-c851ea17-kickr",
+      "currentJobId": "post073-watch-c851ea17-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 126.9,
-      "lastSeen": "2026-12-21T01:55:16.552Z"
+      "diskFreeGb": 128.2,
+      "lastSeen": "2026-12-21T02:04:11.895Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 58.1,
-      "lastSeen": "2026-12-21T01:55:14.211Z"
+      "lastSeen": "2026-12-21T02:04:10.066Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 370.7,
-      "lastSeen": "2026-12-21T01:55:13.831Z"
+      "lastSeen": "2026-12-21T02:04:08.896Z"
     },
     {
       "id": "win-dev",
@@ -133,19 +133,24 @@
         "nvidia"
       ],
       "diskFreeGb": 73.2,
-      "lastSeen": "2026-12-21T01:54:49.632Z"
+      "lastSeen": "2026-12-21T02:03:50.826Z"
     }
   ],
   "running": [
+    {
+      "id": "post073-watch-c851ea17-kickr",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
     {
       "id": "b1311-clearance-bands-8bc2705a-p1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     },
     {
-      "id": "post073-game-c851ea17-kickr",
+      "id": "v073-backend-a13656b3-i5",
       "project": "tinytour",
-      "machine": "kickr"
+      "machine": "i5-hub"
     },
     {
       "id": "v073-atlas-final-937616ac-p2",
@@ -155,16 +160,10 @@
   ],
   "waiting": [
     {
-      "id": "v073-backend-a13656b3-i5",
-      "project": "tinytour",
-      "target": "i5-hub",
-      "reason": "Target machine \"i5-hub\" is offline"
-    },
-    {
       "id": "v073-backend-9eb82e04-i5",
       "project": "tinytour",
       "target": "i5-hub",
-      "reason": "Target machine \"i5-hub\" is offline"
+      "reason": "Pinned to i5-hub, which is busy with v073-backend-a13656b3-i5; other machines will not take it"
     },
     {
       "id": "v073-atlas-vale-9a9a0dce-p2",
