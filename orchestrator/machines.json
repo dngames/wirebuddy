@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T02:35:32.229Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 2 queued",
+  "generatedAt": "2026-12-21T02:45:55.844Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 28.9,
-      "lastSeen": "2026-12-21T02:35:29.928Z"
+      "lastSeen": "2026-12-21T02:45:55.825Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 127.7,
-      "lastSeen": "2026-12-21T02:35:31.061Z"
+      "lastSeen": "2026-12-21T02:45:52.136Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 56.2,
-      "lastSeen": "2026-12-21T02:35:28.419Z"
+      "lastSeen": "2026-12-21T02:45:54.481Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 370.7,
-      "lastSeen": "2026-12-21T02:35:29.053Z"
+      "lastSeen": "2026-12-21T02:45:54.130Z"
     },
     {
       "id": "win-dev",
@@ -132,8 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 73.1,
-      "lastSeen": "2026-12-21T02:35:25.011Z"
+      "diskFreeGb": 73.2,
+      "lastSeen": "2026-12-21T02:45:26.187Z"
     }
   ],
   "running": [
@@ -159,6 +159,18 @@
     }
   ],
   "waiting": [
+    {
+      "id": "v073-pic-11471964-p1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with v073-rest-a13656b3-p1-gpu-1; other machines will not take it"
+    },
+    {
+      "id": "v073-backend-11471964-i5",
+      "project": "tinytour",
+      "target": "i5-hub",
+      "reason": "Pinned to i5-hub, which is busy with v073-costly-a13656b3-i5-hub; other machines will not take it"
+    },
     {
       "id": "post073-scenic-c851ea17-kickr",
       "project": "tinytour",
