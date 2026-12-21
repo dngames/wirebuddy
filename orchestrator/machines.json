@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T00:32:11.245Z",
+  "generatedAt": "2026-12-21T00:42:53.441Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "v073-fullchrome-bacd1a2e-i5",
+      "currentJobId": "v073-fullchrome-adabb451-i5",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 28.9,
-      "lastSeen": "2026-12-21T00:32:06.957Z"
+      "lastSeen": "2026-12-21T00:42:50.572Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 122.8,
-      "lastSeen": "2026-12-21T00:32:10.615Z"
+      "lastSeen": "2026-12-21T00:42:51.619Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 58.4,
-      "lastSeen": "2026-12-21T00:32:06.463Z"
+      "lastSeen": "2026-12-21T00:42:52.436Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 370.8,
-      "lastSeen": "2026-12-21T00:32:09.422Z"
+      "lastSeen": "2026-12-21T00:42:49.501Z"
     },
     {
       "id": "win-dev",
@@ -132,13 +132,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 73.4,
-      "lastSeen": "2026-12-21T00:32:05.342Z"
+      "diskFreeGb": 73.5,
+      "lastSeen": "2026-12-21T00:42:37.586Z"
     }
   ],
   "running": [
     {
-      "id": "v073-fullchrome-bacd1a2e-i5",
+      "id": "v073-fullchrome-adabb451-i5",
       "project": "tinytour",
       "machine": "i5-hub"
     },
@@ -160,10 +160,10 @@
   ],
   "waiting": [
     {
-      "id": "v073-fullchrome-adabb451-i5",
+      "id": "v073-rig-pic-bacd1a2e-kickr",
       "project": "tinytour",
-      "target": "i5-hub",
-      "reason": "Pinned to i5-hub, which is busy with v073-fullchrome-bacd1a2e-i5; other machines will not take it"
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with v073-rig-journeys-bacd1a2e-kickr; other machines will not take it"
     },
     {
       "id": "v073-atlas-final-937616ac-p2",
