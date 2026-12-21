@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T12:08:25.875Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-21T12:20:20.522Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 28.8,
-      "lastSeen": "2026-12-21T12:08:23.121Z"
+      "lastSeen": "2026-12-21T12:20:19.282Z"
     },
     {
       "id": "kickr",
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 134.8,
-      "lastSeen": "2026-12-21T12:08:13.769Z"
+      "lastSeen": "2026-12-21T12:19:56.475Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "v0732-rest-df9ea884-p1-gpu-1",
+      "currentJobId": "velo-check-df9ea884-p1-gpu-1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 51.9,
-      "lastSeen": "2026-12-21T12:08:23.424Z"
+      "diskFreeGb": 55.6,
+      "lastSeen": "2026-12-21T12:20:16.305Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-own-looks-r2-2979a1b6",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 377.5,
-      "lastSeen": "2026-12-21T12:07:58.944Z"
+      "diskFreeGb": 370,
+      "lastSeen": "2026-12-21T12:20:18.783Z"
     },
     {
       "id": "win-dev",
@@ -132,13 +132,18 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 57.5,
-      "lastSeen": "2026-12-21T12:08:00.913Z"
+      "diskFreeGb": 56.7,
+      "lastSeen": "2026-12-21T12:19:50.571Z"
     }
   ],
   "running": [
     {
-      "id": "v0732-rest-df9ea884-p1-gpu-1",
+      "id": "filler-routes-own-looks-r2-2979a1b6",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
+    {
+      "id": "velo-check-df9ea884-p1-gpu-1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     },
@@ -149,6 +154,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "velo-check-v0731-p1-gpu-1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with velo-check-df9ea884-p1-gpu-1; other machines will not take it"
+    },
     {
       "id": "v0732-landing-df9ea884-kickr",
       "project": "tinytour",
