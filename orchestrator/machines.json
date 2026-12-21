@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T07:46:03.607Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
+  "generatedAt": "2026-12-21T07:59:08.373Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 28.9,
-      "lastSeen": "2026-12-21T07:46:03.044Z"
+      "lastSeen": "2026-12-21T07:59:04.237Z"
     },
     {
       "id": "kickr",
       "mode": "draining",
-      "currentJobId": "v073-landing-9c549b83-kickr",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 126.9,
-      "lastSeen": "2026-12-21T07:46:00.836Z"
+      "diskFreeGb": 134.5,
+      "lastSeen": "2026-12-21T07:58:55.607Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,12 +80,12 @@
         "nvidia"
       ],
       "diskFreeGb": 64.5,
-      "lastSeen": "2026-12-21T07:45:45.461Z"
+      "lastSeen": "2026-12-21T07:58:48.052Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "hotfix-0731-6985379a-p1-gpu-2",
+      "currentJobId": "hotfix-0731-847a0b7d-p1-gpu-2",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 369.9,
-      "lastSeen": "2026-12-21T07:45:59.063Z"
+      "diskFreeGb": 365.5,
+      "lastSeen": "2026-12-21T07:59:05.889Z"
     },
     {
       "id": "win-dev",
@@ -132,20 +132,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 64.9,
-      "lastSeen": "2026-12-21T07:45:41.663Z"
+      "diskFreeGb": 64.7,
+      "lastSeen": "2026-12-21T07:58:48.303Z"
     }
   ],
   "running": [
     {
-      "id": "hotfix-0731-6985379a-p1-gpu-2",
+      "id": "hotfix-0731-847a0b7d-p1-gpu-2",
       "project": "tinytour",
       "machine": "p1-gpu-2"
-    },
-    {
-      "id": "v073-landing-9c549b83-kickr",
-      "project": "tinytour",
-      "machine": "kickr"
     },
     {
       "id": "v073-costly-9c549b83-i5-hub",
@@ -155,13 +150,7 @@
   ],
   "waiting": [
     {
-      "id": "b1348-compare-p1000-r2",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
-    },
-    {
-      "id": "b1348-compare-intel-arc",
+      "id": "b1348-compare-intel-arc-r2",
       "project": "tinytour",
       "target": "win-dev",
       "reason": "Target machine \"win-dev\" is in mode \"light\""
