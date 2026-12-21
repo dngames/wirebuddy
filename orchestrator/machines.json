@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T07:22:24.184Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
+  "generatedAt": "2026-12-21T07:34:09.019Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,11 +27,11 @@
         "nvidia"
       ],
       "diskFreeGb": 28.9,
-      "lastSeen": "2026-12-21T07:22:20.864Z"
+      "lastSeen": "2026-12-21T07:34:06.970Z"
     },
     {
       "id": "kickr",
-      "mode": "full",
+      "mode": "draining",
       "currentJobId": "v073-landing-9c549b83-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 126.9,
-      "lastSeen": "2026-12-21T07:22:23.303Z"
+      "lastSeen": "2026-12-21T07:34:04.607Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1348-matched-before-p1000",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 65.2,
-      "lastSeen": "2026-12-21T07:22:07.027Z"
+      "diskFreeGb": 63,
+      "lastSeen": "2026-12-21T07:34:06.120Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 369.9,
-      "lastSeen": "2026-12-21T07:22:23.774Z"
+      "lastSeen": "2026-12-21T07:34:08.869Z"
     },
     {
       "id": "win-dev",
@@ -132,11 +132,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 72.9,
-      "lastSeen": "2026-12-21T07:22:10.711Z"
+      "diskFreeGb": 65.6,
+      "lastSeen": "2026-12-21T07:33:42.547Z"
     }
   ],
   "running": [
+    {
+      "id": "b1348-matched-before-p1000",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "hotfix-0731-6985379a-p1-gpu-2",
       "project": "tinytour",
@@ -153,7 +158,20 @@
       "machine": "i5-hub"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "b1348-compare-intel-arc",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Target machine \"win-dev\" is in mode \"light\""
+    },
+    {
+      "id": "b1348-compare-p1000",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with b1348-matched-before-p1000; other machines will not take it"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "3453f11c163a0679b182aabf0c2eebe326f00f7b",
