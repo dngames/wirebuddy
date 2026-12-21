@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T03:07:49.147Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 4 queued",
+  "generatedAt": "2026-12-21T03:18:00.297Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 28.9,
-      "lastSeen": "2026-12-21T03:07:47.940Z"
+      "lastSeen": "2026-12-21T03:17:58.835Z"
     },
     {
       "id": "kickr",
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 127.7,
-      "lastSeen": "2026-12-21T03:07:44.257Z"
+      "lastSeen": "2026-12-21T03:17:55.343Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "v073-pic-11471964-p1",
+      "currentJobId": "v073-precheck-11471964-p1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 57.3,
-      "lastSeen": "2026-12-21T03:07:48.207Z"
+      "diskFreeGb": 58.1,
+      "lastSeen": "2026-12-21T03:17:59.449Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 370.6,
-      "lastSeen": "2026-12-21T03:07:45.489Z"
+      "lastSeen": "2026-12-21T03:17:55.573Z"
     },
     {
       "id": "win-dev",
@@ -132,13 +132,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 73.1,
-      "lastSeen": "2026-12-21T03:07:29.264Z"
+      "diskFreeGb": 73.2,
+      "lastSeen": "2026-12-21T03:17:30.856Z"
     }
   ],
   "running": [
     {
-      "id": "v073-pic-11471964-p1",
+      "id": "v073-precheck-11471964-p1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     },
@@ -159,12 +159,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "v073-precheck-11471964-p1",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with v073-pic-11471964-p1; other machines will not take it"
-    },
     {
       "id": "v073-frame-browser-11471964-p2",
       "project": "tinytour",
