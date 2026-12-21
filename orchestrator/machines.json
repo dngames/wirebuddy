@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T01:12:21.599Z",
-  "summary": "4/5 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
+  "generatedAt": "2026-12-21T01:23:07.351Z",
+  "summary": "4/5 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,7 +32,7 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v073-static-9eb82e04-kickr",
+      "currentJobId": "v073-static-a13656b3-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 126.9,
-      "lastSeen": "2026-12-21T01:12:18.459Z"
+      "diskFreeGb": 132.1,
+      "lastSeen": "2026-12-21T01:23:06.737Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "v073-generated-9eb82e04-p1",
+      "currentJobId": "v073-generated-a13656b3-p1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 58.2,
-      "lastSeen": "2026-12-21T01:12:20.012Z"
+      "diskFreeGb": 62.5,
+      "lastSeen": "2026-12-21T01:23:02.764Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 370.8,
-      "lastSeen": "2026-12-21T01:12:19.660Z"
+      "diskFreeGb": 370.7,
+      "lastSeen": "2026-12-21T01:22:39.736Z"
     },
     {
       "id": "win-dev",
@@ -133,27 +133,28 @@
         "nvidia"
       ],
       "diskFreeGb": 73.4,
-      "lastSeen": "2026-12-21T01:12:12.699Z"
+      "lastSeen": "2026-12-21T01:22:44.588Z"
     }
   ],
   "running": [
     {
-      "id": "v073-static-9eb82e04-kickr",
-      "project": "tinytour",
-      "machine": "kickr"
-    },
-    {
-      "id": "v073-generated-9eb82e04-p1",
+      "id": "v073-generated-a13656b3-p1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     },
     {
-      "id": "v073-atlas-meadow-4d48d00e-p2",
+      "id": "v073-static-a13656b3-kickr",
       "project": "tinytour",
-      "machine": "p1-gpu-2"
+      "machine": "kickr"
     }
   ],
   "waiting": [
+    {
+      "id": "v073-backend-a13656b3-i5",
+      "project": "tinytour",
+      "target": "i5-hub",
+      "reason": "Target machine \"i5-hub\" is offline"
+    },
     {
       "id": "v073-backend-9eb82e04-i5",
       "project": "tinytour",
