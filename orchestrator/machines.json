@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T02:04:13.379Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 2 queued",
+  "generatedAt": "2026-12-21T02:14:44.038Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "v073-backend-a13656b3-i5",
+      "currentJobId": "v073-backend-9eb82e04-i5",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -26,14 +26,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 28.9,
-      "lastSeen": "2026-12-21T02:04:08.878Z"
+      "diskFreeGb": 28.8,
+      "lastSeen": "2026-12-21T02:14:41.418Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "post073-watch-c851ea17-kickr",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 128.2,
-      "lastSeen": "2026-12-21T02:04:11.895Z"
+      "diskFreeGb": 135.3,
+      "lastSeen": "2026-12-21T02:14:18.570Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1311-clearance-bands-8bc2705a-p1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 58.1,
-      "lastSeen": "2026-12-21T02:04:10.066Z"
+      "diskFreeGb": 65.6,
+      "lastSeen": "2026-12-21T02:14:41.254Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 370.7,
-      "lastSeen": "2026-12-21T02:04:08.896Z"
+      "lastSeen": "2026-12-21T02:14:43.956Z"
     },
     {
       "id": "win-dev",
@@ -133,22 +133,12 @@
         "nvidia"
       ],
       "diskFreeGb": 73.2,
-      "lastSeen": "2026-12-21T02:03:50.826Z"
+      "lastSeen": "2026-12-21T02:14:22.274Z"
     }
   ],
   "running": [
     {
-      "id": "post073-watch-c851ea17-kickr",
-      "project": "tinytour",
-      "machine": "kickr"
-    },
-    {
-      "id": "b1311-clearance-bands-8bc2705a-p1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "v073-backend-a13656b3-i5",
+      "id": "v073-backend-9eb82e04-i5",
       "project": "tinytour",
       "machine": "i5-hub"
     },
@@ -159,12 +149,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "v073-backend-9eb82e04-i5",
-      "project": "tinytour",
-      "target": "i5-hub",
-      "reason": "Pinned to i5-hub, which is busy with v073-backend-a13656b3-i5; other machines will not take it"
-    },
     {
       "id": "v073-atlas-vale-9a9a0dce-p2",
       "project": "tinytour",
