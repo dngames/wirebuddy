@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T01:23:07.351Z",
-  "summary": "4/5 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 4 queued",
+  "generatedAt": "2026-12-21T01:33:55.184Z",
+  "summary": "4/5 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v073-static-a13656b3-kickr",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 132.1,
-      "lastSeen": "2026-12-21T01:23:06.737Z"
+      "diskFreeGb": 135.3,
+      "lastSeen": "2026-12-21T01:33:52.922Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "v073-generated-a13656b3-p1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,13 +79,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 62.5,
-      "lastSeen": "2026-12-21T01:23:02.764Z"
+      "diskFreeGb": 65.7,
+      "lastSeen": "2026-12-21T01:33:45.089Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "v073-atlas-meadow-4d48d00e-p2",
+      "currentJobId": "v073-atlas-final-937616ac-p2",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 370.7,
-      "lastSeen": "2026-12-21T01:22:39.736Z"
+      "lastSeen": "2026-12-21T01:33:53.717Z"
     },
     {
       "id": "win-dev",
@@ -132,20 +132,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 73.4,
-      "lastSeen": "2026-12-21T01:22:44.588Z"
+      "diskFreeGb": 73.3,
+      "lastSeen": "2026-12-21T01:33:46.375Z"
     }
   ],
   "running": [
     {
-      "id": "v073-generated-a13656b3-p1",
+      "id": "v073-atlas-final-937616ac-p2",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "v073-static-a13656b3-kickr",
-      "project": "tinytour",
-      "machine": "kickr"
+      "machine": "p1-gpu-2"
     }
   ],
   "waiting": [
@@ -162,16 +157,10 @@
       "reason": "Target machine \"i5-hub\" is offline"
     },
     {
-      "id": "v073-atlas-final-937616ac-p2",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with v073-atlas-meadow-4d48d00e-p2; other machines will not take it"
-    },
-    {
       "id": "v073-atlas-vale-9a9a0dce-p2",
       "project": "tinytour",
       "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with v073-atlas-meadow-4d48d00e-p2; other machines will not take it"
+      "reason": "Pinned to p1-gpu-2, which is busy with v073-atlas-final-937616ac-p2; other machines will not take it"
     }
   ],
   "groups": [],
