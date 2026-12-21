@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T04:11:14.548Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
+  "generatedAt": "2026-12-21T04:21:15.164Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 28.9,
-      "lastSeen": "2026-12-21T04:11:13.946Z"
+      "lastSeen": "2026-12-21T04:21:14.963Z"
     },
     {
       "id": "kickr",
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 127.7,
-      "lastSeen": "2026-12-21T04:11:09.828Z"
+      "lastSeen": "2026-12-21T04:21:10.562Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "v073-pic-profile-11471964-p1",
+      "currentJobId": "v073-pic-passes-11471964-p1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 62.2,
-      "lastSeen": "2026-12-21T04:11:11.888Z"
+      "diskFreeGb": 62.7,
+      "lastSeen": "2026-12-21T04:21:11.382Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "v073-atlas-vale-9a9a0dce-p2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 370.6,
-      "lastSeen": "2026-12-21T04:11:10.808Z"
+      "diskFreeGb": 378.1,
+      "lastSeen": "2026-12-21T04:20:58.976Z"
     },
     {
       "id": "win-dev",
@@ -133,12 +133,12 @@
         "nvidia"
       ],
       "diskFreeGb": 73.1,
-      "lastSeen": "2026-12-21T04:11:09.522Z"
+      "lastSeen": "2026-12-21T04:21:11.440Z"
     }
   ],
   "running": [
     {
-      "id": "v073-pic-profile-11471964-p1",
+      "id": "v073-pic-passes-11471964-p1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     },
@@ -151,20 +151,9 @@
       "id": "v073-landing-a13656b3-kickr",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "v073-atlas-vale-9a9a0dce-p2",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
     }
   ],
   "waiting": [
-    {
-      "id": "v073-frame-browser-11471964-p2",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with v073-atlas-vale-9a9a0dce-p2; other machines will not take it"
-    },
     {
       "id": "v073-backend-11471964-i5",
       "project": "tinytour",
