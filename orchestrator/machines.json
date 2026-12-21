@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T13:13:05.838Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-21T13:23:14.858Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "v0732-costly-df9ea884-i5-hub",
+      "currentJobId": "v0732-costly-5a33ce84-i5-hub",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 28.8,
-      "lastSeen": "2026-12-21T13:13:04.178Z"
+      "lastSeen": "2026-12-21T13:23:10.808Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 134.8,
-      "lastSeen": "2026-12-21T13:12:50.047Z"
+      "lastSeen": "2026-12-21T13:22:50.851Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0732-rest-5a33ce84-p1-gpu-1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 63.7,
-      "lastSeen": "2026-12-21T13:12:36.050Z"
+      "diskFreeGb": 56.2,
+      "lastSeen": "2026-12-21T13:23:12.444Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 377.5,
-      "lastSeen": "2026-12-21T13:12:56.783Z"
+      "lastSeen": "2026-12-21T13:22:58.602Z"
     },
     {
       "id": "win-dev",
@@ -133,17 +133,28 @@
         "nvidia"
       ],
       "diskFreeGb": 65.5,
-      "lastSeen": "2026-12-21T13:12:48.580Z"
+      "lastSeen": "2026-12-21T13:22:50.325Z"
     }
   ],
   "running": [
     {
-      "id": "v0732-costly-df9ea884-i5-hub",
+      "id": "v0732-rest-5a33ce84-p1-gpu-1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "v0732-costly-5a33ce84-i5-hub",
       "project": "tinytour",
       "machine": "i5-hub"
     }
   ],
   "waiting": [
+    {
+      "id": "v0732-landing-5a33ce84-p1-gpu-1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with v0732-rest-5a33ce84-p1-gpu-1; other machines will not take it"
+    },
     {
       "id": "b1348-compare-intel-arc-e103307f",
       "project": "tinytour",
