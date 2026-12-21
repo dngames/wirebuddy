@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T07:59:08.373Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-21T08:10:01.500Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 28.9,
-      "lastSeen": "2026-12-21T07:59:04.237Z"
+      "lastSeen": "2026-12-21T08:10:00.239Z"
     },
     {
       "id": "kickr",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 134.5,
-      "lastSeen": "2026-12-21T07:58:55.607Z"
+      "diskFreeGb": 135,
+      "lastSeen": "2026-12-21T08:09:32.370Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 64.5,
-      "lastSeen": "2026-12-21T07:58:48.052Z"
+      "lastSeen": "2026-12-21T08:10:00.793Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "hotfix-0731-847a0b7d-p1-gpu-2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 365.5,
-      "lastSeen": "2026-12-21T07:59:05.889Z"
+      "diskFreeGb": 377.6,
+      "lastSeen": "2026-12-21T08:09:44.613Z"
     },
     {
       "id": "win-dev",
@@ -132,16 +132,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 64.7,
-      "lastSeen": "2026-12-21T07:58:48.303Z"
+      "diskFreeGb": 53.2,
+      "lastSeen": "2026-12-21T08:09:32.327Z"
     }
   ],
   "running": [
-    {
-      "id": "hotfix-0731-847a0b7d-p1-gpu-2",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
     {
       "id": "v073-costly-9c549b83-i5-hub",
       "project": "tinytour",
@@ -150,7 +145,7 @@
   ],
   "waiting": [
     {
-      "id": "b1348-compare-intel-arc-r2",
+      "id": "b1348-compare-intel-arc-e103307f",
       "project": "tinytour",
       "target": "win-dev",
       "reason": "Target machine \"win-dev\" is in mode \"light\""
