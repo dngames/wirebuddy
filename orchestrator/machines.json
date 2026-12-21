@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T00:42:53.441Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
+  "generatedAt": "2026-12-21T00:53:23.351Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "v073-fullchrome-adabb451-i5",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 28.9,
-      "lastSeen": "2026-12-21T00:42:50.572Z"
+      "lastSeen": "2026-12-21T00:53:13.603Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v073-rig-journeys-bacd1a2e-kickr",
+      "currentJobId": "v073-rig-pic-bacd1a2e-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 122.8,
-      "lastSeen": "2026-12-21T00:42:51.619Z"
+      "diskFreeGb": 126.9,
+      "lastSeen": "2026-12-21T00:53:20.397Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 58.4,
-      "lastSeen": "2026-12-21T00:42:52.436Z"
+      "lastSeen": "2026-12-21T00:53:18.424Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 370.8,
-      "lastSeen": "2026-12-21T00:42:49.501Z"
+      "lastSeen": "2026-12-21T00:53:19.566Z"
     },
     {
       "id": "win-dev",
@@ -132,18 +132,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 73.5,
-      "lastSeen": "2026-12-21T00:42:37.586Z"
+      "diskFreeGb": 73.4,
+      "lastSeen": "2026-12-21T00:53:09.242Z"
     }
   ],
   "running": [
     {
-      "id": "v073-fullchrome-adabb451-i5",
-      "project": "tinytour",
-      "machine": "i5-hub"
-    },
-    {
-      "id": "v073-rig-journeys-bacd1a2e-kickr",
+      "id": "v073-rig-pic-bacd1a2e-kickr",
       "project": "tinytour",
       "machine": "kickr"
     },
@@ -159,12 +154,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "v073-rig-pic-bacd1a2e-kickr",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with v073-rig-journeys-bacd1a2e-kickr; other machines will not take it"
-    },
     {
       "id": "v073-atlas-final-937616ac-p2",
       "project": "tinytour",
