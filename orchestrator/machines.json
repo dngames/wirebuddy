@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T22:12:22.805Z",
+  "generatedAt": "2026-12-21T22:23:16.300Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-units-i5-r2-cba9ac37",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.2,
-      "lastSeen": "2026-12-21T22:12:10.096Z"
+      "lastSeen": "2026-12-21T22:23:12.921Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 134.4,
-      "lastSeen": "2026-12-21T22:12:03.448Z"
+      "lastSeen": "2026-12-21T22:23:06.106Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 62.2,
-      "lastSeen": "2026-12-21T22:12:00.665Z"
+      "lastSeen": "2026-12-21T22:23:01.440Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-routes-own-looks-r2-fee3bba4-b",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 369.9,
-      "lastSeen": "2026-12-21T22:12:19.889Z"
+      "diskFreeGb": 377.3,
+      "lastSeen": "2026-12-21T22:23:14.873Z"
     },
     {
       "id": "win-dev",
@@ -132,15 +132,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 44.3,
-      "lastSeen": "2026-12-21T22:12:08.867Z"
+      "diskFreeGb": 42.5,
+      "lastSeen": "2026-12-21T22:23:11.404Z"
     }
   ],
   "running": [
     {
-      "id": "filler-routes-own-looks-r2-fee3bba4-b",
+      "id": "filler-units-i5-r2-cba9ac37",
       "project": "tinytour",
-      "machine": "p1-gpu-2"
+      "machine": "i5-hub"
     }
   ],
   "waiting": [
