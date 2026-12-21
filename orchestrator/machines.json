@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T05:25:38.576Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 0 queued",
+  "generatedAt": "2026-12-21T05:35:59.120Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-units-i5-r2-11471964",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 28.9,
-      "lastSeen": "2026-12-21T05:25:32.417Z"
+      "lastSeen": "2026-12-21T05:35:55.818Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 135.3,
-      "lastSeen": "2026-12-21T05:25:23.392Z"
+      "lastSeen": "2026-12-21T05:35:54.817Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 68.3,
-      "lastSeen": "2026-12-21T05:25:24.263Z"
+      "lastSeen": "2026-12-21T05:35:55.963Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-own-looks-r2-11471964",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 377.5,
-      "lastSeen": "2026-12-21T05:25:10.798Z"
+      "diskFreeGb": 370,
+      "lastSeen": "2026-12-21T05:35:56.935Z"
     },
     {
       "id": "win-dev",
@@ -133,10 +133,21 @@
         "nvidia"
       ],
       "diskFreeGb": 72.9,
-      "lastSeen": "2026-12-21T05:25:22.239Z"
+      "lastSeen": "2026-12-21T05:35:54.146Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "filler-routes-own-looks-r2-11471964",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
+    {
+      "id": "filler-units-i5-r2-11471964",
+      "project": "tinytour",
+      "machine": "i5-hub"
+    }
+  ],
   "waiting": [],
   "groups": [],
   "hub": {
