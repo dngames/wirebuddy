@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T13:02:33.687Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-21T13:13:05.838Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 28.8,
-      "lastSeen": "2026-12-21T13:02:33.158Z"
+      "lastSeen": "2026-12-21T13:13:04.178Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 134.8,
-      "lastSeen": "2026-12-21T13:02:18.941Z"
+      "lastSeen": "2026-12-21T13:12:50.047Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "velo-gpu-df9ea884-p1-gpu-1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 55.3,
-      "lastSeen": "2026-12-21T13:02:33.291Z"
+      "diskFreeGb": 63.7,
+      "lastSeen": "2026-12-21T13:12:36.050Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 377.5,
-      "lastSeen": "2026-12-21T13:02:24.909Z"
+      "lastSeen": "2026-12-21T13:12:56.783Z"
     },
     {
       "id": "win-dev",
@@ -132,16 +132,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 56.5,
-      "lastSeen": "2026-12-21T13:02:16.636Z"
+      "diskFreeGb": 65.5,
+      "lastSeen": "2026-12-21T13:12:48.580Z"
     }
   ],
   "running": [
-    {
-      "id": "velo-gpu-df9ea884-p1-gpu-1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
     {
       "id": "v0732-costly-df9ea884-i5-hub",
       "project": "tinytour",
@@ -149,12 +144,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "velo-gpu-v0731-p1-gpu-1",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with velo-gpu-df9ea884-p1-gpu-1; other machines will not take it"
-    },
     {
       "id": "b1348-compare-intel-arc-e103307f",
       "project": "tinytour",
