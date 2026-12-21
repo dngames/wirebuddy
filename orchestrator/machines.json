@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T13:33:50.231Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-21T13:44:46.053Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 28.8,
-      "lastSeen": "2026-12-21T13:33:46.839Z"
+      "lastSeen": "2026-12-21T13:44:42.915Z"
     },
     {
       "id": "kickr",
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 134.8,
-      "lastSeen": "2026-12-21T13:33:21.823Z"
+      "lastSeen": "2026-12-21T13:44:22.902Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "v0732-rest-5a33ce84-p1-gpu-1",
+      "currentJobId": "v0732-landing-5a33ce84-p1-gpu-1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54.2,
-      "lastSeen": "2026-12-21T13:33:48.340Z"
+      "diskFreeGb": 59.6,
+      "lastSeen": "2026-12-21T13:44:43.347Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 377.5,
-      "lastSeen": "2026-12-21T13:33:30.770Z"
+      "lastSeen": "2026-12-21T13:44:32.142Z"
     },
     {
       "id": "win-dev",
@@ -132,13 +132,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 65.5,
-      "lastSeen": "2026-12-21T13:33:22.010Z"
+      "diskFreeGb": 65.4,
+      "lastSeen": "2026-12-21T13:44:23.288Z"
     }
   ],
   "running": [
     {
-      "id": "v0732-rest-5a33ce84-p1-gpu-1",
+      "id": "v0732-landing-5a33ce84-p1-gpu-1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     },
@@ -149,12 +149,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "v0732-landing-5a33ce84-p1-gpu-1",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with v0732-rest-5a33ce84-p1-gpu-1; other machines will not take it"
-    },
     {
       "id": "b1348-compare-intel-arc-e103307f",
       "project": "tinytour",
