@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T08:52:11.179Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-21T09:02:21.506Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 28.9,
-      "lastSeen": "2026-12-21T08:52:09.520Z"
+      "lastSeen": "2026-12-21T09:02:21.000Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 134.8,
-      "lastSeen": "2026-12-21T08:52:07.168Z"
+      "lastSeen": "2026-12-21T09:02:08.190Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vale-mountain-r3-ad9ebea2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 64.2,
-      "lastSeen": "2026-12-21T08:51:49.610Z"
+      "diskFreeGb": 56.8,
+      "lastSeen": "2026-12-21T09:02:21.027Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vale-coast-r2-ad9ebea2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 377.6,
-      "lastSeen": "2026-12-21T08:51:41.409Z"
+      "diskFreeGb": 370.1,
+      "lastSeen": "2026-12-21T09:02:17.613Z"
     },
     {
       "id": "win-dev",
@@ -132,11 +132,21 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 65.2,
-      "lastSeen": "2026-12-21T08:52:10.091Z"
+      "diskFreeGb": 58.6,
+      "lastSeen": "2026-12-21T09:02:11.609Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-routes-vale-coast-r2-ad9ebea2",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
+    {
+      "id": "filler-routes-vale-mountain-r3-ad9ebea2",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "v073-costly-9c549b83-i5-hub",
       "project": "tinytour",
