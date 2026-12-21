@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T07:11:53.234Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 0 queued",
+  "generatedAt": "2026-12-21T07:22:24.184Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 28.9,
-      "lastSeen": "2026-12-21T07:11:49.897Z"
+      "lastSeen": "2026-12-21T07:22:20.864Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 126.9,
-      "lastSeen": "2026-12-21T07:11:52.576Z"
+      "lastSeen": "2026-12-21T07:22:23.303Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "v073-rest-9c549b83-p1-gpu-1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,13 +79,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 56.4,
-      "lastSeen": "2026-12-21T07:11:52.610Z"
+      "diskFreeGb": 65.2,
+      "lastSeen": "2026-12-21T07:22:07.027Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "hotfix-0731-cardmap-050ea117-p1-gpu-2-r2",
+      "currentJobId": "hotfix-0731-6985379a-p1-gpu-2",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 370,
-      "lastSeen": "2026-12-21T07:11:52.535Z"
+      "diskFreeGb": 369.9,
+      "lastSeen": "2026-12-21T07:22:23.774Z"
     },
     {
       "id": "win-dev",
@@ -132,20 +132,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 73,
-      "lastSeen": "2026-12-21T07:11:39.036Z"
+      "diskFreeGb": 72.9,
+      "lastSeen": "2026-12-21T07:22:10.711Z"
     }
   ],
   "running": [
     {
-      "id": "hotfix-0731-cardmap-050ea117-p1-gpu-2-r2",
+      "id": "hotfix-0731-6985379a-p1-gpu-2",
       "project": "tinytour",
       "machine": "p1-gpu-2"
-    },
-    {
-      "id": "v073-rest-9c549b83-p1-gpu-1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     },
     {
       "id": "v073-landing-9c549b83-kickr",
