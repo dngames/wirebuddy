@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T15:34:52.288Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-21T15:45:51.802Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -26,8 +26,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 28.8,
-      "lastSeen": "2026-12-21T15:34:48.374Z"
+      "diskFreeGb": 30.6,
+      "lastSeen": "2026-12-21T15:45:49.408Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 134.8,
-      "lastSeen": "2026-12-21T15:34:34.402Z"
+      "lastSeen": "2026-12-21T15:45:35.364Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vale-mountain-r3-2979a1b6",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 63.7,
-      "lastSeen": "2026-12-21T15:34:51.592Z"
+      "diskFreeGb": 56.2,
+      "lastSeen": "2026-12-21T15:45:23.001Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-routes-own-looks-r2-2979a1b6-b",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 370,
-      "lastSeen": "2026-12-21T15:34:51.839Z"
+      "diskFreeGb": 377.5,
+      "lastSeen": "2026-12-21T15:45:25.268Z"
     },
     {
       "id": "win-dev",
@@ -133,15 +133,10 @@
         "nvidia"
       ],
       "diskFreeGb": 57.4,
-      "lastSeen": "2026-12-21T15:34:40.661Z"
+      "lastSeen": "2026-12-21T15:45:42.696Z"
     }
   ],
   "running": [
-    {
-      "id": "filler-routes-own-looks-r2-2979a1b6-b",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
     {
       "id": "v0732-costly-5a33ce84-i5-hub",
       "project": "tinytour",
