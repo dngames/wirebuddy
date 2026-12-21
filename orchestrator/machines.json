@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T22:23:16.300Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-21T22:33:29.730Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.2,
-      "lastSeen": "2026-12-21T22:23:12.921Z"
+      "lastSeen": "2026-12-21T22:33:28.946Z"
     },
     {
       "id": "kickr",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 134.4,
-      "lastSeen": "2026-12-21T22:23:06.106Z"
+      "diskFreeGb": 134.2,
+      "lastSeen": "2026-12-21T22:33:07.706Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-p1000-win-r2-cba9ac37",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 62.2,
-      "lastSeen": "2026-12-21T22:23:01.440Z"
+      "diskFreeGb": 59.9,
+      "lastSeen": "2026-12-21T22:33:28.671Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1233-quiet-roads-bake-r3",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 377.3,
-      "lastSeen": "2026-12-21T22:23:14.873Z"
+      "diskFreeGb": 369.8,
+      "lastSeen": "2026-12-21T22:33:27.774Z"
     },
     {
       "id": "win-dev",
@@ -133,10 +133,20 @@
         "nvidia"
       ],
       "diskFreeGb": 42.5,
-      "lastSeen": "2026-12-21T22:23:11.404Z"
+      "lastSeen": "2026-12-21T22:33:13.563Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-photos-p1000-win-r2-cba9ac37",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "b1233-quiet-roads-bake-r3",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
     {
       "id": "filler-units-i5-r2-cba9ac37",
       "project": "tinytour",
