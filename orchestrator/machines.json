@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T20:37:42.692Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-21T20:48:15.635Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "v0740-costly-fee3bba4-i5-hub",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.2,
-      "lastSeen": "2026-12-21T20:37:40.538Z"
+      "lastSeen": "2026-12-21T20:48:12.479Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 134.4,
-      "lastSeen": "2026-12-21T20:37:12.767Z"
+      "lastSeen": "2026-12-21T20:48:14.111Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-photos-p1000-win-r2-fee3bba4",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54,
-      "lastSeen": "2026-12-21T20:37:42.128Z"
+      "diskFreeGb": 62.3,
+      "lastSeen": "2026-12-21T20:48:02.114Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 377.4,
-      "lastSeen": "2026-12-21T20:37:25.982Z"
+      "lastSeen": "2026-12-21T20:47:57.125Z"
     },
     {
       "id": "win-dev",
@@ -133,21 +133,10 @@
         "nvidia"
       ],
       "diskFreeGb": 73.8,
-      "lastSeen": "2026-12-21T20:37:29.414Z"
+      "lastSeen": "2026-12-21T20:48:02.250Z"
     }
   ],
-  "running": [
-    {
-      "id": "filler-photos-p1000-win-r2-fee3bba4",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "v0740-costly-fee3bba4-i5-hub",
-      "project": "tinytour",
-      "machine": "i5-hub"
-    }
-  ],
+  "running": [],
   "waiting": [
     {
       "id": "b1348-compare-intel-arc-e103307f",
