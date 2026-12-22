@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T10:05:13.294Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 4 queued",
+  "generatedAt": "2026-12-22T10:15:29.817Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -26,14 +26,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 27,
-      "lastSeen": "2026-12-22T10:05:11.898Z"
+      "diskFreeGb": 27.6,
+      "lastSeen": "2026-12-22T10:15:27.514Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v076-integration-b8039342-kickr",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 110.9,
-      "lastSeen": "2026-12-22T10:05:08.958Z"
+      "diskFreeGb": 118.5,
+      "lastSeen": "2026-12-22T10:15:05.112Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 43.3,
-      "lastSeen": "2026-12-22T10:05:09.953Z"
+      "lastSeen": "2026-12-22T10:15:27.456Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 359.6,
-      "lastSeen": "2026-12-22T10:05:13.259Z"
+      "lastSeen": "2026-12-22T10:15:28.288Z"
     },
     {
       "id": "win-dev",
@@ -132,16 +132,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 42.3,
-      "lastSeen": "2026-12-22T10:04:57.832Z"
+      "diskFreeGb": 42.2,
+      "lastSeen": "2026-12-22T10:15:29.086Z"
     }
   ],
   "running": [
-    {
-      "id": "v076-integration-b8039342-kickr",
-      "project": "tinytour",
-      "machine": "kickr"
-    },
     {
       "id": "b1360-release-cost-clip",
       "project": "tinytour",
@@ -151,6 +146,11 @@
       "id": "v076-integration-bench-b8039342-i5-hub",
       "project": "tinytour",
       "machine": "i5-hub"
+    },
+    {
+      "id": "b1363-near-rocks-p1-r2",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
@@ -165,12 +165,6 @@
       "project": "tinytour",
       "target": "p1-gpu-1",
       "reason": "Pinned to p1-gpu-1, which is busy with b1363-near-rocks-p1-r2; other machines will not take it"
-    },
-    {
-      "id": "b1363-near-rocks-p1-r2",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
     },
     {
       "id": "b1348-compare-intel-arc-e103307f",
