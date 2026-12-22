@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T09:22:56.418Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 5 queued",
+  "generatedAt": "2026-12-22T09:34:03.966Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 27.4,
-      "lastSeen": "2026-12-22T09:22:52.317Z"
+      "lastSeen": "2026-12-22T09:34:03.351Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v076-units-b8039342-kickr",
+      "currentJobId": "v076-generated-serial-b8039342-kickr-r2",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 110.8,
-      "lastSeen": "2026-12-22T09:22:56.090Z"
+      "diskFreeGb": 111,
+      "lastSeen": "2026-12-22T09:34:03.531Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 40.9,
-      "lastSeen": "2026-12-22T09:22:55.697Z"
+      "diskFreeGb": 40.1,
+      "lastSeen": "2026-12-22T09:34:01.743Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1360-release-cost-clip",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 376.6,
-      "lastSeen": "2026-12-22T09:22:41.805Z"
+      "diskFreeGb": 359.6,
+      "lastSeen": "2026-12-22T09:34:03.077Z"
     },
     {
       "id": "win-dev",
@@ -132,13 +132,18 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 46.8,
-      "lastSeen": "2026-12-22T09:22:51.922Z"
+      "diskFreeGb": 46.7,
+      "lastSeen": "2026-12-22T09:33:53.211Z"
     }
   ],
   "running": [
     {
-      "id": "v076-units-b8039342-kickr",
+      "id": "b1360-release-cost-clip",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
+    {
+      "id": "v076-generated-serial-b8039342-kickr-r2",
       "project": "tinytour",
       "machine": "kickr"
     },
@@ -154,12 +159,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "v076-generated-serial-b8039342-kickr-r2",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with v076-units-b8039342-kickr; other machines will not take it"
-    },
     {
       "id": "b1364-far-land-gpu-p1-r2",
       "project": "tinytour",
