@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T05:26:16.560Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 3 queued",
+  "generatedAt": "2026-12-22T05:36:32.571Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.1,
-      "lastSeen": "2026-12-22T05:26:15.433Z"
+      "lastSeen": "2026-12-22T05:36:31.435Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 112.8,
-      "lastSeen": "2026-12-22T05:26:12.655Z"
+      "lastSeen": "2026-12-22T05:36:14.352Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 39.2,
-      "lastSeen": "2026-12-22T05:26:12.094Z"
+      "lastSeen": "2026-12-22T05:36:28.120Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1360-impostor-rebake-r3",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 377.1,
-      "lastSeen": "2026-12-22T05:26:03.905Z"
+      "diskFreeGb": 369.6,
+      "lastSeen": "2026-12-22T05:36:30.140Z"
     },
     {
       "id": "win-dev",
@@ -133,10 +133,15 @@
         "nvidia"
       ],
       "diskFreeGb": 47.4,
-      "lastSeen": "2026-12-22T05:25:47.338Z"
+      "lastSeen": "2026-12-22T05:36:18.827Z"
     }
   ],
   "running": [
+    {
+      "id": "b1360-impostor-rebake-r3",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
     {
       "id": "filler-units-i5-r2-961ce29b",
       "project": "tinytour",
