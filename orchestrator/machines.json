@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T14:42:40.888Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
+  "generatedAt": "2026-12-22T14:52:42.676Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 28.3,
-      "lastSeen": "2026-12-22T14:42:37.713Z"
+      "lastSeen": "2026-12-22T14:52:38.866Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b462-far-adaptive-browser-kickr",
+      "currentJobId": "b1371-rich-land-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 110.9,
-      "lastSeen": "2026-12-22T14:42:40.355Z"
+      "lastSeen": "2026-12-22T14:52:37.861Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34.6,
-      "lastSeen": "2026-12-22T14:42:37.466Z"
+      "lastSeen": "2026-12-22T14:52:38.330Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 376.1,
-      "lastSeen": "2026-12-22T14:42:17.452Z"
+      "lastSeen": "2026-12-22T14:52:18.322Z"
     },
     {
       "id": "win-dev",
@@ -132,13 +132,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 36.3,
-      "lastSeen": "2026-12-22T14:42:15.463Z"
+      "diskFreeGb": 24.3,
+      "lastSeen": "2026-12-22T14:52:17.319Z"
     }
   ],
   "running": [
     {
-      "id": "b462-far-adaptive-browser-kickr",
+      "id": "b1371-rich-land-kickr",
       "project": "tinytour",
       "machine": "kickr"
     },
@@ -154,12 +154,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "b1371-rich-land-kickr",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with b462-far-adaptive-browser-kickr; other machines will not take it"
-    },
     {
       "id": "b1358-forest-slots-e7958063-p1-gpu-1-r3",
       "project": "tinytour",
