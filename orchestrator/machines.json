@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T22:18:26.948Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
+  "generatedAt": "2026-12-22T22:28:50.178Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 27.8,
-      "lastSeen": "2026-12-22T22:18:25.745Z"
+      "lastSeen": "2026-12-22T22:28:46.745Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b1358-vale-cpu-e7958063-kickr",
+      "currentJobId": "b1358-passes-alpe-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 107.8,
-      "lastSeen": "2026-12-22T22:18:25.821Z"
+      "lastSeen": "2026-12-22T22:28:48.621Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 33.1,
-      "lastSeen": "2026-12-22T22:18:26.168Z"
+      "lastSeen": "2026-12-22T22:28:47.161Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-p1000-linux-r2-ae43dc5c",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 375.9,
-      "lastSeen": "2026-12-22T22:18:03.683Z"
+      "diskFreeGb": 373.5,
+      "lastSeen": "2026-12-22T22:28:45.814Z"
     },
     {
       "id": "win-dev",
@@ -132,20 +132,25 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 27,
-      "lastSeen": "2026-12-22T22:18:00.707Z"
+      "diskFreeGb": 18.8,
+      "lastSeen": "2026-12-22T22:28:32.583Z"
     }
   ],
   "running": [
     {
+      "id": "filler-photos-p1000-linux-r2-ae43dc5c",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
+    {
+      "id": "b1358-passes-alpe-kickr",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
+    {
       "id": "filler-units-i5-r2-b680cc69",
       "project": "tinytour",
       "machine": "i5-hub"
-    },
-    {
-      "id": "b1358-vale-cpu-e7958063-kickr",
-      "project": "tinytour",
-      "machine": "kickr"
     },
     {
       "id": "v078-generated-serial-b680cc69-p1-gpu-1",
