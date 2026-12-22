@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T19:44:07.014Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 9 queued",
+  "generatedAt": "2026-12-22T19:54:15.193Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 7 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.8,
-      "lastSeen": "2026-12-22T19:44:02.838Z"
+      "lastSeen": "2026-12-22T19:54:13.591Z"
     },
     {
       "id": "kickr",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 106.7,
-      "lastSeen": "2026-12-22T19:44:06.087Z"
+      "diskFreeGb": 106.8,
+      "lastSeen": "2026-12-22T19:54:12.341Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1363-near-rocks-p1-r4",
+      "currentJobId": "v078-units-3d134b2f-p1-gpu-1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 34,
-      "lastSeen": "2026-12-22T19:44:06.807Z"
+      "diskFreeGb": 33.8,
+      "lastSeen": "2026-12-22T19:54:13.336Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-units-3d134b2f",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 368.4,
-      "lastSeen": "2026-12-22T19:43:48.552Z"
+      "diskFreeGb": 375.9,
+      "lastSeen": "2026-12-22T19:53:56.739Z"
     },
     {
       "id": "win-dev",
@@ -132,8 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 31.1,
-      "lastSeen": "2026-12-22T19:44:06.753Z"
+      "diskFreeGb": 31,
+      "lastSeen": "2026-12-22T19:54:08.039Z"
     }
   ],
   "running": [
@@ -143,34 +143,22 @@
       "machine": "i5-hub"
     },
     {
+      "id": "v078-units-3d134b2f-p1-gpu-1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
       "id": "v078-rest-3d134b2f-kickr",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "b1363-near-rocks-p1-r4",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
     {
-      "id": "b1373-gpu-cost-c06db46c-p1-gpu-2",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with filler-units-3d134b2f; other machines will not take it"
-    },
-    {
       "id": "v078-generated-serial-3d134b2f-p1-gpu-1",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1363-near-rocks-p1-r4; other machines will not take it"
-    },
-    {
-      "id": "v078-units-3d134b2f-p1-gpu-1",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1363-near-rocks-p1-r4; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with v078-units-3d134b2f-p1-gpu-1; other machines will not take it"
     },
     {
       "id": "v078-integration-3d134b2f-kickr",
@@ -182,7 +170,7 @@
       "id": "b1359-browser-e09e32c5-r2-3of3",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1363-near-rocks-p1-r4; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with v078-units-3d134b2f-p1-gpu-1; other machines will not take it"
     },
     {
       "id": "b1359-browser-e09e32c5-r2-2of3",
@@ -194,13 +182,13 @@
       "id": "b1359-browser-e09e32c5-r2-1of3",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1363-near-rocks-p1-r4; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with v078-units-3d134b2f-p1-gpu-1; other machines will not take it"
     },
     {
       "id": "b462-far-adaptive-p1-r2",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1363-near-rocks-p1-r4; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with v078-units-3d134b2f-p1-gpu-1; other machines will not take it"
     },
     {
       "id": "b1348-compare-intel-arc-e103307f",
