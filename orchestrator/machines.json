@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:15:22.380Z",
+  "generatedAt": "2026-12-22T11:25:40.495Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
   "machines": [
     {
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.5,
-      "lastSeen": "2026-12-22T11:15:18.195Z"
+      "lastSeen": "2026-12-22T11:25:39.295Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 110.8,
-      "lastSeen": "2026-12-22T11:15:20.421Z"
+      "lastSeen": "2026-12-22T11:25:36.221Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 27,
-      "lastSeen": "2026-12-22T11:15:21.783Z"
+      "diskFreeGb": 26.2,
+      "lastSeen": "2026-12-22T11:25:37.717Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 359.5,
-      "lastSeen": "2026-12-22T11:15:18.587Z"
+      "lastSeen": "2026-12-22T11:25:38.626Z"
     },
     {
       "id": "win-dev",
@@ -132,8 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 39.4,
-      "lastSeen": "2026-12-22T11:15:11.227Z"
+      "diskFreeGb": 32.2,
+      "lastSeen": "2026-12-22T11:25:12.615Z"
     }
   ],
   "running": [
@@ -160,7 +160,7 @@
   ],
   "waiting": [
     {
-      "id": "b1363-near-rocks-p1-clips",
+      "id": "b1363-near-rocks-p1-r3",
       "project": "tinytour",
       "target": "p1-gpu-1",
       "reason": "Pinned to p1-gpu-1, which is busy with b1360-release-cost-p1000; other machines will not take it"
