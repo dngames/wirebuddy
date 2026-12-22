@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T08:47:44.952Z",
-  "summary": "4/5 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 9 queued",
+  "generatedAt": "2026-12-22T08:49:50.106Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 9 queued",
   "machines": [
     {
       "id": "i5-hub",
-      "mode": "offline",
-      "currentJobId": "v076-units-f17ecdd9-i5-hub",
+      "mode": "full",
+      "currentJobId": "v076-integration-bench-b8039342-i5-hub",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -26,8 +26,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 26.9,
-      "lastSeen": "2026-12-22T08:28:09.212Z"
+      "diskFreeGb": 27.4,
+      "lastSeen": "2026-12-22T08:49:46.704Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 111.2,
-      "lastSeen": "2026-12-22T08:47:41.996Z"
+      "lastSeen": "2026-12-22T08:49:47.158Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 44.4,
-      "lastSeen": "2026-12-22T08:47:40.772Z"
+      "lastSeen": "2026-12-22T08:49:45.958Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 359.8,
-      "lastSeen": "2026-12-22T08:47:40.148Z"
+      "lastSeen": "2026-12-22T08:49:45.154Z"
     },
     {
       "id": "win-dev",
@@ -133,10 +133,15 @@
         "nvidia"
       ],
       "diskFreeGb": 46.8,
-      "lastSeen": "2026-12-22T08:47:14.962Z"
+      "lastSeen": "2026-12-22T08:49:45.330Z"
     }
   ],
   "running": [
+    {
+      "id": "v076-integration-bench-b8039342-i5-hub",
+      "project": "tinytour",
+      "machine": "i5-hub"
+    },
     {
       "id": "b1360-clump-swap-clip-r3",
       "project": "tinytour",
@@ -155,6 +160,12 @@
   ],
   "waiting": [
     {
+      "id": "pl-gate-69275d2",
+      "project": "peloton",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with b1363-near-rocks-p1; other machines will not take it"
+    },
+    {
       "id": "v076-generated-serial-b8039342-p1-gpu-1",
       "project": "tinytour",
       "target": "p1-gpu-1",
@@ -165,12 +176,6 @@
       "project": "tinytour",
       "target": "kickr",
       "reason": "Pinned to kickr, which is busy with v076-generated-serial-428c131d-kickr; other machines will not take it"
-    },
-    {
-      "id": "v076-integration-bench-b8039342-i5-hub",
-      "project": "tinytour",
-      "target": "i5-hub",
-      "reason": "Target machine \"i5-hub\" is offline"
     },
     {
       "id": "v076-rest-b8039342-p1-gpu-1",
