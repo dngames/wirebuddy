@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T00:25:16.903Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
+  "generatedAt": "2026-12-22T00:35:28.279Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 27.2,
-      "lastSeen": "2026-12-22T00:25:16.201Z"
+      "lastSeen": "2026-12-22T00:35:27.289Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b1360-impostor-rebake-r2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 121.7,
-      "lastSeen": "2026-12-22T00:25:14.995Z"
+      "diskFreeGb": 129.7,
+      "lastSeen": "2026-12-22T00:35:05.799Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 59.5,
-      "lastSeen": "2026-12-22T00:25:12.359Z"
+      "lastSeen": "2026-12-22T00:35:23.592Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-routes-vale-coast-r2-b360481b",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 369.7,
-      "lastSeen": "2026-12-22T00:24:48.648Z"
+      "diskFreeGb": 377.2,
+      "lastSeen": "2026-12-22T00:35:22.630Z"
     },
     {
       "id": "win-dev",
@@ -132,16 +132,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 49.4,
-      "lastSeen": "2026-12-22T00:24:58.605Z"
+      "diskFreeGb": 49.2,
+      "lastSeen": "2026-12-22T00:35:00.197Z"
     }
   ],
   "running": [
-    {
-      "id": "b1360-impostor-rebake-r2",
-      "project": "tinytour",
-      "machine": "kickr"
-    },
     {
       "id": "v075-landing-7da871ac-p1-gpu-1",
       "project": "tinytour",
