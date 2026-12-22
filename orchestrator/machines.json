@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T06:38:33.998Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
+  "generatedAt": "2026-12-22T06:48:49.579Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.1,
-      "lastSeen": "2026-12-22T06:38:15.483Z"
+      "lastSeen": "2026-12-22T06:48:47.592Z"
     },
     {
       "id": "kickr",
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 114.3,
-      "lastSeen": "2026-12-22T06:38:24.527Z"
+      "lastSeen": "2026-12-22T06:48:25.844Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "v075-landing-961ce29b-p1-gpu-1",
+      "currentJobId": "b1363-near-rocks-p1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 37.5,
-      "lastSeen": "2026-12-22T06:38:30.150Z"
+      "diskFreeGb": 49.5,
+      "lastSeen": "2026-12-22T06:48:47.101Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,14 +103,14 @@
         "nvidia"
       ],
       "diskFreeGb": 369.5,
-      "lastSeen": "2026-12-22T06:38:30.487Z"
+      "lastSeen": "2026-12-22T06:48:45.518Z"
     },
     {
       "id": "win-dev",
       "mode": "light",
-      "currentJobId": "REL-20261222062850-f0c9",
+      "currentJobId": null,
       "activeHeavy": 0,
-      "activeLight": 1,
+      "activeLight": 0,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -132,39 +132,34 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 47.3,
-      "lastSeen": "2026-12-22T06:38:32.084Z"
+      "diskFreeGb": 47.2,
+      "lastSeen": "2026-12-22T06:48:24.052Z"
     }
   ],
   "running": [
-    {
-      "id": "REL-20261222062850-f0c9",
-      "project": "tinytour",
-      "machine": "win-dev"
-    },
     {
       "id": "b1360-impostor-rebake-r3",
       "project": "tinytour",
       "machine": "p1-gpu-2"
     },
     {
-      "id": "v075-landing-961ce29b-p1-gpu-1",
+      "id": "b1363-near-rocks-p1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
     {
+      "id": "b1364-far-land-gpu-p1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with b1363-near-rocks-p1; other machines will not take it"
+    },
+    {
       "id": "b1358-forest-slots-e7958063-p1-gpu-1",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with v075-landing-961ce29b-p1-gpu-1; other machines will not take it"
-    },
-    {
-      "id": "b1363-near-rocks-p1",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with v075-landing-961ce29b-p1-gpu-1; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1363-near-rocks-p1; other machines will not take it"
     },
     {
       "id": "b1348-compare-intel-arc-e103307f",
