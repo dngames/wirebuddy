@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T20:56:22.665Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 8 queued",
+  "generatedAt": "2026-12-22T21:06:35.552Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 7 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 27.8,
-      "lastSeen": "2026-12-22T20:56:19.562Z"
+      "lastSeen": "2026-12-22T21:06:35.475Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b1359-browser-e09e32c5-r2-2of3",
+      "currentJobId": "v078-rest-b680cc69-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 107.9,
-      "lastSeen": "2026-12-22T20:56:19.830Z"
+      "diskFreeGb": 108.6,
+      "lastSeen": "2026-12-22T21:06:31.888Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 33.2,
-      "lastSeen": "2026-12-22T20:56:22.483Z"
+      "lastSeen": "2026-12-22T21:06:33.373Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 364.2,
-      "lastSeen": "2026-12-22T20:56:18.751Z"
+      "lastSeen": "2026-12-22T21:06:33.798Z"
     },
     {
       "id": "win-dev",
@@ -132,8 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 24,
-      "lastSeen": "2026-12-22T20:56:18.091Z"
+      "diskFreeGb": 29.4,
+      "lastSeen": "2026-12-22T21:06:19.702Z"
     }
   ],
   "running": [
@@ -148,7 +148,7 @@
       "machine": "i5-hub"
     },
     {
-      "id": "b1359-browser-e09e32c5-r2-2of3",
+      "id": "v078-rest-b680cc69-kickr",
       "project": "tinytour",
       "machine": "kickr"
     },
@@ -163,7 +163,7 @@
       "id": "b1358-vale-cpu-e7958063-kickr",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with b1359-browser-e09e32c5-r2-2of3; other machines will not take it"
+      "reason": "Pinned to kickr, which is busy with v078-rest-b680cc69-kickr; other machines will not take it"
     },
     {
       "id": "v078-generated-serial-b680cc69-p1-gpu-1",
@@ -181,13 +181,7 @@
       "id": "v078-integration-b680cc69-kickr",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with b1359-browser-e09e32c5-r2-2of3; other machines will not take it"
-    },
-    {
-      "id": "v078-rest-b680cc69-kickr",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with b1359-browser-e09e32c5-r2-2of3; other machines will not take it"
+      "reason": "Pinned to kickr, which is busy with v078-rest-b680cc69-kickr; other machines will not take it"
     },
     {
       "id": "b1359-browser-e09e32c5-r2-3of3",
