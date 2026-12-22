@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T22:28:50.178Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
+  "generatedAt": "2026-12-22T22:39:49.467Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.8,
-      "lastSeen": "2026-12-22T22:28:46.745Z"
+      "lastSeen": "2026-12-22T22:39:47.612Z"
     },
     {
       "id": "kickr",
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 107.8,
-      "lastSeen": "2026-12-22T22:28:48.621Z"
+      "lastSeen": "2026-12-22T22:39:44.682Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "v078-generated-serial-b680cc69-p1-gpu-1",
+      "currentJobId": "b1386-waste-efcffef8-p1-gpu-1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 33.1,
-      "lastSeen": "2026-12-22T22:28:47.161Z"
+      "diskFreeGb": 33.2,
+      "lastSeen": "2026-12-22T22:39:48.196Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-photos-p1000-linux-r2-ae43dc5c",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 373.5,
-      "lastSeen": "2026-12-22T22:28:45.814Z"
+      "diskFreeGb": 375.9,
+      "lastSeen": "2026-12-22T22:39:25.898Z"
     },
     {
       "id": "win-dev",
@@ -132,15 +132,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 18.8,
-      "lastSeen": "2026-12-22T22:28:32.583Z"
+      "diskFreeGb": 24.3,
+      "lastSeen": "2026-12-22T22:39:34.990Z"
     }
   ],
   "running": [
     {
-      "id": "filler-photos-p1000-linux-r2-ae43dc5c",
+      "id": "b1386-waste-efcffef8-p1-gpu-1",
       "project": "tinytour",
-      "machine": "p1-gpu-2"
+      "machine": "p1-gpu-1"
     },
     {
       "id": "b1358-passes-alpe-kickr",
@@ -151,11 +151,6 @@
       "id": "filler-units-i5-r2-b680cc69",
       "project": "tinytour",
       "machine": "i5-hub"
-    },
-    {
-      "id": "v078-generated-serial-b680cc69-p1-gpu-1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
@@ -163,13 +158,13 @@
       "id": "b1359-browser-e09e32c5-r2-3of3",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with v078-generated-serial-b680cc69-p1-gpu-1; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1386-waste-efcffef8-p1-gpu-1; other machines will not take it"
     },
     {
       "id": "b1359-browser-e09e32c5-r2-1of3",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with v078-generated-serial-b680cc69-p1-gpu-1; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1386-waste-efcffef8-p1-gpu-1; other machines will not take it"
     },
     {
       "id": "b1348-compare-intel-arc-e103307f",
