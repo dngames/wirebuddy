@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T23:23:10.157Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
+  "generatedAt": "2026-12-22T23:33:37.010Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 5 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.8,
-      "lastSeen": "2026-12-22T23:23:08.780Z"
+      "lastSeen": "2026-12-22T23:33:35.179Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 105.3,
-      "lastSeen": "2026-12-22T23:23:07.493Z"
+      "lastSeen": "2026-12-22T23:33:33.491Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 32.9,
-      "lastSeen": "2026-12-22T23:23:06.201Z"
+      "lastSeen": "2026-12-22T23:33:32.206Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-far-near-scripted-49d1f855",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 375.9,
-      "lastSeen": "2026-12-22T23:22:42.047Z"
+      "diskFreeGb": 369.1,
+      "lastSeen": "2026-12-22T23:33:33.793Z"
     },
     {
       "id": "win-dev",
@@ -133,10 +133,15 @@
         "nvidia"
       ],
       "diskFreeGb": 11.6,
-      "lastSeen": "2026-12-22T23:22:45.192Z"
+      "lastSeen": "2026-12-22T23:33:17.686Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-far-near-scripted-49d1f855",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
     {
       "id": "b1373-cost-34e7976f-kickr",
       "project": "tinytour",
@@ -154,6 +159,18 @@
     }
   ],
   "waiting": [
+    {
+      "id": "b1387-walls-frames-71dd11fe-p1-gpu-1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with b1371-rich-land-time-p1-a; other machines will not take it"
+    },
+    {
+      "id": "b1373-cost-34e7976f-kickr-medium",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with b1373-cost-34e7976f-kickr; other machines will not take it"
+    },
     {
       "id": "b1359-browser-e09e32c5-r2-3of3",
       "project": "tinytour",
