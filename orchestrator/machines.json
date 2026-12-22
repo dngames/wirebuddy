@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T06:48:49.579Z",
+  "generatedAt": "2026-12-22T06:58:58.158Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-units-i5-r2-428c131d",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.1,
-      "lastSeen": "2026-12-22T06:48:47.592Z"
+      "lastSeen": "2026-12-22T06:58:54.722Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 114.3,
-      "lastSeen": "2026-12-22T06:48:25.844Z"
+      "lastSeen": "2026-12-22T06:58:57.260Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 49.5,
-      "lastSeen": "2026-12-22T06:48:47.101Z"
+      "lastSeen": "2026-12-22T06:58:58.022Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b1360-impostor-rebake-r3",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 369.5,
-      "lastSeen": "2026-12-22T06:48:45.518Z"
+      "diskFreeGb": 376.7,
+      "lastSeen": "2026-12-22T06:58:36.981Z"
     },
     {
       "id": "win-dev",
@@ -132,15 +132,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 47.2,
-      "lastSeen": "2026-12-22T06:48:24.052Z"
+      "diskFreeGb": 47.1,
+      "lastSeen": "2026-12-22T06:58:55.823Z"
     }
   ],
   "running": [
     {
-      "id": "b1360-impostor-rebake-r3",
+      "id": "filler-units-i5-r2-428c131d",
       "project": "tinytour",
-      "machine": "p1-gpu-2"
+      "machine": "i5-hub"
     },
     {
       "id": "b1363-near-rocks-p1",
