@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T14:00:07.385Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 4 queued",
+  "generatedAt": "2026-12-22T14:10:48.602Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "filler-units-i5-r2-51ee19e9",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 28.3,
-      "lastSeen": "2026-12-22T14:00:04.866Z"
+      "lastSeen": "2026-12-22T14:10:23.194Z"
     },
     {
       "id": "kickr",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 110.8,
-      "lastSeen": "2026-12-22T14:00:05.349Z"
+      "diskFreeGb": 110.9,
+      "lastSeen": "2026-12-22T14:10:46.545Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1370-road-92115a41-p1-gpu-1",
+      "currentJobId": "b1364-far-land-gpu-p1-r6",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 33.9,
-      "lastSeen": "2026-12-22T14:00:04.081Z"
+      "diskFreeGb": 34.7,
+      "lastSeen": "2026-12-22T14:10:46.999Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vale-coast-r2-92115a41",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 376.2,
-      "lastSeen": "2026-12-22T14:00:04.260Z"
+      "diskFreeGb": 368.7,
+      "lastSeen": "2026-12-22T14:10:46.385Z"
     },
     {
       "id": "win-dev",
@@ -132,15 +132,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 36.6,
-      "lastSeen": "2026-12-22T13:59:37.949Z"
+      "diskFreeGb": 36.4,
+      "lastSeen": "2026-12-22T14:10:40.747Z"
     }
   ],
   "running": [
     {
-      "id": "b1370-road-92115a41-p1-gpu-1",
+      "id": "filler-routes-vale-coast-r2-92115a41",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
+      "machine": "p1-gpu-2"
     },
     {
       "id": "filler-units-51ee19e9",
@@ -148,9 +148,9 @@
       "machine": "kickr"
     },
     {
-      "id": "filler-units-i5-r2-51ee19e9",
+      "id": "b1364-far-land-gpu-p1-r6",
       "project": "tinytour",
-      "machine": "i5-hub"
+      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
@@ -158,19 +158,13 @@
       "id": "b1358-forest-slots-e7958063-p1-gpu-1-r3",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1370-road-92115a41-p1-gpu-1; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1364-far-land-gpu-p1-r6; other machines will not take it"
     },
     {
       "id": "b462-far-adaptive-p1",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1370-road-92115a41-p1-gpu-1; other machines will not take it"
-    },
-    {
-      "id": "b1364-far-land-gpu-p1-r6",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1370-road-92115a41-p1-gpu-1; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1364-far-land-gpu-p1-r6; other machines will not take it"
     },
     {
       "id": "b1348-compare-intel-arc-e103307f",
