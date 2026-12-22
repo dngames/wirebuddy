@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T17:27:40.603Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 5 queued",
+  "generatedAt": "2026-12-22T17:38:02.186Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "v077-rest-7db30605-i5-hub-soft",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 28.3,
-      "lastSeen": "2026-12-22T17:27:38.189Z"
+      "lastSeen": "2026-12-22T17:37:50.694Z"
     },
     {
       "id": "kickr",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 110.8,
-      "lastSeen": "2026-12-22T17:27:36.843Z"
+      "diskFreeGb": 108.8,
+      "lastSeen": "2026-12-22T17:37:57.660Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1359-browser-e09e32c5-p1-1of3",
+      "currentJobId": "b1358-forest-slots-e7958063-p1-gpu-1-r5",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 34.2,
-      "lastSeen": "2026-12-22T17:27:35.774Z"
+      "diskFreeGb": 36.9,
+      "lastSeen": "2026-12-22T17:38:02.001Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 376.1,
-      "lastSeen": "2026-12-22T17:27:22.827Z"
+      "lastSeen": "2026-12-22T17:37:54.106Z"
     },
     {
       "id": "win-dev",
@@ -132,8 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 33.4,
-      "lastSeen": "2026-12-22T17:27:12.267Z"
+      "diskFreeGb": 32.9,
+      "lastSeen": "2026-12-22T17:37:43.625Z"
     }
   ],
   "running": [
@@ -143,35 +143,12 @@
       "machine": "kickr"
     },
     {
-      "id": "v077-rest-7db30605-i5-hub-soft",
-      "project": "tinytour",
-      "machine": "i5-hub"
-    },
-    {
-      "id": "b1359-browser-e09e32c5-p1-1of3",
+      "id": "b1358-forest-slots-e7958063-p1-gpu-1-r5",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
-    {
-      "id": "b1358-forest-slots-e7958063-p1-gpu-1-r5",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1359-browser-e09e32c5-p1-1of3; other machines will not take it"
-    },
-    {
-      "id": "b1359-browser-e09e32c5-p1-3of3",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1359-browser-e09e32c5-p1-1of3; other machines will not take it"
-    },
-    {
-      "id": "b1359-browser-e09e32c5-p1-2of3",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1359-browser-e09e32c5-p1-1of3; other machines will not take it"
-    },
     {
       "id": "b1371-rich-land-kickr-r2",
       "project": "tinytour",
