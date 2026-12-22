@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T22:50:20.940Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 3 queued",
+  "generatedAt": "2026-12-22T22:59:53.357Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.8,
-      "lastSeen": "2026-12-22T22:50:18.046Z"
+      "lastSeen": "2026-12-22T22:59:50.474Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 116.8,
-      "lastSeen": "2026-12-22T22:50:17.133Z"
+      "lastSeen": "2026-12-22T22:59:49.739Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 32,
-      "lastSeen": "2026-12-22T22:50:19.210Z"
+      "lastSeen": "2026-12-22T22:59:50.085Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-own-looks-r2-d0009c20",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 375.9,
-      "lastSeen": "2026-12-22T22:49:54.479Z"
+      "diskFreeGb": 368.4,
+      "lastSeen": "2026-12-22T22:59:51.401Z"
     },
     {
       "id": "win-dev",
@@ -132,11 +132,22 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 23.6,
-      "lastSeen": "2026-12-22T22:50:06.820Z"
+      "diskFreeGb": 5.6,
+      "lowDisk": true,
+      "lastSeen": "2026-12-22T22:59:39.525Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-units-i5-r2-d0009c20",
+      "project": "tinytour",
+      "machine": "i5-hub"
+    },
+    {
+      "id": "filler-routes-own-looks-r2-d0009c20",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
     {
       "id": "b1386-waste-efcffef8-p1-gpu-1",
       "project": "tinytour",
