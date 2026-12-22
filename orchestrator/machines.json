@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T16:24:56.698Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 9 queued",
+  "generatedAt": "2026-12-22T16:34:57.198Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 8 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "v077-bench-7db30605-i5-hub",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 28.3,
-      "lastSeen": "2026-12-22T16:24:52.564Z"
+      "lastSeen": "2026-12-22T16:34:54.333Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v077-units-7db30605-kickr",
+      "currentJobId": "v077-rest-7db30605-kickr-r3",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 110.7,
-      "lastSeen": "2026-12-22T16:24:55.031Z"
+      "diskFreeGb": 111.2,
+      "lastSeen": "2026-12-22T16:34:54.487Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1358-forest-slots-e7958063-p1-gpu-1-r4",
+      "currentJobId": "v077-coast-case-compare-p1-gpu-1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 33.5,
-      "lastSeen": "2026-12-22T16:24:56.336Z"
+      "lastSeen": "2026-12-22T16:34:53.929Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 376.1,
-      "lastSeen": "2026-12-22T16:24:31.474Z"
+      "lastSeen": "2026-12-22T16:34:45.042Z"
     },
     {
       "id": "win-dev",
@@ -132,75 +132,64 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 35.3,
-      "lastSeen": "2026-12-22T16:24:33.154Z"
+      "diskFreeGb": 35.1,
+      "lastSeen": "2026-12-22T16:34:34.374Z"
     }
   ],
   "running": [
     {
-      "id": "b1358-forest-slots-e7958063-p1-gpu-1-r4",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "v077-units-7db30605-kickr",
+      "id": "v077-rest-7db30605-kickr-r3",
       "project": "tinytour",
       "machine": "kickr"
     },
     {
-      "id": "v077-bench-7db30605-i5-hub",
+      "id": "v077-coast-case-compare-p1-gpu-1",
       "project": "tinytour",
-      "machine": "i5-hub"
+      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
     {
+      "id": "b1358-forest-slots-e7958063-p1-gpu-1-r5",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with v077-coast-case-compare-p1-gpu-1; other machines will not take it"
+    },
+    {
       "id": "b1359-browser-e09e32c5-p1-3of3",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1358-forest-slots-e7958063-p1-gpu-1-r4; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with v077-coast-case-compare-p1-gpu-1; other machines will not take it"
     },
     {
       "id": "b1359-browser-e09e32c5-p1-2of3",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1358-forest-slots-e7958063-p1-gpu-1-r4; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with v077-coast-case-compare-p1-gpu-1; other machines will not take it"
     },
     {
       "id": "b1359-browser-e09e32c5-p1-1of3",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1358-forest-slots-e7958063-p1-gpu-1-r4; other machines will not take it"
-    },
-    {
-      "id": "v077-rest-7db30605-kickr-r3",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with v077-units-7db30605-kickr; other machines will not take it"
-    },
-    {
-      "id": "v077-coast-case-compare-p1-gpu-1",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1358-forest-slots-e7958063-p1-gpu-1-r4; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with v077-coast-case-compare-p1-gpu-1; other machines will not take it"
     },
     {
       "id": "b1359-gpu-cost-e09e32c5-p1",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1358-forest-slots-e7958063-p1-gpu-1-r4; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with v077-coast-case-compare-p1-gpu-1; other machines will not take it"
     },
     {
       "id": "b1371-rich-land-kickr-r2",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with v077-units-7db30605-kickr; other machines will not take it"
+      "reason": "Pinned to kickr, which is busy with v077-rest-7db30605-kickr-r3; other machines will not take it"
     },
     {
       "id": "b462-far-adaptive-browser-kickr-r2",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with v077-units-7db30605-kickr; other machines will not take it"
+      "reason": "Pinned to kickr, which is busy with v077-rest-7db30605-kickr-r3; other machines will not take it"
     },
     {
       "id": "b1348-compare-intel-arc-e103307f",
