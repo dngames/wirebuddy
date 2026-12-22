@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T03:06:58.165Z",
+  "generatedAt": "2026-12-22T03:17:53.307Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 5 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "v075-bench-977f0733-i5-hub-r2",
+      "currentJobId": "v075-bench-961ce29b-i5-hub",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 27.1,
-      "lastSeen": "2026-12-22T03:06:55.944Z"
+      "lastSeen": "2026-12-22T03:17:48.681Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v075-units-977f0733-kickr-r2",
+      "currentJobId": "v075-units-961ce29b-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 123.4,
-      "lastSeen": "2026-12-22T03:06:57.876Z"
+      "diskFreeGb": 123.6,
+      "lastSeen": "2026-12-22T03:17:52.659Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "v075-rest-977f0733-p1-gpu-1-r2",
+      "currentJobId": "v075-integration-7da871ac-p1-gpu-1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,13 +79,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 38.5,
-      "lastSeen": "2026-12-22T03:06:53.828Z"
+      "diskFreeGb": 40.4,
+      "lastSeen": "2026-12-22T03:17:50.109Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-units-977f0733",
+      "currentJobId": "filler-units-961ce29b",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 369.4,
-      "lastSeen": "2026-12-22T03:06:54.122Z"
+      "diskFreeGb": 369.5,
+      "lastSeen": "2026-12-22T03:17:48.366Z"
     },
     {
       "id": "win-dev",
@@ -132,56 +132,56 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 48.1,
-      "lastSeen": "2026-12-22T03:06:55.547Z"
+      "diskFreeGb": 48.2,
+      "lastSeen": "2026-12-22T03:17:27.552Z"
     }
   ],
   "running": [
     {
-      "id": "filler-units-977f0733",
+      "id": "v075-units-961ce29b-kickr",
       "project": "tinytour",
-      "machine": "p1-gpu-2"
+      "machine": "kickr"
     },
     {
-      "id": "v075-rest-977f0733-p1-gpu-1-r2",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "v075-bench-977f0733-i5-hub-r2",
+      "id": "v075-bench-961ce29b-i5-hub",
       "project": "tinytour",
       "machine": "i5-hub"
     },
     {
-      "id": "v075-units-977f0733-kickr-r2",
+      "id": "filler-units-961ce29b",
       "project": "tinytour",
-      "machine": "kickr"
-    }
-  ],
-  "waiting": [
-    {
-      "id": "v075-integration-977f0733-p1-gpu-1",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with v075-rest-977f0733-p1-gpu-1-r2; other machines will not take it"
+      "machine": "p1-gpu-2"
     },
     {
       "id": "v075-integration-7da871ac-p1-gpu-1",
       "project": "tinytour",
+      "machine": "p1-gpu-1"
+    }
+  ],
+  "waiting": [
+    {
+      "id": "v075-serial-961ce29b-p1-gpu-1",
+      "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with v075-rest-977f0733-p1-gpu-1-r2; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with v075-integration-7da871ac-p1-gpu-1; other machines will not take it"
+    },
+    {
+      "id": "v075-rest-961ce29b-p1-gpu-1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with v075-integration-7da871ac-p1-gpu-1; other machines will not take it"
+    },
+    {
+      "id": "v075-landing-961ce29b-p1-gpu-1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with v075-integration-7da871ac-p1-gpu-1; other machines will not take it"
     },
     {
       "id": "b1360-tree-clips-r2",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with v075-rest-977f0733-p1-gpu-1-r2; other machines will not take it"
-    },
-    {
-      "id": "v075-landing-977f0733-p1-gpu-1-r3",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with v075-rest-977f0733-p1-gpu-1-r2; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with v075-integration-7da871ac-p1-gpu-1; other machines will not take it"
     },
     {
       "id": "b1348-compare-intel-arc-e103307f",
