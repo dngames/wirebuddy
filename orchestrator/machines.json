@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T08:49:50.106Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 9 queued",
+  "generatedAt": "2026-12-22T09:00:43.084Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 7 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 27.4,
-      "lastSeen": "2026-12-22T08:49:46.704Z"
+      "lastSeen": "2026-12-22T09:00:38.937Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v076-generated-serial-428c131d-kickr",
+      "currentJobId": "v076-units-b8039342-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 111.2,
-      "lastSeen": "2026-12-22T08:49:47.158Z"
+      "diskFreeGb": 110.9,
+      "lastSeen": "2026-12-22T09:00:38.890Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1363-near-rocks-p1",
+      "currentJobId": "pl-gate-69275d2",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 44.4,
-      "lastSeen": "2026-12-22T08:49:45.958Z"
+      "diskFreeGb": 51.2,
+      "lastSeen": "2026-12-22T09:00:39.688Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 359.8,
-      "lastSeen": "2026-12-22T08:49:45.154Z"
+      "lastSeen": "2026-12-22T09:00:40.179Z"
     },
     {
       "id": "win-dev",
@@ -133,10 +133,20 @@
         "nvidia"
       ],
       "diskFreeGb": 46.8,
-      "lastSeen": "2026-12-22T08:49:45.330Z"
+      "lastSeen": "2026-12-22T09:00:17.571Z"
     }
   ],
   "running": [
+    {
+      "id": "pl-gate-69275d2",
+      "project": "peloton",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "v076-units-b8039342-kickr",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
     {
       "id": "v076-integration-bench-b8039342-i5-hub",
       "project": "tinytour",
@@ -146,42 +156,20 @@
       "id": "b1360-clump-swap-clip-r3",
       "project": "tinytour",
       "machine": "p1-gpu-2"
-    },
-    {
-      "id": "v076-generated-serial-428c131d-kickr",
-      "project": "tinytour",
-      "machine": "kickr"
-    },
-    {
-      "id": "b1363-near-rocks-p1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
     {
-      "id": "pl-gate-69275d2",
-      "project": "peloton",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1363-near-rocks-p1; other machines will not take it"
-    },
-    {
-      "id": "v076-generated-serial-b8039342-p1-gpu-1",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1363-near-rocks-p1; other machines will not take it"
-    },
-    {
-      "id": "v076-units-b8039342-kickr",
+      "id": "v076-generated-serial-b8039342-kickr-r2",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with v076-generated-serial-428c131d-kickr; other machines will not take it"
+      "reason": "Pinned to kickr, which is busy with v076-units-b8039342-kickr; other machines will not take it"
     },
     {
       "id": "v076-rest-b8039342-p1-gpu-1",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1363-near-rocks-p1; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with pl-gate-69275d2; other machines will not take it"
     },
     {
       "id": "filler-photos-p1000-linux-r2-f17ecdd9",
@@ -193,19 +181,19 @@
       "id": "b1364-far-land-gpu-p1-r2",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1363-near-rocks-p1; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with pl-gate-69275d2; other machines will not take it"
     },
     {
       "id": "b1363-near-rocks-p1-r2",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1363-near-rocks-p1; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with pl-gate-69275d2; other machines will not take it"
     },
     {
       "id": "b1358-forest-slots-e7958063-p1-gpu-1",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1363-near-rocks-p1; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with pl-gate-69275d2; other machines will not take it"
     },
     {
       "id": "b1348-compare-intel-arc-e103307f",
