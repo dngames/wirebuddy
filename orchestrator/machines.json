@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T22:39:49.467Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
+  "generatedAt": "2026-12-22T22:50:20.940Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "filler-units-i5-r2-b680cc69",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 27.8,
-      "lastSeen": "2026-12-22T22:39:47.612Z"
+      "lastSeen": "2026-12-22T22:50:18.046Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b1358-passes-alpe-kickr",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 107.8,
-      "lastSeen": "2026-12-22T22:39:44.682Z"
+      "diskFreeGb": 116.8,
+      "lastSeen": "2026-12-22T22:50:17.133Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 33.2,
-      "lastSeen": "2026-12-22T22:39:48.196Z"
+      "diskFreeGb": 32,
+      "lastSeen": "2026-12-22T22:50:19.210Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 375.9,
-      "lastSeen": "2026-12-22T22:39:25.898Z"
+      "lastSeen": "2026-12-22T22:49:54.479Z"
     },
     {
       "id": "win-dev",
@@ -132,8 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 24.3,
-      "lastSeen": "2026-12-22T22:39:34.990Z"
+      "diskFreeGb": 23.6,
+      "lastSeen": "2026-12-22T22:50:06.820Z"
     }
   ],
   "running": [
@@ -141,16 +141,6 @@
       "id": "b1386-waste-efcffef8-p1-gpu-1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
-    },
-    {
-      "id": "b1358-passes-alpe-kickr",
-      "project": "tinytour",
-      "machine": "kickr"
-    },
-    {
-      "id": "filler-units-i5-r2-b680cc69",
-      "project": "tinytour",
-      "machine": "i5-hub"
     }
   ],
   "waiting": [
