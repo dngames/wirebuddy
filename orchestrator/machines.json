@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T20:46:18.822Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 9 queued",
+  "generatedAt": "2026-12-22T20:56:22.665Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 8 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.8,
-      "lastSeen": "2026-12-22T20:46:18.686Z"
+      "lastSeen": "2026-12-22T20:56:19.562Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 107.9,
-      "lastSeen": "2026-12-22T20:46:18.215Z"
+      "lastSeen": "2026-12-22T20:56:19.830Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,12 +80,12 @@
         "nvidia"
       ],
       "diskFreeGb": 33.2,
-      "lastSeen": "2026-12-22T20:46:16.563Z"
+      "lastSeen": "2026-12-22T20:56:22.483Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-units-b680cc69",
+      "currentJobId": "b1373-gpu-cost-c06db46c-p1-gpu-2-r2",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 368.3,
-      "lastSeen": "2026-12-22T20:46:18.262Z"
+      "diskFreeGb": 364.2,
+      "lastSeen": "2026-12-22T20:56:18.751Z"
     },
     {
       "id": "win-dev",
@@ -132,13 +132,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 30.7,
-      "lastSeen": "2026-12-22T20:46:16.418Z"
+      "diskFreeGb": 24,
+      "lastSeen": "2026-12-22T20:56:18.091Z"
     }
   ],
   "running": [
     {
-      "id": "filler-units-b680cc69",
+      "id": "b1373-gpu-cost-c06db46c-p1-gpu-2-r2",
       "project": "tinytour",
       "machine": "p1-gpu-2"
     },
@@ -164,12 +164,6 @@
       "project": "tinytour",
       "target": "kickr",
       "reason": "Pinned to kickr, which is busy with b1359-browser-e09e32c5-r2-2of3; other machines will not take it"
-    },
-    {
-      "id": "b1373-gpu-cost-c06db46c-p1-gpu-2-r2",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with filler-units-b680cc69; other machines will not take it"
     },
     {
       "id": "v078-generated-serial-b680cc69-p1-gpu-1",
