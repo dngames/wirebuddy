@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:13:03.289Z",
+  "generatedAt": "2026-12-22T15:23:13.454Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 6 queued",
   "machines": [
     {
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 28.3,
-      "lastSeen": "2026-12-22T15:13:02.172Z"
+      "lastSeen": "2026-12-22T15:23:12.824Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b1371-rich-land-kickr",
+      "currentJobId": "v077-generated-serial-7db30605-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 110.9,
-      "lastSeen": "2026-12-22T15:12:59.211Z"
+      "diskFreeGb": 110.8,
+      "lastSeen": "2026-12-22T15:23:12.491Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 32.6,
-      "lastSeen": "2026-12-22T15:13:02.429Z"
+      "lastSeen": "2026-12-22T15:23:13.351Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 368.4,
-      "lastSeen": "2026-12-22T15:12:59.519Z"
+      "lastSeen": "2026-12-22T15:23:09.581Z"
     },
     {
       "id": "win-dev",
@@ -133,7 +133,7 @@
         "nvidia"
       ],
       "diskFreeGb": 35.7,
-      "lastSeen": "2026-12-22T15:12:50.837Z"
+      "lastSeen": "2026-12-22T15:22:52.686Z"
     }
   ],
   "running": [
@@ -153,35 +153,35 @@
       "machine": "i5-hub"
     },
     {
-      "id": "b1371-rich-land-kickr",
+      "id": "v077-generated-serial-7db30605-kickr",
       "project": "tinytour",
       "machine": "kickr"
     }
   ],
   "waiting": [
     {
+      "id": "b1371-rich-land-kickr-r2",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with v077-generated-serial-7db30605-kickr; other machines will not take it"
+    },
+    {
       "id": "b462-far-adaptive-browser-kickr-r2",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with b1371-rich-land-kickr; other machines will not take it"
+      "reason": "Pinned to kickr, which is busy with v077-generated-serial-7db30605-kickr; other machines will not take it"
     },
     {
       "id": "v077-units-7db30605-kickr",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with b1371-rich-land-kickr; other machines will not take it"
+      "reason": "Pinned to kickr, which is busy with v077-generated-serial-7db30605-kickr; other machines will not take it"
     },
     {
       "id": "v077-integration-7db30605-kickr",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with b1371-rich-land-kickr; other machines will not take it"
-    },
-    {
-      "id": "v077-generated-serial-7db30605-kickr",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with b1371-rich-land-kickr; other machines will not take it"
+      "reason": "Pinned to kickr, which is busy with v077-generated-serial-7db30605-kickr; other machines will not take it"
     },
     {
       "id": "b1358-forest-slots-e7958063-p1-gpu-1-r3",
