@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T12:07:08.385Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
+  "generatedAt": "2026-12-22T12:17:34.219Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-units-i5-r2-81d1436c",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.5,
-      "lastSeen": "2026-12-22T12:07:06.729Z"
+      "lastSeen": "2026-12-22T12:17:33.294Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 118.5,
-      "lastSeen": "2026-12-22T12:06:43.682Z"
+      "lastSeen": "2026-12-22T12:17:15.184Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 35,
-      "lastSeen": "2026-12-22T12:07:05.586Z"
+      "lastSeen": "2026-12-22T12:17:31.414Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-far-near-scripted-81d1436c",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 376.3,
-      "lastSeen": "2026-12-22T12:06:45.453Z"
+      "diskFreeGb": 368.2,
+      "lastSeen": "2026-12-22T12:17:01.685Z"
     },
     {
       "id": "win-dev",
@@ -132,11 +132,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 37.8,
-      "lastSeen": "2026-12-22T12:06:48.501Z"
+      "diskFreeGb": 37.9,
+      "lastSeen": "2026-12-22T12:17:21.025Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-units-i5-r2-81d1436c",
+      "project": "tinytour",
+      "machine": "i5-hub"
+    },
     {
       "id": "b1363-near-rocks-p1-r3",
       "project": "tinytour",
@@ -144,6 +149,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "b1364-far-land-gpu-p1-r4",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with b1363-near-rocks-p1-r3; other machines will not take it"
+    },
     {
       "id": "b1358-forest-slots-e7958063-p1-gpu-1-r2",
       "project": "tinytour",
