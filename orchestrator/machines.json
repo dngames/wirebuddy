@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T02:13:35.119Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-22T02:24:18.739Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "filler-units-i5-r2-29dc72ec",
+      "currentJobId": "v075-integration-7da871ac-i5-hub",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 27.1,
-      "lastSeen": "2026-12-22T02:13:33.323Z"
+      "lastSeen": "2026-12-22T02:24:17.316Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v075-backend-977f0733-kickr",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 129.7,
-      "lastSeen": "2026-12-22T02:13:21.876Z"
+      "diskFreeGb": 123.8,
+      "lastSeen": "2026-12-22T02:24:08.963Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1360-tree-cost-clips",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 66.2,
-      "lastSeen": "2026-12-22T02:13:27.941Z"
+      "diskFreeGb": 48.7,
+      "lastSeen": "2026-12-22T02:24:14.152Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 377.1,
-      "lastSeen": "2026-12-22T02:13:16.451Z"
+      "lastSeen": "2026-12-22T02:24:04.452Z"
     },
     {
       "id": "win-dev",
@@ -133,14 +133,19 @@
         "nvidia"
       ],
       "diskFreeGb": 49,
-      "lastSeen": "2026-12-22T02:13:16.477Z"
+      "lastSeen": "2026-12-22T02:24:18.622Z"
     }
   ],
   "running": [
     {
-      "id": "filler-units-i5-r2-29dc72ec",
+      "id": "v075-integration-7da871ac-i5-hub",
       "project": "tinytour",
       "machine": "i5-hub"
+    },
+    {
+      "id": "b1360-tree-cost-clips",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
