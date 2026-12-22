@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T13:17:21.970Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 3 queued",
+  "generatedAt": "2026-12-22T13:28:19.697Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 27.5,
-      "lastSeen": "2026-12-22T13:17:20.174Z"
+      "lastSeen": "2026-12-22T13:28:16.348Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-units-51ee19e9",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 118.5,
-      "lastSeen": "2026-12-22T13:16:55.228Z"
+      "diskFreeGb": 110.9,
+      "lastSeen": "2026-12-22T13:28:16.874Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1363-near-rocks-p1-r3",
+      "currentJobId": "b1358-forest-slots-e7958063-p1-gpu-1-r2",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 35,
-      "lastSeen": "2026-12-22T13:17:21.729Z"
+      "diskFreeGb": 34.1,
+      "lastSeen": "2026-12-22T13:28:19.498Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 376.2,
-      "lastSeen": "2026-12-22T13:17:11.837Z"
+      "lastSeen": "2026-12-22T13:28:09.040Z"
     },
     {
       "id": "win-dev",
@@ -132,18 +132,23 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 37.9,
-      "lastSeen": "2026-12-22T13:17:01.267Z"
+      "diskFreeGb": 37.8,
+      "lastSeen": "2026-12-22T13:28:02.806Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-units-51ee19e9",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
     {
       "id": "filler-units-i5-r2-51ee19e9",
       "project": "tinytour",
       "machine": "i5-hub"
     },
     {
-      "id": "b1363-near-rocks-p1-r3",
+      "id": "b1358-forest-slots-e7958063-p1-gpu-1-r2",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     }
@@ -153,13 +158,7 @@
       "id": "b1364-far-land-gpu-p1-r6",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1363-near-rocks-p1-r3; other machines will not take it"
-    },
-    {
-      "id": "b1358-forest-slots-e7958063-p1-gpu-1-r2",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1363-near-rocks-p1-r3; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1358-forest-slots-e7958063-p1-gpu-1-r2; other machines will not take it"
     },
     {
       "id": "b1348-compare-intel-arc-e103307f",
