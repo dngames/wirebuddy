@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T10:45:17.231Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2), 3 running, 2 queued",
+  "generatedAt": "2026-12-22T10:53:22.688Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-units-i5-r2-b8039342",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.6,
-      "lastSeen": "2026-12-22T10:44:55.338Z"
+      "lastSeen": "2026-12-22T10:53:20.658Z"
     },
     {
       "id": "kickr",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 111,
-      "lastSeen": "2026-12-22T10:45:12.563Z"
+      "diskFreeGb": 110.9,
+      "lastSeen": "2026-12-22T10:53:18.343Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 43.1,
-      "lastSeen": "2026-12-22T10:45:14.039Z"
+      "lastSeen": "2026-12-22T10:53:19.680Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,13 +103,13 @@
         "nvidia"
       ],
       "diskFreeGb": 359.5,
-      "lastSeen": "2026-12-22T10:45:13.437Z"
+      "lastSeen": "2026-12-22T10:53:18.475Z"
     },
     {
       "id": "win-dev",
-      "mode": "offline",
-      "currentJobId": "b1348-compare-intel-arc-e103307f",
-      "activeHeavy": 1,
+      "mode": "light",
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,11 +132,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 40.5,
-      "lastSeen": "2026-12-22T10:41:32.125Z"
+      "diskFreeGb": 40.1,
+      "lastSeen": "2026-12-22T10:53:08.707Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-units-i5-r2-b8039342",
+      "project": "tinytour",
+      "machine": "i5-hub"
+    },
     {
       "id": "filler-units-b8039342",
       "project": "tinytour",
@@ -164,7 +169,7 @@
       "id": "b1348-compare-intel-arc-e103307f",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Target machine \"win-dev\" is offline"
+      "reason": "Target machine \"win-dev\" is in mode \"light\""
     }
   ],
   "groups": [],
