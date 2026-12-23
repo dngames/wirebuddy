@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T18:24:03.053Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 1 queued",
+  "generatedAt": "2026-12-23T18:34:11.401Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -26,13 +26,13 @@
         "nvidia"
       ],
       "diskFreeGb": 31.4,
-      "lastSeen": "2026-12-23T18:23:50.355Z"
+      "lastSeen": "2026-12-23T18:33:51.783Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b0791-cards-510d4bfe-kickr",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -52,14 +52,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 115.3,
-      "lastSeen": "2026-12-23T18:23:56.517Z"
+      "diskFreeGb": 109.8,
+      "lastSeen": "2026-12-23T18:34:08.743Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vale-mountain-r3-510d4bfe",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -78,14 +78,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 50.3,
-      "lastSeen": "2026-12-23T18:23:33.186Z"
+      "diskFreeGb": 43.3,
+      "lastSeen": "2026-12-23T18:34:10.073Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-far-near-scripted-510d4bfe",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -101,8 +101,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 375.6,
-      "lastSeen": "2026-12-23T18:23:44.558Z"
+      "diskFreeGb": 367.6,
+      "lastSeen": "2026-12-23T18:33:56.686Z"
     },
     {
       "id": "win-dev",
@@ -132,11 +132,28 @@
         "nvidia"
       ],
       "diskFreeGb": 29.9,
-      "lastSeen": "2026-12-23T18:23:33.243Z"
+      "lastSeen": "2026-12-23T18:34:05.448Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "b0791-cards-510d4bfe-kickr",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
+    {
+      "id": "filler-routes-vale-mountain-r3-510d4bfe",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    }
+  ],
   "waiting": [
+    {
+      "id": "b0791-hud-cup-510d4bfe-p1-gpu-2",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with filler-far-near-scripted-510d4bfe; other machines will not take it"
+    },
     {
       "id": "b1348-compare-intel-arc-e103307f",
       "project": "tinytour",
