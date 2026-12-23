@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T10:29:56.160Z",
+  "generatedAt": "2026-12-23T10:40:34.461Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
   "machines": [
     {
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 30.2,
-      "lastSeen": "2026-12-23T10:29:53.203Z"
+      "lastSeen": "2026-12-23T10:40:34.385Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 105.8,
-      "lastSeen": "2026-12-23T10:29:54.730Z"
+      "lastSeen": "2026-12-23T10:40:30.772Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vw-coast-r2-0434f273",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 53.1,
-      "lastSeen": "2026-12-23T10:29:38.315Z"
+      "diskFreeGb": 45.7,
+      "lastSeen": "2026-12-23T10:40:34.424Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-far-near-scripted-0434f273",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 374.8,
-      "lastSeen": "2026-12-23T10:29:55.508Z"
+      "diskFreeGb": 375.8,
+      "lastSeen": "2026-12-23T10:40:19.463Z"
     },
     {
       "id": "win-dev",
@@ -132,15 +132,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 13.2,
-      "lastSeen": "2026-12-23T10:29:49.604Z"
+      "diskFreeGb": 9.7,
+      "lowDisk": true,
+      "lastSeen": "2026-12-23T10:40:21.183Z"
     }
   ],
   "running": [
     {
-      "id": "filler-far-near-scripted-0434f273",
+      "id": "filler-routes-vw-coast-r2-0434f273",
       "project": "tinytour",
-      "machine": "p1-gpu-2"
+      "machine": "p1-gpu-1"
     },
     {
       "id": "filler-units-i5-r2-0434f273",
