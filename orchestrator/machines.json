@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T07:59:19.957Z",
+  "generatedAt": "2026-12-23T08:10:00.765Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-units-i5-r2-a065583e",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.2,
-      "lastSeen": "2026-12-23T07:59:16.262Z"
+      "lastSeen": "2026-12-23T08:09:57.764Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 115.3,
-      "lastSeen": "2026-12-23T07:59:00.380Z"
+      "lastSeen": "2026-12-23T08:09:31.856Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-routes-vw-coast-r2-a065583e",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 47,
-      "lastSeen": "2026-12-23T07:59:17.252Z"
+      "diskFreeGb": 54.4,
+      "lastSeen": "2026-12-23T08:09:33.062Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 367.2,
-      "lastSeen": "2026-12-23T07:59:14.995Z"
+      "lastSeen": "2026-12-23T08:10:00.022Z"
     },
     {
       "id": "win-dev",
@@ -132,15 +132,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 13.4,
-      "lastSeen": "2026-12-23T07:59:19.079Z"
+      "diskFreeGb": 13.3,
+      "lastSeen": "2026-12-23T08:09:50.787Z"
     }
   ],
   "running": [
     {
-      "id": "filler-routes-vw-coast-r2-a065583e",
+      "id": "filler-units-i5-r2-a065583e",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
+      "machine": "i5-hub"
     },
     {
       "id": "b079-early-feature-6fd2ace6-p1-gpu-2",
