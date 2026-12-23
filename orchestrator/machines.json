@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T23:47:01.251Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
+  "generatedAt": "2026-12-23T23:57:32.242Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -26,12 +26,12 @@
         "nvidia"
       ],
       "diskFreeGb": 31.4,
-      "lastSeen": "2026-12-23T23:46:59.838Z"
+      "lastSeen": "2026-12-23T23:57:30.985Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v0791-rest-ca643a40-kickr",
+      "currentJobId": "v0791-integration-ca643a40-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -52,8 +52,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 106,
-      "lastSeen": "2026-12-23T23:46:58.411Z"
+      "diskFreeGb": 113.7,
+      "lastSeen": "2026-12-23T23:57:27.331Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,7 +79,7 @@
         "nvidia"
       ],
       "diskFreeGb": 40.2,
-      "lastSeen": "2026-12-23T23:47:01.104Z"
+      "lastSeen": "2026-12-23T23:57:32.044Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,7 +102,7 @@
         "nvidia"
       ],
       "diskFreeGb": 363.9,
-      "lastSeen": "2026-12-23T23:46:57.307Z"
+      "lastSeen": "2026-12-23T23:57:27.358Z"
     },
     {
       "id": "win-dev",
@@ -131,8 +131,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 22,
-      "lastSeen": "2026-12-23T23:46:45.578Z"
+      "diskFreeGb": 21.9,
+      "lastSeen": "2026-12-23T23:57:17.857Z"
     }
   ],
   "running": [
@@ -152,7 +152,7 @@
       "machine": "i5-hub"
     },
     {
-      "id": "v0791-rest-ca643a40-kickr",
+      "id": "v0791-integration-ca643a40-kickr",
       "project": "tinytour",
       "machine": "kickr"
     }
@@ -163,12 +163,6 @@
       "project": "tinytour",
       "target": "p1-gpu-1",
       "reason": "Pinned to p1-gpu-1, which is busy with b1390-floor-frames-c8805917-p1-gpu-1; other machines will not take it"
-    },
-    {
-      "id": "v0791-integration-ca643a40-kickr",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with v0791-rest-ca643a40-kickr; other machines will not take it"
     },
     {
       "id": "b1348-compare-intel-arc-e103307f",
