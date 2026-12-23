@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:18:22.354Z",
+  "generatedAt": "2026-12-23T19:29:06.474Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
   "machines": [
     {
@@ -26,12 +26,12 @@
         "nvidia"
       ],
       "diskFreeGb": 31.4,
-      "lastSeen": "2026-12-23T19:17:58.720Z"
+      "lastSeen": "2026-12-23T19:29:00.037Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b0791-cards-510d4bfe-kickr",
+      "currentJobId": "b0791-kickr-check-79c5a366-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,12 +53,12 @@
         "nvidia"
       ],
       "diskFreeGb": 106.8,
-      "lastSeen": "2026-12-23T19:18:18.862Z"
+      "lastSeen": "2026-12-23T19:29:05.453Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b0791-hud-three-510d4bfe-p1-gpu-1",
+      "currentJobId": "b0791-cards-79c5a366-p1-gpu-1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -78,14 +78,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 41.7,
-      "lastSeen": "2026-12-23T19:18:18.573Z"
+      "diskFreeGb": 41.6,
+      "lastSeen": "2026-12-23T19:29:05.300Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-photos-p1000-linux-r2-7c27ba0e",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -101,8 +101,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 367.2,
-      "lastSeen": "2026-12-23T19:18:03.991Z"
+      "diskFreeGb": 375.6,
+      "lastSeen": "2026-12-23T19:28:39.606Z"
     },
     {
       "id": "win-dev",
@@ -131,20 +131,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 29.8,
-      "lastSeen": "2026-12-23T19:18:15.305Z"
+      "diskFreeGb": 29.9,
+      "lastSeen": "2026-12-23T19:28:46.740Z"
     }
   ],
   "running": [
     {
-      "id": "b0791-hud-three-510d4bfe-p1-gpu-1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "b0791-cards-510d4bfe-kickr",
+      "id": "b0791-kickr-check-79c5a366-kickr",
       "project": "tinytour",
       "machine": "kickr"
+    },
+    {
+      "id": "b0791-cards-79c5a366-p1-gpu-1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
