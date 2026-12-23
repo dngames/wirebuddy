@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T09:27:23.807Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 4 queued",
+  "generatedAt": "2026-12-23T09:37:45.184Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -26,8 +26,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 27.2,
-      "lastSeen": "2026-12-23T09:27:22.591Z"
+      "diskFreeGb": 27.3,
+      "lastSeen": "2026-12-23T09:37:43.419Z"
     },
     {
       "id": "kickr",
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 107.7,
-      "lastSeen": "2026-12-23T09:27:20.605Z"
+      "lastSeen": "2026-12-23T09:37:41.797Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "v079-rest-a525b566-p1-gpu-1",
+      "currentJobId": "v079-generated-serial-a525b566-p1-gpu-1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 44.5,
-      "lastSeen": "2026-12-23T09:27:20.430Z"
+      "diskFreeGb": 46.6,
+      "lastSeen": "2026-12-23T09:37:41.942Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 368.1,
-      "lastSeen": "2026-12-23T09:27:19.061Z"
+      "lastSeen": "2026-12-23T09:37:44.030Z"
     },
     {
       "id": "win-dev",
@@ -132,8 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 13.2,
-      "lastSeen": "2026-12-23T09:27:09.342Z"
+      "diskFreeGb": 13.3,
+      "lastSeen": "2026-12-23T09:37:41.522Z"
     }
   ],
   "running": [
@@ -143,14 +143,14 @@
       "machine": "p1-gpu-2"
     },
     {
+      "id": "v079-generated-serial-a525b566-p1-gpu-1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
       "id": "v079-units-a525b566-i5-hub",
       "project": "tinytour",
       "machine": "i5-hub"
-    },
-    {
-      "id": "v079-rest-a525b566-p1-gpu-1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     },
     {
       "id": "v079-bench-a525b566-kickr",
@@ -164,12 +164,6 @@
       "project": "tinytour",
       "target": "p1-gpu-2",
       "reason": "Pinned to p1-gpu-2, which is busy with filler-units-a525b566; other machines will not take it"
-    },
-    {
-      "id": "v079-generated-serial-a525b566-p1-gpu-1",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with v079-rest-a525b566-p1-gpu-1; other machines will not take it"
     },
     {
       "id": "v079-integration-a525b566-i5-hub",
