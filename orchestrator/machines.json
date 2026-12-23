@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T09:58:56.387Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
+  "generatedAt": "2026-12-23T10:08:58.491Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 30.2,
-      "lastSeen": "2026-12-23T09:58:43.967Z"
+      "lastSeen": "2026-12-23T10:08:55.330Z"
     },
     {
       "id": "kickr",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 108.1,
-      "lastSeen": "2026-12-23T09:58:55.346Z"
+      "diskFreeGb": 106.7,
+      "lastSeen": "2026-12-23T10:08:56.350Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "v079-generated-serial-a525b566-p1-gpu-1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,13 +79,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 46.2,
-      "lastSeen": "2026-12-23T09:58:53.861Z"
+      "diskFreeGb": 53.7,
+      "lastSeen": "2026-12-23T10:08:56.984Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-units-a525b566",
+      "currentJobId": "b1399-frame-time-90a0c67f-p1-gpu-2",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 368.2,
-      "lastSeen": "2026-12-23T09:58:54.108Z"
+      "diskFreeGb": 364.2,
+      "lastSeen": "2026-12-23T10:08:54.488Z"
     },
     {
       "id": "win-dev",
@@ -133,7 +133,7 @@
         "nvidia"
       ],
       "diskFreeGb": 13.2,
-      "lastSeen": "2026-12-23T09:58:44.332Z"
+      "lastSeen": "2026-12-23T10:08:45.997Z"
     }
   ],
   "running": [
@@ -143,23 +143,12 @@
       "machine": "kickr"
     },
     {
-      "id": "filler-units-a525b566",
+      "id": "b1399-frame-time-90a0c67f-p1-gpu-2",
       "project": "tinytour",
       "machine": "p1-gpu-2"
-    },
-    {
-      "id": "v079-generated-serial-a525b566-p1-gpu-1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
-    {
-      "id": "b1399-frame-time-90a0c67f-p1-gpu-2",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with filler-units-a525b566; other machines will not take it"
-    },
     {
       "id": "b1348-compare-intel-arc-e103307f",
       "project": "tinytour",
