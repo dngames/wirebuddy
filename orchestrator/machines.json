@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T05:14:55.759Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-23T05:25:14.795Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.2,
-      "lastSeen": "2026-12-23T05:14:54.265Z"
+      "lastSeen": "2026-12-23T05:25:09.916Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 114.3,
-      "lastSeen": "2026-12-23T05:14:36.411Z"
+      "lastSeen": "2026-12-23T05:25:14.482Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 49.2,
-      "lastSeen": "2026-12-23T05:14:52.624Z"
+      "lastSeen": "2026-12-23T05:25:13.706Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1385-frame-time-879f787a-r2-p1-gpu-2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 375.9,
-      "lastSeen": "2026-12-23T05:14:33.706Z"
+      "diskFreeGb": 364.3,
+      "lastSeen": "2026-12-23T05:25:09.897Z"
     },
     {
       "id": "win-dev",
@@ -133,10 +133,15 @@
         "nvidia"
       ],
       "diskFreeGb": 13.8,
-      "lastSeen": "2026-12-23T05:14:48.376Z"
+      "lastSeen": "2026-12-23T05:24:50.077Z"
     }
   ],
   "running": [
+    {
+      "id": "b1385-frame-time-879f787a-r2-p1-gpu-2",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
     {
       "id": "v078-generated-serial-34843bef-p1-gpu-1",
       "project": "tinytour",
@@ -149,6 +154,18 @@
     }
   ],
   "waiting": [
+    {
+      "id": "b1386-late-medium-7f43ac52-p1-gpu-1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with v078-generated-serial-34843bef-p1-gpu-1; other machines will not take it"
+    },
+    {
+      "id": "b1386-late-high-7f43ac52-p1-gpu-1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with v078-generated-serial-34843bef-p1-gpu-1; other machines will not take it"
+    },
     {
       "id": "b1387-walls-frames-758f7d84-r2-p1-gpu-1",
       "project": "tinytour",
