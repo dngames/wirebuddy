@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T05:47:05.858Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-23T05:57:51.677Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-units-i5-r2-34843bef",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.2,
-      "lastSeen": "2026-12-23T05:46:54.737Z"
+      "lastSeen": "2026-12-23T05:57:51.533Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 114.3,
-      "lastSeen": "2026-12-23T05:46:47.285Z"
+      "lastSeen": "2026-12-23T05:57:49.020Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-p1000-win-r2-34843bef",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 55.6,
-      "lastSeen": "2026-12-23T05:46:51.565Z"
+      "diskFreeGb": 48.4,
+      "lastSeen": "2026-12-23T05:57:48.314Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 364.2,
-      "lastSeen": "2026-12-23T05:47:04.952Z"
+      "lastSeen": "2026-12-23T05:57:50.041Z"
     },
     {
       "id": "win-dev",
@@ -133,10 +133,20 @@
         "nvidia"
       ],
       "diskFreeGb": 13.7,
-      "lastSeen": "2026-12-23T05:46:53.441Z"
+      "lastSeen": "2026-12-23T05:57:24.812Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-photos-p1000-win-r2-34843bef",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "filler-units-i5-r2-34843bef",
+      "project": "tinytour",
+      "machine": "i5-hub"
+    },
     {
       "id": "b1385-frame-time-879f787a-r2-p1-gpu-2",
       "project": "tinytour",
