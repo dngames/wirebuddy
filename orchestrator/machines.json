@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T04:23:16.425Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 4 queued",
+  "generatedAt": "2026-12-23T04:34:09.206Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.2,
-      "lastSeen": "2026-12-23T04:23:15.460Z"
+      "lastSeen": "2026-12-23T04:34:06.235Z"
     },
     {
       "id": "kickr",
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 104.9,
-      "lastSeen": "2026-12-23T04:23:12.917Z"
+      "lastSeen": "2026-12-23T04:34:09.118Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1379-hills-cost-ee624357-p1",
+      "currentJobId": "v078-units-34843bef-p1-gpu-1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 34.5,
-      "lastSeen": "2026-12-23T04:23:14.611Z"
+      "diskFreeGb": 37.6,
+      "lastSeen": "2026-12-23T04:34:08.053Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 368.2,
-      "lastSeen": "2026-12-23T04:23:11.878Z"
+      "lastSeen": "2026-12-23T04:34:06.949Z"
     },
     {
       "id": "win-dev",
@@ -132,8 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 13.6,
-      "lastSeen": "2026-12-23T04:23:11.137Z"
+      "diskFreeGb": 13.7,
+      "lastSeen": "2026-12-23T04:33:42.446Z"
     }
   ],
   "running": [
@@ -141,6 +141,11 @@
       "id": "filler-units-34843bef",
       "project": "tinytour",
       "machine": "p1-gpu-2"
+    },
+    {
+      "id": "v078-units-34843bef-p1-gpu-1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
     },
     {
       "id": "v078-bench-34843bef-i5-hub",
@@ -151,11 +156,6 @@
       "id": "v078-rest-34843bef-kickr",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "b1379-hills-cost-ee624357-p1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
@@ -163,19 +163,13 @@
       "id": "v078-generated-serial-34843bef-p1-gpu-1",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1379-hills-cost-ee624357-p1; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with v078-units-34843bef-p1-gpu-1; other machines will not take it"
     },
     {
       "id": "v078-integration-34843bef-kickr",
       "project": "tinytour",
       "target": "kickr",
       "reason": "Pinned to kickr, which is busy with v078-rest-34843bef-kickr; other machines will not take it"
-    },
-    {
-      "id": "v078-units-34843bef-p1-gpu-1",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1379-hills-cost-ee624357-p1; other machines will not take it"
     },
     {
       "id": "b1348-compare-intel-arc-e103307f",
