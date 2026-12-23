@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-23T09:37:45.184Z",
+  "generatedAt": "2026-12-23T09:48:29.781Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "v079-units-a525b566-i5-hub",
+      "currentJobId": "v079-integration-a525b566-i5-hub",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -26,8 +26,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 27.3,
-      "lastSeen": "2026-12-23T09:37:43.419Z"
+      "diskFreeGb": 30.2,
+      "lastSeen": "2026-12-23T09:48:26.463Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 107.7,
-      "lastSeen": "2026-12-23T09:37:41.797Z"
+      "lastSeen": "2026-12-23T09:48:28.387Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 46.6,
-      "lastSeen": "2026-12-23T09:37:41.942Z"
+      "diskFreeGb": 46.2,
+      "lastSeen": "2026-12-23T09:48:28.355Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 368.1,
-      "lastSeen": "2026-12-23T09:37:44.030Z"
+      "lastSeen": "2026-12-23T09:48:29.121Z"
     },
     {
       "id": "win-dev",
@@ -133,7 +133,7 @@
         "nvidia"
       ],
       "diskFreeGb": 13.3,
-      "lastSeen": "2026-12-23T09:37:41.522Z"
+      "lastSeen": "2026-12-23T09:48:13.105Z"
     }
   ],
   "running": [
@@ -148,7 +148,7 @@
       "machine": "p1-gpu-1"
     },
     {
-      "id": "v079-units-a525b566-i5-hub",
+      "id": "v079-integration-a525b566-i5-hub",
       "project": "tinytour",
       "machine": "i5-hub"
     },
@@ -160,16 +160,16 @@
   ],
   "waiting": [
     {
+      "id": "v079-rest-a525b566-kickr",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with v079-bench-a525b566-kickr; other machines will not take it"
+    },
+    {
       "id": "b1399-frame-time-90a0c67f-p1-gpu-2",
       "project": "tinytour",
       "target": "p1-gpu-2",
       "reason": "Pinned to p1-gpu-2, which is busy with filler-units-a525b566; other machines will not take it"
-    },
-    {
-      "id": "v079-integration-a525b566-i5-hub",
-      "project": "tinytour",
-      "target": "i5-hub",
-      "reason": "Pinned to i5-hub, which is busy with v079-units-a525b566-i5-hub; other machines will not take it"
     },
     {
       "id": "b1348-compare-intel-arc-e103307f",
