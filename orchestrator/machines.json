@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T07:16:39.266Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 1 queued",
+  "generatedAt": "2026-12-23T07:27:22.909Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 27.2,
-      "lastSeen": "2026-12-23T07:16:36.823Z"
+      "lastSeen": "2026-12-23T07:27:22.751Z"
     },
     {
       "id": "kickr",
       "mode": "paused",
-      "currentJobId": "b1386-feature-7f43ac52-r2-kickr",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 105.9,
-      "lastSeen": "2026-12-23T07:16:16.803Z"
+      "diskFreeGb": 114.3,
+      "lastSeen": "2026-12-23T07:26:56.735Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1386-late-medium-7f43ac52-r2-p1-gpu-1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 46.3,
-      "lastSeen": "2026-12-23T07:16:38.834Z"
+      "diskFreeGb": 54.7,
+      "lastSeen": "2026-12-23T07:27:06.671Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 367.1,
-      "lastSeen": "2026-12-23T07:16:34.707Z"
+      "lastSeen": "2026-12-23T07:27:19.782Z"
     },
     {
       "id": "win-dev",
@@ -132,8 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 13.6,
-      "lastSeen": "2026-12-23T07:16:11.618Z"
+      "diskFreeGb": 13.5,
+      "lastSeen": "2026-12-23T07:27:13.836Z"
     }
   ],
   "running": [
@@ -146,19 +146,15 @@
       "id": "b079-early-feature-6fd2ace6-p1-gpu-2",
       "project": "tinytour",
       "machine": "p1-gpu-2"
-    },
-    {
-      "id": "b1386-feature-7f43ac52-r2-kickr",
-      "project": "tinytour",
-      "machine": "kickr"
-    },
-    {
-      "id": "b1386-late-medium-7f43ac52-r2-p1-gpu-1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
+    {
+      "id": "b1386-feature-7f43ac52-r2-kickr",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "Target machine \"kickr\" is in mode \"paused\""
+    },
     {
       "id": "b1348-compare-intel-arc-e103307f",
       "project": "tinytour",
