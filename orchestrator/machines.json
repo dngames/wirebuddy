@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T05:36:23.212Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 3 queued",
+  "generatedAt": "2026-12-23T05:47:05.858Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "v078-bench-34843bef-i5-hub",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.2,
-      "lastSeen": "2026-12-23T05:36:05.643Z"
+      "lastSeen": "2026-12-23T05:46:54.737Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 114.3,
-      "lastSeen": "2026-12-23T05:36:15.792Z"
+      "lastSeen": "2026-12-23T05:46:47.285Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1387-walls-frames-758f7d84-r2-p1-gpu-1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 56.8,
-      "lastSeen": "2026-12-23T05:36:23.199Z"
+      "diskFreeGb": 55.6,
+      "lastSeen": "2026-12-23T05:46:51.565Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 364.2,
-      "lastSeen": "2026-12-23T05:36:19.940Z"
+      "lastSeen": "2026-12-23T05:47:04.952Z"
     },
     {
       "id": "win-dev",
@@ -133,7 +133,7 @@
         "nvidia"
       ],
       "diskFreeGb": 13.7,
-      "lastSeen": "2026-12-23T05:36:21.766Z"
+      "lastSeen": "2026-12-23T05:46:53.441Z"
     }
   ],
   "running": [
@@ -141,26 +141,9 @@
       "id": "b1385-frame-time-879f787a-r2-p1-gpu-2",
       "project": "tinytour",
       "machine": "p1-gpu-2"
-    },
-    {
-      "id": "b1387-walls-frames-758f7d84-r2-p1-gpu-1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
-    {
-      "id": "b1386-late-medium-7f43ac52-p1-gpu-1",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1387-walls-frames-758f7d84-r2-p1-gpu-1; other machines will not take it"
-    },
-    {
-      "id": "b1386-late-high-7f43ac52-p1-gpu-1",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1387-walls-frames-758f7d84-r2-p1-gpu-1; other machines will not take it"
-    },
     {
       "id": "b1348-compare-intel-arc-e103307f",
       "project": "tinytour",
