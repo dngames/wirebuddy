@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T04:34:09.206Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
+  "generatedAt": "2026-12-23T04:44:17.500Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.2,
-      "lastSeen": "2026-12-23T04:34:06.235Z"
+      "lastSeen": "2026-12-23T04:44:17.240Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 104.9,
-      "lastSeen": "2026-12-23T04:34:09.118Z"
+      "lastSeen": "2026-12-23T04:44:15.256Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 37.6,
-      "lastSeen": "2026-12-23T04:34:08.053Z"
+      "diskFreeGb": 37.5,
+      "lastSeen": "2026-12-23T04:44:14.255Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 368.2,
-      "lastSeen": "2026-12-23T04:34:06.949Z"
+      "lastSeen": "2026-12-23T04:44:16.997Z"
     },
     {
       "id": "win-dev",
@@ -132,8 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 13.7,
-      "lastSeen": "2026-12-23T04:33:42.446Z"
+      "diskFreeGb": 13.9,
+      "lastSeen": "2026-12-23T04:44:13.669Z"
     }
   ],
   "running": [
@@ -159,6 +159,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "b1387-walls-frames-758f7d84-r2-p1-gpu-1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with v078-units-34843bef-p1-gpu-1; other machines will not take it"
+    },
     {
       "id": "v078-generated-serial-34843bef-p1-gpu-1",
       "project": "tinytour",
