@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T13:39:50.618Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 1 queued",
+  "generatedAt": "2026-12-23T13:43:13.264Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 30.2,
-      "lastSeen": "2026-12-23T13:39:46.025Z"
+      "lastSeen": "2026-12-23T13:42:46.706Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 115.3,
-      "lastSeen": "2026-12-23T13:39:25.755Z"
+      "lastSeen": "2026-12-23T13:42:56.537Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 52.1,
-      "lastSeen": "2026-12-23T13:39:26.410Z"
+      "lastSeen": "2026-12-23T13:42:56.776Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,11 +103,11 @@
         "nvidia"
       ],
       "diskFreeGb": 375.7,
-      "lastSeen": "2026-12-23T13:39:21.914Z"
+      "lastSeen": "2026-12-23T13:42:52.515Z"
     },
     {
       "id": "win-dev",
-      "mode": "light",
+      "mode": "full",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -132,18 +132,24 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 8,
+      "diskFreeGb": 0.7,
       "lowDisk": true,
-      "lastSeen": "2026-12-23T13:39:31.941Z"
+      "lastSeen": "2026-12-23T13:43:02.563Z"
     }
   ],
   "running": [],
   "waiting": [
     {
+      "id": "REL-20261223134204-4280",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Waiting for disk space on win-dev: 0.7 GB free. The runner cleans old job folders (newest kept) and takes the job as soon as there is room"
+    },
+    {
       "id": "b1348-compare-intel-arc-e103307f",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Target machine \"win-dev\" is in mode \"light\""
+      "reason": "Waiting for disk space on win-dev: 0.7 GB free. The runner cleans old job folders (newest kept) and takes the job as soon as there is room"
     }
   ],
   "groups": [],
