@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T03:58:41.097Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 5 queued",
+  "generatedAt": "2026-12-23T04:00:57.977Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.2,
-      "lastSeen": "2026-12-23T03:58:38.998Z"
+      "lastSeen": "2026-12-23T04:00:54.270Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 104.9,
-      "lastSeen": "2026-12-23T03:58:39.504Z"
+      "lastSeen": "2026-12-23T04:00:54.777Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,12 +80,12 @@
         "nvidia"
       ],
       "diskFreeGb": 36.9,
-      "lastSeen": "2026-12-23T03:58:40.620Z"
+      "lastSeen": "2026-12-23T04:00:55.965Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-units-656737ba",
+      "currentJobId": "b1385-frame-time-879f787a-p1-gpu-2",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 368.2,
-      "lastSeen": "2026-12-23T03:58:36.350Z"
+      "diskFreeGb": 368.7,
+      "lastSeen": "2026-12-23T04:00:56.103Z"
     },
     {
       "id": "win-dev",
@@ -132,13 +132,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 13.7,
-      "lastSeen": "2026-12-23T03:58:36.945Z"
+      "diskFreeGb": 4,
+      "lowDisk": true,
+      "lastSeen": "2026-12-23T04:00:37.485Z"
     }
   ],
   "running": [
     {
-      "id": "filler-units-656737ba",
+      "id": "b1385-frame-time-879f787a-p1-gpu-2",
       "project": "tinytour",
       "machine": "p1-gpu-2"
     },
@@ -164,12 +165,6 @@
       "project": "tinytour",
       "target": "p1-gpu-1",
       "reason": "Pinned to p1-gpu-1, which is busy with v078-units-656737ba-p1-gpu-1; other machines will not take it"
-    },
-    {
-      "id": "b1385-frame-time-879f787a-p1-gpu-2",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with filler-units-656737ba; other machines will not take it"
     },
     {
       "id": "v078-generated-serial-656737ba-p1-gpu-1",
