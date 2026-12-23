@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T07:38:21.512Z",
+  "generatedAt": "2026-12-23T07:48:22.399Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "b079-early-units-6fd2ace6-i5-hub",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.2,
-      "lastSeen": "2026-12-23T07:38:18.942Z"
+      "lastSeen": "2026-12-23T07:48:09.395Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 115.3,
-      "lastSeen": "2026-12-23T07:37:57.987Z"
+      "lastSeen": "2026-12-23T07:47:58.904Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vw-coast-r2-a065583e",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54.4,
-      "lastSeen": "2026-12-23T07:38:14.651Z"
+      "diskFreeGb": 54.3,
+      "lastSeen": "2026-12-23T07:48:21.246Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 367.3,
-      "lastSeen": "2026-12-23T07:38:19.893Z"
+      "diskFreeGb": 367.2,
+      "lastSeen": "2026-12-23T07:48:19.928Z"
     },
     {
       "id": "win-dev",
@@ -132,15 +132,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 13.3,
-      "lastSeen": "2026-12-23T07:38:15.962Z"
+      "diskFreeGb": 13.4,
+      "lastSeen": "2026-12-23T07:48:17.271Z"
     }
   ],
   "running": [
     {
-      "id": "b079-early-units-6fd2ace6-i5-hub",
+      "id": "filler-routes-vw-coast-r2-a065583e",
       "project": "tinytour",
-      "machine": "i5-hub"
+      "machine": "p1-gpu-1"
     },
     {
       "id": "b079-early-feature-6fd2ace6-p1-gpu-2",
