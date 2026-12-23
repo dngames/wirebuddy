@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T00:58:35.254Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-23T01:08:43.023Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 27.8,
-      "lastSeen": "2026-12-23T00:58:33.169Z"
+      "lastSeen": "2026-12-23T01:08:39.114Z"
     },
     {
       "id": "kickr",
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 114.4,
-      "lastSeen": "2026-12-23T00:58:19.141Z"
+      "lastSeen": "2026-12-23T01:08:20.574Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1359-browser-e09e32c5-r2-1of3",
+      "currentJobId": "b1359-browser-e09e32c5-r2-3of3",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 23.6,
-      "lastSeen": "2026-12-23T00:58:31.270Z"
+      "lastSeen": "2026-12-23T01:08:38.281Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 375.9,
-      "lastSeen": "2026-12-23T00:58:14.684Z"
+      "lastSeen": "2026-12-23T01:08:16.530Z"
     },
     {
       "id": "win-dev",
@@ -134,7 +134,7 @@
       ],
       "diskFreeGb": 0,
       "lowDisk": true,
-      "lastSeen": "2026-12-23T00:58:26.843Z"
+      "lastSeen": "2026-12-23T01:08:29.182Z"
     }
   ],
   "running": [
@@ -144,18 +144,12 @@
       "machine": "i5-hub"
     },
     {
-      "id": "b1359-browser-e09e32c5-r2-1of3",
+      "id": "b1359-browser-e09e32c5-r2-3of3",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
-    {
-      "id": "b1359-browser-e09e32c5-r2-3of3",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1359-browser-e09e32c5-r2-1of3; other machines will not take it"
-    },
     {
       "id": "b1348-compare-intel-arc-e103307f",
       "project": "tinytour",
