@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T08:31:26.643Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 5 queued",
+  "generatedAt": "2026-12-23T08:37:59.463Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 27.2,
-      "lastSeen": "2026-12-23T08:31:23.193Z"
+      "lastSeen": "2026-12-23T08:37:58.740Z"
     },
     {
       "id": "kickr",
-      "mode": "paused",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "mode": "full",
+      "currentJobId": "v079-bench-a525b566-kickr",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 115.3,
-      "lastSeen": "2026-12-23T08:31:04.168Z"
+      "diskFreeGb": 112.9,
+      "lastSeen": "2026-12-23T08:37:54.792Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 47,
-      "lastSeen": "2026-12-23T08:31:23.785Z"
+      "diskFreeGb": 46.6,
+      "lastSeen": "2026-12-23T08:37:59.392Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 367.2,
-      "lastSeen": "2026-12-23T08:31:25.157Z"
+      "lastSeen": "2026-12-23T08:37:55.211Z"
     },
     {
       "id": "win-dev",
@@ -133,7 +133,7 @@
         "nvidia"
       ],
       "diskFreeGb": 13.3,
-      "lastSeen": "2026-12-23T08:31:24.432Z"
+      "lastSeen": "2026-12-23T08:37:56.118Z"
     }
   ],
   "running": [
@@ -146,6 +146,11 @@
       "id": "v079-rest-a525b566-p1-gpu-1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
+    },
+    {
+      "id": "v079-bench-a525b566-kickr",
+      "project": "tinytour",
+      "machine": "kickr"
     },
     {
       "id": "b079-early-feature-6fd2ace6-p1-gpu-2",
@@ -171,12 +176,6 @@
       "project": "tinytour",
       "target": "i5-hub",
       "reason": "Pinned to i5-hub, which is busy with v079-units-a525b566-i5-hub; other machines will not take it"
-    },
-    {
-      "id": "v079-bench-a525b566-kickr",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Target machine \"kickr\" is in mode \"paused\""
     },
     {
       "id": "b1348-compare-intel-arc-e103307f",
