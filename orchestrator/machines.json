@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T18:34:11.401Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-23T18:45:05.062Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -26,7 +26,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.4,
-      "lastSeen": "2026-12-23T18:33:51.783Z"
+      "lastSeen": "2026-12-23T18:44:53.339Z"
     },
     {
       "id": "kickr",
@@ -52,13 +52,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 109.8,
-      "lastSeen": "2026-12-23T18:34:08.743Z"
+      "diskFreeGb": 106.8,
+      "lastSeen": "2026-12-23T18:45:01.882Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-routes-vale-mountain-r3-510d4bfe",
+      "currentJobId": "b1390-floor-frames-eb26cbba-r2-p1-gpu-1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -78,13 +78,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 43.3,
-      "lastSeen": "2026-12-23T18:34:10.073Z"
+      "diskFreeGb": 47.6,
+      "lastSeen": "2026-12-23T18:45:03.765Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-far-near-scripted-510d4bfe",
+      "currentJobId": "b0791-hud-cup-510d4bfe-p1-gpu-2",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -101,8 +101,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 367.6,
-      "lastSeen": "2026-12-23T18:33:56.686Z"
+      "diskFreeGb": 367,
+      "lastSeen": "2026-12-23T18:45:00.273Z"
     },
     {
       "id": "win-dev",
@@ -132,28 +132,27 @@
         "nvidia"
       ],
       "diskFreeGb": 29.9,
-      "lastSeen": "2026-12-23T18:34:05.448Z"
+      "lastSeen": "2026-12-23T18:44:38.743Z"
     }
   ],
   "running": [
     {
-      "id": "b0791-cards-510d4bfe-kickr",
-      "project": "tinytour",
-      "machine": "kickr"
-    },
-    {
-      "id": "filler-routes-vale-mountain-r3-510d4bfe",
+      "id": "b1390-floor-frames-eb26cbba-r2-p1-gpu-1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
-    }
-  ],
-  "waiting": [
+    },
     {
       "id": "b0791-hud-cup-510d4bfe-p1-gpu-2",
       "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with filler-far-near-scripted-510d4bfe; other machines will not take it"
+      "machine": "p1-gpu-2"
     },
+    {
+      "id": "b0791-cards-510d4bfe-kickr",
+      "project": "tinytour",
+      "machine": "kickr"
+    }
+  ],
+  "waiting": [
     {
       "id": "b1348-compare-intel-arc-e103307f",
       "project": "tinytour",
