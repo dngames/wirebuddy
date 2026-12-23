@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-23T13:51:05.299Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
+  "generatedAt": "2026-12-23T13:53:47.411Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, p1-gpu-2), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
-      "mode": "paused",
+      "mode": "offline",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 115.2,
-      "lastSeen": "2026-12-23T13:50:58.787Z"
+      "lastSeen": "2026-12-23T13:53:29.387Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 44.5,
-      "lastSeen": "2026-12-23T13:51:02.860Z"
+      "lastSeen": "2026-12-23T13:53:43.137Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-routes-vale-coast-r2-0434f273-b",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,12 +102,12 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 368.2,
-      "lastSeen": "2026-12-23T13:51:03.841Z"
+      "diskFreeGb": 375.7,
+      "lastSeen": "2026-12-23T13:53:44.325Z"
     },
     {
       "id": "win-dev",
-      "mode": "light",
+      "mode": "offline",
       "currentJobId": "b1348-compare-intel-arc-e103307f",
       "activeHeavy": 1,
       "activeLight": 0,
@@ -138,11 +138,6 @@
   ],
   "running": [
     {
-      "id": "filler-routes-vale-coast-r2-0434f273-b",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
-    {
       "id": "filler-routes-vw-coast-r2-0434f273-b",
       "project": "tinytour",
       "machine": "p1-gpu-1"
@@ -158,7 +153,7 @@
       "id": "b1348-compare-intel-arc-e103307f",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Target machine \"win-dev\" is in mode \"light\""
+      "reason": "Target machine \"win-dev\" is offline"
     }
   ],
   "groups": [],
