@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T13:43:13.264Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 2 queued",
+  "generatedAt": "2026-12-23T13:48:54.884Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 30.2,
-      "lastSeen": "2026-12-23T13:42:46.706Z"
+      "lastSeen": "2026-12-23T13:48:47.567Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 115.3,
-      "lastSeen": "2026-12-23T13:42:56.537Z"
+      "lastSeen": "2026-12-23T13:48:27.787Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vw-coast-r2-0434f273-b",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 52.1,
-      "lastSeen": "2026-12-23T13:42:56.776Z"
+      "diskFreeGb": 44.5,
+      "lastSeen": "2026-12-23T13:48:52.662Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vale-coast-r2-0434f273-b",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,14 +102,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 375.7,
-      "lastSeen": "2026-12-23T13:42:52.515Z"
+      "diskFreeGb": 368.3,
+      "lastSeen": "2026-12-23T13:48:53.830Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1348-compare-intel-arc-e103307f",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,26 +132,33 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 0.7,
-      "lowDisk": true,
-      "lastSeen": "2026-12-23T13:43:02.563Z"
+      "diskFreeGb": 37.3,
+      "lastSeen": "2026-12-23T13:48:50.761Z"
     }
   ],
-  "running": [],
-  "waiting": [
+  "running": [
+    {
+      "id": "filler-routes-vale-coast-r2-0434f273-b",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
+    {
+      "id": "filler-routes-vw-coast-r2-0434f273-b",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "REL-20261223134204-4280",
       "project": "tinytour",
-      "target": "win-dev",
-      "reason": "Waiting for disk space on win-dev: 0.7 GB free. The runner cleans old job folders (newest kept) and takes the job as soon as there is room"
+      "machine": "win-dev"
     },
     {
       "id": "b1348-compare-intel-arc-e103307f",
       "project": "tinytour",
-      "target": "win-dev",
-      "reason": "Waiting for disk space on win-dev: 0.7 GB free. The runner cleans old job folders (newest kept) and takes the job as soon as there is room"
+      "machine": "win-dev"
     }
   ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "69275d2db83952b5f905ffe370e27e4ac4068e91",
