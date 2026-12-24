@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T13:03:54.306Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
+  "generatedAt": "2026-12-24T13:07:27.347Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -26,11 +26,11 @@
         "nvidia"
       ],
       "diskFreeGb": 31.3,
-      "lastSeen": "2026-12-24T13:03:50.209Z"
+      "lastSeen": "2026-12-24T13:07:25.876Z"
     },
     {
       "id": "kickr",
-      "mode": "full",
+      "mode": "paused",
       "currentJobId": "live-v0.80.0-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
@@ -52,8 +52,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 104.5,
-      "lastSeen": "2026-12-24T13:03:50.036Z"
+      "diskFreeGb": 104,
+      "lastSeen": "2026-12-24T13:06:55.412Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,7 +79,7 @@
         "nvidia"
       ],
       "diskFreeGb": 36.1,
-      "lastSeen": "2026-12-24T13:03:49.423Z"
+      "lastSeen": "2026-12-24T13:07:24.797Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,7 +102,7 @@
         "nvidia"
       ],
       "diskFreeGb": 375.2,
-      "lastSeen": "2026-12-24T13:03:35.387Z"
+      "lastSeen": "2026-12-24T13:07:06.056Z"
     },
     {
       "id": "win-dev",
@@ -131,8 +131,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 68.7,
-      "lastSeen": "2026-12-24T13:03:41.288Z"
+      "diskFreeGb": 68.6,
+      "lastSeen": "2026-12-24T13:07:12.353Z"
     }
   ],
   "running": [
@@ -142,11 +142,6 @@
       "machine": "p1-gpu-1"
     },
     {
-      "id": "live-v0.80.0-kickr",
-      "project": "tinytour",
-      "machine": "kickr"
-    },
-    {
       "id": "filler-units-i5-r2-ec7934af",
       "project": "tinytour",
       "machine": "i5-hub"
@@ -154,10 +149,10 @@
   ],
   "waiting": [
     {
-      "id": "b1310-frametime-low-5337900a",
+      "id": "live-v0.80.0-kickr",
       "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1310-frametime-3343a2bd; other machines will not take it"
+      "target": "kickr",
+      "reason": "Target machine \"kickr\" is in mode \"paused\""
     },
     {
       "id": "b1348-compare-intel-arc-e103307f",
