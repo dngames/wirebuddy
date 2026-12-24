@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T17:16:23.380Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
+  "generatedAt": "2026-12-24T17:27:01.057Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -26,12 +26,12 @@
         "nvidia"
       ],
       "diskFreeGb": 31,
-      "lastSeen": "2026-12-24T17:16:20.786Z"
+      "lastSeen": "2026-12-24T17:26:56.737Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v0810-pre-rest-12cbf0b9-kickr",
+      "currentJobId": "v0810-pre-browser-12cbf0b9-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -52,14 +52,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 105.9,
-      "lastSeen": "2026-12-24T17:16:07.965Z"
+      "diskFreeGb": 105,
+      "lastSeen": "2026-12-24T17:26:57.292Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vale-mountain-r3-12cbf0b9",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -78,8 +78,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 51.5,
-      "lastSeen": "2026-12-24T17:16:18.872Z"
+      "diskFreeGb": 44,
+      "lastSeen": "2026-12-24T17:26:40.314Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,7 +102,7 @@
         "nvidia"
       ],
       "diskFreeGb": 375.1,
-      "lastSeen": "2026-12-24T17:16:07.862Z"
+      "lastSeen": "2026-12-24T17:26:31.723Z"
     },
     {
       "id": "win-dev",
@@ -132,10 +132,15 @@
         "nvidia"
       ],
       "diskFreeGb": 75.4,
-      "lastSeen": "2026-12-24T17:15:56.266Z"
+      "lastSeen": "2026-12-24T17:26:57.972Z"
     }
   ],
   "running": [
+    {
+      "id": "v0810-pre-browser-12cbf0b9-kickr",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
     {
       "id": "v0810-bench-43132c47-i5-hub",
       "project": "tinytour",
@@ -143,12 +148,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "v0810-pre-browser-12cbf0b9-kickr",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with v0810-pre-rest-12cbf0b9-kickr; other machines will not take it"
-    },
     {
       "id": "b1348-compare-intel-arc-e103307f",
       "project": "tinytour",
