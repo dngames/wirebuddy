@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T23:57:32.242Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 2 queued",
+  "generatedAt": "2026-12-24T00:10:55.788Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -26,7 +26,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.4,
-      "lastSeen": "2026-12-23T23:57:30.985Z"
+      "lastSeen": "2026-12-24T00:10:51.931Z"
     },
     {
       "id": "kickr",
@@ -52,13 +52,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 113.7,
-      "lastSeen": "2026-12-23T23:57:27.331Z"
+      "diskFreeGb": 107.8,
+      "lastSeen": "2026-12-24T00:10:28.691Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1390-floor-frames-c8805917-p1-gpu-1",
+      "currentJobId": "b1396-gpu-cost3-7b00b086-p1-gpu-1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -78,8 +78,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 40.2,
-      "lastSeen": "2026-12-23T23:57:32.044Z"
+      "diskFreeGb": 41.1,
+      "lastSeen": "2026-12-24T00:10:53.193Z"
     },
     {
       "id": "p1-gpu-2",
@@ -101,8 +101,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 363.9,
-      "lastSeen": "2026-12-23T23:57:27.358Z"
+      "diskFreeGb": 363.8,
+      "lastSeen": "2026-12-24T00:10:52.472Z"
     },
     {
       "id": "win-dev",
@@ -132,37 +132,32 @@
         "nvidia"
       ],
       "diskFreeGb": 21.9,
-      "lastSeen": "2026-12-23T23:57:17.857Z"
+      "lastSeen": "2026-12-24T00:10:55.488Z"
     }
   ],
   "running": [
+    {
+      "id": "b1396-gpu-cost3-7b00b086-p1-gpu-1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "b1402-crash-check-1c820711-p1-gpu-2",
       "project": "tinytour",
       "machine": "p1-gpu-2"
     },
     {
-      "id": "b1390-floor-frames-c8805917-p1-gpu-1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
       "id": "v0791-bench-ca643a40-i5-hub",
       "project": "tinytour",
       "machine": "i5-hub"
-    },
-    {
-      "id": "v0791-integration-ca643a40-kickr",
-      "project": "tinytour",
-      "machine": "kickr"
     }
   ],
   "waiting": [
     {
-      "id": "b1396-gpu-cost2-7b00b086-p1-gpu-1",
+      "id": "b1401-frametime-0d5d4200-p1-gpu-2",
       "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1390-floor-frames-c8805917-p1-gpu-1; other machines will not take it"
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with b1402-crash-check-1c820711-p1-gpu-2; other machines will not take it"
     },
     {
       "id": "b1348-compare-intel-arc-e103307f",
