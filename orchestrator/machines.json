@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T04:37:16.460Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-24T04:47:29.284Z",
+  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 1 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -26,7 +26,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.3,
-      "lastSeen": "2026-12-24T04:37:14.307Z"
+      "lastSeen": "2026-12-24T04:47:25.407Z"
     },
     {
       "id": "kickr",
@@ -53,7 +53,7 @@
         "nvidia"
       ],
       "diskFreeGb": 116,
-      "lastSeen": "2026-12-24T04:37:07.335Z"
+      "lastSeen": "2026-12-24T04:47:09.497Z"
     },
     {
       "id": "p1-gpu-1",
@@ -102,7 +102,7 @@
         "nvidia"
       ],
       "diskFreeGb": 375.4,
-      "lastSeen": "2026-12-24T04:36:49.976Z"
+      "lastSeen": "2026-12-24T04:47:22.247Z"
     },
     {
       "id": "win-dev",
@@ -132,7 +132,7 @@
         "nvidia"
       ],
       "diskFreeGb": 22.1,
-      "lastSeen": "2026-12-24T04:37:06.320Z"
+      "lastSeen": "2026-12-24T04:47:09.251Z"
     }
   ],
   "running": [
@@ -140,14 +140,15 @@
       "id": "filler-units-i5-r2-dde0631c",
       "project": "tinytour",
       "machine": "i5-hub"
-    },
-    {
-      "id": "b1401-cliffs-check-0d5d4200-p1-gpu-1-r2",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
+    {
+      "id": "b1401-cliffs-check-0d5d4200-p1-gpu-1-r2",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Target machine \"p1-gpu-1\" is offline"
+    },
     {
       "id": "b1348-compare-intel-arc-e103307f",
       "project": "tinytour",
