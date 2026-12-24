@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T09:35:12.459Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
+  "generatedAt": "2026-12-24T09:46:02.377Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -26,13 +26,13 @@
         "nvidia"
       ],
       "diskFreeGb": 31.3,
-      "lastSeen": "2026-12-24T09:35:07.600Z"
+      "lastSeen": "2026-12-24T09:45:58.540Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v0800-integration-3343186c-kickr",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -52,14 +52,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 107,
-      "lastSeen": "2026-12-24T09:35:08.465Z"
+      "diskFreeGb": 114.6,
+      "lastSeen": "2026-12-24T09:45:57.637Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "v0800-units-3343186c-p1-gpu-1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -78,8 +78,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 46.3,
-      "lastSeen": "2026-12-24T09:35:11.408Z"
+      "diskFreeGb": 53.8,
+      "lastSeen": "2026-12-24T09:45:49.903Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,7 +102,7 @@
         "nvidia"
       ],
       "diskFreeGb": 375.3,
-      "lastSeen": "2026-12-24T09:34:52.655Z"
+      "lastSeen": "2026-12-24T09:45:51.867Z"
     },
     {
       "id": "win-dev",
@@ -132,24 +132,14 @@
         "nvidia"
       ],
       "diskFreeGb": 79.3,
-      "lastSeen": "2026-12-24T09:34:52.056Z"
+      "lastSeen": "2026-12-24T09:45:53.793Z"
     }
   ],
   "running": [
     {
-      "id": "v0800-units-3343186c-p1-gpu-1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
       "id": "v0800-bench-3343186c-i5-hub",
       "project": "tinytour",
       "machine": "i5-hub"
-    },
-    {
-      "id": "v0800-integration-3343186c-kickr",
-      "project": "tinytour",
-      "machine": "kickr"
     }
   ],
   "waiting": [
