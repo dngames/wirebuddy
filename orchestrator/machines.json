@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T17:48:39.944Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-24T17:59:29.716Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -26,7 +26,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31,
-      "lastSeen": "2026-12-24T17:48:33.356Z"
+      "lastSeen": "2026-12-24T17:59:05.541Z"
     },
     {
       "id": "kickr",
@@ -53,13 +53,13 @@
         "nvidia"
       ],
       "diskFreeGb": 103.9,
-      "lastSeen": "2026-12-24T17:48:39.709Z"
+      "lastSeen": "2026-12-24T17:59:26.670Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-routes-vw-coast-r2-12cbf0b9",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -78,8 +78,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 44,
-      "lastSeen": "2026-12-24T17:48:39.755Z"
+      "diskFreeGb": 51.4,
+      "lastSeen": "2026-12-24T17:59:28.434Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,7 +102,7 @@
         "nvidia"
       ],
       "diskFreeGb": 375.1,
-      "lastSeen": "2026-12-24T17:48:10.453Z"
+      "lastSeen": "2026-12-24T17:59:09.901Z"
     },
     {
       "id": "win-dev",
@@ -132,15 +132,10 @@
         "nvidia"
       ],
       "diskFreeGb": 75.4,
-      "lastSeen": "2026-12-24T17:48:32.093Z"
+      "lastSeen": "2026-12-24T17:59:03.805Z"
     }
   ],
   "running": [
-    {
-      "id": "filler-routes-vw-coast-r2-12cbf0b9",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
     {
       "id": "v0810-pre-browser-12cbf0b9-kickr",
       "project": "tinytour",
@@ -148,6 +143,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "filler-units-i5-r2-12cbf0b9",
+      "project": "tinytour",
+      "target": "i5-hub",
+      "reason": "waiting for a free slot"
+    },
     {
       "id": "b1348-compare-intel-arc-e103307f",
       "project": "tinytour",
