@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T12:31:26.490Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-24T12:42:24.540Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -26,13 +26,13 @@
         "nvidia"
       ],
       "diskFreeGb": 31.3,
-      "lastSeen": "2026-12-24T12:31:21.623Z"
+      "lastSeen": "2026-12-24T12:42:22.911Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "live-v0.80.0-kickr",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -52,14 +52,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 114.3,
-      "lastSeen": "2026-12-24T12:30:56.573Z"
+      "diskFreeGb": 106.8,
+      "lastSeen": "2026-12-24T12:42:23.112Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1426-frametime-fe6e4b6f",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -78,8 +78,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 35,
-      "lastSeen": "2026-12-24T12:31:00.603Z"
+      "diskFreeGb": 48.1,
+      "lastSeen": "2026-12-24T12:42:04.433Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,7 +102,7 @@
         "nvidia"
       ],
       "diskFreeGb": 375.2,
-      "lastSeen": "2026-12-24T12:30:59.453Z"
+      "lastSeen": "2026-12-24T12:42:01.693Z"
     },
     {
       "id": "win-dev",
@@ -131,11 +131,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 69,
-      "lastSeen": "2026-12-24T12:31:06.414Z"
+      "diskFreeGb": 68.7,
+      "lastSeen": "2026-12-24T12:42:08.288Z"
     }
   ],
   "running": [
+    {
+      "id": "live-v0.80.0-kickr",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
     {
       "id": "filler-units-i5-r2-ec7934af",
       "project": "tinytour",
