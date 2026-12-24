@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:13:26.381Z",
+  "generatedAt": "2026-12-24T16:23:58.229Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 4 queued",
   "machines": [
     {
@@ -26,7 +26,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31,
-      "lastSeen": "2026-12-24T16:13:25.314Z"
+      "lastSeen": "2026-12-24T16:23:56.194Z"
     },
     {
       "id": "kickr",
@@ -52,8 +52,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 106.2,
-      "lastSeen": "2026-12-24T16:13:23.167Z"
+      "diskFreeGb": 104.2,
+      "lastSeen": "2026-12-24T16:23:54.303Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,7 +79,7 @@
         "nvidia"
       ],
       "diskFreeGb": 44,
-      "lastSeen": "2026-12-24T16:13:22.473Z"
+      "lastSeen": "2026-12-24T16:23:53.475Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,7 +102,7 @@
         "nvidia"
       ],
       "diskFreeGb": 367.5,
-      "lastSeen": "2026-12-24T16:13:23.297Z"
+      "lastSeen": "2026-12-24T16:23:53.338Z"
     },
     {
       "id": "win-dev",
@@ -132,7 +132,7 @@
         "nvidia"
       ],
       "diskFreeGb": 75.6,
-      "lastSeen": "2026-12-24T16:13:15.539Z"
+      "lastSeen": "2026-12-24T16:23:47.526Z"
     }
   ],
   "running": [
@@ -159,13 +159,13 @@
   ],
   "waiting": [
     {
-      "id": "b1310-ingame-43132c47-p1-gpu-2",
+      "id": "b1439-swap-b4d36ff2-p1-gpu-1",
       "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with filler-units-43132c47; other machines will not take it"
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with v0810-generated-serial-43132c47-p1-gpu-1; other machines will not take it"
     },
     {
-      "id": "v0810-units-43132c47-p1-gpu-1",
+      "id": "b1310-ingame-43132c47-p1-gpu-1",
       "project": "tinytour",
       "target": "p1-gpu-1",
       "reason": "Pinned to p1-gpu-1, which is busy with v0810-generated-serial-43132c47-p1-gpu-1; other machines will not take it"
