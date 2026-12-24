@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T01:25:39.954Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 1 queued",
+  "generatedAt": "2026-12-24T01:36:32.195Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-units-i5-r2-5a84ebd8",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -26,7 +26,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.4,
-      "lastSeen": "2026-12-24T01:25:25.323Z"
+      "lastSeen": "2026-12-24T01:36:27.347Z"
     },
     {
       "id": "kickr",
@@ -53,13 +53,13 @@
         "nvidia"
       ],
       "diskFreeGb": 116,
-      "lastSeen": "2026-12-24T01:25:15.305Z"
+      "lastSeen": "2026-12-24T01:36:16.792Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-routes-vw-coast-r2-5a84ebd8",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -78,8 +78,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 42.1,
-      "lastSeen": "2026-12-24T01:25:08.527Z"
+      "diskFreeGb": 49.5,
+      "lastSeen": "2026-12-24T01:36:14.608Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,7 +102,7 @@
         "nvidia"
       ],
       "diskFreeGb": 375.4,
-      "lastSeen": "2026-12-24T01:25:37.849Z"
+      "lastSeen": "2026-12-24T01:36:10.196Z"
     },
     {
       "id": "win-dev",
@@ -131,12 +131,24 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 21.8,
-      "lastSeen": "2026-12-24T01:25:39.291Z"
+      "diskFreeGb": 21.6,
+      "lastSeen": "2026-12-24T01:36:10.994Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "filler-units-i5-r2-5a84ebd8",
+      "project": "tinytour",
+      "machine": "i5-hub"
+    }
+  ],
   "waiting": [
+    {
+      "id": "filler-routes-own-looks-r2-5a84ebd8",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "waiting for a free slot"
+    },
     {
       "id": "b1348-compare-intel-arc-e103307f",
       "project": "tinytour",
