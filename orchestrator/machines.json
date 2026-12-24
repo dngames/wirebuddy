@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T03:40:38.335Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 0 running, 2 queued",
+  "generatedAt": "2026-12-24T03:59:00.031Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-units-i5-r2-dde0631c",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -25,8 +25,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 31.4,
-      "lastSeen": "2026-12-24T03:40:31.144Z"
+      "diskFreeGb": 31.3,
+      "lastSeen": "2026-12-24T03:58:56.961Z"
     },
     {
       "id": "kickr",
@@ -53,13 +53,13 @@
         "nvidia"
       ],
       "diskFreeGb": 116,
-      "lastSeen": "2026-12-24T03:40:08.567Z"
+      "lastSeen": "2026-12-24T03:58:35.167Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1401-cliffs-check-0d5d4200-p1-gpu-1-r2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -78,8 +78,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 49.3,
-      "lastSeen": "2026-12-24T03:40:08.544Z"
+      "diskFreeGb": 37.7,
+      "lastSeen": "2026-12-24T03:58:57.007Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,7 +102,7 @@
         "nvidia"
       ],
       "diskFreeGb": 375.4,
-      "lastSeen": "2026-12-24T03:40:30.331Z"
+      "lastSeen": "2026-12-24T03:58:59.588Z"
     },
     {
       "id": "win-dev",
@@ -131,18 +131,23 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 22.2,
-      "lastSeen": "2026-12-24T03:40:31.717Z"
+      "diskFreeGb": 22.3,
+      "lastSeen": "2026-12-24T03:58:42.831Z"
     }
   ],
-  "running": [],
-  "waiting": [
+  "running": [
+    {
+      "id": "filler-units-i5-r2-dde0631c",
+      "project": "tinytour",
+      "machine": "i5-hub"
+    },
     {
       "id": "b1401-cliffs-check-0d5d4200-p1-gpu-1-r2",
       "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
-    },
+      "machine": "p1-gpu-1"
+    }
+  ],
+  "waiting": [
     {
       "id": "b1348-compare-intel-arc-e103307f",
       "project": "tinytour",
