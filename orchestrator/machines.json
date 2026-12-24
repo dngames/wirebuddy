@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T20:29:33.426Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 2 queued",
+  "generatedAt": "2026-12-24T20:41:18.437Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -26,7 +26,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.5,
-      "lastSeen": "2026-12-24T20:29:32.767Z"
+      "lastSeen": "2026-12-24T20:41:13.822Z"
     },
     {
       "id": "kickr",
@@ -53,12 +53,12 @@
         "nvidia"
       ],
       "diskFreeGb": 103.6,
-      "lastSeen": "2026-12-24T20:29:32.300Z"
+      "lastSeen": "2026-12-24T20:41:13.755Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "v0810-generated-serial-18fe7ad7-p1-gpu-1",
+      "currentJobId": "v0810-units-18fe7ad7-p1-gpu-1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -78,8 +78,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 43.5,
-      "lastSeen": "2026-12-24T20:29:32.084Z"
+      "diskFreeGb": 48.2,
+      "lastSeen": "2026-12-24T20:41:16.041Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,7 +102,7 @@
         "nvidia"
       ],
       "diskFreeGb": 367.2,
-      "lastSeen": "2026-12-24T20:29:30.007Z"
+      "lastSeen": "2026-12-24T20:41:15.040Z"
     },
     {
       "id": "win-dev",
@@ -132,7 +132,7 @@
         "nvidia"
       ],
       "diskFreeGb": 75.1,
-      "lastSeen": "2026-12-24T20:29:33.220Z"
+      "lastSeen": "2026-12-24T20:41:04.726Z"
     }
   ],
   "running": [
@@ -142,7 +142,7 @@
       "machine": "p1-gpu-2"
     },
     {
-      "id": "v0810-generated-serial-18fe7ad7-p1-gpu-1",
+      "id": "v0810-units-18fe7ad7-p1-gpu-1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     },
@@ -158,12 +158,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "v0810-units-18fe7ad7-p1-gpu-1",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with v0810-generated-serial-18fe7ad7-p1-gpu-1; other machines will not take it"
-    },
     {
       "id": "v0810-integration-18fe7ad7-kickr",
       "project": "tinytour",
