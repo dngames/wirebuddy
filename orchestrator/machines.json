@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T17:37:45.178Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
+  "generatedAt": "2026-12-24T17:48:39.944Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "v0810-bench-43132c47-i5-hub",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -26,7 +26,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31,
-      "lastSeen": "2026-12-24T17:37:42.696Z"
+      "lastSeen": "2026-12-24T17:48:33.356Z"
     },
     {
       "id": "kickr",
@@ -53,13 +53,13 @@
         "nvidia"
       ],
       "diskFreeGb": 103.9,
-      "lastSeen": "2026-12-24T17:37:43.384Z"
+      "lastSeen": "2026-12-24T17:48:39.709Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vw-coast-r2-12cbf0b9",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -78,14 +78,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 51.5,
-      "lastSeen": "2026-12-24T17:37:43.593Z"
+      "diskFreeGb": 44,
+      "lastSeen": "2026-12-24T17:48:39.755Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-routes-vale-coast-r2-12cbf0b9",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -101,8 +101,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 372.9,
-      "lastSeen": "2026-12-24T17:37:44.648Z"
+      "diskFreeGb": 375.1,
+      "lastSeen": "2026-12-24T17:48:10.453Z"
     },
     {
       "id": "win-dev",
@@ -132,24 +132,19 @@
         "nvidia"
       ],
       "diskFreeGb": 75.4,
-      "lastSeen": "2026-12-24T17:37:29.614Z"
+      "lastSeen": "2026-12-24T17:48:32.093Z"
     }
   ],
   "running": [
     {
-      "id": "filler-routes-vale-coast-r2-12cbf0b9",
+      "id": "filler-routes-vw-coast-r2-12cbf0b9",
       "project": "tinytour",
-      "machine": "p1-gpu-2"
+      "machine": "p1-gpu-1"
     },
     {
       "id": "v0810-pre-browser-12cbf0b9-kickr",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "v0810-bench-43132c47-i5-hub",
-      "project": "tinytour",
-      "machine": "i5-hub"
     }
   ],
   "waiting": [
