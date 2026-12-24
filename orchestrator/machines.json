@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T08:09:23.516Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-24T08:20:16.331Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -26,7 +26,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.3,
-      "lastSeen": "2026-12-24T08:09:22.136Z"
+      "lastSeen": "2026-12-24T08:20:13.254Z"
     },
     {
       "id": "kickr",
@@ -53,12 +53,12 @@
         "nvidia"
       ],
       "diskFreeGb": 115.8,
-      "lastSeen": "2026-12-24T08:09:04.063Z"
+      "lastSeen": "2026-12-24T08:20:05.609Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1401-cliffs-check-0d5d4200-p1-gpu-1-r2",
+      "currentJobId": "filler-units-08ede135",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -78,14 +78,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 26.1,
-      "lastSeen": "2026-12-24T08:09:21.312Z"
+      "diskFreeGb": 29.6,
+      "lastSeen": "2026-12-24T08:20:16.303Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-p1000-linux-r2-08ede135",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -101,8 +101,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 375.4,
-      "lastSeen": "2026-12-24T08:09:22.157Z"
+      "diskFreeGb": 369.1,
+      "lastSeen": "2026-12-24T08:20:13.755Z"
     },
     {
       "id": "win-dev",
@@ -131,29 +131,28 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 72.3,
-      "lastSeen": "2026-12-24T08:09:08.948Z"
+      "diskFreeGb": 79.2,
+      "lastSeen": "2026-12-24T08:20:10.761Z"
     }
   ],
   "running": [
     {
-      "id": "filler-units-i5-r2-9a9a6d74",
+      "id": "filler-photos-p1000-linux-r2-08ede135",
       "project": "tinytour",
-      "machine": "i5-hub"
+      "machine": "p1-gpu-2"
     },
-    {
-      "id": "b1401-cliffs-check-0d5d4200-p1-gpu-1-r2",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    }
-  ],
-  "waiting": [
     {
       "id": "filler-units-08ede135",
       "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1401-cliffs-check-0d5d4200-p1-gpu-1-r2; other machines will not take it"
+      "machine": "p1-gpu-1"
     },
+    {
+      "id": "filler-units-i5-r2-9a9a6d74",
+      "project": "tinytour",
+      "machine": "i5-hub"
+    }
+  ],
+  "waiting": [
     {
       "id": "b1348-compare-intel-arc-e103307f",
       "project": "tinytour",
