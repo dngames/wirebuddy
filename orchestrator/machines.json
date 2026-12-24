@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T22:32:14.769Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
+  "generatedAt": "2026-12-24T22:35:46.367Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -26,12 +26,12 @@
         "nvidia"
       ],
       "diskFreeGb": 31.5,
-      "lastSeen": "2026-12-24T22:32:10.063Z"
+      "lastSeen": "2026-12-24T22:35:45.563Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v0820-pre-browser-8fbe9da0-kickr",
+      "currentJobId": "live-v0.81.0-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -52,14 +52,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 102.6,
-      "lastSeen": "2026-12-24T22:32:10.975Z"
+      "diskFreeGb": 104.9,
+      "lastSeen": "2026-12-24T22:35:42.429Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1439-swap-84d51390-r2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -78,14 +78,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 50.7,
-      "lastSeen": "2026-12-24T22:31:53.026Z"
+      "diskFreeGb": 42.3,
+      "lastSeen": "2026-12-24T22:35:44.339Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-routes-vale-coast-r2-4c747971",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -101,8 +101,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 367.4,
-      "lastSeen": "2026-12-24T22:32:14.735Z"
+      "diskFreeGb": 375,
+      "lastSeen": "2026-12-24T22:35:40.393Z"
     },
     {
       "id": "win-dev",
@@ -131,39 +131,32 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 66.2,
-      "lastSeen": "2026-12-24T22:32:10.662Z"
+      "diskFreeGb": 66.1,
+      "lastSeen": "2026-12-24T22:35:41.911Z"
     }
   ],
   "running": [
     {
-      "id": "filler-routes-vale-coast-r2-4c747971",
+      "id": "b1439-swap-84d51390-r2",
       "project": "tinytour",
-      "machine": "p1-gpu-2"
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "live-v0.81.0-kickr",
+      "project": "tinytour",
+      "machine": "kickr"
     },
     {
       "id": "filler-units-i5-r2-68eb5bc3",
       "project": "tinytour",
       "machine": "i5-hub"
-    },
-    {
-      "id": "v0820-pre-browser-8fbe9da0-kickr",
-      "project": "tinytour",
-      "machine": "kickr"
     }
   ],
-  "waiting": [
-    {
-      "id": "live-v0.81.0-kickr",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with v0820-pre-browser-8fbe9da0-kickr; other machines will not take it"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "eb5a69f95a83ebf2ab78ee13b37cca59ec45bd2c",
-    "lastGood": "69275d2db83952b5f905ffe370e27e4ac4068e91",
+    "lastGood": "eb5a69f95a83ebf2ab78ee13b37cca59ec45bd2c",
     "lastUpdate": {
       "from": "69275d2db83952b5f905ffe370e27e4ac4068e91",
       "to": "eb5a69f95a83ebf2ab78ee13b37cca59ec45bd2c",
