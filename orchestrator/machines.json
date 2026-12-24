@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T21:24:45.837Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
+  "generatedAt": "2026-12-24T21:35:37.146Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -26,12 +26,12 @@
         "nvidia"
       ],
       "diskFreeGb": 31.5,
-      "lastSeen": "2026-12-24T21:24:42.668Z"
+      "lastSeen": "2026-12-24T21:35:33.648Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v0810-integration-18fe7ad7-kickr",
+      "currentJobId": "v0820-pre-browser-8fbe9da0-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -52,8 +52,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 105.6,
-      "lastSeen": "2026-12-24T21:24:41.051Z"
+      "diskFreeGb": 105.7,
+      "lastSeen": "2026-12-24T21:35:33.623Z"
     },
     {
       "id": "p1-gpu-1",
@@ -78,8 +78,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 43.3,
-      "lastSeen": "2026-12-24T21:24:41.699Z"
+      "diskFreeGb": 39.5,
+      "lastSeen": "2026-12-24T21:35:32.795Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,7 +102,7 @@
         "nvidia"
       ],
       "diskFreeGb": 374.9,
-      "lastSeen": "2026-12-24T21:24:19.305Z"
+      "lastSeen": "2026-12-24T21:35:07.341Z"
     },
     {
       "id": "win-dev",
@@ -132,7 +132,7 @@
         "nvidia"
       ],
       "diskFreeGb": 75.1,
-      "lastSeen": "2026-12-24T21:24:42.761Z"
+      "lastSeen": "2026-12-24T21:35:15.028Z"
     }
   ],
   "running": [
@@ -142,24 +142,17 @@
       "machine": "p1-gpu-1"
     },
     {
+      "id": "v0820-pre-browser-8fbe9da0-kickr",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
+    {
       "id": "v0810-bench-18fe7ad7-i5-hub",
       "project": "tinytour",
       "machine": "i5-hub"
-    },
-    {
-      "id": "v0810-integration-18fe7ad7-kickr",
-      "project": "tinytour",
-      "machine": "kickr"
     }
   ],
-  "waiting": [
-    {
-      "id": "v0820-pre-browser-8fbe9da0-kickr",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with v0810-integration-18fe7ad7-kickr; other machines will not take it"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "69275d2db83952b5f905ffe370e27e4ac4068e91",
