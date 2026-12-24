@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-24T16:03:23.229Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 7 queued",
+  "generatedAt": "2026-12-24T16:13:26.381Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "filler-units-i5-r2-d83a15b5",
+      "currentJobId": "v0810-bench-43132c47-i5-hub",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -26,13 +26,13 @@
         "nvidia"
       ],
       "diskFreeGb": 31,
-      "lastSeen": "2026-12-24T16:03:21.131Z"
+      "lastSeen": "2026-12-24T16:13:25.314Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0810-rest-43132c47-kickr",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -52,14 +52,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 113.7,
-      "lastSeen": "2026-12-24T16:02:56.677Z"
+      "diskFreeGb": 106.2,
+      "lastSeen": "2026-12-24T16:13:23.167Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0810-generated-serial-43132c47-p1-gpu-1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -78,13 +78,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 51.5,
-      "lastSeen": "2026-12-24T16:03:21.407Z"
+      "diskFreeGb": 44,
+      "lastSeen": "2026-12-24T16:13:22.473Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "units-v081-6f3106f9-p1-gpu-2",
+      "currentJobId": "filler-units-43132c47",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -101,8 +101,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 367.4,
-      "lastSeen": "2026-12-24T16:03:07.555Z"
+      "diskFreeGb": 367.5,
+      "lastSeen": "2026-12-24T16:13:23.297Z"
     },
     {
       "id": "win-dev",
@@ -132,19 +132,29 @@
         "nvidia"
       ],
       "diskFreeGb": 75.6,
-      "lastSeen": "2026-12-24T16:03:13.776Z"
+      "lastSeen": "2026-12-24T16:13:15.539Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-units-43132c47",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
     {
       "id": "v0810-generated-serial-43132c47-p1-gpu-1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     },
     {
-      "id": "filler-units-i5-r2-d83a15b5",
+      "id": "v0810-bench-43132c47-i5-hub",
       "project": "tinytour",
       "machine": "i5-hub"
+    },
+    {
+      "id": "v0810-rest-43132c47-kickr",
+      "project": "tinytour",
+      "machine": "kickr"
     }
   ],
   "waiting": [
@@ -152,37 +162,19 @@
       "id": "b1310-ingame-43132c47-p1-gpu-2",
       "project": "tinytour",
       "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with units-v081-6f3106f9-p1-gpu-2; other machines will not take it"
-    },
-    {
-      "id": "filler-units-43132c47",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with units-v081-6f3106f9-p1-gpu-2; other machines will not take it"
+      "reason": "Pinned to p1-gpu-2, which is busy with filler-units-43132c47; other machines will not take it"
     },
     {
       "id": "v0810-units-43132c47-p1-gpu-1",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
-    },
-    {
-      "id": "v0810-bench-43132c47-i5-hub",
-      "project": "tinytour",
-      "target": "i5-hub",
-      "reason": "Pinned to i5-hub, which is busy with filler-units-i5-r2-d83a15b5; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with v0810-generated-serial-43132c47-p1-gpu-1; other machines will not take it"
     },
     {
       "id": "v0810-integration-43132c47-kickr",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "waiting for a free slot"
-    },
-    {
-      "id": "v0810-rest-43132c47-kickr",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "waiting for a free slot"
+      "reason": "Pinned to kickr, which is busy with v0810-rest-43132c47-kickr; other machines will not take it"
     },
     {
       "id": "b1348-compare-intel-arc-e103307f",
