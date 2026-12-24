@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T10:50:57.958Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
+  "generatedAt": "2026-12-24T11:01:24.661Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -26,7 +26,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.3,
-      "lastSeen": "2026-12-24T10:50:57.760Z"
+      "lastSeen": "2026-12-24T11:01:24.121Z"
     },
     {
       "id": "kickr",
@@ -52,14 +52,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 114.6,
-      "lastSeen": "2026-12-24T10:50:39.027Z"
+      "diskFreeGb": 114.3,
+      "lastSeen": "2026-12-24T11:01:11.734Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vw-coast-r2-3343186c",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -78,14 +78,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 47.4,
-      "lastSeen": "2026-12-24T10:50:30.671Z"
+      "diskFreeGb": 42.7,
+      "lastSeen": "2026-12-24T11:01:22.721Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-pops-rtx500-r2-ec7934af",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -101,15 +101,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 375.3,
-      "lastSeen": "2026-12-24T10:50:38.829Z"
+      "diskFreeGb": 367.8,
+      "lastSeen": "2026-12-24T11:01:21.617Z"
     },
     {
       "id": "win-dev",
       "mode": "light",
-      "currentJobId": null,
+      "currentJobId": "REL-20261224105047-a787",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -131,11 +131,26 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 75.9,
-      "lastSeen": "2026-12-24T10:50:38.529Z"
+      "diskFreeGb": 76,
+      "lastSeen": "2026-12-24T11:01:19.830Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-pops-rtx500-r2-ec7934af",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
+    {
+      "id": "filler-routes-vw-coast-r2-3343186c",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "REL-20261224105047-a787",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
     {
       "id": "filler-units-i5-r2-3343186c",
       "project": "tinytour",
@@ -143,12 +158,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "REL-20261224105047-a787",
-      "project": "tinytour",
-      "target": "win-dev",
-      "reason": "waiting for a free slot"
-    },
     {
       "id": "b1348-compare-intel-arc-e103307f",
       "project": "tinytour",
