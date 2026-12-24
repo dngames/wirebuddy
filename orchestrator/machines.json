@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T09:24:33.604Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
+  "generatedAt": "2026-12-24T09:35:12.459Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -26,12 +26,12 @@
         "nvidia"
       ],
       "diskFreeGb": 31.3,
-      "lastSeen": "2026-12-24T09:24:31.684Z"
+      "lastSeen": "2026-12-24T09:35:07.600Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v0800-rest-3343186c-kickr",
+      "currentJobId": "v0800-integration-3343186c-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -52,8 +52,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 104.4,
-      "lastSeen": "2026-12-24T09:24:19.375Z"
+      "diskFreeGb": 107,
+      "lastSeen": "2026-12-24T09:35:08.465Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,13 +79,13 @@
         "nvidia"
       ],
       "diskFreeGb": 46.3,
-      "lastSeen": "2026-12-24T09:24:30.221Z"
+      "lastSeen": "2026-12-24T09:35:11.408Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-pops-rtx500-r2-3343186c",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -101,8 +101,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 367.8,
-      "lastSeen": "2026-12-24T09:24:28.837Z"
+      "diskFreeGb": 375.3,
+      "lastSeen": "2026-12-24T09:34:52.655Z"
     },
     {
       "id": "win-dev",
@@ -132,7 +132,7 @@
         "nvidia"
       ],
       "diskFreeGb": 79.3,
-      "lastSeen": "2026-12-24T09:24:20.373Z"
+      "lastSeen": "2026-12-24T09:34:52.056Z"
     }
   ],
   "running": [
@@ -147,18 +147,12 @@
       "machine": "i5-hub"
     },
     {
-      "id": "filler-pops-rtx500-r2-3343186c",
+      "id": "v0800-integration-3343186c-kickr",
       "project": "tinytour",
-      "machine": "p1-gpu-2"
+      "machine": "kickr"
     }
   ],
   "waiting": [
-    {
-      "id": "v0800-integration-3343186c-kickr",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with v0800-rest-3343186c-kickr; other machines will not take it"
-    },
     {
       "id": "b1348-compare-intel-arc-e103307f",
       "project": "tinytour",
