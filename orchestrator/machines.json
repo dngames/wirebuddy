@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T07:39:28.298Z",
-  "summary": "4/5 online (i5-hub, kickr, p1-gpu-2, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-24T07:48:07.893Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -26,7 +26,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.3,
-      "lastSeen": "2026-12-24T07:39:23.412Z"
+      "lastSeen": "2026-12-24T07:48:04.555Z"
     },
     {
       "id": "kickr",
@@ -53,11 +53,11 @@
         "nvidia"
       ],
       "diskFreeGb": 115.8,
-      "lastSeen": "2026-12-24T07:38:58.330Z"
+      "lastSeen": "2026-12-24T07:48:00.281Z"
     },
     {
       "id": "p1-gpu-1",
-      "mode": "offline",
+      "mode": "full",
       "currentJobId": "b1401-cliffs-check-0d5d4200-p1-gpu-1-r2",
       "activeHeavy": 1,
       "activeLight": 0,
@@ -78,14 +78,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 37.8,
-      "lastSeen": "2026-12-24T04:17:37.226Z"
+      "diskFreeGb": 35.7,
+      "lastSeen": "2026-12-24T07:48:04.278Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-routes-own-looks-r2-08ede135",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -101,8 +101,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 367.9,
-      "lastSeen": "2026-12-24T07:39:26.444Z"
+      "diskFreeGb": 375.4,
+      "lastSeen": "2026-12-24T07:47:42.075Z"
     },
     {
       "id": "win-dev",
@@ -131,29 +131,23 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 22.5,
-      "lastSeen": "2026-12-24T07:39:05.314Z"
+      "diskFreeGb": 35.6,
+      "lastSeen": "2026-12-24T07:48:06.286Z"
     }
   ],
   "running": [
     {
-      "id": "filler-routes-own-looks-r2-08ede135",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
-    {
       "id": "filler-units-i5-r2-9a9a6d74",
       "project": "tinytour",
       "machine": "i5-hub"
-    }
-  ],
-  "waiting": [
+    },
     {
       "id": "b1401-cliffs-check-0d5d4200-p1-gpu-1-r2",
       "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Target machine \"p1-gpu-1\" is offline"
-    },
+      "machine": "p1-gpu-1"
+    }
+  ],
+  "waiting": [
     {
       "id": "b1348-compare-intel-arc-e103307f",
       "project": "tinytour",
