@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T23:43:32.009Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 0 queued",
+  "generatedAt": "2026-12-24T23:53:51.746Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -26,8 +26,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 31.5,
-      "lastSeen": "2026-12-24T23:43:31.455Z"
+      "diskFreeGb": 31.4,
+      "lastSeen": "2026-12-24T23:53:47.637Z"
     },
     {
       "id": "kickr",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 104.4,
-      "lastSeen": "2026-12-24T23:43:30.572Z"
+      "diskFreeGb": 105.5,
+      "lastSeen": "2026-12-24T23:53:51.326Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-routes-vw-coast-r2-633d6723",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 47.7,
-      "lastSeen": "2026-12-24T23:43:28.852Z"
+      "diskFreeGb": 49.6,
+      "lastSeen": "2026-12-24T23:53:35.274Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-far-near-scripted-633d6723",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 367.6,
-      "lastSeen": "2026-12-24T23:43:31.429Z"
+      "diskFreeGb": 374.9,
+      "lastSeen": "2026-12-24T23:53:48.235Z"
     },
     {
       "id": "win-dev",
@@ -132,21 +132,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 65.4,
-      "lastSeen": "2026-12-24T23:43:21.464Z"
+      "diskFreeGb": 65.5,
+      "lastSeen": "2026-12-24T23:53:23.397Z"
     }
   ],
   "running": [
-    {
-      "id": "filler-far-near-scripted-633d6723",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
-    {
-      "id": "filler-routes-vw-coast-r2-633d6723",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
     {
       "id": "filler-units-i5-r2-4c747971",
       "project": "tinytour",
