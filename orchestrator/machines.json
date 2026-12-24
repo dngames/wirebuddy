@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T14:11:29.090Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 3 queued",
+  "generatedAt": "2026-12-24T14:17:52.777Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -26,13 +26,13 @@
         "nvidia"
       ],
       "diskFreeGb": 31.3,
-      "lastSeen": "2026-12-24T14:11:00.472Z"
+      "lastSeen": "2026-12-24T14:17:32.407Z"
     },
     {
       "id": "kickr",
-      "mode": "paused",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "mode": "full",
+      "currentJobId": "live-v0.80.0-kickr",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -52,13 +52,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 114.2,
-      "lastSeen": "2026-12-24T14:11:08.262Z"
+      "diskFreeGb": 112.6,
+      "lastSeen": "2026-12-24T14:17:48.914Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-routes-vw-coast-r2-ec7934af-b",
+      "currentJobId": "live-v0.80.0-p1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -78,14 +78,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 40,
-      "lastSeen": "2026-12-24T14:10:59.831Z"
+      "diskFreeGb": 39.5,
+      "lastSeen": "2026-12-24T14:17:52.623Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b1408-feature-32ed64f1-p1-gpu-2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -101,8 +101,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 367.6,
-      "lastSeen": "2026-12-24T14:11:26.712Z"
+      "diskFreeGb": 375.2,
+      "lastSeen": "2026-12-24T14:17:44.705Z"
     },
     {
       "id": "win-dev",
@@ -132,29 +132,22 @@
         "nvidia"
       ],
       "diskFreeGb": 63.9,
-      "lastSeen": "2026-12-24T14:11:24.682Z"
+      "lastSeen": "2026-12-24T14:17:25.829Z"
     }
   ],
   "running": [
     {
-      "id": "b1408-feature-32ed64f1-p1-gpu-2",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    }
-  ],
-  "waiting": [
-    {
       "id": "live-v0.80.0-p1",
       "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with filler-routes-vw-coast-r2-ec7934af-b; other machines will not take it"
+      "machine": "p1-gpu-1"
     },
     {
       "id": "live-v0.80.0-kickr",
       "project": "tinytour",
-      "target": "kickr",
-      "reason": "Target machine \"kickr\" is in mode \"paused\""
-    },
+      "machine": "kickr"
+    }
+  ],
+  "waiting": [
     {
       "id": "b1348-compare-intel-arc-e103307f",
       "project": "tinytour",
