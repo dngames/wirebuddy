@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T11:01:24.661Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 1 queued",
+  "generatedAt": "2026-12-24T11:11:55.376Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -26,7 +26,7 @@
         "nvidia"
       ],
       "diskFreeGb": 31.3,
-      "lastSeen": "2026-12-24T11:01:24.121Z"
+      "lastSeen": "2026-12-24T11:11:55.328Z"
     },
     {
       "id": "kickr",
@@ -53,7 +53,7 @@
         "nvidia"
       ],
       "diskFreeGb": 114.3,
-      "lastSeen": "2026-12-24T11:01:11.734Z"
+      "lastSeen": "2026-12-24T11:11:43.524Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,13 +79,13 @@
         "nvidia"
       ],
       "diskFreeGb": 42.7,
-      "lastSeen": "2026-12-24T11:01:22.721Z"
+      "lastSeen": "2026-12-24T11:11:53.789Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-pops-rtx500-r2-ec7934af",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -101,15 +101,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 367.8,
-      "lastSeen": "2026-12-24T11:01:21.617Z"
+      "diskFreeGb": 375.3,
+      "lastSeen": "2026-12-24T11:11:48.592Z"
     },
     {
       "id": "win-dev",
       "mode": "light",
-      "currentJobId": "REL-20261224105047-a787",
+      "currentJobId": null,
       "activeHeavy": 0,
-      "activeLight": 1,
+      "activeLight": 0,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -132,25 +132,10 @@
         "nvidia"
       ],
       "diskFreeGb": 76,
-      "lastSeen": "2026-12-24T11:01:19.830Z"
+      "lastSeen": "2026-12-24T11:11:50.442Z"
     }
   ],
   "running": [
-    {
-      "id": "filler-pops-rtx500-r2-ec7934af",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
-    {
-      "id": "filler-routes-vw-coast-r2-3343186c",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "REL-20261224105047-a787",
-      "project": "tinytour",
-      "machine": "win-dev"
-    },
     {
       "id": "filler-units-i5-r2-3343186c",
       "project": "tinytour",
