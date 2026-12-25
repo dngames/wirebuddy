@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T20:42:26.878Z",
+  "generatedAt": "2026-12-25T20:49:55.506Z",
   "summary": "1/5 online (win-dev), 0 running, 2 queued",
   "machines": [
     {
@@ -107,9 +107,9 @@
     },
     {
       "id": "win-dev",
-      "mode": "light",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "mode": "full",
+      "currentJobId": "b1348-compare-intel-arc-e103307f",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,8 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 61.1,
-      "lastSeen": "2026-12-25T20:42:07.594Z"
+      "diskFreeGb": 58.4,
+      "lastSeen": "2026-12-25T20:49:54.476Z"
     }
   ],
   "running": [],
