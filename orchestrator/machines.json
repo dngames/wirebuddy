@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T23:03:24.892Z",
-  "summary": "1/5 online (win-dev), 1 running, 5 queued",
+  "generatedAt": "2026-12-25T23:14:52.221Z",
+  "summary": "1/5 online (win-dev), 1 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -133,23 +133,17 @@
         "nvidia"
       ],
       "diskFreeGb": 55.2,
-      "lastSeen": "2026-12-25T23:03:23.415Z"
+      "lastSeen": "2026-12-25T23:14:49.544Z"
     }
   ],
   "running": [
     {
-      "id": "v0820-browser-comparison-win-dev",
+      "id": "v0830-generated-serial-9960b5d9-win-dev",
       "project": "tinytour",
       "machine": "win-dev"
     }
   ],
   "waiting": [
-    {
-      "id": "v0830-generated-serial-9960b5d9-win-dev",
-      "project": "tinytour",
-      "target": "win-dev",
-      "reason": "waiting for a free slot"
-    },
     {
       "id": "v0830-bench-9960b5d9-win-dev",
       "project": "tinytour",
