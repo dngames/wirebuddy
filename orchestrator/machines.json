@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:30:20.880Z",
+  "generatedAt": "2026-12-25T08:41:21.319Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 2 queued",
   "machines": [
     {
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 29,
-      "lastSeen": "2026-12-25T08:30:20.041Z"
+      "lastSeen": "2026-12-25T08:41:20.984Z"
     },
     {
       "id": "kickr",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 107.6,
-      "lastSeen": "2026-12-25T08:30:15.945Z"
+      "diskFreeGb": 105.6,
+      "lastSeen": "2026-12-25T08:41:17.050Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0830b-units-e81a9305-p1-gpu-1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 57.4,
-      "lastSeen": "2026-12-25T08:30:18.489Z"
+      "diskFreeGb": 49.7,
+      "lastSeen": "2026-12-25T08:41:20.643Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 367.2,
-      "lastSeen": "2026-12-25T08:30:17.049Z"
+      "diskFreeGb": 367.3,
+      "lastSeen": "2026-12-25T08:41:17.109Z"
     },
     {
       "id": "win-dev",
@@ -133,7 +133,7 @@
         "nvidia"
       ],
       "diskFreeGb": 63.5,
-      "lastSeen": "2026-12-25T08:30:12.432Z"
+      "lastSeen": "2026-12-25T08:41:14.338Z"
     }
   ],
   "running": [
@@ -163,13 +163,13 @@
       "id": "v0830b-integration-e81a9305-p1-gpu-1",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
+      "reason": "Pinned to p1-gpu-1, which is busy with v0830b-units-e81a9305-p1-gpu-1; other machines will not take it"
     },
     {
       "id": "filler-photos-p1000-win-r2-e81a9305",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
+      "reason": "Pinned to p1-gpu-1, which is busy with v0830b-units-e81a9305-p1-gpu-1; other machines will not take it"
     }
   ],
   "groups": [],
