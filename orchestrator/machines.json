@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T05:08:01.765Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-25T05:18:59.161Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-units-i5-r2-308f2641",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 29,
-      "lastSeen": "2026-12-25T05:07:45.181Z"
+      "lastSeen": "2026-12-25T05:18:57.623Z"
     },
     {
       "id": "kickr",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 104,
-      "lastSeen": "2026-12-25T05:07:58.730Z"
+      "diskFreeGb": 103.7,
+      "lastSeen": "2026-12-25T05:18:54.951Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1467-timing-ef50ce1e-chrome-p1-gpu-1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 60.9,
-      "lastSeen": "2026-12-25T05:07:58.139Z"
+      "diskFreeGb": 51.2,
+      "lastSeen": "2026-12-25T05:18:54.621Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 367.3,
-      "lastSeen": "2026-12-25T05:08:01.501Z"
+      "lastSeen": "2026-12-25T05:18:56.603Z"
     },
     {
       "id": "win-dev",
@@ -133,10 +133,20 @@
         "nvidia"
       ],
       "diskFreeGb": 64,
-      "lastSeen": "2026-12-25T05:07:48.428Z"
+      "lastSeen": "2026-12-25T05:18:50.057Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-units-i5-r2-308f2641",
+      "project": "tinytour",
+      "machine": "i5-hub"
+    },
+    {
+      "id": "b1467-timing-ef50ce1e-chrome-p1-gpu-1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "b1489-gpu-proof-72ed3df1-kickr",
       "project": "tinytour",
@@ -148,7 +158,14 @@
       "machine": "p1-gpu-2"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "b1492-shaders-169c1581-kickr",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with b1489-gpu-proof-72ed3df1-kickr; other machines will not take it"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "eb5a69f95a83ebf2ab78ee13b37cca59ec45bd2c",
