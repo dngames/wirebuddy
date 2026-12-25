@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T01:30:40.263Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
+  "generatedAt": "2026-12-25T01:41:10.739Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 29.4,
-      "lastSeen": "2026-12-25T01:30:37.673Z"
+      "lastSeen": "2026-12-25T01:41:08.739Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 103.5,
-      "lastSeen": "2026-12-25T01:30:36.919Z"
+      "lastSeen": "2026-12-25T01:41:08.898Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,13 +79,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 42,
-      "lastSeen": "2026-12-25T01:30:39.275Z"
+      "diskFreeGb": 41.9,
+      "lastSeen": "2026-12-25T01:41:10.438Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-units-19f65f08",
+      "currentJobId": "b1480-casttable-3d23c20f-p1-gpu-2",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 367.3,
-      "lastSeen": "2026-12-25T01:30:38.391Z"
+      "lastSeen": "2026-12-25T01:41:09.482Z"
     },
     {
       "id": "win-dev",
@@ -132,13 +132,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 65.3,
-      "lastSeen": "2026-12-25T01:30:39.941Z"
+      "diskFreeGb": 65.1,
+      "lastSeen": "2026-12-25T01:40:41.502Z"
     }
   ],
   "running": [
     {
-      "id": "filler-units-19f65f08",
+      "id": "b1480-casttable-3d23c20f-p1-gpu-2",
       "project": "tinytour",
       "machine": "p1-gpu-2"
     },
@@ -159,12 +159,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "b1480-casttable-3d23c20f-p1-gpu-2",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with filler-units-19f65f08; other machines will not take it"
-    },
     {
       "id": "b1439-swap-62181040-p1-gpu-1",
       "project": "tinytour",
