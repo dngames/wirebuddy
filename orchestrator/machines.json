@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T06:01:25.295Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
+  "generatedAt": "2026-12-25T06:12:30.375Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 29,
-      "lastSeen": "2026-12-25T06:01:22.377Z"
+      "lastSeen": "2026-12-25T06:12:28.527Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b1492-shaders-ea03d4b2-kickr",
+      "currentJobId": "b1492-pictures-ea03d4b2-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 104.6,
-      "lastSeen": "2026-12-25T06:01:22.852Z"
+      "diskFreeGb": 109,
+      "lastSeen": "2026-12-25T06:12:26.240Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 49,
-      "lastSeen": "2026-12-25T06:01:24.286Z"
+      "lastSeen": "2026-12-25T06:12:30.289Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 374.9,
-      "lastSeen": "2026-12-25T06:01:07.770Z"
+      "lastSeen": "2026-12-25T06:12:28.009Z"
     },
     {
       "id": "win-dev",
@@ -133,7 +133,7 @@
         "nvidia"
       ],
       "diskFreeGb": 64.1,
-      "lastSeen": "2026-12-25T06:00:56.866Z"
+      "lastSeen": "2026-12-25T06:12:28.899Z"
     }
   ],
   "running": [
@@ -143,7 +143,7 @@
       "machine": "p1-gpu-1"
     },
     {
-      "id": "b1492-shaders-ea03d4b2-kickr",
+      "id": "b1492-pictures-ea03d4b2-kickr",
       "project": "tinytour",
       "machine": "kickr"
     },
@@ -153,14 +153,7 @@
       "machine": "i5-hub"
     }
   ],
-  "waiting": [
-    {
-      "id": "b1492-pictures-ea03d4b2-kickr",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with b1492-shaders-ea03d4b2-kickr; other machines will not take it"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "eb5a69f95a83ebf2ab78ee13b37cca59ec45bd2c",
