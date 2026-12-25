@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T02:35:04.444Z",
+  "generatedAt": "2026-12-25T02:45:08.498Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-units-i5-r2-19f65f08",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 29,
-      "lastSeen": "2026-12-25T02:34:46.026Z"
+      "lastSeen": "2026-12-25T02:44:33.083Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b1467-near-659a02cb-kickr",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 101,
-      "lastSeen": "2026-12-25T02:35:03.065Z"
+      "diskFreeGb": 112.8,
+      "lastSeen": "2026-12-25T02:44:52.315Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vale-mountain-r3-19f65f08",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 49.6,
-      "lastSeen": "2026-12-25T02:35:01.331Z"
+      "diskFreeGb": 49.3,
+      "lastSeen": "2026-12-25T02:45:08.331Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 367.3,
-      "lastSeen": "2026-12-25T02:35:00.075Z"
+      "lastSeen": "2026-12-25T02:45:05.179Z"
     },
     {
       "id": "win-dev",
@@ -132,15 +132,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 65.1,
-      "lastSeen": "2026-12-25T02:34:50.194Z"
+      "diskFreeGb": 65.2,
+      "lastSeen": "2026-12-25T02:44:52.386Z"
     }
   ],
   "running": [
     {
-      "id": "b1467-near-659a02cb-kickr",
+      "id": "filler-routes-vale-mountain-r3-19f65f08",
       "project": "tinytour",
-      "machine": "kickr"
+      "machine": "p1-gpu-1"
     },
     {
       "id": "b1480-casttable-3d23c20f-p1-gpu-2",
