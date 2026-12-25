@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T02:02:29.812Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
+  "generatedAt": "2026-12-25T02:13:19.275Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 29.4,
-      "lastSeen": "2026-12-25T02:02:25.620Z"
+      "lastSeen": "2026-12-25T02:13:16.524Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v0820-integration-19f65f08-kickr",
+      "currentJobId": "b1467-near-659a02cb-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 105.4,
-      "lastSeen": "2026-12-25T02:02:28.724Z"
+      "diskFreeGb": 102.9,
+      "lastSeen": "2026-12-25T02:13:16.063Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1439-swap-62181040-p1-gpu-1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 41.2,
-      "lastSeen": "2026-12-25T02:02:02.465Z"
+      "diskFreeGb": 49.6,
+      "lastSeen": "2026-12-25T02:13:06.714Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 367.3,
-      "lastSeen": "2026-12-25T02:02:29.730Z"
+      "lastSeen": "2026-12-25T02:13:14.896Z"
     },
     {
       "id": "win-dev",
@@ -133,10 +133,15 @@
         "nvidia"
       ],
       "diskFreeGb": 65.1,
-      "lastSeen": "2026-12-25T02:02:15.112Z"
+      "lastSeen": "2026-12-25T02:13:16.735Z"
     }
   ],
   "running": [
+    {
+      "id": "b1467-near-659a02cb-kickr",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
     {
       "id": "b1480-casttable-3d23c20f-p1-gpu-2",
       "project": "tinytour",
@@ -146,21 +151,9 @@
       "id": "v0820-bench-19f65f08-i5-hub",
       "project": "tinytour",
       "machine": "i5-hub"
-    },
-    {
-      "id": "v0820-integration-19f65f08-kickr",
-      "project": "tinytour",
-      "machine": "kickr"
     }
   ],
-  "waiting": [
-    {
-      "id": "b1467-near-659a02cb-kickr",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with v0820-integration-19f65f08-kickr; other machines will not take it"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "eb5a69f95a83ebf2ab78ee13b37cca59ec45bd2c",
