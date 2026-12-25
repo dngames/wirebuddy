@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T09:13:32.202Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
+  "generatedAt": "2026-12-25T09:24:20.716Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 29,
-      "lastSeen": "2026-12-25T09:13:28.838Z"
+      "lastSeen": "2026-12-25T09:24:19.777Z"
     },
     {
       "id": "kickr",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 105.4,
-      "lastSeen": "2026-12-25T09:13:31.212Z"
+      "diskFreeGb": 104.5,
+      "lastSeen": "2026-12-25T09:24:17.594Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "v0830b-integration-e81a9305-p1-gpu-1",
+      "currentJobId": "filler-photos-p1000-win-r2-e81a9305",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 63.6,
-      "lastSeen": "2026-12-25T09:13:30.977Z"
+      "diskFreeGb": 66.1,
+      "lastSeen": "2026-12-25T09:24:17.288Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 374.9,
-      "lastSeen": "2026-12-25T09:13:03.385Z"
+      "lastSeen": "2026-12-25T09:23:53.549Z"
     },
     {
       "id": "win-dev",
@@ -132,16 +132,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 63.5,
-      "lastSeen": "2026-12-25T09:13:19.765Z"
+      "diskFreeGb": 63.6,
+      "lastSeen": "2026-12-25T09:23:51.709Z"
     }
   ],
   "running": [
-    {
-      "id": "v0830b-integration-e81a9305-p1-gpu-1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
     {
       "id": "v0830b-rest-e81a9305-kickr",
       "project": "tinytour",
@@ -151,16 +146,14 @@
       "id": "v0830b-bench-e81a9305-i5-hub",
       "project": "tinytour",
       "machine": "i5-hub"
-    }
-  ],
-  "waiting": [
+    },
     {
       "id": "filler-photos-p1000-win-r2-e81a9305",
       "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with v0830b-integration-e81a9305-p1-gpu-1; other machines will not take it"
+      "machine": "p1-gpu-1"
     }
   ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "eb5a69f95a83ebf2ab78ee13b37cca59ec45bd2c",
