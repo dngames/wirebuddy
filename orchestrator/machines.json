@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:17:17.722Z",
+  "generatedAt": "2026-12-25T03:27:57.190Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 0 queued",
   "machines": [
     {
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 29,
-      "lastSeen": "2026-12-25T03:16:49.818Z"
+      "lastSeen": "2026-12-25T03:27:52.248Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "vw-fft-flags-19f65f08-kickr-r2",
+      "currentJobId": "vw-fft-flags-19f65f08-kickr-r3",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 105.3,
-      "lastSeen": "2026-12-25T03:17:17.188Z"
+      "diskFreeGb": 104.4,
+      "lastSeen": "2026-12-25T03:27:56.886Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 49.6,
-      "lastSeen": "2026-12-25T03:17:09.335Z"
+      "lastSeen": "2026-12-25T03:27:42.155Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 367.3,
-      "lastSeen": "2026-12-25T03:17:15.470Z"
+      "lastSeen": "2026-12-25T03:27:55.574Z"
     },
     {
       "id": "win-dev",
@@ -133,12 +133,12 @@
         "nvidia"
       ],
       "diskFreeGb": 65.1,
-      "lastSeen": "2026-12-25T03:16:58.874Z"
+      "lastSeen": "2026-12-25T03:27:31.496Z"
     }
   ],
   "running": [
     {
-      "id": "vw-fft-flags-19f65f08-kickr-r2",
+      "id": "vw-fft-flags-19f65f08-kickr-r3",
       "project": "tinytour",
       "machine": "kickr"
     },
