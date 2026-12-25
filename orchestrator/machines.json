@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-25T09:24:20.716Z",
+  "generatedAt": "2026-12-25T09:31:59.788Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
-      "mode": "full",
+      "mode": "paused",
       "currentJobId": "v0830b-bench-e81a9305-i5-hub",
       "activeHeavy": 1,
       "activeLight": 0,
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 29,
-      "lastSeen": "2026-12-25T09:24:19.777Z"
+      "lastSeen": "2026-12-25T09:31:30.431Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v0830b-rest-e81a9305-kickr",
+      "currentJobId": "v0830c-rest-e81a9305-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 104.5,
-      "lastSeen": "2026-12-25T09:24:17.594Z"
+      "diskFreeGb": 107.4,
+      "lastSeen": "2026-12-25T09:31:55.385Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-photos-p1000-win-r2-e81a9305",
+      "currentJobId": "watch-switch-083-p1-gpu-1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 66.1,
-      "lastSeen": "2026-12-25T09:24:17.288Z"
+      "diskFreeGb": 62.8,
+      "lastSeen": "2026-12-25T09:31:55.953Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-pops-rtx500-r2-e81a9305",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 374.9,
-      "lastSeen": "2026-12-25T09:23:53.549Z"
+      "diskFreeGb": 366.4,
+      "lastSeen": "2026-12-25T09:31:59.558Z"
     },
     {
       "id": "win-dev",
@@ -132,25 +132,25 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 63.6,
-      "lastSeen": "2026-12-25T09:23:51.709Z"
+      "diskFreeGb": 63.5,
+      "lastSeen": "2026-12-25T09:31:53.122Z"
     }
   ],
   "running": [
     {
-      "id": "v0830b-rest-e81a9305-kickr",
+      "id": "filler-pops-rtx500-r2-e81a9305",
       "project": "tinytour",
-      "machine": "kickr"
+      "machine": "p1-gpu-2"
     },
     {
-      "id": "v0830b-bench-e81a9305-i5-hub",
-      "project": "tinytour",
-      "machine": "i5-hub"
-    },
-    {
-      "id": "filler-photos-p1000-win-r2-e81a9305",
+      "id": "watch-switch-083-p1-gpu-1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
+    },
+    {
+      "id": "v0830c-rest-e81a9305-kickr",
+      "project": "tinytour",
+      "machine": "kickr"
     }
   ],
   "waiting": [],
