@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T06:22:35.598Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
+  "generatedAt": "2026-12-25T06:32:37.546Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "filler-units-i5-r2-308f2641",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 29,
-      "lastSeen": "2026-12-25T06:22:34.454Z"
+      "lastSeen": "2026-12-25T06:32:23.229Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 100.8,
-      "lastSeen": "2026-12-25T06:22:32.202Z"
+      "lastSeen": "2026-12-25T06:32:33.106Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-p1000-win-r2-308f2641",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 57.4,
-      "lastSeen": "2026-12-25T06:22:17.486Z"
+      "diskFreeGb": 49,
+      "lastSeen": "2026-12-25T06:32:09.174Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-pops-rtx500-r2-308f2641",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 366.5,
-      "lastSeen": "2026-12-25T06:22:34.524Z"
+      "diskFreeGb": 374.9,
+      "lastSeen": "2026-12-25T06:32:22.574Z"
     },
     {
       "id": "win-dev",
@@ -132,25 +132,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 64.1,
-      "lastSeen": "2026-12-25T06:22:30.214Z"
+      "diskFreeGb": 64,
+      "lastSeen": "2026-12-25T06:32:32.126Z"
     }
   ],
   "running": [
     {
-      "id": "filler-pops-rtx500-r2-308f2641",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
-    {
       "id": "b1492-pictures-ea03d4b2-kickr",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "filler-units-i5-r2-308f2641",
-      "project": "tinytour",
-      "machine": "i5-hub"
     }
   ],
   "waiting": [
