@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T07:15:04.797Z",
+  "generatedAt": "2026-12-25T07:25:40.685Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-units-i5-r2-b0a2efd2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 29,
-      "lastSeen": "2026-12-25T07:14:56.556Z"
+      "lastSeen": "2026-12-25T07:25:39.786Z"
     },
     {
       "id": "kickr",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 107.3,
-      "lastSeen": "2026-12-25T07:15:00.694Z"
+      "diskFreeGb": 107.4,
+      "lastSeen": "2026-12-25T07:25:36.851Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-photos-p1000-win-r2-5ad8e633",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 49,
-      "lastSeen": "2026-12-25T07:15:01.383Z"
+      "diskFreeGb": 57.4,
+      "lastSeen": "2026-12-25T07:25:28.355Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 367.2,
-      "lastSeen": "2026-12-25T07:15:04.696Z"
+      "lastSeen": "2026-12-25T07:25:39.716Z"
     },
     {
       "id": "win-dev",
@@ -132,15 +132,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 62.2,
-      "lastSeen": "2026-12-25T07:14:56.577Z"
+      "diskFreeGb": 63.8,
+      "lastSeen": "2026-12-25T07:25:29.325Z"
     }
   ],
   "running": [
     {
-      "id": "filler-photos-p1000-win-r2-5ad8e633",
+      "id": "filler-units-i5-r2-b0a2efd2",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
+      "machine": "i5-hub"
     },
     {
       "id": "units-083-e964a4a6",
