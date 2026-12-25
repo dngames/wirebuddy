@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:10:27.105Z",
+  "generatedAt": "2026-12-25T21:20:48.981Z",
   "summary": "1/5 online (win-dev), 1 running, 7 queued",
   "machines": [
     {
@@ -132,8 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 53.3,
-      "lastSeen": "2026-12-25T21:10:24.219Z"
+      "diskFreeGb": 50.9,
+      "lastSeen": "2026-12-25T21:20:44.993Z"
     }
   ],
   "running": [
