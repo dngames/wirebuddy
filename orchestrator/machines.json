@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T23:14:52.221Z",
-  "summary": "1/5 online (win-dev), 1 running, 4 queued",
+  "generatedAt": "2026-12-25T23:25:30.984Z",
+  "summary": "1/5 online (win-dev), 1 running, 5 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -108,8 +108,8 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0830-generated-serial-9960b5d9-win-dev",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,8 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 55.2,
-      "lastSeen": "2026-12-25T23:14:49.544Z"
+      "diskFreeGb": 47.4,
+      "lastSeen": "2026-12-25T23:25:26.288Z"
     }
   ],
   "running": [
@@ -145,16 +145,22 @@
   ],
   "waiting": [
     {
+      "id": "v0830-rider-lod-diagnosis-9960b5d9-win-dev",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Pinned to win-dev, which is busy with v0830-generated-serial-9960b5d9-win-dev; other machines will not take it"
+    },
+    {
       "id": "v0830-bench-9960b5d9-win-dev",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "waiting for a free slot"
+      "reason": "Pinned to win-dev, which is busy with v0830-generated-serial-9960b5d9-win-dev; other machines will not take it"
     },
     {
       "id": "filler-units-9960b5d9",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "waiting for a free slot"
+      "reason": "Pinned to win-dev, which is busy with v0830-generated-serial-9960b5d9-win-dev; other machines will not take it"
     },
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
