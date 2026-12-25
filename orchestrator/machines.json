@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:53:09.890Z",
+  "generatedAt": "2026-12-25T07:04:10.089Z",
   "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
   "machines": [
     {
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 29,
-      "lastSeen": "2026-12-25T06:53:06.945Z"
+      "lastSeen": "2026-12-25T07:04:08.265Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "live-v0.82.0-kickr",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 115.4,
-      "lastSeen": "2026-12-25T06:52:47.274Z"
+      "diskFreeGb": 108.2,
+      "lastSeen": "2026-12-25T07:04:09.733Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,12 +80,12 @@
         "nvidia"
       ],
       "diskFreeGb": 57.4,
-      "lastSeen": "2026-12-25T06:52:54.751Z"
+      "lastSeen": "2026-12-25T07:03:58.563Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-far-near-scripted-b693a07f",
+      "currentJobId": "units-083-e964a4a6",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -102,15 +102,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 371.6,
-      "lastSeen": "2026-12-25T06:53:06.888Z"
+      "diskFreeGb": 367.2,
+      "lastSeen": "2026-12-25T07:04:09.614Z"
     },
     {
       "id": "win-dev",
       "mode": "light",
-      "currentJobId": "REL-20261225065014-02e4",
+      "currentJobId": null,
       "activeHeavy": 0,
-      "activeLight": 1,
+      "activeLight": 0,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -132,20 +132,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 64.1,
-      "lastSeen": "2026-12-25T06:53:05.441Z"
+      "diskFreeGb": 64,
+      "lastSeen": "2026-12-25T07:03:53.552Z"
     }
   ],
   "running": [
     {
-      "id": "filler-far-near-scripted-b693a07f",
+      "id": "units-083-e964a4a6",
       "project": "tinytour",
       "machine": "p1-gpu-2"
     },
     {
-      "id": "REL-20261225065014-02e4",
+      "id": "live-v0.82.0-kickr",
       "project": "tinytour",
-      "machine": "win-dev"
+      "machine": "kickr"
     },
     {
       "id": "filler-units-i5-r2-50e87a1c",
