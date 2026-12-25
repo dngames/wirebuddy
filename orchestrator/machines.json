@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T05:51:10.166Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 0 queued",
+  "generatedAt": "2026-12-25T06:01:25.295Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 29,
-      "lastSeen": "2026-12-25T05:51:06.367Z"
+      "lastSeen": "2026-12-25T06:01:22.377Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1492-shaders-ea03d4b2-kickr",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 114.6,
-      "lastSeen": "2026-12-25T05:50:51.350Z"
+      "diskFreeGb": 104.6,
+      "lastSeen": "2026-12-25T06:01:22.852Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1467-breakdown-19f65f08-p1-gpu-1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 58,
-      "lastSeen": "2026-12-25T05:51:07.831Z"
+      "diskFreeGb": 49,
+      "lastSeen": "2026-12-25T06:01:24.286Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 374.9,
-      "lastSeen": "2026-12-25T05:50:41.063Z"
+      "lastSeen": "2026-12-25T06:01:07.770Z"
     },
     {
       "id": "win-dev",
@@ -133,17 +133,34 @@
         "nvidia"
       ],
       "diskFreeGb": 64.1,
-      "lastSeen": "2026-12-25T05:50:55.036Z"
+      "lastSeen": "2026-12-25T06:00:56.866Z"
     }
   ],
   "running": [
+    {
+      "id": "b1467-breakdown-19f65f08-p1-gpu-1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "b1492-shaders-ea03d4b2-kickr",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
     {
       "id": "filler-units-i5-r2-308f2641",
       "project": "tinytour",
       "machine": "i5-hub"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "b1492-pictures-ea03d4b2-kickr",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with b1492-shaders-ea03d4b2-kickr; other machines will not take it"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "eb5a69f95a83ebf2ab78ee13b37cca59ec45bd2c",
