@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T09:03:21.762Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 2 queued",
+  "generatedAt": "2026-12-25T09:13:32.202Z",
+  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 29,
-      "lastSeen": "2026-12-25T09:03:17.973Z"
+      "lastSeen": "2026-12-25T09:13:28.838Z"
     },
     {
       "id": "kickr",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 105.6,
-      "lastSeen": "2026-12-25T09:03:19.948Z"
+      "diskFreeGb": 105.4,
+      "lastSeen": "2026-12-25T09:13:31.212Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "v0830b-units-e81a9305-p1-gpu-1",
+      "currentJobId": "v0830b-integration-e81a9305-p1-gpu-1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 63.5,
-      "lastSeen": "2026-12-25T09:03:18.086Z"
+      "diskFreeGb": 63.6,
+      "lastSeen": "2026-12-25T09:13:30.977Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-routes-vale-coast-r2-e81a9305",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 367.4,
-      "lastSeen": "2026-12-25T09:03:18.133Z"
+      "diskFreeGb": 374.9,
+      "lastSeen": "2026-12-25T09:13:03.385Z"
     },
     {
       "id": "win-dev",
@@ -132,18 +132,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 63.6,
-      "lastSeen": "2026-12-25T09:03:18.286Z"
+      "diskFreeGb": 63.5,
+      "lastSeen": "2026-12-25T09:13:19.765Z"
     }
   ],
   "running": [
     {
-      "id": "filler-routes-vale-coast-r2-e81a9305",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
-    {
-      "id": "v0830b-units-e81a9305-p1-gpu-1",
+      "id": "v0830b-integration-e81a9305-p1-gpu-1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     },
@@ -160,16 +155,10 @@
   ],
   "waiting": [
     {
-      "id": "v0830b-integration-e81a9305-p1-gpu-1",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with v0830b-units-e81a9305-p1-gpu-1; other machines will not take it"
-    },
-    {
       "id": "filler-photos-p1000-win-r2-e81a9305",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with v0830b-units-e81a9305-p1-gpu-1; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with v0830b-integration-e81a9305-p1-gpu-1; other machines will not take it"
     }
   ],
   "groups": [],
