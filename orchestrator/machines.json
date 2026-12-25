@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:20:48.981Z",
+  "generatedAt": "2026-12-25T21:30:44.345Z",
   "summary": "1/5 online (win-dev), 1 running, 7 queued",
   "machines": [
     {
@@ -132,8 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 50.9,
-      "lastSeen": "2026-12-25T21:20:44.993Z"
+      "diskFreeGb": 50.6,
+      "lastSeen": "2026-12-25T21:30:41.099Z"
     }
   ],
   "running": [
@@ -189,7 +189,7 @@
   ],
   "groups": [],
   "hub": {
-    "commit": "eb5a69f95a83ebf2ab78ee13b37cca59ec45bd2c",
+    "commit": "52b09bb818b768881aed1c22501e87c7c8973d9c",
     "lastGood": "eb5a69f95a83ebf2ab78ee13b37cca59ec45bd2c",
     "lastUpdate": {
       "from": "69275d2db83952b5f905ffe370e27e4ac4068e91",
