@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T23:38:54.825Z",
-  "summary": "1/5 online (win-dev), 1 running, 5 queued",
+  "generatedAt": "2026-12-25T23:49:05.063Z",
+  "summary": "1/5 online (win-dev), 1 running, 6 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -108,7 +108,7 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "v0830-generated-serial-9960b5d9-win-dev",
+      "currentJobId": "v0830-rider-lod-diagnosis-9960b5d9-win-dev",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -132,35 +132,41 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 47.1,
-      "lastSeen": "2026-12-25T23:38:52.366Z"
+      "diskFreeGb": 48.9,
+      "lastSeen": "2026-12-25T23:49:01.069Z"
     }
   ],
   "running": [
     {
-      "id": "v0830-generated-serial-9960b5d9-win-dev",
+      "id": "v0830-rider-lod-diagnosis-9960b5d9-win-dev",
       "project": "tinytour",
       "machine": "win-dev"
     }
   ],
   "waiting": [
     {
-      "id": "v0830-rider-lod-diagnosis-9960b5d9-win-dev",
+      "id": "b1259-bridge-94be873f-win-dev",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with v0830-generated-serial-9960b5d9-win-dev; other machines will not take it"
+      "reason": "Pinned to win-dev, which is busy with v0830-rider-lod-diagnosis-9960b5d9-win-dev; other machines will not take it"
+    },
+    {
+      "id": "b1500-outage-1f3d3835-win-dev",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Pinned to win-dev, which is busy with v0830-rider-lod-diagnosis-9960b5d9-win-dev; other machines will not take it"
     },
     {
       "id": "v0830-bench-9960b5d9-win-dev",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with v0830-generated-serial-9960b5d9-win-dev; other machines will not take it"
+      "reason": "Pinned to win-dev, which is busy with v0830-rider-lod-diagnosis-9960b5d9-win-dev; other machines will not take it"
     },
     {
       "id": "filler-units-9960b5d9",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with v0830-generated-serial-9960b5d9-win-dev; other machines will not take it"
+      "reason": "Pinned to win-dev, which is busy with v0830-rider-lod-diagnosis-9960b5d9-win-dev; other machines will not take it"
     },
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
