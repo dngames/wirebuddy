@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T09:31:59.788Z",
-  "summary": "5/5 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 0 queued",
+  "generatedAt": "2026-12-25T09:36:21.276Z",
+  "summary": "4/5 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
-      "mode": "paused",
-      "currentJobId": "v0830b-bench-e81a9305-i5-hub",
-      "activeHeavy": 1,
+      "mode": "offline",
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 29,
-      "lastSeen": "2026-12-25T09:31:30.431Z"
+      "lastSeen": "2026-12-25T09:32:11.299Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 107.4,
-      "lastSeen": "2026-12-25T09:31:55.385Z"
+      "lastSeen": "2026-12-25T09:36:20.761Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 62.8,
-      "lastSeen": "2026-12-25T09:31:55.953Z"
+      "lastSeen": "2026-12-25T09:36:17.455Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-pops-rtx500-r2-e81a9305",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 366.4,
-      "lastSeen": "2026-12-25T09:31:59.558Z"
+      "diskFreeGb": 374.9,
+      "lastSeen": "2026-12-25T09:36:17.775Z"
     },
     {
       "id": "win-dev",
@@ -132,16 +132,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 63.5,
-      "lastSeen": "2026-12-25T09:31:53.122Z"
+      "diskFreeGb": 63.6,
+      "lastSeen": "2026-12-25T09:35:53.697Z"
     }
   ],
   "running": [
-    {
-      "id": "filler-pops-rtx500-r2-e81a9305",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
     {
       "id": "watch-switch-083-p1-gpu-1",
       "project": "tinytour",
@@ -153,7 +148,14 @@
       "machine": "kickr"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "v0830c-bench-e81a9305-p1-gpu-1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with watch-switch-083-p1-gpu-1; other machines will not take it"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "eb5a69f95a83ebf2ab78ee13b37cca59ec45bd2c",
