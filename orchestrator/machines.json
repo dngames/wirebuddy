@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T21:03:19.508Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 3 running, 1 queued",
+  "generatedAt": "2026-12-26T21:13:57.120Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,7 +32,7 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "tt-b1513-title-family-e8771-kickr-e162-r1",
+      "currentJobId": "filler-units-e8771c2e",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 117.3,
-      "lastSeen": "2026-12-26T21:02:49.694Z"
+      "diskFreeGb": 117.7,
+      "lastSeen": "2026-12-26T21:12:28.148Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 49.7,
-      "lastSeen": "2026-12-26T21:03:05.520Z"
+      "lastSeen": "2026-12-26T21:12:48.085Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,7 +108,7 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "v0840-fingerprint-e8771c2e-win-dev",
+      "currentJobId": "v0840-rest-e8771c2e-win-dev",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -132,25 +132,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 29,
-      "lastSeen": "2026-12-26T21:03:16.902Z"
+      "diskFreeGb": 23.8,
+      "lastSeen": "2026-12-26T21:13:55.069Z"
     }
   ],
   "running": [
     {
-      "id": "v0840-fingerprint-e8771c2e-win-dev",
-      "project": "tinytour",
-      "machine": "win-dev"
-    },
-    {
-      "id": "tt-b1513-title-family-e8771-kickr-e162-r1",
+      "id": "filler-units-e8771c2e",
       "project": "tinytour",
       "machine": "kickr"
     },
     {
-      "id": "v0840-bench-3b07a70c-p1-gpu-1",
+      "id": "v0840-rest-e8771c2e-win-dev",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
+      "machine": "win-dev"
     }
   ],
   "waiting": [
