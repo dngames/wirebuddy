@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T23:05:25.081Z",
+  "generatedAt": "2026-12-26T23:16:49.189Z",
   "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 1 queued",
   "machines": [
     {
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v0840-integration-e8771c2e-kickr",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 121.6,
-      "lastSeen": "2026-12-26T23:04:44.408Z"
+      "diskFreeGb": 129.2,
+      "lastSeen": "2026-12-26T23:16:17.031Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 57.3,
-      "lastSeen": "2026-12-26T23:05:05.593Z"
+      "lastSeen": "2026-12-26T23:16:46.045Z"
     },
     {
       "id": "p1-gpu-2",
@@ -132,16 +132,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 6.1,
+      "diskFreeGb": 3.8,
       "lowDisk": true,
-      "lastSeen": "2026-12-26T23:05:23.234Z"
+      "lastSeen": "2026-12-26T23:16:44.304Z"
     }
   ],
   "running": [
     {
-      "id": "v0840-integration-e8771c2e-kickr",
+      "id": "b1428-medium-paint-parts-e8771-p1-r1",
       "project": "tinytour",
-      "machine": "kickr"
+      "machine": "p1-gpu-1"
     },
     {
       "id": "v0840-units-e8771c2e-win-dev",
