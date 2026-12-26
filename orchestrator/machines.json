@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T13:30:59.446Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-26T13:41:42.416Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 1 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "vw-daylight-coast-native-2f4ca098",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 117.6,
-      "lastSeen": "2026-12-26T13:30:11.240Z"
+      "diskFreeGb": 124.9,
+      "lastSeen": "2026-12-26T13:40:02.499Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 58.6,
-      "lastSeen": "2026-12-26T13:30:35.993Z"
+      "lastSeen": "2026-12-26T13:41:40.691Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1413-cast-322bdf34-cup-port-climb-win-dev-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,23 +132,24 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 57.3,
-      "lastSeen": "2026-12-26T13:30:32.508Z"
+      "diskFreeGb": 50.2,
+      "lastSeen": "2026-12-26T13:41:38.858Z"
     }
   ],
   "running": [
     {
-      "id": "vw-daylight-coast-native-2f4ca098",
+      "id": "b1413-cast-322bdf34-cup-port-climb-win-dev-r1",
       "project": "tinytour",
-      "machine": "kickr"
-    },
-    {
-      "id": "b1413-cast-322bdf34-valley-loop-p1-gpu-1-r1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
+      "machine": "win-dev"
     }
   ],
   "waiting": [
+    {
+      "id": "b1413-cast-322bdf34-valley-loop-p1-gpu-1-r1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "waiting for a free slot"
+    },
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
       "project": "tinytour",
