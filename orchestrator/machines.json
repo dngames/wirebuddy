@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T07:48:04.254Z",
-  "summary": "2/5 online (p1-gpu-1, win-dev), 1 running, 5 queued",
+  "generatedAt": "2026-12-26T07:56:51.431Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -31,7 +31,7 @@
     },
     {
       "id": "kickr",
-      "mode": "offline",
+      "mode": "full",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 114.7,
-      "lastSeen": "2026-12-25T10:26:17.742Z"
+      "diskFreeGb": 114.9,
+      "lastSeen": "2026-12-26T07:56:36.230Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0830-bench-3d822720-p1-gpu-1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 68.3,
-      "lastSeen": "2026-12-26T07:47:28.812Z"
+      "diskFreeGb": 60,
+      "lastSeen": "2026-12-26T07:55:28.016Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,7 +108,7 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "filler-units-3d822720",
+      "currentJobId": "v0830-rest-3d822720-win-dev",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -132,13 +132,18 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 51.4,
-      "lastSeen": "2026-12-26T07:48:02.766Z"
+      "diskFreeGb": 51.5,
+      "lastSeen": "2026-12-26T07:56:49.478Z"
     }
   ],
   "running": [
     {
-      "id": "filler-units-3d822720",
+      "id": "v0830-bench-3d822720-p1-gpu-1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "v0830-rest-3d822720-win-dev",
       "project": "tinytour",
       "machine": "win-dev"
     }
@@ -148,25 +153,19 @@
       "id": "v0830-units-3d822720-win-dev",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with filler-units-3d822720; other machines will not take it"
-    },
-    {
-      "id": "v0830-rest-3d822720-win-dev",
-      "project": "tinytour",
-      "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with filler-units-3d822720; other machines will not take it"
+      "reason": "Pinned to win-dev, which is busy with v0830-rest-3d822720-win-dev; other machines will not take it"
     },
     {
       "id": "v0830-integration-3d822720-win-dev",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with filler-units-3d822720; other machines will not take it"
+      "reason": "Pinned to win-dev, which is busy with v0830-rest-3d822720-win-dev; other machines will not take it"
     },
     {
       "id": "v0830-generated-serial-3d822720-win-dev",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with filler-units-3d822720; other machines will not take it"
+      "reason": "Pinned to win-dev, which is busy with v0830-rest-3d822720-win-dev; other machines will not take it"
     },
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
