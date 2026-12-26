@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T09:16:55.080Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 3 running, 3 queued",
+  "generatedAt": "2026-12-26T09:27:04.813Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,7 +32,7 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "filler-units-8f7c5bc9",
+      "currentJobId": "v0830-generated-serial-8f7c5bc9-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 120.5,
-      "lastSeen": "2026-12-26T09:14:58.225Z"
+      "diskFreeGb": 128.2,
+      "lastSeen": "2026-12-26T09:26:44.613Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 58.8,
-      "lastSeen": "2026-12-26T09:16:23.351Z"
+      "lastSeen": "2026-12-26T09:26:50.371Z"
     },
     {
       "id": "p1-gpu-2",
@@ -133,10 +133,15 @@
         "nvidia"
       ],
       "diskFreeGb": 51.2,
-      "lastSeen": "2026-12-26T09:16:50.830Z"
+      "lastSeen": "2026-12-26T09:27:01.869Z"
     }
   ],
   "running": [
+    {
+      "id": "v0830-generated-serial-8f7c5bc9-kickr",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
     {
       "id": "v0830-bench-8f7c5bc9-p1-gpu-1",
       "project": "tinytour",
@@ -146,22 +151,11 @@
       "id": "v0830-units-8f7c5bc9-win-dev",
       "project": "tinytour",
       "machine": "win-dev"
-    },
-    {
-      "id": "filler-units-8f7c5bc9",
-      "project": "tinytour",
-      "machine": "kickr"
     }
   ],
   "waiting": [
     {
       "id": "v0830-integration-8f7c5bc9-win-dev-r2",
-      "project": "tinytour",
-      "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with v0830-units-8f7c5bc9-win-dev; other machines will not take it"
-    },
-    {
-      "id": "v0830-generated-serial-8f7c5bc9-win-dev",
       "project": "tinytour",
       "target": "win-dev",
       "reason": "Pinned to win-dev, which is busy with v0830-units-8f7c5bc9-win-dev; other machines will not take it"
