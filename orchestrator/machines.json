@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:16:41.476Z",
+  "generatedAt": "2026-12-26T17:27:16.485Z",
   "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 1 queued",
   "machines": [
     {
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 124.9,
-      "lastSeen": "2026-12-26T17:16:19.601Z"
+      "lastSeen": "2026-12-26T17:25:10.468Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt-title-eae1-first-p1-gpu-1-e162-r4",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 57.7,
-      "lastSeen": "2026-12-26T17:15:46.767Z"
+      "diskFreeGb": 49.3,
+      "lastSeen": "2026-12-26T17:26:24.587Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,7 +108,7 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "b1239-mailbox-df3dedca-scoped-win-dev-guarded",
+      "currentJobId": "tt-title-259d-preview-win-dev-e162-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -132,15 +132,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 30.9,
-      "lastSeen": "2026-12-26T17:16:38.016Z"
+      "diskFreeGb": 29.6,
+      "lastSeen": "2026-12-26T17:27:09.768Z"
     }
   ],
   "running": [
     {
-      "id": "b1239-mailbox-df3dedca-scoped-win-dev-guarded",
+      "id": "tt-title-eae1-first-p1-gpu-1-e162-r4",
       "project": "tinytour",
-      "machine": "win-dev"
+      "machine": "p1-gpu-1"
     },
     {
       "id": "tt084-solo-matched-base-a8f1e8d7-kickr-script",
