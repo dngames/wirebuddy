@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T02:22:31.232Z",
-  "summary": "1/5 online (win-dev), 0 running, 2 queued",
+  "generatedAt": "2026-12-26T02:33:25.293Z",
+  "summary": "1/5 online (win-dev), 0 running, 7 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -108,7 +108,7 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "b1270-rowing-8836df88-win-dev",
+      "currentJobId": "v0830-rest-8f739176-win-dev",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -132,12 +132,42 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 43.6,
-      "lastSeen": "2026-12-26T02:21:59.915Z"
+      "diskFreeGb": 42,
+      "lastSeen": "2026-12-26T02:32:52.829Z"
     }
   ],
   "running": [],
   "waiting": [
+    {
+      "id": "v0830-units-8f739176-win-dev",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Pinned to win-dev, which is busy with v0830-rest-8f739176-win-dev; other machines will not take it"
+    },
+    {
+      "id": "v0830-integration-8f739176-win-dev",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Pinned to win-dev, which is busy with v0830-rest-8f739176-win-dev; other machines will not take it"
+    },
+    {
+      "id": "v0830-generated-serial-8f739176-win-dev",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Pinned to win-dev, which is busy with v0830-rest-8f739176-win-dev; other machines will not take it"
+    },
+    {
+      "id": "v0830-bench-8f739176-win-dev",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Pinned to win-dev, which is busy with v0830-rest-8f739176-win-dev; other machines will not take it"
+    },
+    {
+      "id": "filler-units-8f739176",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Pinned to win-dev, which is busy with v0830-rest-8f739176-win-dev; other machines will not take it"
+    },
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
       "project": "tinytour",
