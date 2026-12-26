@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T07:02:58.036Z",
+  "generatedAt": "2026-12-26T07:13:38.571Z",
   "summary": "1/5 online (win-dev), 1 running, 2 queued",
   "machines": [
     {
@@ -108,7 +108,7 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "v0830-bench-8f739176-win-dev-r2",
+      "currentJobId": "filler-units-3d822720",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -132,13 +132,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 52.1,
-      "lastSeen": "2026-12-26T07:02:57.594Z"
+      "diskFreeGb": 54.3,
+      "lastSeen": "2026-12-26T07:13:35.242Z"
     }
   ],
   "running": [
     {
-      "id": "v0830-bench-8f739176-win-dev-r2",
+      "id": "filler-units-3d822720",
       "project": "tinytour",
       "machine": "win-dev"
     }
