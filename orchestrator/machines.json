@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T22:54:53.529Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 3 running, 1 queued",
+  "generatedAt": "2026-12-26T23:05:25.081Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 121.9,
-      "lastSeen": "2026-12-26T22:54:49.696Z"
+      "diskFreeGb": 121.6,
+      "lastSeen": "2026-12-26T23:04:44.408Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 57.3,
-      "lastSeen": "2026-12-26T22:54:12.286Z"
+      "lastSeen": "2026-12-26T23:05:05.593Z"
     },
     {
       "id": "p1-gpu-2",
@@ -132,17 +132,12 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 6.6,
+      "diskFreeGb": 6.1,
       "lowDisk": true,
-      "lastSeen": "2026-12-26T22:54:52.206Z"
+      "lastSeen": "2026-12-26T23:05:23.234Z"
     }
   ],
   "running": [
-    {
-      "id": "tt084-final-supplemental-e8771-p1-gpu-1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
     {
       "id": "v0840-integration-e8771c2e-kickr",
       "project": "tinytour",
