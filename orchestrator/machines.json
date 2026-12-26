@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:06:05.896Z",
+  "generatedAt": "2026-12-26T17:16:41.476Z",
   "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 1 queued",
   "machines": [
     {
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 124.9,
-      "lastSeen": "2026-12-26T17:04:15.411Z"
+      "lastSeen": "2026-12-26T17:16:19.601Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 57.7,
-      "lastSeen": "2026-12-26T17:05:28.852Z"
+      "lastSeen": "2026-12-26T17:15:46.767Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,7 +108,7 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "filler-routes-vale-sea-r2-8f7c5bc9-b",
+      "currentJobId": "b1239-mailbox-df3dedca-scoped-win-dev-guarded",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -133,12 +133,12 @@
         "nvidia"
       ],
       "diskFreeGb": 30.9,
-      "lastSeen": "2026-12-26T17:06:04.867Z"
+      "lastSeen": "2026-12-26T17:16:38.016Z"
     }
   ],
   "running": [
     {
-      "id": "filler-routes-vale-sea-r2-8f7c5bc9-b",
+      "id": "b1239-mailbox-df3dedca-scoped-win-dev-guarded",
       "project": "tinytour",
       "machine": "win-dev"
     },
