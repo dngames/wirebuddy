@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T00:01:02.203Z",
-  "summary": "1/5 online (win-dev), 1 running, 6 queued",
+  "generatedAt": "2026-12-26T00:12:05.918Z",
+  "summary": "1/5 online (win-dev), 1 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -108,7 +108,7 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "b1500-outage-1f3d3835-win-dev",
+      "currentJobId": "v0830-bench-9960b5d9-win-dev",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -132,13 +132,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 44.3,
-      "lastSeen": "2026-12-26T00:00:58.248Z"
+      "diskFreeGb": 44.9,
+      "lastSeen": "2026-12-26T00:12:02.510Z"
     }
   ],
   "running": [
     {
-      "id": "b1500-outage-1f3d3835-win-dev",
+      "id": "v0830-bench-9960b5d9-win-dev",
       "project": "tinytour",
       "machine": "win-dev"
     }
@@ -148,25 +148,13 @@
       "id": "b1270-rowing-8836df88-win-dev",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with b1500-outage-1f3d3835-win-dev; other machines will not take it"
-    },
-    {
-      "id": "b1259-bridge-94be873f-win-dev",
-      "project": "tinytour",
-      "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with b1500-outage-1f3d3835-win-dev; other machines will not take it"
-    },
-    {
-      "id": "v0830-bench-9960b5d9-win-dev",
-      "project": "tinytour",
-      "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with b1500-outage-1f3d3835-win-dev; other machines will not take it"
+      "reason": "Pinned to win-dev, which is busy with v0830-bench-9960b5d9-win-dev; other machines will not take it"
     },
     {
       "id": "filler-units-9960b5d9",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with b1500-outage-1f3d3835-win-dev; other machines will not take it"
+      "reason": "Pinned to win-dev, which is busy with v0830-bench-9960b5d9-win-dev; other machines will not take it"
     },
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
