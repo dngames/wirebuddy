@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T04:51:11.926Z",
+  "generatedAt": "2026-12-26T05:02:22.901Z",
   "summary": "1/5 online (win-dev), 1 running, 7 queued",
   "machines": [
     {
@@ -108,7 +108,7 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "v0830-integration-8f739176-win-dev-r2",
+      "currentJobId": "v0830-bot-crossplay-8f739176-win-dev",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -132,47 +132,47 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 51.7,
-      "lastSeen": "2026-12-26T04:51:07.564Z"
+      "diskFreeGb": 50.9,
+      "lastSeen": "2026-12-26T05:02:18.158Z"
     }
   ],
   "running": [
     {
-      "id": "v0830-integration-8f739176-win-dev-r2",
+      "id": "v0830-bot-crossplay-8f739176-win-dev",
       "project": "tinytour",
       "machine": "win-dev"
     }
   ],
   "waiting": [
     {
-      "id": "v0830-bot-crossplay-8f739176-win-dev",
+      "id": "b1504-bot-lab-6af47b8a-win-dev",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with v0830-integration-8f739176-win-dev-r2; other machines will not take it"
+      "reason": "Pinned to win-dev, which is busy with v0830-bot-crossplay-8f739176-win-dev; other machines will not take it"
     },
     {
       "id": "v0820-bot-crossplay-comparison-win-dev",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with v0830-integration-8f739176-win-dev-r2; other machines will not take it"
+      "reason": "Pinned to win-dev, which is busy with v0830-bot-crossplay-8f739176-win-dev; other machines will not take it"
     },
     {
       "id": "v0830-generated-serial-8f739176-win-dev-r2",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with v0830-integration-8f739176-win-dev-r2; other machines will not take it"
+      "reason": "Pinned to win-dev, which is busy with v0830-bot-crossplay-8f739176-win-dev; other machines will not take it"
     },
     {
       "id": "v0830-bench-8f739176-win-dev-r2",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with v0830-integration-8f739176-win-dev-r2; other machines will not take it"
+      "reason": "Pinned to win-dev, which is busy with v0830-bot-crossplay-8f739176-win-dev; other machines will not take it"
     },
     {
       "id": "v0830-units-8f739176-win-dev-r2",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with v0830-integration-8f739176-win-dev-r2; other machines will not take it"
+      "reason": "Pinned to win-dev, which is busy with v0830-bot-crossplay-8f739176-win-dev; other machines will not take it"
     },
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
