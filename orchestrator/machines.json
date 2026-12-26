@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T23:37:04.142Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-26T23:47:30.868Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 1 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 129.2,
-      "lastSeen": "2026-12-26T23:35:15.855Z"
+      "lastSeen": "2026-12-26T23:47:22.779Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 57.3,
-      "lastSeen": "2026-12-26T23:36:33.870Z"
+      "lastSeen": "2026-12-26T23:46:36.509Z"
     },
     {
       "id": "p1-gpu-2",
@@ -132,9 +132,9 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 7.6,
+      "diskFreeGb": 0.1,
       "lowDisk": true,
-      "lastSeen": "2026-12-26T23:37:01.672Z"
+      "lastSeen": "2026-12-26T23:46:57.931Z"
     }
   ],
   "running": [
@@ -142,14 +142,15 @@
       "id": "b1428-medium-paint-parts-e8771-p1-r1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
-    },
-    {
-      "id": "v0840-units-e8771c2e-win-dev",
-      "project": "tinytour",
-      "machine": "win-dev"
     }
   ],
   "waiting": [
+    {
+      "id": "v0840-units-e8771c2e-win-dev",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Setup problem: win-dev ran out of disk space for this job. Waiting until it has cleaned old job folders and reports free space, then it runs once more"
+    },
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
       "project": "tinytour",
