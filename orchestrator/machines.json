@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T22:32:16.290Z",
+  "generatedAt": "2026-12-26T22:42:56.381Z",
   "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 3 running, 1 queued",
   "machines": [
     {
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 121.6,
-      "lastSeen": "2026-12-26T22:31:37.432Z"
+      "lastSeen": "2026-12-26T22:41:57.948Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 49.7,
-      "lastSeen": "2026-12-26T22:32:08.063Z"
+      "lastSeen": "2026-12-26T22:42:19.607Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,7 +108,7 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "v0840-rest-e8771c2e-win-dev-r2",
+      "currentJobId": "v0840-units-e8771c2e-win-dev",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -132,20 +132,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 11.4,
-      "lastSeen": "2026-12-26T22:32:13.386Z"
+      "diskFreeGb": 14.2,
+      "lastSeen": "2026-12-26T22:42:56.039Z"
     }
   ],
   "running": [
     {
+      "id": "v0840-units-e8771c2e-win-dev",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
       "id": "v0840-generated-serial-e8771c2e-kickr",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "v0840-rest-e8771c2e-win-dev-r2",
-      "project": "tinytour",
-      "machine": "win-dev"
     },
     {
       "id": "v0840-bench-e8771c2e-p1-gpu-1",
