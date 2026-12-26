@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T15:39:28.016Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-26T15:50:43.465Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 124.9,
-      "lastSeen": "2026-12-26T15:38:48.684Z"
+      "lastSeen": "2026-12-26T15:50:10.043Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 58.6,
-      "lastSeen": "2026-12-26T15:39:15.284Z"
+      "diskFreeGb": 58.4,
+      "lastSeen": "2026-12-26T15:50:33.155Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,7 +108,7 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "tt-title-eae1-preview-win-dev-e162-r1",
+      "currentJobId": "tt084-combined-climb-guest-895971ba-win-dev-script",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -132,29 +132,28 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 35,
-      "lastSeen": "2026-12-26T15:39:26.646Z"
+      "diskFreeGb": 32.2,
+      "lastSeen": "2026-12-26T15:50:43.220Z"
     }
   ],
   "running": [
     {
+      "id": "tt084-combined-climb-guest-895971ba-win-dev-script",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
+      "id": "tt084-combined-time-points-895971ba-p1-gpu-1-script",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
       "id": "tt084-solo-matched-base-a8f1e8d7-kickr-script",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "tt-title-eae1-preview-win-dev-e162-r1",
-      "project": "tinytour",
-      "machine": "win-dev"
     }
   ],
   "waiting": [
-    {
-      "id": "filler-photos-p1000-win-r2-8f7c5bc9",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
-    },
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
       "project": "tinytour",
