@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T08:07:38.352Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-26T08:17:56.646Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 5 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 131.1,
-      "lastSeen": "2026-12-26T08:06:57.002Z"
+      "diskFreeGb": 121.1,
+      "lastSeen": "2026-12-26T08:17:08.222Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 67.5,
-      "lastSeen": "2026-12-26T08:06:46.159Z"
+      "lastSeen": "2026-12-26T08:17:24.961Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0830-rest-8f7c5bc9-win-dev",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,11 +132,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 59,
-      "lastSeen": "2026-12-26T08:07:10.447Z"
+      "diskFreeGb": 51.4,
+      "lastSeen": "2026-12-26T08:17:51.946Z"
     }
   ],
   "running": [
+    {
+      "id": "v0830-rest-8f7c5bc9-win-dev",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
     {
       "id": "filler-units-8f7c5bc9",
       "project": "tinytour",
@@ -144,6 +149,30 @@
     }
   ],
   "waiting": [
+    {
+      "id": "v0830-bench-8f7c5bc9-p1-gpu-1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "waiting for a free slot"
+    },
+    {
+      "id": "v0830-units-8f7c5bc9-win-dev",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Pinned to win-dev, which is busy with v0830-rest-8f7c5bc9-win-dev; other machines will not take it"
+    },
+    {
+      "id": "v0830-generated-serial-8f7c5bc9-win-dev",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Pinned to win-dev, which is busy with v0830-rest-8f7c5bc9-win-dev; other machines will not take it"
+    },
+    {
+      "id": "v0830-integration-8f7c5bc9-win-dev",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Pinned to win-dev, which is busy with v0830-rest-8f7c5bc9-win-dev; other machines will not take it"
+    },
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
       "project": "tinytour",
