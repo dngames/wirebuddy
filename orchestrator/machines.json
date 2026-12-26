@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T12:17:40.992Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-26T12:27:55.038Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 1 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 125.8,
-      "lastSeen": "2026-12-26T12:16:30.088Z"
+      "lastSeen": "2026-12-26T12:27:23.358Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vw-coast-r2-8f7c5bc9",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 60.4,
-      "lastSeen": "2026-12-26T12:16:46.638Z"
+      "diskFreeGb": 57.3,
+      "lastSeen": "2026-12-26T12:27:10.404Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "filler-routes-vw-file-r2-8f7c5bc9",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,18 +132,24 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 57.7,
-      "lastSeen": "2026-12-26T12:17:38.966Z"
+      "diskFreeGb": 57.9,
+      "lastSeen": "2026-12-26T12:27:41.297Z"
     }
   ],
   "running": [
     {
-      "id": "filler-routes-vw-file-r2-8f7c5bc9",
+      "id": "filler-routes-vw-coast-r2-8f7c5bc9",
       "project": "tinytour",
-      "machine": "win-dev"
+      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
+    {
+      "id": "vw-geology-pilot-native-24d91e44",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with filler-routes-vw-coast-r2-8f7c5bc9; other machines will not take it"
+    },
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
       "project": "tinytour",
