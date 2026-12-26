@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T12:59:36.922Z",
+  "generatedAt": "2026-12-26T13:10:09.652Z",
   "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 3 running, 1 queued",
   "machines": [
     {
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "tt084-core-native-971e7045-kickr",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 116.9,
-      "lastSeen": "2026-12-26T12:58:05.917Z"
+      "diskFreeGb": 125.4,
+      "lastSeen": "2026-12-26T13:09:10.427Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "vw-geology-pilot-native-24d91e44-r2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 50.1,
-      "lastSeen": "2026-12-26T12:59:13.844Z"
+      "diskFreeGb": 58.8,
+      "lastSeen": "2026-12-26T13:08:59.243Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,7 +108,7 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "b1467-target-rtx500-coast-040-37b431a5",
+      "currentJobId": "b1413-cast-322bdf34-velodrome-win-dev-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -132,25 +132,25 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 50.2,
-      "lastSeen": "2026-12-26T12:59:35.471Z"
+      "diskFreeGb": 55.3,
+      "lastSeen": "2026-12-26T13:10:04.810Z"
     }
   ],
   "running": [
     {
-      "id": "b1467-target-rtx500-coast-040-37b431a5",
+      "id": "vw-geology-preview-7b06d586-p1",
       "project": "tinytour",
-      "machine": "win-dev"
+      "machine": "p1-gpu-1"
     },
     {
-      "id": "tt084-core-native-971e7045-kickr",
+      "id": "tt084-combined-owner-ui-895971ba-kickr",
       "project": "tinytour",
       "machine": "kickr"
     },
     {
-      "id": "vw-geology-pilot-native-24d91e44-r2",
+      "id": "b1413-cast-322bdf34-velodrome-win-dev-r1",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
+      "machine": "win-dev"
     }
   ],
   "waiting": [
