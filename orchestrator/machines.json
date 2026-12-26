@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T19:37:15.173Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-26T19:48:49.878Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-units-3b07a70c",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 124.8,
-      "lastSeen": "2026-12-26T19:36:41.156Z"
+      "diskFreeGb": 117.2,
+      "lastSeen": "2026-12-26T19:47:49.238Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt-vw-budget-chart-3b07-p1-gpu-1-e162-r1",
+      "currentJobId": "v0840-bench-3b07a70c-p1-gpu-1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 49.1,
-      "lastSeen": "2026-12-26T19:36:09.328Z"
+      "diskFreeGb": 50.1,
+      "lastSeen": "2026-12-26T19:47:12.450Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0840-rest-3b07a70c-win-dev",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,20 +132,25 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 31.8,
-      "lastSeen": "2026-12-26T19:37:08.910Z"
+      "diskFreeGb": 24.2,
+      "lastSeen": "2026-12-26T19:48:47.234Z"
     }
   ],
   "running": [
     {
+      "id": "v0840-bench-3b07a70c-p1-gpu-1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "v0840-rest-3b07a70c-win-dev",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
       "id": "filler-units-3b07a70c",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "tt-vw-budget-chart-3b07-p1-gpu-1-e162-r1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
