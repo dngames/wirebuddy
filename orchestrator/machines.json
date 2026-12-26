@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T22:42:56.381Z",
+  "generatedAt": "2026-12-26T22:54:53.529Z",
   "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 3 running, 1 queued",
   "machines": [
     {
@@ -32,7 +32,7 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v0840-generated-serial-e8771c2e-kickr",
+      "currentJobId": "v0840-integration-e8771c2e-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 121.6,
-      "lastSeen": "2026-12-26T22:41:57.948Z"
+      "diskFreeGb": 121.9,
+      "lastSeen": "2026-12-26T22:54:49.696Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "v0840-bench-e8771c2e-p1-gpu-1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 49.7,
-      "lastSeen": "2026-12-26T22:42:19.607Z"
+      "diskFreeGb": 57.3,
+      "lastSeen": "2026-12-26T22:54:12.286Z"
     },
     {
       "id": "p1-gpu-2",
@@ -132,25 +132,26 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 14.2,
-      "lastSeen": "2026-12-26T22:42:56.039Z"
+      "diskFreeGb": 6.6,
+      "lowDisk": true,
+      "lastSeen": "2026-12-26T22:54:52.206Z"
     }
   ],
   "running": [
     {
-      "id": "v0840-units-e8771c2e-win-dev",
+      "id": "tt084-final-supplemental-e8771-p1-gpu-1",
       "project": "tinytour",
-      "machine": "win-dev"
+      "machine": "p1-gpu-1"
     },
     {
-      "id": "v0840-generated-serial-e8771c2e-kickr",
+      "id": "v0840-integration-e8771c2e-kickr",
       "project": "tinytour",
       "machine": "kickr"
     },
     {
-      "id": "v0840-bench-e8771c2e-p1-gpu-1",
+      "id": "v0840-units-e8771c2e-win-dev",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
+      "machine": "win-dev"
     }
   ],
   "waiting": [
