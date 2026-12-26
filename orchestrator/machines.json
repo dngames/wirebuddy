@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T09:47:59.831Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 3 running, 2 queued",
+  "generatedAt": "2026-12-26T09:59:20.333Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 119.6,
-      "lastSeen": "2026-12-26T09:47:05.311Z"
+      "diskFreeGb": 119.4,
+      "lastSeen": "2026-12-26T09:59:10.922Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 56.2,
-      "lastSeen": "2026-12-26T09:47:46.862Z"
+      "diskFreeGb": 56.1,
+      "lastSeen": "2026-12-26T09:59:17.028Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,7 +108,7 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "v0830-integration-8f7c5bc9-win-dev-r2",
+      "currentJobId": "v0830-units-8f7c5bc9-win-dev-r2",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -132,20 +132,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 51.3,
-      "lastSeen": "2026-12-26T09:47:57.195Z"
+      "diskFreeGb": 51.2,
+      "lastSeen": "2026-12-26T09:59:19.684Z"
     }
   ],
   "running": [
     {
+      "id": "v0830-units-8f7c5bc9-win-dev-r2",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
       "id": "v0830-generated-serial-8f7c5bc9-kickr",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "v0830-integration-8f7c5bc9-win-dev-r2",
-      "project": "tinytour",
-      "machine": "win-dev"
     },
     {
       "id": "v0830-bench-8f7c5bc9-p1-gpu-1",
@@ -154,12 +154,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "v0830-units-8f7c5bc9-win-dev-r2",
-      "project": "tinytour",
-      "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with v0830-integration-8f7c5bc9-win-dev-r2; other machines will not take it"
-    },
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
       "project": "tinytour",
