@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T01:57:37.551Z",
-  "summary": "1/5 online (win-dev), 1 running, 4 queued",
+  "generatedAt": "2026-12-26T02:12:21.224Z",
+  "summary": "1/5 online (win-dev), 1 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -108,7 +108,7 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "v0830-bench-9960b5d9-win-dev",
+      "currentJobId": "v0830-fingerprint-8f739176-win-dev",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -132,29 +132,23 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 44.6,
-      "lastSeen": "2026-12-26T01:57:36.894Z"
+      "diskFreeGb": 49.7,
+      "lastSeen": "2026-12-26T02:12:18.588Z"
     }
   ],
   "running": [
     {
-      "id": "v0830-bench-9960b5d9-win-dev",
+      "id": "v0830-fingerprint-8f739176-win-dev",
       "project": "tinytour",
       "machine": "win-dev"
     }
   ],
   "waiting": [
     {
-      "id": "v0830-fingerprint-8f739176-win-dev",
-      "project": "tinytour",
-      "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with v0830-bench-9960b5d9-win-dev; other machines will not take it"
-    },
-    {
       "id": "b1270-rowing-8836df88-win-dev",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with v0830-bench-9960b5d9-win-dev; other machines will not take it"
+      "reason": "Pinned to win-dev, which is busy with v0830-fingerprint-8f739176-win-dev; other machines will not take it"
     },
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
