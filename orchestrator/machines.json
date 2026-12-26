@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T00:33:54.848Z",
-  "summary": "1/5 online (win-dev), 1 running, 3 queued",
+  "generatedAt": "2026-12-26T00:44:01.856Z",
+  "summary": "1/5 online (win-dev), 1 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -133,7 +133,7 @@
         "nvidia"
       ],
       "diskFreeGb": 44.8,
-      "lastSeen": "2026-12-26T00:33:54.580Z"
+      "lastSeen": "2026-12-26T00:44:00.401Z"
     }
   ],
   "running": [
@@ -144,6 +144,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "v0830-fingerprint-8f739176-win-dev",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Pinned to win-dev, which is busy with v0830-bench-9960b5d9-win-dev; other machines will not take it"
+    },
     {
       "id": "b1270-rowing-8836df88-win-dev",
       "project": "tinytour",
