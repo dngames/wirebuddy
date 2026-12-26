@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T05:33:08.172Z",
-  "summary": "1/5 online (win-dev), 1 running, 6 queued",
+  "generatedAt": "2026-12-26T05:43:27.642Z",
+  "summary": "1/5 online (win-dev), 0 running, 6 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -108,7 +108,7 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "b1505-native-crossplay-8f739176-win-dev",
+      "currentJobId": "b1505-native-crossplay-v0820-win-dev",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -132,41 +132,35 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 50.9,
-      "lastSeen": "2026-12-26T05:33:04.053Z"
+      "diskFreeGb": 50.8,
+      "lastSeen": "2026-12-26T05:42:55.180Z"
     }
   ],
-  "running": [
-    {
-      "id": "b1505-native-crossplay-8f739176-win-dev",
-      "project": "tinytour",
-      "machine": "win-dev"
-    }
-  ],
+  "running": [],
   "waiting": [
     {
-      "id": "b1505-native-crossplay-v0820-win-dev",
+      "id": "b1505-native-membership-diag-8f739176-win-dev",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with b1505-native-crossplay-8f739176-win-dev; other machines will not take it"
+      "reason": "Pinned to win-dev, which is busy with b1505-native-crossplay-v0820-win-dev; other machines will not take it"
     },
     {
       "id": "v0830-generated-serial-8f739176-win-dev-r2",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with b1505-native-crossplay-8f739176-win-dev; other machines will not take it"
+      "reason": "Pinned to win-dev, which is busy with b1505-native-crossplay-v0820-win-dev; other machines will not take it"
     },
     {
       "id": "v0830-bench-8f739176-win-dev-r2",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with b1505-native-crossplay-8f739176-win-dev; other machines will not take it"
+      "reason": "Pinned to win-dev, which is busy with b1505-native-crossplay-v0820-win-dev; other machines will not take it"
     },
     {
       "id": "v0830-units-8f739176-win-dev-r2",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with b1505-native-crossplay-8f739176-win-dev; other machines will not take it"
+      "reason": "Pinned to win-dev, which is busy with b1505-native-crossplay-v0820-win-dev; other machines will not take it"
     },
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
