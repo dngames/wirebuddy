@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T16:11:56.555Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-26T16:23:03.537Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 124.9,
-      "lastSeen": "2026-12-26T16:11:04.244Z"
+      "lastSeen": "2026-12-26T16:21:50.021Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt084-solo-matched-base-a8f1e8d7-p1-gpu-1-script-backup",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 58.2,
-      "lastSeen": "2026-12-26T16:11:47.044Z"
+      "diskFreeGb": 49.5,
+      "lastSeen": "2026-12-26T16:22:05.802Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,7 +108,7 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "tt084-combined-friend-points-895971ba-win-dev-script",
+      "currentJobId": "tt-title-eae1-first-win-dev-e162-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -132,15 +132,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 31.1,
-      "lastSeen": "2026-12-26T16:11:51.827Z"
+      "diskFreeGb": 33.2,
+      "lastSeen": "2026-12-26T16:23:01.579Z"
     }
   ],
   "running": [
     {
-      "id": "tt084-combined-friend-points-895971ba-win-dev-script",
+      "id": "tt-title-eae1-first-win-dev-e162-r1",
       "project": "tinytour",
       "machine": "win-dev"
+    },
+    {
+      "id": "tt084-solo-matched-base-a8f1e8d7-p1-gpu-1-script-backup",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
     },
     {
       "id": "tt084-solo-matched-base-a8f1e8d7-kickr-script",
@@ -149,12 +154,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "tt084-solo-matched-base-a8f1e8d7-p1-gpu-1-script-backup",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
-    },
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
       "project": "tinytour",
