@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T19:05:14.024Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-26T19:16:04.227Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,7 +32,7 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "tt084-solo-tracked-6a64f477-kickr-e162",
+      "currentJobId": "v0840-fingerprint-245e40b4-kickr",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 117.9,
-      "lastSeen": "2026-12-26T19:03:33.744Z"
+      "diskFreeGb": 124.4,
+      "lastSeen": "2026-12-26T19:14:17.546Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1493-native-observer-current-b3b9b2ef-p1-gpu-1-r3",
+      "currentJobId": "tt-vw-budget-chart-245e-p1-gpu-1-e162-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 50,
-      "lastSeen": "2026-12-26T19:04:40.353Z"
+      "diskFreeGb": 50.3,
+      "lastSeen": "2026-12-26T19:15:51.916Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt-title-6731-family-both-win-dev-e162-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,15 +132,25 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 23.7,
-      "lastSeen": "2026-12-26T19:04:49.082Z"
+      "diskFreeGb": 15,
+      "lastSeen": "2026-12-26T19:16:00.412Z"
     }
   ],
   "running": [
     {
-      "id": "tt084-solo-tracked-6a64f477-kickr-e162",
+      "id": "v0840-fingerprint-245e40b4-kickr",
       "project": "tinytour",
       "machine": "kickr"
+    },
+    {
+      "id": "tt-vw-budget-chart-245e-p1-gpu-1-e162-r1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "tt-title-6731-family-both-win-dev-e162-r1",
+      "project": "tinytour",
+      "machine": "win-dev"
     }
   ],
   "waiting": [
