@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T18:44:01.661Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-26T18:54:29.932Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "tt084-solo-matched-base-a8f1e8d7-kickr-script",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 116.4,
-      "lastSeen": "2026-12-26T18:43:36.460Z"
+      "diskFreeGb": 124.9,
+      "lastSeen": "2026-12-26T18:53:44.759Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1493-native-observer-base-a8f1e8d7-p1-gpu-1-r3",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 57.5,
-      "lastSeen": "2026-12-26T18:43:23.345Z"
+      "diskFreeGb": 50,
+      "lastSeen": "2026-12-26T18:54:18.156Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "tt-title-6a64-family-tt-win-dev-e162-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,20 +132,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 21.1,
-      "lastSeen": "2026-12-26T18:43:58.518Z"
+      "diskFreeGb": 26.1,
+      "lastSeen": "2026-12-26T18:54:24.322Z"
     }
   ],
   "running": [
     {
-      "id": "tt-title-6a64-family-tt-win-dev-e162-r1",
+      "id": "b1493-native-observer-base-a8f1e8d7-p1-gpu-1-r3",
       "project": "tinytour",
-      "machine": "win-dev"
-    },
-    {
-      "id": "tt084-solo-matched-base-a8f1e8d7-kickr-script",
-      "project": "tinytour",
-      "machine": "kickr"
+      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
