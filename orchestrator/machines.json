@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T06:12:15.220Z",
-  "summary": "2/5 online (kickr, p1-gpu-1), 0 running, 2 queued",
+  "generatedAt": "2026-12-27T06:23:05.716Z",
+  "summary": "2/5 online (kickr, p1-gpu-1), 0 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 129.7,
-      "lastSeen": "2026-12-27T06:11:38.927Z"
+      "lastSeen": "2026-12-27T06:21:57.024Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 57,
-      "lastSeen": "2026-12-27T06:11:27.621Z"
+      "lastSeen": "2026-12-27T06:21:41.573Z"
     },
     {
       "id": "p1-gpu-2",
@@ -139,6 +139,18 @@
   ],
   "running": [],
   "waiting": [
+    {
+      "id": "b1516-p1-playwright-chromium1243-repair-e163",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "waiting for a free slot"
+    },
+    {
+      "id": "REL-20261227061243-a2fd",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Target machine \"win-dev\" is offline"
+    },
     {
       "id": "v0840-units-e8771c2e-win-dev",
       "project": "tinytour",
