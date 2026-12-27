@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T22:21:19.964Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 0 running, 1 queued",
+  "generatedAt": "2026-12-27T22:32:29.702Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0850-units-5256eaad-kickr-e165-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 117.6,
-      "lastSeen": "2026-12-27T22:20:02.175Z"
+      "diskFreeGb": 110,
+      "lastSeen": "2026-12-27T22:31:40.368Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0850-bench-5256eaad-p1-gpu-1-e165-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 62.6,
-      "lastSeen": "2026-12-27T22:20:50.775Z"
+      "diskFreeGb": 55,
+      "lastSeen": "2026-12-27T22:31:24.891Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0850-native-5256eaad-win-dev-e165-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,11 +132,27 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 52.2,
-      "lastSeen": "2026-12-27T22:21:10.826Z"
+      "diskFreeGb": 57.4,
+      "lastSeen": "2026-12-27T22:32:28.384Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "v0850-bench-5256eaad-p1-gpu-1-e165-r1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "v0850-native-5256eaad-win-dev-e165-r1",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
+      "id": "v0850-units-5256eaad-kickr-e165-r1",
+      "project": "tinytour",
+      "machine": "kickr"
+    }
+  ],
   "waiting": [
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
