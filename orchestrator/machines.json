@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T14:07:41.373Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 0 running, 2 queued",
+  "generatedAt": "2026-12-27T14:18:15.468Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 0 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 121.7,
-      "lastSeen": "2026-12-27T14:06:50.261Z"
+      "lastSeen": "2026-12-27T14:17:07.133Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 64,
-      "lastSeen": "2026-12-27T14:07:27.279Z"
+      "lastSeen": "2026-12-27T14:16:56.087Z"
     },
     {
       "id": "p1-gpu-2",
@@ -133,15 +133,21 @@
         "nvidia"
       ],
       "diskFreeGb": 112.6,
-      "lastSeen": "2026-12-27T14:07:17.681Z"
+      "lastSeen": "2026-12-27T14:17:48.790Z"
     }
   ],
   "running": [],
   "waiting": [
     {
-      "id": "tt085-b1477-crowd-contract-dd0430e3-kickr-r1",
+      "id": "tt085-b1477-crowd-contract-dd0430e3-kickr-r2",
       "project": "tinytour",
       "target": "kickr",
+      "reason": "waiting for a free slot"
+    },
+    {
+      "id": "tt085-b1326-camera-ride-2c68-p1-r1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
       "reason": "waiting for a free slot"
     },
     {
