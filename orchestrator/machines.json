@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T09:22:40.559Z",
-  "summary": "2/5 online (kickr, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-27T09:24:29.425Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 0 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -58,9 +58,9 @@
     },
     {
       "id": "p1-gpu-1",
-      "mode": "offline",
-      "currentJobId": "b1516-pic03-medium-p1-r2-s02",
-      "activeHeavy": 1,
+      "mode": "full",
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 48.3,
-      "lastSeen": "2026-12-27T09:19:06.743Z"
+      "diskFreeGb": 56.7,
+      "lastSeen": "2026-12-27T09:23:59.796Z"
     },
     {
       "id": "p1-gpu-2",
@@ -132,17 +132,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 126.1,
-      "lastSeen": "2026-12-27T09:22:30.845Z"
+      "diskFreeGb": 126.2,
+      "lastSeen": "2026-12-27T09:24:01.171Z"
     }
   ],
-  "running": [
-    {
-      "id": "b1389-wifi-disposable-build-probe-kickr-r1",
-      "project": "tinytour",
-      "machine": "kickr"
-    }
-  ],
+  "running": [],
   "waiting": [
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
