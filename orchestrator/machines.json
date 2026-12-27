@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T06:23:05.716Z",
-  "summary": "2/5 online (kickr, p1-gpu-1), 0 running, 4 queued",
+  "generatedAt": "2026-12-27T06:34:29.025Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 129.7,
-      "lastSeen": "2026-12-27T06:21:57.024Z"
+      "lastSeen": "2026-12-27T06:33:48.429Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1516-pic03-p1-r2-s01",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 57,
-      "lastSeen": "2026-12-27T06:21:41.573Z"
+      "diskFreeGb": 49.4,
+      "lastSeen": "2026-12-27T06:32:39.983Z"
     },
     {
       "id": "p1-gpu-2",
@@ -107,10 +107,10 @@
     },
     {
       "id": "win-dev",
-      "mode": "offline",
-      "currentJobId": null,
+      "mode": "full",
+      "currentJobId": "REL-20261227061243-a2fd",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -132,31 +132,23 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 0,
-      "lowDisk": true,
-      "lastSeen": "2026-12-27T01:57:31.413Z"
+      "diskFreeGb": 135,
+      "lastSeen": "2026-12-27T06:34:25.844Z"
     }
   ],
-  "running": [],
-  "waiting": [
+  "running": [
     {
-      "id": "b1516-p1-playwright-chromium1243-repair-e163",
+      "id": "b1516-pic03-p1-r2-s01",
       "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
+      "machine": "p1-gpu-1"
     },
     {
       "id": "REL-20261227061243-a2fd",
       "project": "tinytour",
-      "target": "win-dev",
-      "reason": "Target machine \"win-dev\" is offline"
-    },
-    {
-      "id": "v0840-units-e8771c2e-win-dev",
-      "project": "tinytour",
-      "target": "win-dev",
-      "reason": "Setup problem: win-dev ran out of disk space for this job. Waiting until it has cleaned old job folders and reports free space, then it runs once more"
-    },
+      "machine": "win-dev"
+    }
+  ],
+  "waiting": [
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
       "project": "tinytour",
