@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T19:52:42.186Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-27T20:03:41.760Z",
+  "summary": "2/5 online (kickr, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,9 +32,9 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "tt085-b011-tt-union-76566-kickr-e165-r2",
-      "activeHeavy": 0,
-      "activeLight": 1,
+      "currentJobId": "b1293-r2-national72-10556a44-kickr-e165-r1",
+      "activeHeavy": 1,
+      "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
         "baker",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 114.1,
-      "lastSeen": "2026-12-27T19:52:06.835Z"
+      "diskFreeGb": 114.4,
+      "lastSeen": "2026-12-27T20:03:32.110Z"
     },
     {
       "id": "p1-gpu-1",
-      "mode": "full",
-      "currentJobId": "b1515-banks-timed-plateau-low-w4-0841-r1",
+      "mode": "offline",
+      "currentJobId": "tt085-b011-scheduled-same-tt-bd53-p1-e165-r3",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54.3,
-      "lastSeen": "2026-12-27T19:51:38.287Z"
+      "diskFreeGb": 60.5,
+      "lastSeen": "2026-12-27T19:59:24.429Z"
     },
     {
       "id": "p1-gpu-2",
@@ -132,20 +132,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 109.9,
-      "lastSeen": "2026-12-27T19:52:24.418Z"
+      "diskFreeGb": 108.9,
+      "lastSeen": "2026-12-27T20:03:25.669Z"
     }
   ],
   "running": [
     {
-      "id": "b1515-banks-timed-plateau-low-w4-0841-r1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "tt085-b011-tt-union-76566-kickr-e165-r2",
+      "id": "b1293-r2-national72-10556a44-kickr-e165-r1",
       "project": "tinytour",
       "machine": "kickr"
+    },
+    {
+      "id": "tt085-b011-scheduled-same-tt-bd53-p1-e165-r3",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
