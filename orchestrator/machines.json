@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T15:34:03.433Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-27T15:44:41.043Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 0 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b1293-tiger095-base-velodrome-kickr-e165-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 114.2,
-      "lastSeen": "2026-12-27T15:33:33.829Z"
+      "diskFreeGb": 121.7,
+      "lastSeen": "2026-12-27T15:43:50.231Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 63.9,
-      "lastSeen": "2026-12-27T15:32:43.969Z"
+      "lastSeen": "2026-12-27T15:44:07.742Z"
     },
     {
       "id": "p1-gpu-2",
@@ -133,21 +133,10 @@
         "nvidia"
       ],
       "diskFreeGb": 112.2,
-      "lastSeen": "2026-12-27T15:33:57.188Z"
+      "lastSeen": "2026-12-27T15:44:28.291Z"
     }
   ],
-  "running": [
-    {
-      "id": "tt085-friend-tt-ca5a-p1-e165-r3",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "b1293-tiger095-base-velodrome-kickr-e165-r1",
-      "project": "tinytour",
-      "machine": "kickr"
-    }
-  ],
+  "running": [],
   "waiting": [
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
