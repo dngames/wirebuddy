@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T18:24:38.786Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 0 running, 2 queued",
+  "generatedAt": "2026-12-27T18:35:09.922Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 0 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 121.7,
-      "lastSeen": "2026-12-27T18:24:01.508Z"
+      "lastSeen": "2026-12-27T18:34:56.944Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 62.8,
-      "lastSeen": "2026-12-27T18:24:37.965Z"
+      "diskFreeGb": 62.6,
+      "lastSeen": "2026-12-27T18:34:23.783Z"
     },
     {
       "id": "p1-gpu-2",
@@ -133,17 +133,11 @@
         "nvidia"
       ],
       "diskFreeGb": 111.8,
-      "lastSeen": "2026-12-27T18:24:15.089Z"
+      "lastSeen": "2026-12-27T18:34:46.234Z"
     }
   ],
   "running": [],
   "waiting": [
-    {
-      "id": "tt085-b1451-retained-wipe-dda3-kickr-r1",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "waiting for a free slot"
-    },
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
       "project": "tinytour",
