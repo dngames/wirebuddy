@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:44:41.043Z",
+  "generatedAt": "2026-12-27T15:55:03.851Z",
   "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 0 running, 1 queued",
   "machines": [
     {
@@ -32,9 +32,9 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
+      "currentJobId": "tt085-race-game-c0076-kickr-e165-r1",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "gpu-webgpu",
         "baker",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 121.7,
-      "lastSeen": "2026-12-27T15:43:50.231Z"
+      "diskFreeGb": 114.2,
+      "lastSeen": "2026-12-27T15:54:09.848Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt085-b011-mixed-native-f866-p1-e165-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 63.9,
-      "lastSeen": "2026-12-27T15:44:07.742Z"
+      "diskFreeGb": 47.9,
+      "lastSeen": "2026-12-27T15:53:31.742Z"
     },
     {
       "id": "p1-gpu-2",
@@ -133,7 +133,7 @@
         "nvidia"
       ],
       "diskFreeGb": 112.2,
-      "lastSeen": "2026-12-27T15:44:28.291Z"
+      "lastSeen": "2026-12-27T15:54:59.289Z"
     }
   ],
   "running": [],
