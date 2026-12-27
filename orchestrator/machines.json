@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T00:08:23.133Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-27T00:18:33.048Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 1 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 121.5,
-      "lastSeen": "2026-12-27T00:07:46.195Z"
+      "lastSeen": "2026-12-27T00:18:10.978Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 57.3,
-      "lastSeen": "2026-12-27T00:07:03.201Z"
+      "lastSeen": "2026-12-27T00:18:27.636Z"
     },
     {
       "id": "p1-gpu-2",
@@ -132,17 +132,12 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 7.2,
+      "diskFreeGb": 7,
       "lowDisk": true,
-      "lastSeen": "2026-12-27T00:08:10.523Z"
+      "lastSeen": "2026-12-27T00:18:16.008Z"
     }
   ],
   "running": [
-    {
-      "id": "b1207-water-native-sea-8373fec2-p1-r1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
     {
       "id": "v0840-units-e8771c2e-kickr",
       "project": "tinytour",
