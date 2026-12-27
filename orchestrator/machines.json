@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T09:54:49.657Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-27T10:00:03.707Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "live-v0841-yuzu-kickr-r2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 129.1,
-      "lastSeen": "2026-12-27T09:54:05.394Z"
+      "diskFreeGb": 129.7,
+      "lastSeen": "2026-12-27T09:59:56.161Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt085-b1486-combined-units-ef7fac35-p1-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 56,
-      "lastSeen": "2026-12-27T09:53:12.857Z"
+      "diskFreeGb": 48.1,
+      "lastSeen": "2026-12-27T09:59:40.064Z"
     },
     {
       "id": "p1-gpu-2",
@@ -107,9 +107,9 @@
     },
     {
       "id": "win-dev",
-      "mode": "light",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "mode": "full",
+      "currentJobId": "live-v0841-vw-coast-win-dev-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,29 +132,18 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 112.6,
-      "lastSeen": "2026-12-27T09:54:47.959Z"
+      "diskFreeGb": 110.5,
+      "lastSeen": "2026-12-27T09:59:59.236Z"
     }
   ],
   "running": [
     {
-      "id": "tt085-b1486-combined-units-ef7fac35-p1-r1",
+      "id": "live-v0841-vw-coast-win-dev-r1",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "live-v0841-yuzu-kickr-r2",
-      "project": "tinytour",
-      "machine": "kickr"
+      "machine": "win-dev"
     }
   ],
   "waiting": [
-    {
-      "id": "live-v0841-vw-coast-win-dev-r1",
-      "project": "tinytour",
-      "target": "win-dev",
-      "reason": "Target machine \"win-dev\" is in mode \"light\""
-    },
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
       "project": "tinytour",
