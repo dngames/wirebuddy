@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T14:50:04.376Z",
+  "generatedAt": "2026-12-27T15:00:50.645Z",
   "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 1 running, 1 queued",
   "machines": [
     {
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 121.7,
-      "lastSeen": "2026-12-27T14:49:41.421Z"
+      "lastSeen": "2026-12-27T15:00:32.193Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt085-b1452-legacy-wipe-7900-p1-r2",
+      "currentJobId": "tt085-b1326-camera-watch-2c68-p1-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 61.8,
-      "lastSeen": "2026-12-27T14:49:43.853Z"
+      "diskFreeGb": 61,
+      "lastSeen": "2026-12-27T15:00:19.446Z"
     },
     {
       "id": "p1-gpu-2",
@@ -133,12 +133,12 @@
         "nvidia"
       ],
       "diskFreeGb": 112.2,
-      "lastSeen": "2026-12-27T14:49:52.570Z"
+      "lastSeen": "2026-12-27T15:00:23.616Z"
     }
   ],
   "running": [
     {
-      "id": "tt085-b1452-legacy-wipe-7900-p1-r2",
+      "id": "tt085-b1326-camera-watch-2c68-p1-r1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     }
