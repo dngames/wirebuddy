@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T12:52:01.405Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-27T13:03:02.979Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt085-b774-shared-audio-39d8-kickr-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,15 +53,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 121.7,
-      "lastSeen": "2026-12-27T12:51:19.385Z"
+      "diskFreeGb": 114.3,
+      "lastSeen": "2026-12-27T13:01:51.328Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt085-b1270-b1498-friend-crew-c106f70e-p1-gpu-1-r1",
-      "activeHeavy": 1,
-      "activeLight": 0,
+      "currentJobId": "tt085-b1454-b1315-joint-units-d2571d44-p1-e164-r1",
+      "activeHeavy": 0,
+      "activeLight": 1,
       "capabilities": [
         "gpu-webgpu",
         "baker",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 60.6,
-      "lastSeen": "2026-12-27T12:50:39.207Z"
+      "diskFreeGb": 56.7,
+      "lastSeen": "2026-12-27T13:02:21.351Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,9 +108,9 @@
     {
       "id": "win-dev",
       "mode": "draining",
-      "currentJobId": "tt085-b1201-gatt-relink-4168-win-dev-r1",
+      "currentJobId": null,
       "activeHeavy": 0,
-      "activeLight": 1,
+      "activeLight": 0,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -132,20 +132,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 105.2,
-      "lastSeen": "2026-12-27T12:52:00.532Z"
+      "diskFreeGb": 112.7,
+      "lastSeen": "2026-12-27T13:02:41.119Z"
     }
   ],
   "running": [
     {
-      "id": "tt085-b1201-gatt-relink-4168-win-dev-r1",
+      "id": "tt085-b774-shared-audio-39d8-kickr-r1",
       "project": "tinytour",
-      "machine": "win-dev"
-    },
-    {
-      "id": "tt085-b1270-b1498-friend-crew-c106f70e-p1-gpu-1-r1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
+      "machine": "kickr"
     }
   ],
   "waiting": [
