@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T05:55:28.401Z",
-  "summary": "0/5 online (none), 0 running, 2 queued",
+  "generatedAt": "2026-12-27T05:56:28.644Z",
+  "summary": "2/5 online (kickr, p1-gpu-1), 0 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -31,7 +31,7 @@
     },
     {
       "id": "kickr",
-      "mode": "offline",
+      "mode": "full",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -54,11 +54,11 @@
         "nvidia"
       ],
       "diskFreeGb": 129.7,
-      "lastSeen": "2026-12-27T05:50:57.807Z"
+      "lastSeen": "2026-12-27T05:56:09.221Z"
     },
     {
       "id": "p1-gpu-1",
-      "mode": "offline",
+      "mode": "full",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 57,
-      "lastSeen": "2026-12-27T05:51:39.344Z"
+      "lastSeen": "2026-12-27T05:55:50.957Z"
     },
     {
       "id": "p1-gpu-2",
@@ -149,7 +149,7 @@
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
       "project": "tinytour",
       "target": "p1-gpu-2",
-      "reason": "No online machines available"
+      "reason": "Target machine \"p1-gpu-2\" is offline"
     }
   ],
   "groups": [],
