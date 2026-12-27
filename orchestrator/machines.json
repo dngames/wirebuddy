@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T02:55:29.659Z",
-  "summary": "2/5 online (kickr, p1-gpu-1), 1 running, 2 queued",
+  "generatedAt": "2026-12-27T03:15:02.230Z",
+  "summary": "2/5 online (kickr, p1-gpu-1), 0 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 129.8,
-      "lastSeen": "2026-12-27T02:55:02.831Z"
+      "diskFreeGb": 129.7,
+      "lastSeen": "2026-12-27T03:14:38.801Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 57,
-      "lastSeen": "2026-12-27T02:54:52.177Z"
+      "lastSeen": "2026-12-27T03:14:41.784Z"
     },
     {
       "id": "p1-gpu-2",
@@ -137,13 +137,7 @@
       "lastSeen": "2026-12-27T01:57:31.413Z"
     }
   ],
-  "running": [
-    {
-      "id": "filler-photos-p1000-win-r2-e8771c2e",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    }
-  ],
+  "running": [],
   "waiting": [
     {
       "id": "v0840-units-e8771c2e-win-dev",
