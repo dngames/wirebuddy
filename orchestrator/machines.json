@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T11:34:14.520Z",
+  "generatedAt": "2026-12-27T11:44:31.770Z",
   "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 1 running, 2 queued",
   "machines": [
     {
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 121.7,
-      "lastSeen": "2026-12-27T11:33:36.219Z"
+      "lastSeen": "2026-12-27T11:44:27.838Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt085-b1225-ride-5565-p1-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54.7,
-      "lastSeen": "2026-12-27T11:33:17.085Z"
+      "diskFreeGb": 51.1,
+      "lastSeen": "2026-12-27T11:44:07.971Z"
     },
     {
       "id": "p1-gpu-2",
@@ -133,12 +133,12 @@
         "nvidia"
       ],
       "diskFreeGb": 112.6,
-      "lastSeen": "2026-12-27T11:34:08.844Z"
+      "lastSeen": "2026-12-27T11:44:21.930Z"
     }
   ],
   "running": [
     {
-      "id": "tt085-b1494-cold-stock-b682c7ea-p1-r2",
+      "id": "tt085-b1225-ride-5565-p1-r1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     }
