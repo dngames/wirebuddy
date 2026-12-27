@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T16:28:06.751Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-27T16:38:27.649Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 0 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,9 +32,9 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b1293-tiger095-candidate-velodrome-kickr-e165-r1",
-      "activeHeavy": 1,
-      "activeLight": 0,
+      "currentJobId": "tt085-b1282-ghost-roundtrip-fc02-kickr-e165-r1",
+      "activeHeavy": 0,
+      "activeLight": 1,
       "capabilities": [
         "gpu-webgpu",
         "baker",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 114.2,
-      "lastSeen": "2026-12-27T16:27:46.468Z"
+      "diskFreeGb": 114.1,
+      "lastSeen": "2026-12-27T16:37:49.037Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt085-b011-scheduled-mixed-tt-db234-p1-e165-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 53.9,
-      "lastSeen": "2026-12-27T16:28:02.330Z"
+      "diskFreeGb": 63.1,
+      "lastSeen": "2026-12-27T16:37:38.159Z"
     },
     {
       "id": "p1-gpu-2",
@@ -132,23 +132,18 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 112.2,
-      "lastSeen": "2026-12-27T16:28:03.074Z"
+      "diskFreeGb": 112,
+      "lastSeen": "2026-12-27T16:38:04.035Z"
     }
   ],
-  "running": [
-    {
-      "id": "tt085-b011-scheduled-mixed-tt-db234-p1-e165-r1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "b1293-tiger095-candidate-velodrome-kickr-e165-r1",
-      "project": "tinytour",
-      "machine": "kickr"
-    }
-  ],
+  "running": [],
   "waiting": [
+    {
+      "id": "tt085-solo-tt-ghost-fc02-p1-e165-r3",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "waiting for a free slot"
+    },
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
       "project": "tinytour",
