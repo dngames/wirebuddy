@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T23:57:31.931Z",
+  "generatedAt": "2026-12-27T00:08:23.133Z",
   "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 2 queued",
   "machines": [
     {
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 121.6,
-      "lastSeen": "2026-12-26T23:56:38.797Z"
+      "diskFreeGb": 121.5,
+      "lastSeen": "2026-12-27T00:07:46.195Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 57.3,
-      "lastSeen": "2026-12-26T23:56:54.671Z"
+      "lastSeen": "2026-12-27T00:07:03.201Z"
     },
     {
       "id": "p1-gpu-2",
@@ -132,21 +132,21 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 7.4,
+      "diskFreeGb": 7.2,
       "lowDisk": true,
-      "lastSeen": "2026-12-26T23:57:06.160Z"
+      "lastSeen": "2026-12-27T00:08:10.523Z"
     }
   ],
   "running": [
     {
+      "id": "b1207-water-native-sea-8373fec2-p1-r1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
       "id": "v0840-units-e8771c2e-kickr",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "b1428-medium-paint-parts-e8771-p1-r1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
