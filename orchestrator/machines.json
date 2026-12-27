@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T10:12:48.802Z",
+  "generatedAt": "2026-12-27T10:16:34.221Z",
   "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 1 queued",
   "machines": [
     {
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 129.7,
-      "lastSeen": "2026-12-27T10:10:50.100Z"
+      "diskFreeGb": 129.8,
+      "lastSeen": "2026-12-27T10:15:35.667Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1516-pic-medium-fence-p1-stock-m01",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 55.5,
-      "lastSeen": "2026-12-27T10:11:42.215Z"
+      "diskFreeGb": 48.2,
+      "lastSeen": "2026-12-27T10:14:52.221Z"
     },
     {
       "id": "p1-gpu-2",
@@ -107,7 +107,7 @@
     },
     {
       "id": "win-dev",
-      "mode": "full",
+      "mode": "light",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -133,7 +133,7 @@
         "nvidia"
       ],
       "diskFreeGb": 113,
-      "lastSeen": "2026-12-27T10:12:42.860Z"
+      "lastSeen": "2026-12-27T10:16:13.643Z"
     }
   ],
   "running": [
