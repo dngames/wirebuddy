@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T00:50:04.822Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 1 running, 2 queued",
+  "generatedAt": "2026-12-27T01:00:22.255Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,7 +32,7 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v0840-proof-e8771c2e-kickr",
+      "currentJobId": "b1207-water-native-plateau-aca0d75e-kickr-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 122.3,
-      "lastSeen": "2026-12-27T00:48:52.308Z"
+      "diskFreeGb": 121.4,
+      "lastSeen": "2026-12-27T01:00:17.314Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1207-water-native-sea-aca0d75e-p1-r2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 48.8,
-      "lastSeen": "2026-12-27T00:49:34.465Z"
+      "diskFreeGb": 57.3,
+      "lastSeen": "2026-12-27T00:59:38.932Z"
     },
     {
       "id": "p1-gpu-2",
@@ -132,16 +132,21 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 0,
+      "diskFreeGb": 0.1,
       "lowDisk": true,
-      "lastSeen": "2026-12-27T00:50:01.449Z"
+      "lastSeen": "2026-12-27T01:00:03.971Z"
     }
   ],
   "running": [
     {
-      "id": "b1207-water-native-sea-aca0d75e-p1-r2",
+      "id": "b1207-water-production-smoke-3fc527b7-p1-r1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
+    },
+    {
+      "id": "b1207-water-native-plateau-aca0d75e-kickr-r1",
+      "project": "tinytour",
+      "machine": "kickr"
     }
   ],
   "waiting": [
