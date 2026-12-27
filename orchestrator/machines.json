@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T01:41:13.019Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 1 running, 3 queued",
+  "generatedAt": "2026-12-27T02:18:21.332Z",
+  "summary": "0/5 online (none), 0 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -31,9 +31,9 @@
     },
     {
       "id": "kickr",
-      "mode": "full",
-      "currentJobId": "b1515-combined-cave-visual-terrace-plateau-f08015a0-kickr-r1",
-      "activeHeavy": 1,
+      "mode": "offline",
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,12 +53,12 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 121.4,
-      "lastSeen": "2026-12-27T01:40:14.513Z"
+      "diskFreeGb": 129.8,
+      "lastSeen": "2026-12-27T01:54:11.415Z"
     },
     {
       "id": "p1-gpu-1",
-      "mode": "full",
+      "mode": "offline",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 57,
-      "lastSeen": "2026-12-27T01:40:03.470Z"
+      "lastSeen": "2026-12-27T01:54:13.896Z"
     },
     {
       "id": "p1-gpu-2",
@@ -107,7 +107,7 @@
     },
     {
       "id": "win-dev",
-      "mode": "full",
+      "mode": "offline",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -134,22 +134,16 @@
       ],
       "diskFreeGb": 0,
       "lowDisk": true,
-      "lastSeen": "2026-12-27T01:40:47.235Z"
+      "lastSeen": "2026-12-27T01:57:31.413Z"
     }
   ],
-  "running": [
-    {
-      "id": "b1515-combined-cave-visual-terrace-plateau-f08015a0-kickr-r1",
-      "project": "tinytour",
-      "machine": "kickr"
-    }
-  ],
+  "running": [],
   "waiting": [
     {
-      "id": "b1516-pic03-p1-r1-s01",
+      "id": "tt085-row-start-af182-kickr-10m-r1",
       "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
+      "target": "kickr",
+      "reason": "No online machines available"
     },
     {
       "id": "v0840-units-e8771c2e-win-dev",
@@ -161,7 +155,7 @@
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
       "project": "tinytour",
       "target": "p1-gpu-2",
-      "reason": "Target machine \"p1-gpu-2\" is offline"
+      "reason": "No online machines available"
     }
   ],
   "groups": [],
