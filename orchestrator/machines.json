@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T12:16:04.538Z",
+  "generatedAt": "2026-12-27T12:26:46.168Z",
   "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 1 running, 1 queued",
   "machines": [
     {
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 121.7,
-      "lastSeen": "2026-12-27T12:15:58.801Z"
+      "lastSeen": "2026-12-27T12:26:05.670Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt085-hud-race-59f2-p1-r1",
+      "currentJobId": "tt085-b1270-b1498-row-functional-c106f70e-p1-gpu-1-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 47.3,
-      "lastSeen": "2026-12-27T12:15:39.761Z"
+      "diskFreeGb": 55.8,
+      "lastSeen": "2026-12-27T12:26:43.323Z"
     },
     {
       "id": "p1-gpu-2",
@@ -132,13 +132,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 112.6,
-      "lastSeen": "2026-12-27T12:16:04.059Z"
+      "diskFreeGb": 111.2,
+      "lastSeen": "2026-12-27T12:26:18.241Z"
     }
   ],
   "running": [
     {
-      "id": "tt085-hud-race-59f2-p1-r1",
+      "id": "tt085-b1270-b1498-row-functional-c106f70e-p1-gpu-1-r1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     }
