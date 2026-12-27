@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T09:24:29.425Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 0 running, 1 queued",
+  "generatedAt": "2026-12-27T09:33:57.068Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 1 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,9 +32,9 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b1389-wifi-disposable-build-probe-kickr-r1",
+      "currentJobId": null,
       "activeHeavy": 0,
-      "activeLight": 1,
+      "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
         "baker",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 122.6,
-      "lastSeen": "2026-12-27T09:22:25.457Z"
+      "diskFreeGb": 129.8,
+      "lastSeen": "2026-12-27T09:32:52.353Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1516-pic03-medium-p1-r2-s03",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 56.7,
-      "lastSeen": "2026-12-27T09:23:59.796Z"
+      "diskFreeGb": 46.7,
+      "lastSeen": "2026-12-27T09:32:56.725Z"
     },
     {
       "id": "p1-gpu-2",
@@ -107,7 +107,7 @@
     },
     {
       "id": "win-dev",
-      "mode": "full",
+      "mode": "light",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -132,12 +132,24 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 126.2,
-      "lastSeen": "2026-12-27T09:24:01.171Z"
+      "diskFreeGb": 126.1,
+      "lastSeen": "2026-12-27T09:33:41.254Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "b1516-pic03-medium-p1-r2-s03",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    }
+  ],
   "waiting": [
+    {
+      "id": "live-v0841-vw-coast-win-dev-r1",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Target machine \"win-dev\" is in mode \"light\""
+    },
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
       "project": "tinytour",
