@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T13:57:43.229Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 1 running, 2 queued",
+  "generatedAt": "2026-12-28T14:08:31.023Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 122.3,
-      "lastSeen": "2026-12-28T13:57:22.690Z"
+      "lastSeen": "2026-12-28T14:07:53.830Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 60.5,
-      "lastSeen": "2026-12-28T13:57:02.029Z"
+      "lastSeen": "2026-12-28T14:06:48.930Z"
     },
     {
       "id": "p1-gpu-2",
@@ -132,24 +132,18 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 29.5,
-      "lastSeen": "2026-12-28T13:57:42.746Z"
+      "diskFreeGb": 29.3,
+      "lastSeen": "2026-12-28T14:08:30.361Z"
     }
   ],
   "running": [
     {
-      "id": "b086-scoped-vw-graphics-97fe0ecd-p1-gpu-1-e166-r1",
+      "id": "b086-scoped-vw-terrain-97fe0ecd-p1-gpu-1-e166-r1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
-    {
-      "id": "b086-full-static-97fe0ecd-kickr-e166-r1",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "waiting for a free slot"
-    },
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
       "project": "tinytour",
