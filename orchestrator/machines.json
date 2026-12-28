@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T18:07:35.510Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 3 running, 1 queued",
+  "generatedAt": "2026-12-28T18:13:31.686Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 113.9,
-      "lastSeen": "2026-12-28T18:07:30.311Z"
+      "diskFreeGb": 114,
+      "lastSeen": "2026-12-28T18:13:12.757Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 52.5,
-      "lastSeen": "2026-12-28T18:06:44.377Z"
+      "diskFreeGb": 52.4,
+      "lastSeen": "2026-12-28T18:13:22.700Z"
     },
     {
       "id": "p1-gpu-2",
@@ -104,6 +104,33 @@
       ],
       "diskFreeGb": 367.3,
       "lastSeen": "2026-12-25T10:26:19.765Z"
+    },
+    {
+      "id": "thinkcentre-i5",
+      "mode": "full",
+      "currentJobId": null,
+      "activeHeavy": 0,
+      "activeLight": 0,
+      "capabilities": [
+        "baker",
+        "cpu-test",
+        "gpu-lowref",
+        "gatekeeper",
+        "cpu-test-light",
+        "release-qualification-v1",
+        "release-qualification-v1-node-v22.24.0-win32-x64"
+      ],
+      "os": "windows",
+      "shell": "bash",
+      "shells": [
+        "cmd",
+        "bash"
+      ],
+      "gpuAdapters": [
+        "intel gen-12lp"
+      ],
+      "diskFreeGb": 179.9,
+      "lastSeen": "2026-12-28T18:13:11.765Z"
     },
     {
       "id": "win-dev",
@@ -132,8 +159,9 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 11.7,
-      "lastSeen": "2026-12-28T18:07:31.717Z"
+      "diskFreeGb": 0.4,
+      "lowDisk": true,
+      "lastSeen": "2026-12-28T18:13:28.630Z"
     }
   ],
   "running": [
