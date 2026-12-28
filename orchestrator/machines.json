@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T09:34:35.961Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-28T09:44:54.316Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1464-086-harbour-box-focused-8bfe0489-kickr-e166-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 113.5,
-      "lastSeen": "2026-12-28T09:34:16.329Z"
+      "diskFreeGb": 113.1,
+      "lastSeen": "2026-12-28T09:44:33.680Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt086-b1503-low-a-904e65e3-p1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 61.4,
-      "lastSeen": "2026-12-28T09:33:56.081Z"
+      "diskFreeGb": 52.8,
+      "lastSeen": "2026-12-28T09:44:21.922Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "filler-photos-rtx500-6f647560",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,15 +132,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 22.9,
-      "lastSeen": "2026-12-28T09:34:32.034Z"
+      "diskFreeGb": 30.6,
+      "lastSeen": "2026-12-28T09:44:47.199Z"
     }
   ],
   "running": [
     {
-      "id": "filler-photos-rtx500-6f647560",
+      "id": "b1464-086-harbour-box-focused-8bfe0489-kickr-e166-r1",
       "project": "tinytour",
-      "machine": "win-dev"
+      "machine": "kickr"
+    },
+    {
+      "id": "tt086-b1503-low-a-904e65e3-p1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
