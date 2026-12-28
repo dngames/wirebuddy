@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T06:20:41.750Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 0 running, 1 queued",
+  "generatedAt": "2026-12-28T06:32:49.628Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 114.7,
-      "lastSeen": "2026-12-28T06:19:41.242Z"
+      "lastSeen": "2026-12-28T06:31:49.389Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 62.6,
-      "lastSeen": "2026-12-28T06:20:24.564Z"
+      "lastSeen": "2026-12-28T06:32:27.312Z"
     },
     {
       "id": "p1-gpu-2",
@@ -133,10 +133,16 @@
         "nvidia"
       ],
       "diskFreeGb": 50.4,
-      "lastSeen": "2026-12-28T06:20:38.680Z"
+      "lastSeen": "2026-12-28T06:32:41.196Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "filler-routes-vw-coast-r2-5256eaad-b",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    }
+  ],
   "waiting": [
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
