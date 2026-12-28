@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T19:15:13.337Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 3 queued",
+  "generatedAt": "2026-12-28T19:26:14.464Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,7 +32,7 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v0860-four-corrections-7dd072ff-kickr-e166-r1",
+      "currentJobId": "enroll-final-78a33a91",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 121.4,
-      "lastSeen": "2026-12-28T19:14:58.774Z"
+      "diskFreeGb": 121.6,
+      "lastSeen": "2026-12-28T19:23:40.295Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "v0860-bench-b434f1bc-p1-gpu-1-e166-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 52.4,
-      "lastSeen": "2026-12-28T19:13:37.383Z"
+      "diskFreeGb": 60,
+      "lastSeen": "2026-12-28T19:25:00.650Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,7 +130,7 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 173.5,
-      "lastSeen": "2026-12-28T19:14:53.219Z"
+      "lastSeen": "2026-12-28T19:26:00.235Z"
     },
     {
       "id": "win-dev",
@@ -161,34 +161,17 @@
       ],
       "diskFreeGb": 2.6,
       "lowDisk": true,
-      "lastSeen": "2026-12-28T19:14:44.179Z"
+      "lastSeen": "2026-12-28T19:25:47.561Z"
     }
   ],
   "running": [
     {
-      "id": "v0860-four-corrections-7dd072ff-kickr-e166-r1",
-      "project": "tinytour",
+      "id": "enroll-final-78a33a91",
+      "project": "peloton",
       "machine": "kickr"
-    },
-    {
-      "id": "v0860-bench-b434f1bc-p1-gpu-1-e166-r1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
-    {
-      "id": "enroll-final-d4e018e3",
-      "project": "peloton",
-      "target": "thinkcentre-i5",
-      "reason": "waiting for a free slot"
-    },
-    {
-      "id": "enroll-final-78a33a91",
-      "project": "peloton",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with v0860-four-corrections-7dd072ff-kickr-e166-r1; other machines will not take it"
-    },
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
       "project": "tinytour",
