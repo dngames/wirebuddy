@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T19:46:43.093Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-28T19:57:34.052Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 121.6,
-      "lastSeen": "2026-12-28T19:46:34.091Z"
+      "lastSeen": "2026-12-28T19:56:25.087Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "enroll-compare-78a33a91",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 60,
-      "lastSeen": "2026-12-28T19:44:33.493Z"
+      "diskFreeGb": 59.3,
+      "lastSeen": "2026-12-28T19:55:54.494Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0860-gsi-7dd072ff-thinkcentre-i5-e166-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 173.3,
-      "lastSeen": "2026-12-28T19:46:22.371Z"
+      "diskFreeGb": 165.7,
+      "lastSeen": "2026-12-28T19:57:29.089Z"
     },
     {
       "id": "win-dev",
@@ -159,12 +159,17 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 2.4,
+      "diskFreeGb": 1.8,
       "lowDisk": true,
-      "lastSeen": "2026-12-28T19:46:25.878Z"
+      "lastSeen": "2026-12-28T19:57:29.165Z"
     }
   ],
   "running": [
+    {
+      "id": "v0860-gsi-7dd072ff-thinkcentre-i5-e166-r1",
+      "project": "tinytour",
+      "machine": "thinkcentre-i5"
+    },
     {
       "id": "enroll-compare-eb5a69f9",
       "project": "peloton",
@@ -187,7 +192,7 @@
       "id": "v0860-bench-7dd072ff-p1-gpu-1-e166-r1",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
+      "reason": "Pinned to p1-gpu-1, which is busy with enroll-compare-78a33a91; other machines will not take it"
     }
   ],
   "groups": [],
