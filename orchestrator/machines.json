@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T04:45:44.301Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 0 running, 1 queued",
+  "generatedAt": "2026-12-28T04:55:51.601Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,7 +32,7 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b1293-086-national-trace-proposal-423059e0-kickr-e165-r1",
+      "currentJobId": "b1465-yuzu-low-fixed085-a1-kickr-e165-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 109.4,
-      "lastSeen": "2026-12-28T04:45:17.951Z"
+      "diskFreeGb": 110.6,
+      "lastSeen": "2026-12-28T04:54:08.362Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 62.8,
-      "lastSeen": "2026-12-28T04:45:20.966Z"
+      "lastSeen": "2026-12-28T04:54:47.915Z"
     },
     {
       "id": "p1-gpu-2",
@@ -133,10 +133,16 @@
         "nvidia"
       ],
       "diskFreeGb": 63.5,
-      "lastSeen": "2026-12-28T04:45:17.608Z"
+      "lastSeen": "2026-12-28T04:55:50.022Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "b1465-yuzu-low-fixed085-a1-kickr-e165-r1",
+      "project": "tinytour",
+      "machine": "kickr"
+    }
+  ],
   "waiting": [
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
