@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T08:52:51.820Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-28T09:03:47.106Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt086-final-selector-6f647560-kickr-e166-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 113.8,
-      "lastSeen": "2026-12-28T08:52:13.507Z"
+      "diskFreeGb": 106.3,
+      "lastSeen": "2026-12-28T09:03:45.987Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-p1000-win-r2-6f647560",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 62,
-      "lastSeen": "2026-12-28T08:51:35.342Z"
+      "diskFreeGb": 53.5,
+      "lastSeen": "2026-12-28T09:03:34.626Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "filler-routes-vale-sea-r2-ed67d6e3",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,15 +132,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 29.7,
-      "lastSeen": "2026-12-28T08:52:48.325Z"
+      "diskFreeGb": 32.2,
+      "lastSeen": "2026-12-28T09:03:26.269Z"
     }
   ],
   "running": [
     {
-      "id": "filler-routes-vale-sea-r2-ed67d6e3",
+      "id": "tt086-final-selector-6f647560-kickr-e166-r1",
       "project": "tinytour",
-      "machine": "win-dev"
+      "machine": "kickr"
+    },
+    {
+      "id": "filler-photos-p1000-win-r2-6f647560",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
