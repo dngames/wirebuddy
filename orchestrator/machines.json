@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T07:14:30.513Z",
-  "summary": "2/5 online (kickr, p1-gpu-1), 0 running, 3 queued",
+  "generatedAt": "2026-12-28T07:19:52.211Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt086-b774-native-dd2c6a99-kickr-e166-r2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 114.2,
-      "lastSeen": "2026-12-28T07:14:07.370Z"
+      "diskFreeGb": 106.7,
+      "lastSeen": "2026-12-28T07:19:38.403Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 62.6,
-      "lastSeen": "2026-12-28T07:13:09.779Z"
+      "lastSeen": "2026-12-28T07:17:57.739Z"
     },
     {
       "id": "p1-gpu-2",
@@ -107,9 +107,9 @@
     },
     {
       "id": "win-dev",
-      "mode": "offline",
-      "currentJobId": "filler-routes-vale-sea-r2-ed67d6e3",
-      "activeHeavy": 1,
+      "mode": "light",
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,23 +132,28 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 46.1,
-      "lastSeen": "2026-12-28T07:10:39.624Z"
+      "diskFreeGb": 49,
+      "lastSeen": "2026-12-28T07:19:22.856Z"
     }
   ],
-  "running": [],
-  "waiting": [
+  "running": [
+    {
+      "id": "tt086-b1105-summit-low-b-64501193-p1-e166-r1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "tt086-b774-native-dd2c6a99-kickr-e166-r2",
       "project": "tinytour",
-      "target": "kickr",
-      "reason": "waiting for a free slot"
-    },
+      "machine": "kickr"
+    }
+  ],
+  "waiting": [
     {
       "id": "filler-routes-vale-sea-r2-ed67d6e3",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Target machine \"win-dev\" is offline"
+      "reason": "Target machine \"win-dev\" is in mode \"light\""
     },
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
