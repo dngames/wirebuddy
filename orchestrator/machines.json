@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T01:43:48.398Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 0 running, 1 queued",
+  "generatedAt": "2026-12-28T01:54:26.228Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,9 +32,9 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
+      "currentJobId": "v0850-courier-5256eaad-kickr-e165-r1",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "gpu-webgpu",
         "baker",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 117.6,
-      "lastSeen": "2026-12-28T01:42:51.430Z"
+      "lastSeen": "2026-12-28T01:53:37.190Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vw-coast-r2-5256eaad",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 63.6,
-      "lastSeen": "2026-12-28T01:42:40.412Z"
+      "diskFreeGb": 56.2,
+      "lastSeen": "2026-12-28T01:54:20.694Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vale-sea-r2-5256eaad",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,11 +132,22 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 63.8,
-      "lastSeen": "2026-12-28T01:43:23.797Z"
+      "diskFreeGb": 59.3,
+      "lastSeen": "2026-12-28T01:54:21.153Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "filler-routes-vale-sea-r2-5256eaad",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
+      "id": "filler-routes-vw-coast-r2-5256eaad",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    }
+  ],
   "waiting": [
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
