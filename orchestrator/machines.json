@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T21:07:27.743Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-28T21:30:29.956Z",
+  "summary": "2/6 online (thinkcentre-i5, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -31,9 +31,9 @@
     },
     {
       "id": "kickr",
-      "mode": "full",
-      "currentJobId": "v0860-units-7dd072ff-kickr-e166-r1",
-      "activeHeavy": 1,
+      "mode": "offline",
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,12 +53,12 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 114.4,
-      "lastSeen": "2026-12-28T21:04:42.433Z"
+      "diskFreeGb": 122,
+      "lastSeen": "2026-12-28T21:23:03.249Z"
     },
     {
       "id": "p1-gpu-1",
-      "mode": "full",
+      "mode": "offline",
       "currentJobId": "v0860-bench-7dd072ff-p1-gpu-1-e166-r1",
       "activeHeavy": 1,
       "activeLight": 0,
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 51.4,
-      "lastSeen": "2026-12-28T21:04:52.407Z"
+      "lastSeen": "2026-12-28T21:19:28.771Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "v0860-static-stage-7dd072ff-thinkcentre-i5-e166-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,14 +129,14 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 165.7,
-      "lastSeen": "2026-12-28T21:07:26.822Z"
+      "diskFreeGb": 173.2,
+      "lastSeen": "2026-12-28T21:30:24.938Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-rtx500-7dd072ff",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,15 +159,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 87.3,
-      "lastSeen": "2026-12-28T21:07:20.836Z"
+      "diskFreeGb": 69.1,
+      "lastSeen": "2026-12-28T21:30:27.538Z"
     }
   ],
   "running": [
     {
-      "id": "v0860-static-stage-7dd072ff-thinkcentre-i5-e166-r1",
+      "id": "filler-photos-rtx500-7dd072ff",
       "project": "tinytour",
-      "machine": "thinkcentre-i5"
+      "machine": "win-dev"
     },
     {
       "id": "v0860-bench-7dd072ff-p1-gpu-1-e166-r1",
@@ -180,7 +180,7 @@
       "id": "enroll-isolate-eb5a69f9",
       "project": "peloton",
       "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with v0860-units-7dd072ff-kickr-e166-r1; other machines will not take it"
+      "reason": "Target machine \"kickr\" is offline"
     }
   ],
   "groups": [],
