@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T21:51:29.700Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 1 queued",
+  "generatedAt": "2026-12-28T22:03:24.601Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 122,
-      "lastSeen": "2026-12-28T21:48:50.200Z"
+      "lastSeen": "2026-12-28T22:02:31.314Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 53.2,
-      "lastSeen": "2026-12-28T21:49:58.572Z"
+      "diskFreeGb": 51,
+      "lastSeen": "2026-12-28T22:02:10.761Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,12 +130,12 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 173.2,
-      "lastSeen": "2026-12-28T21:51:27.822Z"
+      "lastSeen": "2026-12-28T22:03:14.532Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "filler-photos-rtx500-7dd072ff",
+      "currentJobId": "v0860-native-7dd072ff-win-dev-e166-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -159,15 +159,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 65.7,
-      "lastSeen": "2026-12-28T21:51:29.123Z"
+      "diskFreeGb": 66.7,
+      "lastSeen": "2026-12-28T22:03:20.294Z"
     }
   ],
   "running": [
     {
-      "id": "filler-photos-rtx500-7dd072ff",
+      "id": "v0860-native-7dd072ff-win-dev-e166-r1",
       "project": "tinytour",
       "machine": "win-dev"
+    },
+    {
+      "id": "filler-units-7dd072ff",
+      "project": "tinytour",
+      "machine": "kickr"
     },
     {
       "id": "enroll-isolate-eb5a69f9",
@@ -180,14 +185,7 @@
       "machine": "p1-gpu-1"
     }
   ],
-  "waiting": [
-    {
-      "id": "filler-units-7dd072ff",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "waiting for a free slot"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "df3dedca627cd02ecca039c89f965b75a7a891c3",
