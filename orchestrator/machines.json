@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T22:13:53.169Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 1 queued",
+  "generatedAt": "2026-12-28T22:27:47.300Z",
+  "summary": "3/6 online (p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -31,7 +31,7 @@
     },
     {
       "id": "kickr",
-      "mode": "full",
+      "mode": "offline",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 122,
-      "lastSeen": "2026-12-28T22:12:05.994Z"
+      "lastSeen": "2026-12-28T22:24:34.078Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 51,
-      "lastSeen": "2026-12-28T22:12:22.196Z"
+      "lastSeen": "2026-12-28T22:25:50.363Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,9 +108,9 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt087-b1464-focus-97a2315c-thinkcentre-e166-r1",
-      "activeHeavy": 0,
-      "activeLight": 1,
+      "currentJobId": "relay-gate-74072e9d",
+      "activeHeavy": 1,
+      "activeLight": 0,
       "capabilities": [
         "baker",
         "cpu-test",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 165.9,
-      "lastSeen": "2026-12-28T22:13:51.909Z"
+      "diskFreeGb": 173.2,
+      "lastSeen": "2026-12-28T22:27:45.340Z"
     },
     {
       "id": "win-dev",
@@ -159,14 +159,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 66.4,
-      "lastSeen": "2026-12-28T22:13:49.077Z"
+      "diskFreeGb": 65.6,
+      "lastSeen": "2026-12-28T22:27:45.150Z"
     }
   ],
   "running": [
     {
-      "id": "tt087-b1464-focus-97a2315c-thinkcentre-e166-r1",
-      "project": "tinytour",
+      "id": "relay-gate-74072e9d",
+      "project": "peloton",
       "machine": "thinkcentre-i5"
     },
     {
@@ -175,8 +175,8 @@
       "machine": "win-dev"
     },
     {
-      "id": "filler-units-7dd072ff",
-      "project": "tinytour",
+      "id": "enroll-isolate-eb5a69f9",
+      "project": "peloton",
       "machine": "kickr"
     },
     {
@@ -187,10 +187,16 @@
   ],
   "waiting": [
     {
-      "id": "enroll-isolate-eb5a69f9",
-      "project": "peloton",
+      "id": "tt087-b1521-wheel-fce7-thinkcentre-i5-r1",
+      "project": "tinytour",
+      "target": "thinkcentre-i5",
+      "reason": "Pinned to thinkcentre-i5, which is busy with relay-gate-74072e9d; other machines will not take it"
+    },
+    {
+      "id": "filler-units-7dd072ff",
+      "project": "tinytour",
       "target": "kickr",
-      "reason": "waiting for a free slot"
+      "reason": "Target machine \"kickr\" is offline"
     }
   ],
   "groups": [],
