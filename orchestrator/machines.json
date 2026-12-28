@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T18:55:05.464Z",
+  "generatedAt": "2026-12-28T19:05:11.337Z",
   "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 3 queued",
   "machines": [
     {
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "enroll-diagnose-78a33a91",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 121.6,
-      "lastSeen": "2026-12-28T18:54:05.034Z"
+      "lastSeen": "2026-12-28T19:03:27.327Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 52.4,
-      "lastSeen": "2026-12-28T18:54:22.873Z"
+      "lastSeen": "2026-12-28T19:04:31.202Z"
     },
     {
       "id": "p1-gpu-2",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 175.9,
-      "lastSeen": "2026-12-28T18:55:04.866Z"
+      "diskFreeGb": 166.3,
+      "lastSeen": "2026-12-28T19:04:39.664Z"
     },
     {
       "id": "win-dev",
@@ -159,16 +159,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 8.5,
+      "diskFreeGb": 8.3,
       "lowDisk": true,
-      "lastSeen": "2026-12-28T18:54:38.256Z"
+      "lastSeen": "2026-12-28T19:04:41.057Z"
     }
   ],
   "running": [
     {
-      "id": "tt086-b579-registry-6dba-thinkcentre-i5-r1",
-      "project": "tinytour",
-      "machine": "thinkcentre-i5"
+      "id": "enroll-diagnose-78a33a91",
+      "project": "peloton",
+      "machine": "kickr"
     },
     {
       "id": "v0860-bench-b434f1bc-p1-gpu-1-e166-r1",
@@ -178,10 +178,10 @@
   ],
   "waiting": [
     {
-      "id": "enroll-diagnose-78a33a91",
-      "project": "peloton",
+      "id": "v0860-four-corrections-7dd072ff-kickr-e166-r1",
+      "project": "tinytour",
       "target": "kickr",
-      "reason": "waiting for a free slot"
+      "reason": "Pinned to kickr, which is busy with enroll-diagnose-78a33a91; other machines will not take it"
     },
     {
       "id": "runner-enroll-d4e018e3",
