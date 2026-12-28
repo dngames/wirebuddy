@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T13:35:48.175Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-28T13:46:46.052Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,7 +32,7 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b086-full-static-0dce86dc-kickr-e166-r1",
+      "currentJobId": "tt086-b1452-installed-http-e12a-kickr-r2",
       "activeHeavy": 0,
       "activeLight": 1,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 114.7,
-      "lastSeen": "2026-12-28T13:34:56.124Z"
+      "diskFreeGb": 115.9,
+      "lastSeen": "2026-12-28T13:45:17.979Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 60.7,
-      "lastSeen": "2026-12-28T13:35:44.690Z"
+      "lastSeen": "2026-12-28T13:45:57.868Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vw-file-r2-0dce86dc",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,18 +132,29 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 29.6,
-      "lastSeen": "2026-12-28T13:35:28.033Z"
+      "diskFreeGb": 28.5,
+      "lastSeen": "2026-12-28T13:46:45.707Z"
     }
   ],
   "running": [
     {
-      "id": "b086-full-static-0dce86dc-kickr-e166-r1",
+      "id": "filler-routes-vw-file-r2-0dce86dc",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
+      "id": "tt086-b1452-installed-http-e12a-kickr-r2",
       "project": "tinytour",
       "machine": "kickr"
     }
   ],
   "waiting": [
+    {
+      "id": "b1105-086-attribution-fixed-4a0081d7-p1-e166-r2",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "waiting for a free slot"
+    },
     {
       "id": "b1413-casttable-3e8afbcf-p1-gpu-2",
       "project": "tinytour",
