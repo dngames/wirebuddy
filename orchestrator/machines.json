@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T17:12:44.559Z",
+  "generatedAt": "2026-12-28T17:13:58.647Z",
   "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 1 running, 1 queued",
   "machines": [
     {
@@ -54,14 +54,14 @@
         "nvidia"
       ],
       "diskFreeGb": 121.9,
-      "lastSeen": "2026-12-28T17:12:25.578Z"
+      "lastSeen": "2026-12-28T17:13:39.573Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
+      "currentJobId": "tt086-default-visual-configured-3b42-p1-r2",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "gpu-webgpu",
         "baker",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 60.1,
-      "lastSeen": "2026-12-28T17:11:43.983Z"
+      "diskFreeGb": 57.8,
+      "lastSeen": "2026-12-28T17:13:27.659Z"
     },
     {
       "id": "p1-gpu-2",
@@ -132,9 +132,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 6.8,
-      "lowDisk": true,
-      "lastSeen": "2026-12-28T17:12:17.670Z"
+      "diskFreeGb": 28.2,
+      "lastSeen": "2026-12-28T17:13:47.875Z"
     }
   ],
   "running": [
