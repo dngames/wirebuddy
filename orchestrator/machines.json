@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T07:47:22.457Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 1 running, 3 queued",
+  "generatedAt": "2026-12-28T07:58:13.618Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 0 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 113.8,
-      "lastSeen": "2026-12-28T07:47:12.360Z"
+      "lastSeen": "2026-12-28T07:57:08.194Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 62.6,
-      "lastSeen": "2026-12-28T07:47:16.372Z"
+      "lastSeen": "2026-12-28T07:57:50.479Z"
     },
     {
       "id": "p1-gpu-2",
@@ -133,23 +133,11 @@
         "nvidia"
       ],
       "diskFreeGb": 48.7,
-      "lastSeen": "2026-12-28T07:47:18.362Z"
+      "lastSeen": "2026-12-28T07:57:50.595Z"
     }
   ],
-  "running": [
-    {
-      "id": "tt086-b774-sfx-a0ec-p1-r1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    }
-  ],
+  "running": [],
   "waiting": [
-    {
-      "id": "tt086-b1107-workout-gate-e404-kickr-r1",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "waiting for a free slot"
-    },
     {
       "id": "filler-routes-vale-sea-r2-ed67d6e3",
       "project": "tinytour",
