@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T22:03:24.601Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 0 queued",
+  "generatedAt": "2026-12-28T22:13:53.169Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 122,
-      "lastSeen": "2026-12-28T22:02:31.314Z"
+      "lastSeen": "2026-12-28T22:12:05.994Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 51,
-      "lastSeen": "2026-12-28T22:02:10.761Z"
+      "lastSeen": "2026-12-28T22:12:22.196Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,9 +108,9 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": null,
+      "currentJobId": "tt087-b1464-focus-97a2315c-thinkcentre-e166-r1",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "baker",
         "cpu-test",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 173.2,
-      "lastSeen": "2026-12-28T22:03:14.532Z"
+      "diskFreeGb": 165.9,
+      "lastSeen": "2026-12-28T22:13:51.909Z"
     },
     {
       "id": "win-dev",
@@ -159,11 +159,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 66.7,
-      "lastSeen": "2026-12-28T22:03:20.294Z"
+      "diskFreeGb": 66.4,
+      "lastSeen": "2026-12-28T22:13:49.077Z"
     }
   ],
   "running": [
+    {
+      "id": "tt087-b1464-focus-97a2315c-thinkcentre-e166-r1",
+      "project": "tinytour",
+      "machine": "thinkcentre-i5"
+    },
     {
       "id": "v0860-native-7dd072ff-win-dev-e166-r1",
       "project": "tinytour",
@@ -175,17 +180,19 @@
       "machine": "kickr"
     },
     {
-      "id": "enroll-isolate-eb5a69f9",
-      "project": "peloton",
-      "machine": "kickr"
-    },
-    {
       "id": "v0860-bench-7dd072ff-p1-gpu-1-e166-r1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "enroll-isolate-eb5a69f9",
+      "project": "peloton",
+      "target": "kickr",
+      "reason": "waiting for a free slot"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "df3dedca627cd02ecca039c89f965b75a7a891c3",
