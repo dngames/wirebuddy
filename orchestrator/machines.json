@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T12:20:58.149Z",
+  "generatedAt": "2026-12-28T12:32:41.991Z",
   "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 3 running, 1 queued",
   "machines": [
     {
@@ -32,7 +32,7 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "tt086-b1452-http-5a4b-kickr-r1",
+      "currentJobId": "b1389-086-readonly-diag-compile-c06ab1b1-kickr-e166-r3",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 115.2,
-      "lastSeen": "2026-12-28T12:19:42.613Z"
+      "diskFreeGb": 115.3,
+      "lastSeen": "2026-12-28T12:31:07.400Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1105-086-entry-native-low-bc43d0f2-p1-e166-r2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 58,
-      "lastSeen": "2026-12-28T12:18:50.124Z"
+      "diskFreeGb": 60.7,
+      "lastSeen": "2026-12-28T12:30:37.066Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,9 +108,9 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "filler-photos-rtx500-bc6e8d1a",
-      "activeHeavy": 1,
-      "activeLight": 0,
+      "currentJobId": "b086-selector-bc6e8d1a-win-dev-e166-r1",
+      "activeHeavy": 0,
+      "activeLight": 1,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -132,25 +132,25 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 27.3,
-      "lastSeen": "2026-12-28T12:20:56.086Z"
+      "diskFreeGb": 22.7,
+      "lastSeen": "2026-12-28T12:32:39.254Z"
     }
   ],
   "running": [
     {
-      "id": "filler-photos-rtx500-bc6e8d1a",
-      "project": "tinytour",
-      "machine": "win-dev"
-    },
-    {
-      "id": "b1105-086-entry-native-low-bc43d0f2-p1-e166-r2",
+      "id": "tt086-yuzu4-junction-a-0473-p1-r1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     },
     {
-      "id": "tt086-b1452-http-5a4b-kickr-r1",
+      "id": "b1389-086-readonly-diag-compile-c06ab1b1-kickr-e166-r3",
       "project": "tinytour",
       "machine": "kickr"
+    },
+    {
+      "id": "b086-selector-bc6e8d1a-win-dev-e166-r1",
+      "project": "tinytour",
+      "machine": "win-dev"
     }
   ],
   "waiting": [
