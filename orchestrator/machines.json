@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T07:30:22.643Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-28T07:47:22.457Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 1 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "tt085-live-ed67-row-kickr-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 114.1,
-      "lastSeen": "2026-12-28T07:29:26.884Z"
+      "diskFreeGb": 113.8,
+      "lastSeen": "2026-12-28T07:47:12.360Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt085-live-ed67-ride-p1-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 55.4,
-      "lastSeen": "2026-12-28T07:30:00.372Z"
+      "diskFreeGb": 62.6,
+      "lastSeen": "2026-12-28T07:47:16.372Z"
     },
     {
       "id": "p1-gpu-2",
@@ -132,23 +132,24 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 49,
-      "lastSeen": "2026-12-28T07:29:57.201Z"
+      "diskFreeGb": 48.7,
+      "lastSeen": "2026-12-28T07:47:18.362Z"
     }
   ],
   "running": [
     {
-      "id": "tt085-live-ed67-row-kickr-r1",
-      "project": "tinytour",
-      "machine": "kickr"
-    },
-    {
-      "id": "tt085-live-ed67-ride-p1-r1",
+      "id": "tt086-b774-sfx-a0ec-p1-r1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
+    {
+      "id": "tt086-b1107-workout-gate-e404-kickr-r1",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "waiting for a free slot"
+    },
     {
       "id": "filler-routes-vale-sea-r2-ed67d6e3",
       "project": "tinytour",
