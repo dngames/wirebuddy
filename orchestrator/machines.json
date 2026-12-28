@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T21:30:29.956Z",
-  "summary": "2/6 online (thinkcentre-i5, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-28T21:45:33.637Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 1 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -31,7 +31,7 @@
     },
     {
       "id": "kickr",
-      "mode": "offline",
+      "mode": "full",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 122,
-      "lastSeen": "2026-12-28T21:23:03.249Z"
+      "lastSeen": "2026-12-28T21:43:54.081Z"
     },
     {
       "id": "p1-gpu-1",
-      "mode": "offline",
-      "currentJobId": "v0860-bench-7dd072ff-p1-gpu-1-e166-r1",
-      "activeHeavy": 1,
+      "mode": "full",
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 51.4,
-      "lastSeen": "2026-12-28T21:19:28.771Z"
+      "diskFreeGb": 59,
+      "lastSeen": "2026-12-28T21:44:31.338Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,7 +130,7 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 173.2,
-      "lastSeen": "2026-12-28T21:30:24.938Z"
+      "lastSeen": "2026-12-28T21:45:12.233Z"
     },
     {
       "id": "win-dev",
@@ -159,8 +159,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 69.1,
-      "lastSeen": "2026-12-28T21:30:27.538Z"
+      "diskFreeGb": 66.7,
+      "lastSeen": "2026-12-28T21:45:32.934Z"
     }
   ],
   "running": [
@@ -168,11 +168,6 @@
       "id": "filler-photos-rtx500-7dd072ff",
       "project": "tinytour",
       "machine": "win-dev"
-    },
-    {
-      "id": "v0860-bench-7dd072ff-p1-gpu-1-e166-r1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
@@ -180,7 +175,13 @@
       "id": "enroll-isolate-eb5a69f9",
       "project": "peloton",
       "target": "kickr",
-      "reason": "Target machine \"kickr\" is offline"
+      "reason": "waiting for a free slot"
+    },
+    {
+      "id": "v0860-bench-7dd072ff-p1-gpu-1-e166-r1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "waiting for a free slot"
     }
   ],
   "groups": [],
