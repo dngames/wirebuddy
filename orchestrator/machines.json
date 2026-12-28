@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T02:48:08.701Z",
+  "generatedAt": "2026-12-28T02:58:44.146Z",
   "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 1 running, 1 queued",
   "machines": [
     {
@@ -32,7 +32,7 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "tt086-b1499-candidate-c9f6b6ff-kickr-e165-r2",
+      "currentJobId": "tt086-b1501-scene-387fe8cb-kickr-e165-r1",
       "activeHeavy": 0,
       "activeLight": 1,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 117.1,
-      "lastSeen": "2026-12-28T02:47:36.862Z"
+      "diskFreeGb": 110.9,
+      "lastSeen": "2026-12-28T02:57:53.758Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 63.5,
-      "lastSeen": "2026-12-28T02:47:26.085Z"
+      "lastSeen": "2026-12-28T02:58:09.297Z"
     },
     {
       "id": "p1-gpu-2",
@@ -133,12 +133,12 @@
         "nvidia"
       ],
       "diskFreeGb": 63.7,
-      "lastSeen": "2026-12-28T02:47:50.351Z"
+      "lastSeen": "2026-12-28T02:58:22.204Z"
     }
   ],
   "running": [
     {
-      "id": "tt086-b1499-candidate-c9f6b6ff-kickr-e165-r2",
+      "id": "tt086-b1501-scene-387fe8cb-kickr-e165-r1",
       "project": "tinytour",
       "machine": "kickr"
     }
