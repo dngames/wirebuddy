@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T05:17:14.977Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-28T05:27:23.475Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,7 +32,7 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b1465-yuzu-low-fixed085-b1-kickr-e165-r1",
+      "currentJobId": "b1465-yuzu-low-fixed085-b2-kickr-e165-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 108.5,
-      "lastSeen": "2026-12-28T05:15:09.227Z"
+      "diskFreeGb": 108.8,
+      "lastSeen": "2026-12-28T05:25:52.458Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt086-b1425-fairness-4c81-cpu-p1-r1",
+      "currentJobId": "tt086-b1425-fairness-4c81-serial-p1-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 55.7,
-      "lastSeen": "2026-12-28T05:16:49.160Z"
+      "lastSeen": "2026-12-28T05:25:09.033Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vw-file-r2-5256eaad-b",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,15 +132,25 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 50.4,
-      "lastSeen": "2026-12-28T05:16:49.261Z"
+      "diskFreeGb": 43,
+      "lastSeen": "2026-12-28T05:27:21.712Z"
     }
   ],
   "running": [
     {
-      "id": "tt086-b1425-fairness-4c81-cpu-p1-r1",
+      "id": "filler-routes-vw-file-r2-5256eaad-b",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
+      "id": "tt086-b1425-fairness-4c81-serial-p1-r1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
+    },
+    {
+      "id": "b1465-yuzu-low-fixed085-b2-kickr-e165-r1",
+      "project": "tinytour",
+      "machine": "kickr"
     }
   ],
   "waiting": [
