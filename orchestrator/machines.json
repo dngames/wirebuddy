@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T21:45:33.637Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 1 running, 2 queued",
+  "generatedAt": "2026-12-28T21:49:00.141Z",
+  "summary": "3/6 online (kickr, thinkcentre-i5, win-dev), 2 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,11 +54,11 @@
         "nvidia"
       ],
       "diskFreeGb": 122,
-      "lastSeen": "2026-12-28T21:43:54.081Z"
+      "lastSeen": "2026-12-28T21:48:50.200Z"
     },
     {
       "id": "p1-gpu-1",
-      "mode": "full",
+      "mode": "offline",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59,
-      "lastSeen": "2026-12-28T21:44:31.338Z"
+      "lastSeen": "2026-12-28T21:45:45.328Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,7 +130,7 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 173.2,
-      "lastSeen": "2026-12-28T21:45:12.233Z"
+      "lastSeen": "2026-12-28T21:48:56.454Z"
     },
     {
       "id": "win-dev",
@@ -159,8 +159,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 66.7,
-      "lastSeen": "2026-12-28T21:45:32.934Z"
+      "diskFreeGb": 66.6,
+      "lastSeen": "2026-12-28T21:48:58.381Z"
     }
   ],
   "running": [
@@ -168,19 +168,24 @@
       "id": "filler-photos-rtx500-7dd072ff",
       "project": "tinytour",
       "machine": "win-dev"
-    }
-  ],
-  "waiting": [
-    {
-      "id": "enroll-isolate-eb5a69f9",
-      "project": "peloton",
-      "target": "kickr",
-      "reason": "waiting for a free slot"
     },
     {
       "id": "v0860-bench-7dd072ff-p1-gpu-1-e166-r1",
       "project": "tinytour",
-      "target": "p1-gpu-1",
+      "machine": "p1-gpu-1"
+    }
+  ],
+  "waiting": [
+    {
+      "id": "filler-units-7dd072ff",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "waiting for a free slot"
+    },
+    {
+      "id": "enroll-isolate-eb5a69f9",
+      "project": "peloton",
+      "target": "kickr",
       "reason": "waiting for a free slot"
     }
   ],
