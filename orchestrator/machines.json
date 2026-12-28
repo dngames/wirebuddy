@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T22:27:47.300Z",
-  "summary": "3/6 online (p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 2 queued",
+  "generatedAt": "2026-12-28T22:33:23.553Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -31,7 +31,7 @@
     },
     {
       "id": "kickr",
-      "mode": "offline",
+      "mode": "full",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 122,
-      "lastSeen": "2026-12-28T22:24:34.078Z"
+      "diskFreeGb": 121.8,
+      "lastSeen": "2026-12-28T22:32:34.092Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 51,
-      "lastSeen": "2026-12-28T22:25:50.363Z"
+      "lastSeen": "2026-12-28T22:33:05.024Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,7 +130,7 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 173.2,
-      "lastSeen": "2026-12-28T22:27:45.340Z"
+      "lastSeen": "2026-12-28T22:33:20.885Z"
     },
     {
       "id": "win-dev",
@@ -160,7 +160,7 @@
         "nvidia"
       ],
       "diskFreeGb": 65.6,
-      "lastSeen": "2026-12-28T22:27:45.150Z"
+      "lastSeen": "2026-12-28T22:33:19.482Z"
     }
   ],
   "running": [
@@ -187,6 +187,12 @@
   ],
   "waiting": [
     {
+      "id": "relay-gate-c49b6d06",
+      "project": "peloton",
+      "target": "thinkcentre-i5",
+      "reason": "Pinned to thinkcentre-i5, which is busy with relay-gate-74072e9d; other machines will not take it"
+    },
+    {
       "id": "tt087-b1521-wheel-fce7-thinkcentre-i5-r1",
       "project": "tinytour",
       "target": "thinkcentre-i5",
@@ -196,7 +202,7 @@
       "id": "filler-units-7dd072ff",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "Target machine \"kickr\" is offline"
+      "reason": "waiting for a free slot"
     }
   ],
   "groups": [],
