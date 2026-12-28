@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T21:49:00.141Z",
-  "summary": "3/6 online (kickr, thinkcentre-i5, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-28T21:51:29.700Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -58,9 +58,9 @@
     },
     {
       "id": "p1-gpu-1",
-      "mode": "offline",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "mode": "full",
+      "currentJobId": "v0860-bench-7dd072ff-p1-gpu-1-e166-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 59,
-      "lastSeen": "2026-12-28T21:45:45.328Z"
+      "diskFreeGb": 53.2,
+      "lastSeen": "2026-12-28T21:49:58.572Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,7 +130,7 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 173.2,
-      "lastSeen": "2026-12-28T21:48:56.454Z"
+      "lastSeen": "2026-12-28T21:51:27.822Z"
     },
     {
       "id": "win-dev",
@@ -159,8 +159,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 66.6,
-      "lastSeen": "2026-12-28T21:48:58.381Z"
+      "diskFreeGb": 65.7,
+      "lastSeen": "2026-12-28T21:51:29.123Z"
     }
   ],
   "running": [
@@ -168,6 +168,11 @@
       "id": "filler-photos-rtx500-7dd072ff",
       "project": "tinytour",
       "machine": "win-dev"
+    },
+    {
+      "id": "enroll-isolate-eb5a69f9",
+      "project": "peloton",
+      "machine": "kickr"
     },
     {
       "id": "v0860-bench-7dd072ff-p1-gpu-1-e166-r1",
@@ -179,12 +184,6 @@
     {
       "id": "filler-units-7dd072ff",
       "project": "tinytour",
-      "target": "kickr",
-      "reason": "waiting for a free slot"
-    },
-    {
-      "id": "enroll-isolate-eb5a69f9",
-      "project": "peloton",
       "target": "kickr",
       "reason": "waiting for a free slot"
     }
