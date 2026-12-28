@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T09:44:54.316Z",
-  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-28T09:55:50.215Z",
+  "summary": "3/5 online (kickr, p1-gpu-1, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,9 +32,9 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b1464-086-harbour-box-focused-8bfe0489-kickr-e166-r1",
-      "activeHeavy": 1,
-      "activeLight": 0,
+      "currentJobId": "tt085-reconcile-dry-d2b0ec71-kickr-e166-r2",
+      "activeHeavy": 0,
+      "activeLight": 1,
       "capabilities": [
         "gpu-webgpu",
         "baker",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 113.1,
-      "lastSeen": "2026-12-28T09:44:33.680Z"
+      "diskFreeGb": 113.5,
+      "lastSeen": "2026-12-28T09:54:51.020Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt086-b1503-low-a-904e65e3-p1",
+      "currentJobId": "tt086-b1503-low-b-279c8460-p1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 52.8,
-      "lastSeen": "2026-12-28T09:44:21.922Z"
+      "diskFreeGb": 53.5,
+      "lastSeen": "2026-12-28T09:55:39.942Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vale-sea-r2-6f647560",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -132,20 +132,25 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 30.6,
-      "lastSeen": "2026-12-28T09:44:47.199Z"
+      "diskFreeGb": 23.2,
+      "lastSeen": "2026-12-28T09:55:49.713Z"
     }
   ],
   "running": [
     {
-      "id": "b1464-086-harbour-box-focused-8bfe0489-kickr-e166-r1",
+      "id": "tt085-reconcile-dry-d2b0ec71-kickr-e166-r2",
       "project": "tinytour",
       "machine": "kickr"
     },
     {
-      "id": "tt086-b1503-low-a-904e65e3-p1",
+      "id": "tt086-b1503-low-b-279c8460-p1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
+    },
+    {
+      "id": "filler-routes-vale-sea-r2-6f647560",
+      "project": "tinytour",
+      "machine": "win-dev"
     }
   ],
   "waiting": [
