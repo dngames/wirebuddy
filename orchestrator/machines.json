@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T20:08:24.653Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 2 queued",
+  "generatedAt": "2026-12-28T20:18:48.508Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 114.4,
-      "lastSeen": "2026-12-28T20:06:59.098Z"
+      "diskFreeGb": 113.9,
+      "lastSeen": "2026-12-28T20:17:17.844Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "enroll-isolate-78a33a91",
+      "currentJobId": "v0860-bench-7dd072ff-p1-gpu-1-e166-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 59.3,
-      "lastSeen": "2026-12-28T20:07:49.460Z"
+      "diskFreeGb": 51.5,
+      "lastSeen": "2026-12-28T20:17:44.963Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,7 +130,7 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 165.7,
-      "lastSeen": "2026-12-28T20:08:20.060Z"
+      "lastSeen": "2026-12-28T20:18:45.989Z"
     },
     {
       "id": "win-dev",
@@ -159,17 +159,12 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 3.1,
+      "diskFreeGb": 1,
       "lowDisk": true,
-      "lastSeen": "2026-12-28T20:08:03.838Z"
+      "lastSeen": "2026-12-28T20:18:43.037Z"
     }
   ],
   "running": [
-    {
-      "id": "enroll-isolate-78a33a91",
-      "project": "peloton",
-      "machine": "p1-gpu-1"
-    },
     {
       "id": "v0860-gsi-7dd072ff-thinkcentre-i5-e166-r1",
       "project": "tinytour",
@@ -179,6 +174,11 @@
       "id": "v0860-units-7dd072ff-kickr-e166-r1",
       "project": "tinytour",
       "machine": "kickr"
+    },
+    {
+      "id": "v0860-bench-7dd072ff-p1-gpu-1-e166-r1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
@@ -187,12 +187,6 @@
       "project": "peloton",
       "target": "kickr",
       "reason": "Pinned to kickr, which is busy with v0860-units-7dd072ff-kickr-e166-r1; other machines will not take it"
-    },
-    {
-      "id": "v0860-bench-7dd072ff-p1-gpu-1-e166-r1",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with enroll-isolate-78a33a91; other machines will not take it"
     }
   ],
   "groups": [],
