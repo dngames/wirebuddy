@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T22:47:54.912Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 2 queued",
+  "generatedAt": "2026-12-28T22:59:52.458Z",
+  "summary": "3/6 online (kickr, thinkcentre-i5, win-dev), 6 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,11 +54,11 @@
         "nvidia"
       ],
       "diskFreeGb": 121.8,
-      "lastSeen": "2026-12-28T22:46:26.631Z"
+      "lastSeen": "2026-12-28T22:59:06.767Z"
     },
     {
       "id": "p1-gpu-1",
-      "mode": "full",
+      "mode": "offline",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 58.5,
-      "lastSeen": "2026-12-28T22:45:34.501Z"
+      "lastSeen": "2026-12-28T22:55:53.668Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,7 +130,7 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 173.4,
-      "lastSeen": "2026-12-28T22:47:52.024Z"
+      "lastSeen": "2026-12-28T22:59:48.081Z"
     },
     {
       "id": "win-dev",
@@ -159,11 +159,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 65.4,
-      "lastSeen": "2026-12-28T22:47:53.756Z"
+      "diskFreeGb": 65.3,
+      "lastSeen": "2026-12-28T22:59:48.937Z"
     }
   ],
   "running": [
+    {
+      "id": "b991-087-cup-cabinet-units-254e36fe-p1-gpu-1-e166-r1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "relay-gate-c49b6d06",
       "project": "peloton",
@@ -173,6 +178,11 @@
       "id": "v0860-native-7dd072ff-win-dev-e166-r1",
       "project": "tinytour",
       "machine": "win-dev"
+    },
+    {
+      "id": "filler-units-7dd072ff",
+      "project": "tinytour",
+      "machine": "kickr"
     },
     {
       "id": "enroll-isolate-eb5a69f9",
@@ -191,12 +201,6 @@
       "project": "tinytour",
       "target": "thinkcentre-i5",
       "reason": "Pinned to thinkcentre-i5, which is busy with relay-gate-c49b6d06; other machines will not take it"
-    },
-    {
-      "id": "filler-units-7dd072ff",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "waiting for a free slot"
     }
   ],
   "groups": [],
