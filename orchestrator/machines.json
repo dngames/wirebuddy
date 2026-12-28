@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T18:33:41.813Z",
+  "generatedAt": "2026-12-28T18:44:39.681Z",
   "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 2 queued",
   "machines": [
     {
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "runner-enroll-78a33a91",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 121.6,
-      "lastSeen": "2026-12-28T18:31:45.516Z"
+      "lastSeen": "2026-12-28T18:44:33.834Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 52.4,
-      "lastSeen": "2026-12-28T18:33:35.269Z"
+      "lastSeen": "2026-12-28T18:43:57.595Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,9 +108,9 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": null,
+      "currentJobId": "tt086-b579-registry-6dba-thinkcentre-i5-r1",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "baker",
         "cpu-test",
@@ -129,14 +129,14 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 179.9,
-      "lastSeen": "2026-12-28T18:33:18.977Z"
+      "diskFreeGb": 178.9,
+      "lastSeen": "2026-12-28T18:44:37.898Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "v0860-native-b434f1bc-win-dev-e166-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,21 +159,21 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 0.1,
+      "diskFreeGb": 8.5,
       "lowDisk": true,
-      "lastSeen": "2026-12-28T18:33:41.475Z"
+      "lastSeen": "2026-12-28T18:44:32.884Z"
     }
   ],
   "running": [
     {
+      "id": "tt086-b579-registry-6dba-thinkcentre-i5-r1",
+      "project": "tinytour",
+      "machine": "thinkcentre-i5"
+    },
+    {
       "id": "runner-enroll-78a33a91",
       "project": "peloton",
       "machine": "kickr"
-    },
-    {
-      "id": "v0860-native-b434f1bc-win-dev-e166-r1",
-      "project": "tinytour",
-      "machine": "win-dev"
     },
     {
       "id": "v0860-bench-b434f1bc-p1-gpu-1-e166-r1",
