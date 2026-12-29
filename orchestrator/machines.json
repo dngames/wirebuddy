@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T07:18:45.026Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 1 queued",
+  "generatedAt": "2026-12-29T07:27:27.786Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-units-7dd072ff",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,15 +53,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 118.9,
-      "lastSeen": "2026-12-29T07:18:29.879Z"
+      "diskFreeGb": 115.7,
+      "lastSeen": "2026-12-29T07:26:07.112Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt087-first-carrier-units-ff6d21b8-p1-gpu-1-e166-r1",
+      "currentJobId": null,
       "activeHeavy": 0,
-      "activeLight": 1,
+      "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
         "baker",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 50.3,
-      "lastSeen": "2026-12-29T07:18:16.443Z"
+      "diskFreeGb": 57.9,
+      "lastSeen": "2026-12-29T07:25:48.016Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,13 +130,13 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 173.3,
-      "lastSeen": "2026-12-29T07:18:42.541Z"
+      "lastSeen": "2026-12-29T07:27:23.430Z"
     },
     {
       "id": "win-dev",
-      "mode": "full",
-      "currentJobId": "filler-routes-vw-file-r2-9a3671ec",
-      "activeHeavy": 1,
+      "mode": "draining",
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,25 +159,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 40.3,
-      "lastSeen": "2026-12-29T07:18:43.986Z"
+      "diskFreeGb": 42.8,
+      "lastSeen": "2026-12-29T07:27:26.694Z"
     }
   ],
   "running": [
     {
-      "id": "filler-routes-vw-file-r2-9a3671ec",
-      "project": "tinytour",
-      "machine": "win-dev"
+      "id": "retention-check-86cdf0d6",
+      "project": "peloton",
+      "machine": "p1-gpu-1"
     },
     {
       "id": "retention-gate-7b29b363",
       "project": "peloton",
       "machine": "thinkcentre-i5"
-    },
-    {
-      "id": "tt087-first-carrier-units-ff6d21b8-p1-gpu-1-e166-r1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     },
     {
       "id": "filler-units-7dd072ff",
@@ -186,6 +181,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "retention-gate-86cdf0d6",
+      "project": "peloton",
+      "target": "thinkcentre-i5",
+      "reason": "Pinned to thinkcentre-i5, which is busy with retention-gate-7b29b363; other machines will not take it"
+    },
     {
       "id": "tt087-initial-owner-f5ed3125-thinkcentre-e167-r1",
       "project": "tinytour",
