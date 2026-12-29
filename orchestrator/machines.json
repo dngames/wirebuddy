@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:40:59.430Z",
+  "generatedAt": "2026-12-29T17:42:51.292Z",
   "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 1 queued",
   "machines": [
     {
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 115.7,
-      "lastSeen": "2026-12-29T17:40:40.746Z"
+      "diskFreeGb": 115.6,
+      "lastSeen": "2026-12-29T17:42:48.049Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt088-b792-mounted-pack-8f931fd2-p1-e168-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 61.5,
-      "lastSeen": "2026-12-29T17:39:16.751Z"
+      "diskFreeGb": 54.1,
+      "lastSeen": "2026-12-29T17:42:04.483Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,9 +108,9 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt088-b984-desktop-32324935-thinkcentre-i5-e168-r2",
+      "currentJobId": null,
       "activeHeavy": 0,
-      "activeLight": 1,
+      "activeLight": 0,
       "capabilities": [
         "baker",
         "cpu-test",
@@ -129,12 +129,12 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 157,
-      "lastSeen": "2026-12-29T17:40:46.372Z"
+      "diskFreeGb": 164.1,
+      "lastSeen": "2026-12-29T17:42:23.499Z"
     },
     {
       "id": "win-dev",
-      "mode": "full",
+      "mode": "draining",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -159,8 +159,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 13.2,
-      "lastSeen": "2026-12-29T17:40:49.381Z"
+      "diskFreeGb": 13.3,
+      "lastSeen": "2026-12-29T17:42:49.698Z"
     }
   ],
   "running": [
