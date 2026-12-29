@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T18:01:05.118Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-29T18:11:57.615Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 0 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 123.1,
-      "lastSeen": "2026-12-29T18:00:06.329Z"
+      "lastSeen": "2026-12-29T18:11:21.719Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt088-b788-cpu-d03e7871-p1-e168-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 61,
-      "lastSeen": "2026-12-29T17:59:36.795Z"
+      "diskFreeGb": 53.4,
+      "lastSeen": "2026-12-29T18:10:21.923Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "b279-real-load-ownership-configured-1c5af754-thinkcentre-e168-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 156.5,
-      "lastSeen": "2026-12-29T18:01:05.018Z"
+      "diskFreeGb": 164.1,
+      "lastSeen": "2026-12-29T18:11:35.629Z"
     },
     {
       "id": "win-dev",
@@ -160,21 +160,10 @@
         "nvidia"
       ],
       "diskFreeGb": 13.2,
-      "lastSeen": "2026-12-29T18:00:54.104Z"
+      "lastSeen": "2026-12-29T18:11:56.536Z"
     }
   ],
-  "running": [
-    {
-      "id": "tt088-b792-mounted-pack-8f931fd2-p1-e168-r3",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "b279-real-load-ownership-configured-1c5af754-thinkcentre-e168-r1",
-      "project": "tinytour",
-      "machine": "thinkcentre-i5"
-    }
-  ],
+  "running": [],
   "waiting": [],
   "groups": [],
   "hub": {
