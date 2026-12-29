@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T17:36:00.731Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 0 running, 0 queued",
+  "generatedAt": "2026-12-29T17:38:23.840Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt087-release-assemble-02ad3f3e-kickr-e168-r2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 123.1,
-      "lastSeen": "2026-12-29T17:34:46.724Z"
+      "diskFreeGb": 122.6,
+      "lastSeen": "2026-12-29T17:37:24.848Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 61.5,
-      "lastSeen": "2026-12-29T17:35:13.040Z"
+      "lastSeen": "2026-12-29T17:37:50.571Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,7 +130,7 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 164.1,
-      "lastSeen": "2026-12-29T17:36:00.215Z"
+      "lastSeen": "2026-12-29T17:38:00.742Z"
     },
     {
       "id": "win-dev",
@@ -159,12 +159,26 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 13.7,
-      "lastSeen": "2026-12-29T17:35:47.297Z"
+      "diskFreeGb": 2.8,
+      "lowDisk": true,
+      "lastSeen": "2026-12-29T17:38:18.115Z"
     }
   ],
-  "running": [],
-  "waiting": [],
+  "running": [
+    {
+      "id": "tt087-release-assemble-02ad3f3e-kickr-e168-r2",
+      "project": "tinytour",
+      "machine": "kickr"
+    }
+  ],
+  "waiting": [
+    {
+      "id": "pilot-maintenance2-kickr-11b50350",
+      "project": "peloton",
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with tt087-release-assemble-02ad3f3e-kickr-e168-r2; other machines will not take it"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "df3dedca627cd02ecca039c89f965b75a7a891c3",
