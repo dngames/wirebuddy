@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T11:44:10.635Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-29T12:02:20.240Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 1 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 123.2,
-      "lastSeen": "2026-12-29T11:43:51.986Z"
+      "lastSeen": "2026-12-29T12:02:00.098Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 62.2,
-      "lastSeen": "2026-12-29T11:44:03.916Z"
+      "lastSeen": "2026-12-29T12:02:07.205Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,7 +130,7 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 167.4,
-      "lastSeen": "2026-12-29T11:44:08.150Z"
+      "lastSeen": "2026-12-29T12:02:12.918Z"
     },
     {
       "id": "win-dev",
@@ -159,8 +159,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 39.8,
-      "lastSeen": "2026-12-29T11:44:09.339Z"
+      "diskFreeGb": 32.9,
+      "lastSeen": "2026-12-29T12:02:18.491Z"
     }
   ],
   "running": [
@@ -168,11 +168,6 @@
       "id": "tt087-game-smoke-02ad3f3e-win-dev-e167-r3",
       "project": "tinytour",
       "machine": "win-dev"
-    },
-    {
-      "id": "filler-units-02ad3f3e-kickr-e167-r1",
-      "project": "tinytour",
-      "machine": "kickr"
     }
   ],
   "waiting": [
@@ -180,6 +175,12 @@
       "id": "v0870-bench-02ad3f3e-p1-gpu-1-e167-r2",
       "project": "tinytour",
       "target": "p1-gpu-1",
+      "reason": "waiting for a free slot"
+    },
+    {
+      "id": "filler-units-02ad3f3e-kickr-e167-r1",
+      "project": "tinytour",
+      "target": "kickr",
       "reason": "waiting for a free slot"
     },
     {
