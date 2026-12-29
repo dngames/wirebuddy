@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:32:58.035Z",
+  "generatedAt": "2026-12-29T02:43:45.973Z",
   "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 5 running, 0 queued",
   "machines": [
     {
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 121.5,
-      "lastSeen": "2026-12-29T02:30:00.079Z"
+      "lastSeen": "2026-12-29T02:40:46.484Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 57.9,
-      "lastSeen": "2026-12-29T02:32:57.123Z"
+      "lastSeen": "2026-12-29T02:41:49.193Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,7 +108,7 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt087-b1484-chase-de-native-932acdef-thinkcentre-i5-e166-r2",
+      "currentJobId": "tt087-b1054-watt-native-932acdef-thinkcentre-i5-e166-r2",
       "activeHeavy": 0,
       "activeLight": 1,
       "capabilities": [
@@ -129,13 +129,13 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 167.3,
-      "lastSeen": "2026-12-29T02:32:54.438Z"
+      "diskFreeGb": 165.9,
+      "lastSeen": "2026-12-29T02:43:42.187Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "tt087-b1464-fixed-game-medium-visual-5293136e-win-dev-e166-r1",
+      "currentJobId": "tt087-b1464-stock-game-medium-timing-36166e91-win-dev-e166-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -160,17 +160,17 @@
         "nvidia"
       ],
       "diskFreeGb": 57.2,
-      "lastSeen": "2026-12-29T02:32:57.077Z"
+      "lastSeen": "2026-12-29T02:43:42.691Z"
     }
   ],
   "running": [
     {
-      "id": "tt087-b1484-chase-de-native-932acdef-thinkcentre-i5-e166-r2",
+      "id": "tt087-b1054-watt-native-932acdef-thinkcentre-i5-e166-r2",
       "project": "tinytour",
       "machine": "thinkcentre-i5"
     },
     {
-      "id": "tt087-b1464-fixed-game-medium-visual-5293136e-win-dev-e166-r1",
+      "id": "tt087-b1464-stock-game-medium-timing-36166e91-win-dev-e166-r1",
       "project": "tinytour",
       "machine": "win-dev"
     },
