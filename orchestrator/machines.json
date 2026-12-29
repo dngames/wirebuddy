@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T16:45:35.518Z",
+  "generatedAt": "2026-12-29T16:53:58.085Z",
   "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 1 queued",
   "machines": [
     {
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "tt088-normal-firstlap143-87ff32ab-kickr-e168-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 116.1,
-      "lastSeen": "2026-12-29T16:44:37.240Z"
+      "diskFreeGb": 123.1,
+      "lastSeen": "2026-12-29T16:53:41.538Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 53.8,
-      "lastSeen": "2026-12-29T16:43:55.050Z"
+      "lastSeen": "2026-12-29T16:51:52.257Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,7 +108,7 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt088-normal-render-rowing71-1be29b67-thinkcentre-e168-r2",
+      "currentJobId": "tt088-navigation-sound31-32324935-thinkcentre-e168-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -129,14 +129,14 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 156.6,
-      "lastSeen": "2026-12-29T16:45:30.847Z"
+      "diskFreeGb": 156.7,
+      "lastSeen": "2026-12-29T16:53:53.938Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vale-sea-r2-02ad3f3e-b",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,20 +159,21 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 13.9,
-      "lastSeen": "2026-12-29T16:45:19.449Z"
+      "diskFreeGb": 6.6,
+      "lowDisk": true,
+      "lastSeen": "2026-12-29T16:53:56.574Z"
     }
   ],
   "running": [
     {
-      "id": "tt088-normal-render-rowing71-1be29b67-thinkcentre-e168-r2",
+      "id": "tt088-navigation-sound31-32324935-thinkcentre-e168-r1",
       "project": "tinytour",
       "machine": "thinkcentre-i5"
     },
     {
-      "id": "tt088-normal-firstlap143-87ff32ab-kickr-e168-r1",
+      "id": "filler-routes-vale-sea-r2-02ad3f3e-b",
       "project": "tinytour",
-      "machine": "kickr"
+      "machine": "win-dev"
     },
     {
       "id": "filler-units-02ad3f3e-p1-gpu-1-e168-r2",
