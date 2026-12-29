@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T08:23:53.371Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 3 queued",
+  "generatedAt": "2026-12-29T08:35:00.714Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 123.2,
-      "lastSeen": "2026-12-29T08:22:07.073Z"
+      "lastSeen": "2026-12-29T08:34:16.903Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 49.8,
-      "lastSeen": "2026-12-29T08:22:41.060Z"
+      "lastSeen": "2026-12-29T08:34:03.635Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,12 +130,12 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 173.3,
-      "lastSeen": "2026-12-29T08:23:49.195Z"
+      "lastSeen": "2026-12-29T08:35:00.462Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "v0870-browser-47113827-win-dev-e167-r1",
+      "currentJobId": "tt087-game-smoke-47113827-win-dev-e167-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -159,14 +159,19 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 33.9,
-      "lastSeen": "2026-12-29T08:23:51.318Z"
+      "diskFreeGb": 35.3,
+      "lastSeen": "2026-12-29T08:34:59.423Z"
     }
   ],
   "running": [
     {
-      "id": "tt087-current-meta-types-47113827-kickr-e167-r1",
+      "id": "tt087-game-smoke-47113827-win-dev-e167-r1",
       "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
+      "id": "retention-trace-df3f0f05",
+      "project": "peloton",
       "machine": "kickr"
     },
     {
@@ -178,26 +183,9 @@
       "id": "v0870-bench-47113827-p1-gpu-1-e167-r1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
-    },
-    {
-      "id": "v0870-browser-47113827-win-dev-e167-r1",
-      "project": "tinytour",
-      "machine": "win-dev"
     }
   ],
   "waiting": [
-    {
-      "id": "retention-trace-df3f0f05",
-      "project": "peloton",
-      "target": "kickr",
-      "reason": "waiting for a free slot"
-    },
-    {
-      "id": "tt087-game-smoke-47113827-thinkcentre-e167-r1",
-      "project": "tinytour",
-      "target": "thinkcentre-i5",
-      "reason": "Pinned to thinkcentre-i5, which is busy with retention-gate-011ca82a; other machines will not take it"
-    },
     {
       "id": "retention-check-011ca82a",
       "project": "peloton",
