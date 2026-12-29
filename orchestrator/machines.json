@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T11:10:27.617Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-29T11:29:13.185Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 1 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "tt087-corrected-units-02ad3f3e-kickr-e167-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 115.5,
-      "lastSeen": "2026-12-29T11:09:14.987Z"
+      "diskFreeGb": 123.2,
+      "lastSeen": "2026-12-29T11:27:49.716Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 54.6,
-      "lastSeen": "2026-12-29T11:09:35.538Z"
+      "lastSeen": "2026-12-29T11:26:14.376Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,7 +130,7 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 167,
-      "lastSeen": "2026-12-29T11:10:16.176Z"
+      "lastSeen": "2026-12-29T11:28:53.777Z"
     },
     {
       "id": "win-dev",
@@ -160,7 +160,7 @@
         "nvidia"
       ],
       "diskFreeGb": 40.1,
-      "lastSeen": "2026-12-29T11:10:20.885Z"
+      "lastSeen": "2026-12-29T11:28:53.922Z"
     }
   ],
   "running": [
@@ -168,14 +168,15 @@
       "id": "tt087-corrected-gsi-02ad3f3e-p1-e167-r1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
-    },
-    {
-      "id": "tt087-corrected-units-02ad3f3e-kickr-e167-r1",
-      "project": "tinytour",
-      "machine": "kickr"
     }
   ],
   "waiting": [
+    {
+      "id": "filler-units-02ad3f3e-kickr-e167-r1",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "waiting for a free slot"
+    },
     {
       "id": "v0870-gsi-47113827-thinkcentre-i5-e167-r1",
       "project": "tinytour",
