@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T12:29:46.090Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 2 queued",
+  "generatedAt": "2026-12-29T12:38:40.061Z",
+  "summary": "2/6 online (thinkcentre-i5, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -31,9 +31,9 @@
     },
     {
       "id": "kickr",
-      "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "mode": "offline",
+      "currentJobId": "filler-units-02ad3f3e-kickr-e167-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,12 +53,12 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 123.2,
-      "lastSeen": "2026-12-29T12:28:43.872Z"
+      "diskFreeGb": 115.9,
+      "lastSeen": "2026-12-29T12:33:54.048Z"
     },
     {
       "id": "p1-gpu-1",
-      "mode": "full",
+      "mode": "offline",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 62.2,
-      "lastSeen": "2026-12-29T12:29:13.719Z"
+      "lastSeen": "2026-12-29T12:34:02.707Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,7 +130,7 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 166.8,
-      "lastSeen": "2026-12-29T12:29:32.244Z"
+      "lastSeen": "2026-12-29T12:38:19.717Z"
     },
     {
       "id": "win-dev",
@@ -159,8 +159,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 31.7,
-      "lastSeen": "2026-12-29T12:29:45.550Z"
+      "diskFreeGb": 18.4,
+      "lastSeen": "2026-12-29T12:38:36.841Z"
     }
   ],
   "running": [
@@ -173,15 +173,14 @@
       "id": "v0870-bench-02ad3f3e-p1-gpu-1-e167-r2",
       "project": "tinytour",
       "machine": "p1-gpu-1"
-    }
-  ],
-  "waiting": [
+    },
     {
       "id": "filler-units-02ad3f3e-kickr-e167-r1",
       "project": "tinytour",
-      "target": "kickr",
-      "reason": "waiting for a free slot"
-    },
+      "machine": "kickr"
+    }
+  ],
+  "waiting": [
     {
       "id": "v0870-gsi-47113827-thinkcentre-i5-e167-r1",
       "project": "tinytour",
