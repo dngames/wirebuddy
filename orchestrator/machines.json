@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T18:11:57.615Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 0 running, 0 queued",
+  "generatedAt": "2026-12-29T18:23:20.389Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt088-b984-desktop-32324935-kickr-e168-r4",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 123.1,
-      "lastSeen": "2026-12-29T18:11:21.719Z"
+      "diskFreeGb": 115.6,
+      "lastSeen": "2026-12-29T18:21:55.518Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt088-b788-cpu-d03e7871-p1-e168-r1",
+      "currentJobId": "tt088-b984-phone-32324935-p1-e168-r4",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 53.4,
-      "lastSeen": "2026-12-29T18:10:21.923Z"
+      "diskFreeGb": 52.2,
+      "lastSeen": "2026-12-29T18:22:12.198Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt088-b788-cpu-d03e7871-tc-e168-r3",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 164.1,
-      "lastSeen": "2026-12-29T18:11:35.629Z"
+      "diskFreeGb": 163.7,
+      "lastSeen": "2026-12-29T18:23:16.348Z"
     },
     {
       "id": "win-dev",
@@ -160,10 +160,21 @@
         "nvidia"
       ],
       "diskFreeGb": 13.2,
-      "lastSeen": "2026-12-29T18:11:56.536Z"
+      "lastSeen": "2026-12-29T18:23:00.934Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "tt088-b788-cpu-d03e7871-tc-e168-r3",
+      "project": "tinytour",
+      "machine": "thinkcentre-i5"
+    },
+    {
+      "id": "tt088-b984-desktop-32324935-kickr-e168-r4",
+      "project": "tinytour",
+      "machine": "kickr"
+    }
+  ],
   "waiting": [],
   "groups": [],
   "hub": {
