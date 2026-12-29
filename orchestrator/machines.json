@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T09:26:45.537Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 0 queued",
+  "generatedAt": "2026-12-29T09:37:05.668Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 115.5,
-      "lastSeen": "2026-12-29T09:25:53.059Z"
+      "lastSeen": "2026-12-29T09:36:22.247Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 49.3,
-      "lastSeen": "2026-12-29T09:26:09.510Z"
+      "lastSeen": "2026-12-29T09:36:26.361Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,7 +108,7 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "retention-gate-11b50350",
+      "currentJobId": "v0870-gsi-47113827-thinkcentre-i5-e167-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -129,14 +129,14 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 173.3,
-      "lastSeen": "2026-12-29T09:26:41.648Z"
+      "diskFreeGb": 172.2,
+      "lastSeen": "2026-12-29T09:37:01.031Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vale-sea-r2-708f1bd2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,20 +159,25 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 41.5,
-      "lastSeen": "2026-12-29T09:26:39.310Z"
+      "diskFreeGb": 38.1,
+      "lastSeen": "2026-12-29T09:37:02.796Z"
     }
   ],
   "running": [
     {
+      "id": "filler-routes-vale-sea-r2-708f1bd2",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
+      "id": "v0870-gsi-47113827-thinkcentre-i5-e167-r1",
+      "project": "tinytour",
+      "machine": "thinkcentre-i5"
+    },
+    {
       "id": "v0870-units-47113827-kickr-e167-r1",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "retention-gate-11b50350",
-      "project": "peloton",
-      "machine": "thinkcentre-i5"
     },
     {
       "id": "v0870-bench-47113827-p1-gpu-1-e167-r1",
