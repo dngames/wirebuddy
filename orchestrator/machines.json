@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T01:29:04.200Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 5 running, 0 queued",
+  "generatedAt": "2026-12-29T01:40:08.534Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 121.5,
-      "lastSeen": "2026-12-29T01:28:03.734Z"
+      "lastSeen": "2026-12-29T01:39:12.453Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 57.9,
-      "lastSeen": "2026-12-29T01:28:31.922Z"
+      "lastSeen": "2026-12-29T01:40:00.181Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,7 +108,7 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt087-second-ui-a-drag-cf70c734-thinkcentre-i5-e166-r1",
+      "currentJobId": "tt087-chase-own-start-d5fe-thinkcentre-i5-r1",
       "activeHeavy": 0,
       "activeLight": 1,
       "capabilities": [
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 166.2,
-      "lastSeen": "2026-12-29T01:28:59.620Z"
+      "diskFreeGb": 165.9,
+      "lastSeen": "2026-12-29T01:40:04.450Z"
     },
     {
       "id": "win-dev",
@@ -159,13 +159,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 57.4,
-      "lastSeen": "2026-12-29T01:29:03.164Z"
+      "diskFreeGb": 57.3,
+      "lastSeen": "2026-12-29T01:40:04.152Z"
     }
   ],
   "running": [
     {
-      "id": "tt087-second-ui-a-drag-cf70c734-thinkcentre-i5-e166-r1",
+      "id": "tt087-chase-own-start-d5fe-thinkcentre-i5-r1",
       "project": "tinytour",
       "machine": "thinkcentre-i5"
     },
@@ -173,11 +173,6 @@
       "id": "v0860-browser-7dd072ff-win-dev-e166-r1",
       "project": "tinytour",
       "machine": "win-dev"
-    },
-    {
-      "id": "tt087-first-carrier-units-ff6d21b8-p1-gpu-1-e166-r1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     },
     {
       "id": "filler-units-7dd072ff",
@@ -190,7 +185,14 @@
       "machine": "kickr"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "tt087-first-carrier-units-ff6d21b8-p1-gpu-1-e166-r1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "waiting for a free slot"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "df3dedca627cd02ecca039c89f965b75a7a891c3",
