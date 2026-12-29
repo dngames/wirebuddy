@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T16:53:58.085Z",
+  "generatedAt": "2026-12-29T17:02:52.674Z",
   "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 1 queued",
   "machines": [
     {
@@ -32,9 +32,9 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
+      "currentJobId": "tt088-b1250-slow-glb-browser-bd25-kickr-e168-r1",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "gpu-webgpu",
         "baker",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 123.1,
-      "lastSeen": "2026-12-29T16:53:41.538Z"
+      "diskFreeGb": 115.7,
+      "lastSeen": "2026-12-29T17:01:57.494Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 53.8,
-      "lastSeen": "2026-12-29T16:51:52.257Z"
+      "diskFreeGb": 53.9,
+      "lastSeen": "2026-12-29T17:02:39.303Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,7 +108,7 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt088-navigation-sound31-32324935-thinkcentre-e168-r1",
+      "currentJobId": "tt089-b1302-unit-27687e-thinkcentre-e168-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -129,14 +129,14 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 156.7,
-      "lastSeen": "2026-12-29T16:53:53.938Z"
+      "diskFreeGb": 159.4,
+      "lastSeen": "2026-12-29T17:02:48.964Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "filler-routes-vale-sea-r2-02ad3f3e-b",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,21 +159,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 6.6,
-      "lowDisk": true,
-      "lastSeen": "2026-12-29T16:53:56.574Z"
+      "diskFreeGb": 13.8,
+      "lastSeen": "2026-12-29T17:02:35.348Z"
     }
   ],
   "running": [
     {
-      "id": "tt088-navigation-sound31-32324935-thinkcentre-e168-r1",
+      "id": "tt089-b1302-unit-27687e-thinkcentre-e168-r1",
       "project": "tinytour",
       "machine": "thinkcentre-i5"
     },
     {
-      "id": "filler-routes-vale-sea-r2-02ad3f3e-b",
+      "id": "tt088-b1250-slow-glb-browser-bd25-kickr-e168-r1",
       "project": "tinytour",
-      "machine": "win-dev"
+      "machine": "kickr"
     },
     {
       "id": "filler-units-02ad3f3e-p1-gpu-1-e168-r2",
