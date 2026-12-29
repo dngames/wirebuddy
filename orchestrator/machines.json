@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T08:55:31.674Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 1 queued",
+  "generatedAt": "2026-12-29T09:06:16.526Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "retention-trace-df3f0f05",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 123.2,
-      "lastSeen": "2026-12-29T08:53:20.733Z"
+      "lastSeen": "2026-12-29T09:05:59.794Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 49.3,
-      "lastSeen": "2026-12-29T08:54:10.552Z"
+      "lastSeen": "2026-12-29T09:06:15.626Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,14 +130,14 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 173.3,
-      "lastSeen": "2026-12-29T08:55:27.954Z"
+      "lastSeen": "2026-12-29T09:06:14.052Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "tt087-current-meta-types-708f1bd2-win-dev-e167-r2",
+      "currentJobId": null,
       "activeHeavy": 0,
-      "activeLight": 1,
+      "activeLight": 0,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -159,25 +159,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 34.9,
-      "lastSeen": "2026-12-29T08:55:29.070Z"
+      "diskFreeGb": 41.6,
+      "lastSeen": "2026-12-29T09:05:54.315Z"
     }
   ],
   "running": [
     {
-      "id": "tt087-current-meta-types-708f1bd2-win-dev-e167-r2",
-      "project": "tinytour",
-      "machine": "win-dev"
-    },
-    {
       "id": "retention-diag-df3f0f05",
       "project": "peloton",
       "machine": "thinkcentre-i5"
-    },
-    {
-      "id": "retention-trace-df3f0f05",
-      "project": "peloton",
-      "machine": "kickr"
     },
     {
       "id": "v0870-bench-47113827-p1-gpu-1-e167-r1",
@@ -186,6 +176,18 @@
     }
   ],
   "waiting": [
+    {
+      "id": "v0870-units-47113827-kickr-e167-r1",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "waiting for a free slot"
+    },
+    {
+      "id": "retention-gate-11b50350",
+      "project": "peloton",
+      "target": "thinkcentre-i5",
+      "reason": "Pinned to thinkcentre-i5, which is busy with retention-diag-df3f0f05; other machines will not take it"
+    },
     {
       "id": "retention-check-011ca82a",
       "project": "peloton",
