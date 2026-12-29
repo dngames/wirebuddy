@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T14:00:18.886Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-29T14:10:45.386Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "filler-units-02ad3f3e-kickr-e167-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 115.5,
-      "lastSeen": "2026-12-29T13:58:46.389Z"
+      "diskFreeGb": 123.2,
+      "lastSeen": "2026-12-29T14:10:32.595Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "pilot-preflight-p1-gpu-1-11b50350",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 62.2,
-      "lastSeen": "2026-12-29T13:59:17.001Z"
+      "lastSeen": "2026-12-29T14:10:38.148Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,13 +130,13 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 173.3,
-      "lastSeen": "2026-12-29T14:00:17.808Z"
+      "lastSeen": "2026-12-29T14:10:24.608Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt087-game-smoke-02ad3f3e-win-dev-e167-r5",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,20 +159,25 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 39.9,
-      "lastSeen": "2026-12-29T13:59:50.476Z"
+      "diskFreeGb": 31.5,
+      "lastSeen": "2026-12-29T14:10:43.573Z"
     }
   ],
   "running": [
     {
-      "id": "v0870-bench-02ad3f3e-p1-gpu-1-e167-r2",
-      "project": "tinytour",
+      "id": "pilot-preflight-p1-gpu-1-11b50350",
+      "project": "peloton",
       "machine": "p1-gpu-1"
     },
     {
-      "id": "filler-units-02ad3f3e-kickr-e167-r1",
+      "id": "tt087-game-smoke-02ad3f3e-win-dev-e167-r5",
       "project": "tinytour",
-      "machine": "kickr"
+      "machine": "win-dev"
+    },
+    {
+      "id": "v0870-bench-02ad3f3e-p1-gpu-1-e167-r2",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
