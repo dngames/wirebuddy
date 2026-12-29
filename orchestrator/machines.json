@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T11:29:13.185Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 1 running, 2 queued",
+  "generatedAt": "2026-12-29T11:44:10.635Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 123.2,
-      "lastSeen": "2026-12-29T11:27:49.716Z"
+      "lastSeen": "2026-12-29T11:43:51.986Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt087-corrected-gsi-02ad3f3e-p1-e167-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54.6,
-      "lastSeen": "2026-12-29T11:26:14.376Z"
+      "diskFreeGb": 62.2,
+      "lastSeen": "2026-12-29T11:44:03.916Z"
     },
     {
       "id": "p1-gpu-2",
@@ -129,14 +129,14 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 167,
-      "lastSeen": "2026-12-29T11:28:53.777Z"
+      "diskFreeGb": 167.4,
+      "lastSeen": "2026-12-29T11:44:08.150Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt087-game-smoke-02ad3f3e-win-dev-e167-r3",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,22 +159,27 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 40.1,
-      "lastSeen": "2026-12-29T11:28:53.922Z"
+      "diskFreeGb": 39.8,
+      "lastSeen": "2026-12-29T11:44:09.339Z"
     }
   ],
   "running": [
     {
-      "id": "tt087-corrected-gsi-02ad3f3e-p1-e167-r1",
+      "id": "tt087-game-smoke-02ad3f3e-win-dev-e167-r3",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
+      "machine": "win-dev"
+    },
+    {
+      "id": "filler-units-02ad3f3e-kickr-e167-r1",
+      "project": "tinytour",
+      "machine": "kickr"
     }
   ],
   "waiting": [
     {
-      "id": "filler-units-02ad3f3e-kickr-e167-r1",
+      "id": "v0870-bench-02ad3f3e-p1-gpu-1-e167-r2",
       "project": "tinytour",
-      "target": "kickr",
+      "target": "p1-gpu-1",
       "reason": "waiting for a free slot"
     },
     {
