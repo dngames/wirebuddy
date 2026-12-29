@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T00:20:35.461Z",
-  "summary": "3/6 online (kickr, thinkcentre-i5, win-dev), 4 running, 2 queued",
+  "generatedAt": "2026-12-29T00:24:04.418Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,11 +54,11 @@
         "nvidia"
       ],
       "diskFreeGb": 121.8,
-      "lastSeen": "2026-12-29T00:19:46.286Z"
+      "lastSeen": "2026-12-29T00:22:01.967Z"
     },
     {
       "id": "p1-gpu-1",
-      "mode": "offline",
+      "mode": "full",
       "currentJobId": "v0860-bench-7dd072ff-p1-gpu-1-e166-r1",
       "activeHeavy": 1,
       "activeLight": 0,
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 50.3,
-      "lastSeen": "2026-12-29T00:17:23.126Z"
+      "lastSeen": "2026-12-29T00:22:12.547Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,9 +108,9 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt087-browser-disposable-provision-cf70c734-thinkcentre-i5-e166-r2",
+      "currentJobId": null,
       "activeHeavy": 0,
-      "activeLight": 1,
+      "activeLight": 0,
       "capabilities": [
         "baker",
         "cpu-test",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 165.9,
-      "lastSeen": "2026-12-29T00:20:32.953Z"
+      "diskFreeGb": 173.4,
+      "lastSeen": "2026-12-29T00:23:56.454Z"
     },
     {
       "id": "win-dev",
@@ -159,20 +159,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 64.5,
-      "lastSeen": "2026-12-29T00:20:33.696Z"
+      "diskFreeGb": 58.8,
+      "lastSeen": "2026-12-29T00:23:47.240Z"
     }
   ],
   "running": [
     {
-      "id": "tt087-browser-disposable-provision-cf70c734-thinkcentre-i5-e166-r2",
+      "id": "filler-units-7dd072ff",
       "project": "tinytour",
-      "machine": "thinkcentre-i5"
-    },
-    {
-      "id": "v0860-hosted-7dd072ff-win-dev-e166-r2",
-      "project": "tinytour",
-      "machine": "win-dev"
+      "machine": "kickr"
     },
     {
       "id": "enroll-isolate-eb5a69f9",
@@ -190,13 +185,7 @@
       "id": "tt087-first-carrier-units-ff6d21b8-p1-gpu-1-e166-r1",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Target machine \"p1-gpu-1\" is offline"
-    },
-    {
-      "id": "filler-units-7dd072ff",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "waiting for a free slot"
+      "reason": "Pinned to p1-gpu-1, which is busy with v0860-bench-7dd072ff-p1-gpu-1-e166-r1; other machines will not take it"
     }
   ],
   "groups": [],
