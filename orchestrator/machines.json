@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T21:29:11.508Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-29T21:40:36.424Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt087-live-3a18cada-ride-kickr-e168-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 117.8,
-      "lastSeen": "2026-12-29T21:28:38.376Z"
+      "diskFreeGb": 110.3,
+      "lastSeen": "2026-12-29T21:40:10.150Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt090-b1417-stock-05dcb-p1-e168-r3",
+      "currentJobId": "tt090-b1417-candidate-fab25275-p1-e168-r3",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 51.7,
-      "lastSeen": "2026-12-29T21:27:30.386Z"
+      "diskFreeGb": 51.6,
+      "lastSeen": "2026-12-29T21:39:06.978Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,7 +108,7 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt089-review20-cpu-b7eb-tc-r2",
+      "currentJobId": "tt089-review20-stage-b7eb-tc-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 158.8,
-      "lastSeen": "2026-12-29T21:29:07.922Z"
+      "diskFreeGb": 155.9,
+      "lastSeen": "2026-12-29T21:40:31.784Z"
     },
     {
       "id": "win-dev",
@@ -159,15 +159,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 29.5,
-      "lastSeen": "2026-12-29T21:29:10.820Z"
+      "diskFreeGb": 29.4,
+      "lastSeen": "2026-12-29T21:40:31.985Z"
     }
   ],
   "running": [
     {
-      "id": "tt089-review20-cpu-b7eb-tc-r2",
+      "id": "tt089-review20-stage-b7eb-tc-r1",
       "project": "tinytour",
       "machine": "thinkcentre-i5"
+    },
+    {
+      "id": "tt087-live-3a18cada-ride-kickr-e168-r1",
+      "project": "tinytour",
+      "machine": "kickr"
     },
     {
       "id": "filler-units-05dcb188-win-dev-e168-r2",
@@ -175,7 +180,14 @@
       "machine": "win-dev"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "tt085-b1518-menu-high-ed67-kickr-r2",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with tt087-live-3a18cada-ride-kickr-e168-r1; other machines will not take it"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "df3dedca627cd02ecca039c89f965b75a7a891c3",
