@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T07:27:27.786Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 2 queued",
+  "generatedAt": "2026-12-29T07:38:17.200Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 1 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 115.7,
-      "lastSeen": "2026-12-29T07:26:07.112Z"
+      "diskFreeGb": 115.6,
+      "lastSeen": "2026-12-29T07:37:12.055Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 57.9,
-      "lastSeen": "2026-12-29T07:25:48.016Z"
+      "lastSeen": "2026-12-29T07:36:54.232Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,9 +108,9 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "retention-gate-7b29b363",
-      "activeHeavy": 1,
-      "activeLight": 0,
+      "currentJobId": "tt087-initial-owner-f5ed3125-thinkcentre-e167-r1",
+      "activeHeavy": 0,
+      "activeLight": 1,
       "capabilities": [
         "baker",
         "cpu-test",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 173.3,
-      "lastSeen": "2026-12-29T07:27:23.430Z"
+      "diskFreeGb": 165.8,
+      "lastSeen": "2026-12-29T07:37:52.562Z"
     },
     {
       "id": "win-dev",
@@ -159,21 +159,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 42.8,
-      "lastSeen": "2026-12-29T07:27:26.694Z"
+      "diskFreeGb": 42.6,
+      "lastSeen": "2026-12-29T07:37:58.209Z"
     }
   ],
   "running": [
-    {
-      "id": "retention-check-86cdf0d6",
-      "project": "peloton",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "retention-gate-7b29b363",
-      "project": "peloton",
-      "machine": "thinkcentre-i5"
-    },
     {
       "id": "filler-units-7dd072ff",
       "project": "tinytour",
@@ -182,16 +172,16 @@
   ],
   "waiting": [
     {
+      "id": "tt087-offline-title-eaa228ec-p1-e167-r1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "waiting for a free slot"
+    },
+    {
       "id": "retention-gate-86cdf0d6",
       "project": "peloton",
       "target": "thinkcentre-i5",
-      "reason": "Pinned to thinkcentre-i5, which is busy with retention-gate-7b29b363; other machines will not take it"
-    },
-    {
-      "id": "tt087-initial-owner-f5ed3125-thinkcentre-e167-r1",
-      "project": "tinytour",
-      "target": "thinkcentre-i5",
-      "reason": "Pinned to thinkcentre-i5, which is busy with retention-gate-7b29b363; other machines will not take it"
+      "reason": "Pinned to thinkcentre-i5, which is busy with tt087-initial-owner-f5ed3125-thinkcentre-e167-r1; other machines will not take it"
     }
   ],
   "groups": [],
