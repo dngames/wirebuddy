@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T10:23:04.257Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 1 running, 2 queued",
+  "generatedAt": "2026-12-29T10:33:26.257Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt087-corrected-units-02ad3f3e-kickr-e167-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 123.2,
-      "lastSeen": "2026-12-29T10:22:17.960Z"
+      "diskFreeGb": 115.5,
+      "lastSeen": "2026-12-29T10:33:22.869Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt087-corrected-static-stage-02ad3f3e-p1-e167-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54.7,
-      "lastSeen": "2026-12-29T10:22:53.708Z"
+      "diskFreeGb": 55.9,
+      "lastSeen": "2026-12-29T10:32:54.383Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,13 +130,13 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 166.8,
-      "lastSeen": "2026-12-29T10:22:35.589Z"
+      "lastSeen": "2026-12-29T10:33:11.919Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "filler-photos-rtx500-708f1bd2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,24 +159,23 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 32.4,
-      "lastSeen": "2026-12-29T10:23:02.992Z"
+      "diskFreeGb": 40.7,
+      "lastSeen": "2026-12-29T10:33:15.748Z"
     }
   ],
   "running": [
     {
-      "id": "filler-photos-rtx500-708f1bd2",
+      "id": "tt087-corrected-static-stage-02ad3f3e-p1-e167-r1",
       "project": "tinytour",
-      "machine": "win-dev"
-    }
-  ],
-  "waiting": [
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "tt087-corrected-units-02ad3f3e-kickr-e167-r1",
       "project": "tinytour",
-      "target": "kickr",
-      "reason": "waiting for a free slot"
-    },
+      "machine": "kickr"
+    }
+  ],
+  "waiting": [
     {
       "id": "v0870-gsi-47113827-thinkcentre-i5-e167-r1",
       "project": "tinytour",
