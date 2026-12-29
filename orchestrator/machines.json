@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T20:56:27.590Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 1 queued",
+  "generatedAt": "2026-12-29T21:07:30.308Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 110.2,
-      "lastSeen": "2026-12-29T20:56:11.816Z"
+      "lastSeen": "2026-12-29T21:06:29.632Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 52.6,
-      "lastSeen": "2026-12-29T20:56:15.493Z"
+      "lastSeen": "2026-12-29T21:07:11.193Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "v0880-static-stage-05dcb188-thinkcentre-i5-e168-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 155.2,
-      "lastSeen": "2026-12-29T20:56:23.811Z"
+      "diskFreeGb": 162.7,
+      "lastSeen": "2026-12-29T21:07:21.250Z"
     },
     {
       "id": "win-dev",
@@ -159,16 +159,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 29.6,
-      "lastSeen": "2026-12-29T20:56:22.663Z"
+      "diskFreeGb": 29.5,
+      "lastSeen": "2026-12-29T21:07:28.670Z"
     }
   ],
   "running": [
-    {
-      "id": "v0880-static-stage-05dcb188-thinkcentre-i5-e168-r1",
-      "project": "tinytour",
-      "machine": "thinkcentre-i5"
-    },
     {
       "id": "filler-units-05dcb188-win-dev-e168-r2",
       "project": "tinytour",
@@ -185,14 +180,7 @@
       "machine": "p1-gpu-1"
     }
   ],
-  "waiting": [
-    {
-      "id": "maint-python31411-thinkcentre-i5-e168-r1",
-      "project": "tinytour",
-      "target": "thinkcentre-i5",
-      "reason": "Pinned to thinkcentre-i5, which is busy with v0880-static-stage-05dcb188-thinkcentre-i5-e168-r1; other machines will not take it"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "df3dedca627cd02ecca039c89f965b75a7a891c3",
