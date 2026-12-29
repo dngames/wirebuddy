@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T04:34:23.922Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 0 queued",
+  "generatedAt": "2026-12-29T04:45:01.663Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 5 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 119.3,
-      "lastSeen": "2026-12-29T04:32:50.793Z"
+      "lastSeen": "2026-12-29T04:43:28.163Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 57.9,
-      "lastSeen": "2026-12-29T04:34:03.604Z"
+      "lastSeen": "2026-12-29T04:44:22.098Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,9 +108,9 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": null,
+      "currentJobId": "tt087-provisional-b1445-timeout-policy-83ab372e-thinkcentre-i5-e166-r1",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "baker",
         "cpu-test",
@@ -129,13 +129,13 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 173.4,
-      "lastSeen": "2026-12-29T04:33:55.660Z"
+      "diskFreeGb": 166.9,
+      "lastSeen": "2026-12-29T04:44:59.155Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "tt087-b1510-ventoux-revised-22b226f8-win-dev-e166-r2",
+      "currentJobId": "tt087-b1460-fern-forward-45228906-win-dev-e166-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -159,13 +159,18 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 43.7,
-      "lastSeen": "2026-12-29T04:34:20.970Z"
+      "diskFreeGb": 44.5,
+      "lastSeen": "2026-12-29T04:44:57.782Z"
     }
   ],
   "running": [
     {
-      "id": "tt087-b1510-ventoux-revised-22b226f8-win-dev-e166-r2",
+      "id": "tt087-provisional-b1445-timeout-policy-83ab372e-thinkcentre-i5-e166-r1",
+      "project": "tinytour",
+      "machine": "thinkcentre-i5"
+    },
+    {
+      "id": "tt087-b1460-fern-forward-45228906-win-dev-e166-r1",
       "project": "tinytour",
       "machine": "win-dev"
     },
