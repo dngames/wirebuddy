@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T16:34:47.307Z",
+  "generatedAt": "2026-12-29T16:45:35.518Z",
   "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 1 queued",
   "machines": [
     {
@@ -32,7 +32,7 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "tt088-normal-render-rowing71-87ff32ab-kickr-e168-r1",
+      "currentJobId": "tt088-normal-firstlap143-87ff32ab-kickr-e168-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 115.6,
-      "lastSeen": "2026-12-29T16:34:47.079Z"
+      "diskFreeGb": 116.1,
+      "lastSeen": "2026-12-29T16:44:37.240Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 53.8,
-      "lastSeen": "2026-12-29T16:33:28.276Z"
+      "lastSeen": "2026-12-29T16:43:55.050Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,7 +108,7 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "v0870-gsi-47113827-thinkcentre-i5-e167-r1",
+      "currentJobId": "tt088-normal-render-rowing71-1be29b67-thinkcentre-e168-r2",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -130,7 +130,7 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 156.6,
-      "lastSeen": "2026-12-29T16:34:46.128Z"
+      "lastSeen": "2026-12-29T16:45:30.847Z"
     },
     {
       "id": "win-dev",
@@ -159,13 +159,18 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 27,
-      "lastSeen": "2026-12-29T16:34:31.040Z"
+      "diskFreeGb": 13.9,
+      "lastSeen": "2026-12-29T16:45:19.449Z"
     }
   ],
   "running": [
     {
-      "id": "tt088-normal-render-rowing71-87ff32ab-kickr-e168-r1",
+      "id": "tt088-normal-render-rowing71-1be29b67-thinkcentre-e168-r2",
+      "project": "tinytour",
+      "machine": "thinkcentre-i5"
+    },
+    {
+      "id": "tt088-normal-firstlap143-87ff32ab-kickr-e168-r1",
       "project": "tinytour",
       "machine": "kickr"
     },
@@ -173,11 +178,6 @@
       "id": "filler-units-02ad3f3e-p1-gpu-1-e168-r2",
       "project": "tinytour",
       "machine": "p1-gpu-1"
-    },
-    {
-      "id": "v0870-gsi-47113827-thinkcentre-i5-e167-r1",
-      "project": "tinytour",
-      "machine": "thinkcentre-i5"
     }
   ],
   "waiting": [
