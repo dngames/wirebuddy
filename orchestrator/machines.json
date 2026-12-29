@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T05:05:16.896Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 0 queued",
+  "generatedAt": "2026-12-29T05:16:01.853Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 5 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 119.3,
-      "lastSeen": "2026-12-29T05:04:12.685Z"
+      "diskFreeGb": 119.2,
+      "lastSeen": "2026-12-29T05:14:04.209Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 57.9,
-      "lastSeen": "2026-12-29T05:04:32.796Z"
+      "lastSeen": "2026-12-29T05:14:26.693Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,9 +108,9 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": null,
+      "currentJobId": "tt087-provisional-full-lint-83ab372e-thinkcentre-i5-e166-r1",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "baker",
         "cpu-test",
@@ -129,14 +129,14 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 173.4,
-      "lastSeen": "2026-12-29T05:04:57.123Z"
+      "diskFreeGb": 166.2,
+      "lastSeen": "2026-12-29T05:16:00.451Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vale-sea-r2-83ab372e",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,11 +159,21 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 52,
-      "lastSeen": "2026-12-29T05:05:11.480Z"
+      "diskFreeGb": 44.6,
+      "lastSeen": "2026-12-29T05:16:00.231Z"
     }
   ],
   "running": [
+    {
+      "id": "tt087-provisional-full-lint-83ab372e-thinkcentre-i5-e166-r1",
+      "project": "tinytour",
+      "machine": "thinkcentre-i5"
+    },
+    {
+      "id": "filler-routes-vale-sea-r2-83ab372e",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
     {
       "id": "tt087-first-carrier-units-ff6d21b8-p1-gpu-1-e166-r1",
       "project": "tinytour",
