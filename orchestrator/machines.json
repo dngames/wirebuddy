@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T14:10:45.386Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 1 queued",
+  "generatedAt": "2026-12-29T14:14:54.599Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 123.2,
-      "lastSeen": "2026-12-29T14:10:32.595Z"
+      "lastSeen": "2026-12-29T14:13:43.532Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "pilot-preflight-p1-gpu-1-11b50350",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 62.2,
-      "lastSeen": "2026-12-29T14:10:38.148Z"
+      "lastSeen": "2026-12-29T14:13:46.298Z"
     },
     {
       "id": "p1-gpu-2",
@@ -107,9 +107,9 @@
     },
     {
       "id": "thinkcentre-i5",
-      "mode": "light",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "mode": "full",
+      "currentJobId": "v0870-gsi-47113827-thinkcentre-i5-e167-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 173.3,
-      "lastSeen": "2026-12-29T14:10:24.608Z"
+      "diskFreeGb": 166.1,
+      "lastSeen": "2026-12-29T14:14:51.286Z"
     },
     {
       "id": "win-dev",
@@ -159,13 +159,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 31.5,
-      "lastSeen": "2026-12-29T14:10:43.573Z"
+      "diskFreeGb": 31.4,
+      "lastSeen": "2026-12-29T14:14:52.929Z"
     }
   ],
   "running": [
     {
-      "id": "pilot-preflight-p1-gpu-1-11b50350",
+      "id": "pilot-launcher-check-p1-gpu-1-11b50350",
       "project": "peloton",
       "machine": "p1-gpu-1"
     },
@@ -178,14 +178,19 @@
       "id": "v0870-bench-02ad3f3e-p1-gpu-1-e167-r2",
       "project": "tinytour",
       "machine": "p1-gpu-1"
+    },
+    {
+      "id": "v0870-gsi-47113827-thinkcentre-i5-e167-r1",
+      "project": "tinytour",
+      "machine": "thinkcentre-i5"
     }
   ],
   "waiting": [
     {
-      "id": "v0870-gsi-47113827-thinkcentre-i5-e167-r1",
+      "id": "tt087-independent-vwmenu-02ad3f3e-kickr-e167-r1",
       "project": "tinytour",
-      "target": "thinkcentre-i5",
-      "reason": "Target machine \"thinkcentre-i5\" is in mode \"light\""
+      "target": "kickr",
+      "reason": "waiting for a free slot"
     }
   ],
   "groups": [],
