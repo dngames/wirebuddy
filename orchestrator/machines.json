@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T15:47:35.842Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 2 queued",
+  "generatedAt": "2026-12-29T15:51:29.767Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt088-normal-configured-9985bbfe-kickr-e168-r3",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 123.1,
-      "lastSeen": "2026-12-29T15:46:04.781Z"
+      "diskFreeGb": 116.1,
+      "lastSeen": "2026-12-29T15:48:47.850Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 54.1,
-      "lastSeen": "2026-12-29T15:46:57.768Z"
+      "lastSeen": "2026-12-29T15:50:44.112Z"
     },
     {
       "id": "p1-gpu-2",
@@ -107,10 +107,10 @@
     },
     {
       "id": "thinkcentre-i5",
-      "mode": "light",
-      "currentJobId": null,
+      "mode": "full",
+      "currentJobId": "tt088-b1451-cpu-5a25-thinkcentre-e168-r3",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "baker",
         "cpu-test",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 159.9,
-      "lastSeen": "2026-12-29T15:47:12.110Z"
+      "diskFreeGb": 157,
+      "lastSeen": "2026-12-29T15:51:24.845Z"
     },
     {
       "id": "win-dev",
@@ -159,11 +159,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 25.8,
-      "lastSeen": "2026-12-29T15:47:33.587Z"
+      "diskFreeGb": 19,
+      "lastSeen": "2026-12-29T15:51:29.003Z"
     }
   ],
   "running": [
+    {
+      "id": "tt088-b1451-cpu-5a25-thinkcentre-e168-r3",
+      "project": "tinytour",
+      "machine": "thinkcentre-i5"
+    },
     {
       "id": "v0870-hosted-02ad3f3e-win-dev-e168-r3",
       "project": "tinytour",
@@ -191,7 +196,7 @@
       "id": "v0870-gsi-47113827-thinkcentre-i5-e167-r1",
       "project": "tinytour",
       "target": "thinkcentre-i5",
-      "reason": "Target machine \"thinkcentre-i5\" is in mode \"light\""
+      "reason": "Pinned to thinkcentre-i5, which is busy with tt088-b1451-cpu-5a25-thinkcentre-e168-r3; other machines will not take it"
     }
   ],
   "groups": [],
