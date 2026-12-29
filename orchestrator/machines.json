@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T18:41:11.355Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-29T18:52:15.263Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt088-b317-named-32324935-kickr-direct-e168-r5",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 116.1,
-      "lastSeen": "2026-12-29T18:39:57.210Z"
+      "diskFreeGb": 109.5,
+      "lastSeen": "2026-12-29T18:50:43.357Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt088-b1417-stock-owner-mark-6b5f-p1-e168-r4",
+      "currentJobId": "tt088-b1270-pixel-six-kit-8e51e3cc-p1-e168-r3",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 53.2,
-      "lastSeen": "2026-12-29T18:40:48.961Z"
+      "diskFreeGb": 52,
+      "lastSeen": "2026-12-29T18:51:39.488Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,7 +108,7 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt088-b788-cpu-d03e7871-tc-e168-r4",
+      "currentJobId": "tt088-provisional-selection-32324935-tc-e168-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 155,
-      "lastSeen": "2026-12-29T18:41:07.671Z"
+      "diskFreeGb": 161.2,
+      "lastSeen": "2026-12-29T18:52:12.715Z"
     },
     {
       "id": "win-dev",
@@ -159,20 +159,25 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 13.2,
-      "lastSeen": "2026-12-29T18:41:06.256Z"
+      "diskFreeGb": 13.1,
+      "lastSeen": "2026-12-29T18:52:07.568Z"
     }
   ],
   "running": [
     {
-      "id": "tt088-b788-cpu-d03e7871-tc-e168-r4",
+      "id": "tt088-provisional-selection-32324935-tc-e168-r1",
       "project": "tinytour",
       "machine": "thinkcentre-i5"
     },
     {
-      "id": "tt088-b1417-stock-owner-mark-6b5f-p1-e168-r4",
+      "id": "tt088-b1270-pixel-six-kit-8e51e3cc-p1-e168-r3",
       "project": "tinytour",
       "machine": "p1-gpu-1"
+    },
+    {
+      "id": "tt088-b317-named-32324935-kickr-direct-e168-r5",
+      "project": "tinytour",
+      "machine": "kickr"
     }
   ],
   "waiting": [],
