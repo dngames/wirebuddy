@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T09:16:40.138Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 1 queued",
+  "generatedAt": "2026-12-29T09:26:45.537Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 115.5,
-      "lastSeen": "2026-12-29T09:16:30.467Z"
+      "lastSeen": "2026-12-29T09:25:53.059Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 49.3,
-      "lastSeen": "2026-12-29T09:16:00.371Z"
+      "lastSeen": "2026-12-29T09:26:09.510Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,13 +130,13 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 173.3,
-      "lastSeen": "2026-12-29T09:16:39.947Z"
+      "lastSeen": "2026-12-29T09:26:41.648Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "tt087-game-smoke-708f1bd2-win-dev-e167-r2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,16 +159,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 34,
-      "lastSeen": "2026-12-29T09:16:36.557Z"
+      "diskFreeGb": 41.5,
+      "lastSeen": "2026-12-29T09:26:39.310Z"
     }
   ],
   "running": [
-    {
-      "id": "tt087-game-smoke-708f1bd2-win-dev-e167-r2",
-      "project": "tinytour",
-      "machine": "win-dev"
-    },
     {
       "id": "v0870-units-47113827-kickr-e167-r1",
       "project": "tinytour",
@@ -185,14 +180,7 @@
       "machine": "p1-gpu-1"
     }
   ],
-  "waiting": [
-    {
-      "id": "retention-check-011ca82a",
-      "project": "peloton",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with v0870-bench-47113827-p1-gpu-1-e167-r1; other machines will not take it"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "df3dedca627cd02ecca039c89f965b75a7a891c3",
