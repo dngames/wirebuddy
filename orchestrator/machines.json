@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T22:22:24.796Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 1 running, 0 queued",
+  "generatedAt": "2026-12-29T22:33:34.671Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 117.1,
-      "lastSeen": "2026-12-29T22:22:16.234Z"
+      "diskFreeGb": 117.7,
+      "lastSeen": "2026-12-29T22:32:44.963Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 60.1,
-      "lastSeen": "2026-12-29T22:21:42.234Z"
+      "lastSeen": "2026-12-29T22:33:13.820Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,7 +130,7 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 164.9,
-      "lastSeen": "2026-12-29T22:22:23.861Z"
+      "lastSeen": "2026-12-29T22:33:29.852Z"
     },
     {
       "id": "win-dev",
@@ -159,8 +159,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 36.6,
-      "lastSeen": "2026-12-29T22:22:22.468Z"
+      "diskFreeGb": 36.7,
+      "lastSeen": "2026-12-29T22:33:20.437Z"
     }
   ],
   "running": [
@@ -170,7 +170,14 @@
       "machine": "thinkcentre-i5"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "tt090-review20-cpu-d4f6-p1-r2",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "waiting for a free slot"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "df3dedca627cd02ecca039c89f965b75a7a891c3",
