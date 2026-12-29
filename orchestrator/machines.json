@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T14:32:38.239Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-29T14:43:35.775Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt085-b1518-menu-high-ed67-kickr-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 123.1,
-      "lastSeen": "2026-12-29T14:31:17.398Z"
+      "lastSeen": "2026-12-29T14:42:55.969Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 54.1,
-      "lastSeen": "2026-12-29T14:32:14.395Z"
+      "lastSeen": "2026-12-29T14:42:06.531Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,13 +130,13 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 165.7,
-      "lastSeen": "2026-12-29T14:32:37.870Z"
+      "lastSeen": "2026-12-29T14:43:33.765Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt087-offline-observe-02ad3f3e-win-dev-e168-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,11 +159,21 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 39.8,
-      "lastSeen": "2026-12-29T14:32:28.518Z"
+      "diskFreeGb": 24.9,
+      "lastSeen": "2026-12-29T14:43:31.202Z"
     }
   ],
   "running": [
+    {
+      "id": "tt087-offline-observe-02ad3f3e-win-dev-e168-r1",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
+      "id": "tt085-b1518-menu-high-ed67-kickr-r1",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
     {
       "id": "v0870-bench-02ad3f3e-p1-gpu-1-e167-r2",
       "project": "tinytour",
@@ -176,6 +186,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "tt087-vwmenu-fs-diagnostic-02ad3f3e-kickr-e168-r1",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with tt085-b1518-menu-high-ed67-kickr-r1; other machines will not take it"
+    },
     {
       "id": "pilot-maintenance-p1-gpu-1-11b50350",
       "project": "peloton",
