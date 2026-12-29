@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T07:52:13.089Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 3 queued",
+  "generatedAt": "2026-12-29T08:02:23.171Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 115.6,
-      "lastSeen": "2026-12-29T07:50:57.085Z"
+      "lastSeen": "2026-12-29T08:01:28.586Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 57.6,
-      "lastSeen": "2026-12-29T07:51:14.150Z"
+      "diskFreeGb": 57.4,
+      "lastSeen": "2026-12-29T08:01:51.013Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,7 +130,7 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 173.3,
-      "lastSeen": "2026-12-29T07:52:11.558Z"
+      "lastSeen": "2026-12-29T08:02:22.802Z"
     },
     {
       "id": "win-dev",
@@ -160,10 +160,20 @@
         "nvidia"
       ],
       "diskFreeGb": 42.4,
-      "lastSeen": "2026-12-29T07:51:56.615Z"
+      "lastSeen": "2026-12-29T08:02:20.663Z"
     }
   ],
   "running": [
+    {
+      "id": "v0870-preflight-selector-47113827-win-dev-e167-r1",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
+      "id": "retention-trace-p1-e8839861",
+      "project": "peloton",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "retention-gate-86cdf0d6",
       "project": "peloton",
@@ -176,18 +186,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "retention-trace-p1-e8839861",
-      "project": "peloton",
-      "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
-    },
-    {
-      "id": "tt087-b1417-stock-finish-fd0d25c7-p1-e167-r2",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
-    },
     {
       "id": "retention-trace-e8839861",
       "project": "peloton",
