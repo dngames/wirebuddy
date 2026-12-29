@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T18:34:08.074Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 1 running, 0 queued",
+  "generatedAt": "2026-12-29T18:39:15.322Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "tt088-b1270-pixel-six-kit-32324935-kickr-e168-r2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 113,
-      "lastSeen": "2026-12-29T18:33:50.365Z"
+      "diskFreeGb": 117.9,
+      "lastSeen": "2026-12-29T18:38:34.488Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 60.4,
-      "lastSeen": "2026-12-29T18:34:06.417Z"
+      "lastSeen": "2026-12-29T18:37:52.307Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt088-b788-cpu-d03e7871-tc-e168-r4",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 162.6,
-      "lastSeen": "2026-12-29T18:33:39.407Z"
+      "diskFreeGb": 159.4,
+      "lastSeen": "2026-12-29T18:39:12.426Z"
     },
     {
       "id": "win-dev",
@@ -159,15 +159,21 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 13.2,
-      "lastSeen": "2026-12-29T18:34:04.375Z"
+      "diskFreeGb": 4.3,
+      "lowDisk": true,
+      "lastSeen": "2026-12-29T18:39:06.060Z"
     }
   ],
   "running": [
     {
-      "id": "tt088-b1270-pixel-six-kit-32324935-kickr-e168-r2",
+      "id": "tt088-b788-cpu-d03e7871-tc-e168-r4",
       "project": "tinytour",
-      "machine": "kickr"
+      "machine": "thinkcentre-i5"
+    },
+    {
+      "id": "tt088-b1417-stock-owner-mark-6b5f-p1-e168-r4",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [],
