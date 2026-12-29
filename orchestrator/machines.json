@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T18:39:15.322Z",
+  "generatedAt": "2026-12-29T18:41:11.355Z",
   "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
   "machines": [
     {
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 117.9,
-      "lastSeen": "2026-12-29T18:38:34.488Z"
+      "diskFreeGb": 116.1,
+      "lastSeen": "2026-12-29T18:39:57.210Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt088-b1417-stock-owner-mark-6b5f-p1-e168-r4",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 60.4,
-      "lastSeen": "2026-12-29T18:37:52.307Z"
+      "diskFreeGb": 53.2,
+      "lastSeen": "2026-12-29T18:40:48.961Z"
     },
     {
       "id": "p1-gpu-2",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 159.4,
-      "lastSeen": "2026-12-29T18:39:12.426Z"
+      "diskFreeGb": 155,
+      "lastSeen": "2026-12-29T18:41:07.671Z"
     },
     {
       "id": "win-dev",
@@ -159,9 +159,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 4.3,
-      "lowDisk": true,
-      "lastSeen": "2026-12-29T18:39:06.060Z"
+      "diskFreeGb": 13.2,
+      "lastSeen": "2026-12-29T18:41:06.256Z"
     }
   ],
   "running": [
