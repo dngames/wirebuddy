@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T17:50:32.691Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-29T18:01:05.118Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 123.1,
-      "lastSeen": "2026-12-29T17:50:12.818Z"
+      "lastSeen": "2026-12-29T18:00:06.329Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 61,
-      "lastSeen": "2026-12-29T17:49:14.540Z"
+      "lastSeen": "2026-12-29T17:59:36.795Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,9 +108,9 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt088-b984-desktop-32324935-thinkcentre-i5-e168-r3",
-      "activeHeavy": 0,
-      "activeLight": 1,
+      "currentJobId": "b279-real-load-ownership-configured-1c5af754-thinkcentre-e168-r1",
+      "activeHeavy": 1,
+      "activeLight": 0,
       "capabilities": [
         "baker",
         "cpu-test",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 155.7,
-      "lastSeen": "2026-12-29T17:50:28.476Z"
+      "diskFreeGb": 156.5,
+      "lastSeen": "2026-12-29T18:01:05.018Z"
     },
     {
       "id": "win-dev",
@@ -160,24 +160,22 @@
         "nvidia"
       ],
       "diskFreeGb": 13.2,
-      "lastSeen": "2026-12-29T17:50:21.513Z"
+      "lastSeen": "2026-12-29T18:00:54.104Z"
     }
   ],
   "running": [
     {
-      "id": "tt088-b984-desktop-32324935-thinkcentre-i5-e168-r3",
+      "id": "tt088-b792-mounted-pack-8f931fd2-p1-e168-r3",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "b279-real-load-ownership-configured-1c5af754-thinkcentre-e168-r1",
       "project": "tinytour",
       "machine": "thinkcentre-i5"
     }
   ],
-  "waiting": [
-    {
-      "id": "pilot-verify-kickr-11b50350",
-      "project": "peloton",
-      "target": "kickr",
-      "reason": "waiting for a free slot"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "df3dedca627cd02ecca039c89f965b75a7a891c3",
