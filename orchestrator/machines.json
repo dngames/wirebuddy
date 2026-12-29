@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T21:51:10.978Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 2 queued",
+  "generatedAt": "2026-12-29T22:01:32.141Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "tt085-b1518-menu-high-ed67-kickr-r2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 110.6,
-      "lastSeen": "2026-12-29T21:50:24.304Z"
+      "diskFreeGb": 117.8,
+      "lastSeen": "2026-12-29T22:00:44.882Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt089-b1293-national-tiger-b7eb-p1-e168-r1",
+      "currentJobId": "cli-pilot-gate-309b2e1a",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 52.5,
-      "lastSeen": "2026-12-29T21:50:54.891Z"
+      "diskFreeGb": 60,
+      "lastSeen": "2026-12-29T22:00:00.476Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt089-b1293-mom-grandpa-b7eb-tc-e168-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 164.9,
-      "lastSeen": "2026-12-29T21:51:03.173Z"
+      "diskFreeGb": 157.4,
+      "lastSeen": "2026-12-29T22:01:29.934Z"
     },
     {
       "id": "win-dev",
@@ -160,19 +160,19 @@
         "nvidia"
       ],
       "diskFreeGb": 29.4,
-      "lastSeen": "2026-12-29T21:51:07.814Z"
+      "lastSeen": "2026-12-29T22:01:28.751Z"
     }
   ],
   "running": [
     {
-      "id": "tt089-b1293-national-tiger-b7eb-p1-e168-r1",
+      "id": "tt089-b1293-mom-grandpa-b7eb-tc-e168-r1",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
+      "machine": "thinkcentre-i5"
     },
     {
-      "id": "tt085-b1518-menu-high-ed67-kickr-r2",
-      "project": "tinytour",
-      "machine": "kickr"
+      "id": "cli-pilot-gate-309b2e1a",
+      "project": "peloton",
+      "machine": "p1-gpu-1"
     },
     {
       "id": "filler-units-05dcb188-win-dev-e168-r2",
@@ -180,20 +180,7 @@
       "machine": "win-dev"
     }
   ],
-  "waiting": [
-    {
-      "id": "cli-pilot-gate-309b2e1a",
-      "project": "peloton",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with tt089-b1293-national-tiger-b7eb-p1-e168-r1; other machines will not take it"
-    },
-    {
-      "id": "cli-archive-live-07f0af1e",
-      "project": "peloton",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with tt085-b1518-menu-high-ed67-kickr-r2; other machines will not take it"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "df3dedca627cd02ecca039c89f965b75a7a891c3",
