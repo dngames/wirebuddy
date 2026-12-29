@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T16:02:28.334Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 3 queued",
+  "generatedAt": "2026-12-29T16:13:31.608Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 123.1,
-      "lastSeen": "2026-12-29T16:01:00.370Z"
+      "lastSeen": "2026-12-29T16:13:27.815Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "v0870-bench-02ad3f3e-p1-gpu-1-e167-r2",
+      "currentJobId": "filler-units-02ad3f3e-p1-gpu-1-e168-r2",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54.1,
-      "lastSeen": "2026-12-29T16:01:56.832Z"
+      "diskFreeGb": 54.3,
+      "lastSeen": "2026-12-29T16:11:41.614Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,13 +130,13 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 156.6,
-      "lastSeen": "2026-12-29T16:02:23.337Z"
+      "lastSeen": "2026-12-29T16:13:29.250Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0870-browser-02ad3f3e-win-dev-e168-r3",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,13 +159,18 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 27.2,
-      "lastSeen": "2026-12-29T16:02:27.401Z"
+      "diskFreeGb": 18.9,
+      "lastSeen": "2026-12-29T16:13:28.910Z"
     }
   ],
   "running": [
     {
-      "id": "v0870-bench-02ad3f3e-p1-gpu-1-e167-r2",
+      "id": "v0870-browser-02ad3f3e-win-dev-e168-r3",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
+      "id": "filler-units-02ad3f3e-p1-gpu-1-e168-r2",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     },
@@ -177,22 +182,10 @@
   ],
   "waiting": [
     {
-      "id": "tt088-normal-stand-serial-9985bbfe-kickr-e168-r1",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "waiting for a free slot"
-    },
-    {
-      "id": "tt088-normal-expansion-88fd0b95-thinkcentre-i5-e168-r1",
-      "project": "tinytour",
-      "target": "thinkcentre-i5",
-      "reason": "Pinned to thinkcentre-i5, which is busy with v0870-gsi-47113827-thinkcentre-i5-e167-r1; other machines will not take it"
-    },
-    {
       "id": "pilot-maintenance-p1-gpu-1-11b50350",
       "project": "peloton",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with v0870-bench-02ad3f3e-p1-gpu-1-e167-r2; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with filler-units-02ad3f3e-p1-gpu-1-e168-r2; other machines will not take it"
     }
   ],
   "groups": [],
