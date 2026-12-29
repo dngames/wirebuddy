@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T02:54:02.737Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 5 running, 0 queued",
+  "generatedAt": "2026-12-29T03:04:41.628Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 121.5,
-      "lastSeen": "2026-12-29T02:53:20.129Z"
+      "lastSeen": "2026-12-29T03:04:32.068Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 57.9,
-      "lastSeen": "2026-12-29T02:53:03.498Z"
+      "lastSeen": "2026-12-29T03:02:28.018Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,7 +108,7 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt087-b1522-mounted-ready-015700b4-thinkcentre-i5-e166-r1",
+      "currentJobId": "tt087-b1522-mounted-reconnect-015700b4-thinkcentre-i5-e166-r1",
       "activeHeavy": 0,
       "activeLight": 1,
       "capabilities": [
@@ -129,14 +129,14 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 165.7,
-      "lastSeen": "2026-12-29T02:54:02.348Z"
+      "diskFreeGb": 165.3,
+      "lastSeen": "2026-12-29T03:04:40.791Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "tt087-b1464-fixed-game-medium-timing-5293136e-win-dev-e166-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,20 +159,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 57.2,
-      "lastSeen": "2026-12-29T02:54:02.272Z"
+      "diskFreeGb": 65.6,
+      "lastSeen": "2026-12-29T03:04:38.041Z"
     }
   ],
   "running": [
     {
-      "id": "tt087-b1522-mounted-ready-015700b4-thinkcentre-i5-e166-r1",
+      "id": "tt087-b1522-mounted-reconnect-015700b4-thinkcentre-i5-e166-r1",
       "project": "tinytour",
       "machine": "thinkcentre-i5"
-    },
-    {
-      "id": "tt087-b1464-fixed-game-medium-timing-5293136e-win-dev-e166-r1",
-      "project": "tinytour",
-      "machine": "win-dev"
     },
     {
       "id": "tt087-first-carrier-units-ff6d21b8-p1-gpu-1-e166-r1",
