@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:01:32.141Z",
+  "generatedAt": "2026-12-29T22:12:11.024Z",
   "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 0 queued",
   "machines": [
     {
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt087-live-3a18cada-row-kickr-e168-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 117.8,
-      "lastSeen": "2026-12-29T22:00:44.882Z"
+      "diskFreeGb": 110.2,
+      "lastSeen": "2026-12-29T22:11:05.731Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 60,
-      "lastSeen": "2026-12-29T22:00:00.476Z"
+      "lastSeen": "2026-12-29T22:10:22.910Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt089-b1293-mom-grandpa-b7eb-tc-e168-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 157.4,
-      "lastSeen": "2026-12-29T22:01:29.934Z"
+      "diskFreeGb": 164.9,
+      "lastSeen": "2026-12-29T22:11:52.695Z"
     },
     {
       "id": "win-dev",
@@ -160,14 +160,14 @@
         "nvidia"
       ],
       "diskFreeGb": 29.4,
-      "lastSeen": "2026-12-29T22:01:28.751Z"
+      "lastSeen": "2026-12-29T22:12:09.791Z"
     }
   ],
   "running": [
     {
-      "id": "tt089-b1293-mom-grandpa-b7eb-tc-e168-r1",
+      "id": "tt087-live-3a18cada-row-kickr-e168-r1",
       "project": "tinytour",
-      "machine": "thinkcentre-i5"
+      "machine": "kickr"
     },
     {
       "id": "cli-pilot-gate-309b2e1a",
