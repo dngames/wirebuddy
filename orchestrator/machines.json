@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T03:26:10.365Z",
-  "summary": "3/6 online (kickr, thinkcentre-i5, win-dev), 4 running, 0 queued",
+  "generatedAt": "2026-12-29T03:28:42.951Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,11 +54,11 @@
         "nvidia"
       ],
       "diskFreeGb": 121.5,
-      "lastSeen": "2026-12-29T03:25:31.193Z"
+      "lastSeen": "2026-12-29T03:27:41.954Z"
     },
     {
       "id": "p1-gpu-1",
-      "mode": "offline",
+      "mode": "full",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 57.9,
-      "lastSeen": "2026-12-29T03:22:45.319Z"
+      "lastSeen": "2026-12-29T03:28:25.997Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,9 +108,9 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt087-b1464-focus-d41e2b45-thinkcentre-e166-r1",
+      "currentJobId": null,
       "activeHeavy": 0,
-      "activeLight": 1,
+      "activeLight": 0,
       "capabilities": [
         "baker",
         "cpu-test",
@@ -129,14 +129,14 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 165.8,
-      "lastSeen": "2026-12-29T03:25:40.271Z"
+      "diskFreeGb": 173.4,
+      "lastSeen": "2026-12-29T03:28:17.809Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "tt087-b1496-stock-owngpx500-5694af7d-win-dev-e166-r2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,16 +159,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 45.1,
-      "lastSeen": "2026-12-29T03:26:08.042Z"
+      "diskFreeGb": 65.6,
+      "lastSeen": "2026-12-29T03:28:15.659Z"
     }
   ],
   "running": [
-    {
-      "id": "tt087-b1496-stock-owngpx500-5694af7d-win-dev-e166-r2",
-      "project": "tinytour",
-      "machine": "win-dev"
-    },
     {
       "id": "tt087-first-carrier-units-ff6d21b8-p1-gpu-1-e166-r1",
       "project": "tinytour",
