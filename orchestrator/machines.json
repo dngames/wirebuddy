@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T09:58:11.508Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-29T10:01:42.943Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 115.5,
-      "lastSeen": "2026-12-29T09:58:09.530Z"
+      "lastSeen": "2026-12-29T10:01:30.613Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 56.9,
-      "lastSeen": "2026-12-29T09:57:55.671Z"
+      "lastSeen": "2026-12-29T10:00:40.702Z"
     },
     {
       "id": "p1-gpu-2",
@@ -107,9 +107,9 @@
     },
     {
       "id": "thinkcentre-i5",
-      "mode": "full",
-      "currentJobId": "v0870-gsi-47113827-thinkcentre-i5-e167-r1",
-      "activeHeavy": 1,
+      "mode": "light",
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,14 +129,14 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 165.7,
-      "lastSeen": "2026-12-29T09:58:08.011Z"
+      "diskFreeGb": 173,
+      "lastSeen": "2026-12-29T10:01:27.689Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vw-file-r2-708f1bd2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,15 +159,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 40.9,
-      "lastSeen": "2026-12-29T09:58:08.371Z"
+      "diskFreeGb": 34.7,
+      "lastSeen": "2026-12-29T10:01:39.036Z"
     }
   ],
   "running": [
     {
-      "id": "v0870-gsi-47113827-thinkcentre-i5-e167-r1",
+      "id": "filler-routes-vw-file-r2-708f1bd2",
       "project": "tinytour",
-      "machine": "thinkcentre-i5"
+      "machine": "win-dev"
     },
     {
       "id": "v0870-units-47113827-kickr-e167-r1",
@@ -175,7 +175,20 @@
       "machine": "kickr"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "v0870-static-stage-47113827-p1-gpu-1-e167-r1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "waiting for a free slot"
+    },
+    {
+      "id": "v0870-gsi-47113827-thinkcentre-i5-e167-r1",
+      "project": "tinytour",
+      "target": "thinkcentre-i5",
+      "reason": "Target machine \"thinkcentre-i5\" is in mode \"light\""
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "df3dedca627cd02ecca039c89f965b75a7a891c3",
