@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T19:21:13.275Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-29T19:26:41.137Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 1 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "tt088-b317-named-32324935-kickr-diag-e168-r6",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 109.5,
-      "lastSeen": "2026-12-29T19:19:43.009Z"
+      "diskFreeGb": 117.9,
+      "lastSeen": "2026-12-29T19:25:24.223Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt088-b1518-yuzu-low-control-a3040f45-p1-e168-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 60.4,
-      "lastSeen": "2026-12-29T19:20:05.654Z"
+      "diskFreeGb": 51.9,
+      "lastSeen": "2026-12-29T19:25:43.152Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt088-provisional-selection-32324935-tc-e168-r2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,12 +129,12 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 162.6,
-      "lastSeen": "2026-12-29T19:20:51.307Z"
+      "diskFreeGb": 155,
+      "lastSeen": "2026-12-29T19:26:18.544Z"
     },
     {
       "id": "win-dev",
-      "mode": "draining",
+      "mode": "light",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -161,22 +161,28 @@
       ],
       "diskFreeGb": 4.9,
       "lowDisk": true,
-      "lastSeen": "2026-12-29T19:20:43.590Z"
+      "lastSeen": "2026-12-29T19:26:15.128Z"
     }
   ],
   "running": [
     {
-      "id": "tt088-b317-named-32324935-kickr-diag-e168-r6",
+      "id": "tt088-b1518-yuzu-low-control-a3040f45-p1-e168-r1",
       "project": "tinytour",
-      "machine": "kickr"
+      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
     {
+      "id": "cli-archive-gate-07f0af1e",
+      "project": "peloton",
+      "target": "thinkcentre-i5",
+      "reason": "Pinned to thinkcentre-i5, which is busy with tt088-provisional-selection-32324935-tc-e168-r2; other machines will not take it"
+    },
+    {
       "id": "REL-20261229185633-5d39",
       "project": "tinytour",
       "target": "win-dev",
-      "reason": "Target machine \"win-dev\" is in mode \"draining\""
+      "reason": "Waiting for disk space on win-dev: 4.9 GB free. The runner cleans old job folders (newest kept) and takes the job as soon as there is room"
     }
   ],
   "groups": [],
