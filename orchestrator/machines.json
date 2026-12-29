@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T07:41:10.152Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 0 queued",
+  "generatedAt": "2026-12-29T07:52:13.089Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 115.6,
-      "lastSeen": "2026-12-29T07:39:06.961Z"
+      "lastSeen": "2026-12-29T07:50:57.085Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt087-offline-title-eaa228ec-p1-e167-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54,
-      "lastSeen": "2026-12-29T07:40:45.070Z"
+      "diskFreeGb": 57.6,
+      "lastSeen": "2026-12-29T07:51:14.150Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,13 +130,13 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 173.3,
-      "lastSeen": "2026-12-29T07:41:05.237Z"
+      "lastSeen": "2026-12-29T07:52:11.558Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "tt087-b1218-fixed-medium-waterfall-9fb5c3e5-win-dev-e167-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,21 +159,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 40.5,
-      "lastSeen": "2026-12-29T07:41:05.335Z"
+      "diskFreeGb": 42.4,
+      "lastSeen": "2026-12-29T07:51:56.615Z"
     }
   ],
   "running": [
-    {
-      "id": "tt087-b1218-fixed-medium-waterfall-9fb5c3e5-win-dev-e167-r1",
-      "project": "tinytour",
-      "machine": "win-dev"
-    },
-    {
-      "id": "tt087-offline-title-eaa228ec-p1-e167-r1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
     {
       "id": "retention-gate-86cdf0d6",
       "project": "peloton",
@@ -185,7 +175,26 @@
       "machine": "kickr"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "retention-trace-p1-e8839861",
+      "project": "peloton",
+      "target": "p1-gpu-1",
+      "reason": "waiting for a free slot"
+    },
+    {
+      "id": "tt087-b1417-stock-finish-fd0d25c7-p1-e167-r2",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "waiting for a free slot"
+    },
+    {
+      "id": "retention-trace-e8839861",
+      "project": "peloton",
+      "target": "thinkcentre-i5",
+      "reason": "Pinned to thinkcentre-i5, which is busy with retention-gate-86cdf0d6; other machines will not take it"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "df3dedca627cd02ecca039c89f965b75a7a891c3",
