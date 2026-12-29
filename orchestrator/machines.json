@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T09:06:16.526Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 3 queued",
+  "generatedAt": "2026-12-29T09:16:40.138Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0870-units-47113827-kickr-e167-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 123.2,
-      "lastSeen": "2026-12-29T09:05:59.794Z"
+      "diskFreeGb": 115.5,
+      "lastSeen": "2026-12-29T09:16:30.467Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 49.3,
-      "lastSeen": "2026-12-29T09:06:15.626Z"
+      "lastSeen": "2026-12-29T09:16:00.371Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,7 +108,7 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "retention-diag-df3f0f05",
+      "currentJobId": "retention-gate-11b50350",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -130,13 +130,13 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 173.3,
-      "lastSeen": "2026-12-29T09:06:14.052Z"
+      "lastSeen": "2026-12-29T09:16:39.947Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt087-game-smoke-708f1bd2-win-dev-e167-r2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,13 +159,23 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 41.6,
-      "lastSeen": "2026-12-29T09:05:54.315Z"
+      "diskFreeGb": 34,
+      "lastSeen": "2026-12-29T09:16:36.557Z"
     }
   ],
   "running": [
     {
-      "id": "retention-diag-df3f0f05",
+      "id": "tt087-game-smoke-708f1bd2-win-dev-e167-r2",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
+      "id": "v0870-units-47113827-kickr-e167-r1",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
+    {
+      "id": "retention-gate-11b50350",
       "project": "peloton",
       "machine": "thinkcentre-i5"
     },
@@ -176,18 +186,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "v0870-units-47113827-kickr-e167-r1",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "waiting for a free slot"
-    },
-    {
-      "id": "retention-gate-11b50350",
-      "project": "peloton",
-      "target": "thinkcentre-i5",
-      "reason": "Pinned to thinkcentre-i5, which is busy with retention-diag-df3f0f05; other machines will not take it"
-    },
     {
       "id": "retention-check-011ca82a",
       "project": "peloton",
