@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T15:26:26.084Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 3 queued",
+  "generatedAt": "2026-12-29T15:37:13.040Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 123.1,
-      "lastSeen": "2026-12-29T15:26:22.190Z"
+      "lastSeen": "2026-12-29T15:36:05.200Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 54.1,
-      "lastSeen": "2026-12-29T15:25:28.450Z"
+      "lastSeen": "2026-12-29T15:36:58.073Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,9 +108,9 @@
     {
       "id": "thinkcentre-i5",
       "mode": "light",
-      "currentJobId": "tt088-b984-configured-29c8e20e-thinkcentre-i5-e168-r2-light",
+      "currentJobId": null,
       "activeHeavy": 0,
-      "activeLight": 1,
+      "activeLight": 0,
       "capabilities": [
         "baker",
         "cpu-test",
@@ -129,14 +129,14 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 158,
-      "lastSeen": "2026-12-29T15:26:24.245Z"
+      "diskFreeGb": 159.9,
+      "lastSeen": "2026-12-29T15:37:10.718Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "tt087-game-smoke-02ad3f3e-win-dev-e168-r6",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,20 +159,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 18.1,
-      "lastSeen": "2026-12-29T15:26:24.485Z"
+      "diskFreeGb": 24,
+      "lastSeen": "2026-12-29T15:37:11.821Z"
     }
   ],
   "running": [
     {
-      "id": "tt087-game-smoke-02ad3f3e-win-dev-e168-r6",
+      "id": "tt087-menu-cold-parity-a10c-kickr-e168-r2",
       "project": "tinytour",
-      "machine": "win-dev"
-    },
-    {
-      "id": "tt088-b984-configured-29c8e20e-thinkcentre-i5-e168-r2-light",
-      "project": "tinytour",
-      "machine": "thinkcentre-i5"
+      "machine": "kickr"
     },
     {
       "id": "v0870-bench-02ad3f3e-p1-gpu-1-e167-r2",
@@ -181,12 +176,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "tt087-menu-cold-parity-02ad-kickr-e168-r2",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "waiting for a free slot"
-    },
     {
       "id": "pilot-maintenance-p1-gpu-1-11b50350",
       "project": "peloton",
