@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:53:17.547Z",
+  "generatedAt": "2026-12-29T20:04:13.742Z",
   "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 0 queued",
   "machines": [
     {
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0880-units-05dcb188-kickr-e168-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 117.8,
-      "lastSeen": "2026-12-29T19:51:30.163Z"
+      "diskFreeGb": 110.2,
+      "lastSeen": "2026-12-29T20:03:30.809Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 52.6,
-      "lastSeen": "2026-12-29T19:52:34.205Z"
+      "lastSeen": "2026-12-29T20:03:02.699Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,9 +108,9 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "v0880-preflight-05dcb188-thinkcentre-i5-e168-r1",
-      "activeHeavy": 0,
-      "activeLight": 1,
+      "currentJobId": "filler-units-05dcb188-thinkcentre-i5-e168-r1",
+      "activeHeavy": 1,
+      "activeLight": 0,
       "capabilities": [
         "baker",
         "cpu-test",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 155,
-      "lastSeen": "2026-12-29T19:53:16.035Z"
+      "diskFreeGb": 154.9,
+      "lastSeen": "2026-12-29T20:04:10.958Z"
     },
     {
       "id": "win-dev",
@@ -159,11 +159,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 31.3,
-      "lastSeen": "2026-12-29T19:53:16.809Z"
+      "diskFreeGb": 29,
+      "lastSeen": "2026-12-29T20:04:13.631Z"
     }
   ],
   "running": [
+    {
+      "id": "filler-units-05dcb188-thinkcentre-i5-e168-r1",
+      "project": "tinytour",
+      "machine": "thinkcentre-i5"
+    },
     {
       "id": "v0880-browser-05dcb188-win-dev-e168-r1",
       "project": "tinytour",
@@ -173,11 +178,6 @@
       "id": "v0880-units-05dcb188-kickr-e168-r1",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "v0880-preflight-05dcb188-thinkcentre-i5-e168-r1",
-      "project": "tinytour",
-      "machine": "thinkcentre-i5"
     },
     {
       "id": "v0880-bench-05dcb188-p1-gpu-1-e168-r1",
