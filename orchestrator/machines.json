@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T17:42:51.292Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-29T17:48:30.004Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 1 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -31,8 +31,8 @@
     },
     {
       "id": "kickr",
-      "mode": "full",
-      "currentJobId": "tt087-release-assemble-02ad3f3e-kickr-e168-r2",
+      "mode": "draining",
+      "currentJobId": "pilot-maintenance2-kickr-11b50350",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 115.6,
-      "lastSeen": "2026-12-29T17:42:48.049Z"
+      "diskFreeGb": 123.1,
+      "lastSeen": "2026-12-29T17:47:40.124Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt088-b792-mounted-pack-8f931fd2-p1-e168-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54.1,
-      "lastSeen": "2026-12-29T17:42:04.483Z"
+      "diskFreeGb": 61,
+      "lastSeen": "2026-12-29T17:47:57.194Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,9 +108,9 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": null,
+      "currentJobId": "tt088-b984-desktop-32324935-thinkcentre-i5-e168-r3",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "baker",
         "cpu-test",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 164.1,
-      "lastSeen": "2026-12-29T17:42:23.499Z"
+      "diskFreeGb": 159.1,
+      "lastSeen": "2026-12-29T17:48:28.282Z"
     },
     {
       "id": "win-dev",
@@ -159,30 +159,18 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 13.3,
-      "lastSeen": "2026-12-29T17:42:49.698Z"
+      "diskFreeGb": 13.2,
+      "lastSeen": "2026-12-29T17:48:21.299Z"
     }
   ],
   "running": [
     {
-      "id": "tt088-b792-mounted-pack-8f931fd2-p1-e168-r1",
+      "id": "tt088-b984-desktop-32324935-thinkcentre-i5-e168-r3",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "tt087-release-assemble-02ad3f3e-kickr-e168-r2",
-      "project": "tinytour",
-      "machine": "kickr"
+      "machine": "thinkcentre-i5"
     }
   ],
-  "waiting": [
-    {
-      "id": "pilot-maintenance2-kickr-11b50350",
-      "project": "peloton",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with tt087-release-assemble-02ad3f3e-kickr-e168-r2; other machines will not take it"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "df3dedca627cd02ecca039c89f965b75a7a891c3",
