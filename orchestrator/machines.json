@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:18:45.585Z",
+  "generatedAt": "2026-12-29T21:29:11.508Z",
   "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
   "machines": [
     {
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v0880-gsi-05dcb188-kickr-e168-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 110.2,
-      "lastSeen": "2026-12-29T21:18:43.978Z"
+      "diskFreeGb": 117.8,
+      "lastSeen": "2026-12-29T21:28:38.376Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt090-b1417-stock-05dcb-p1-e168-r3",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 60.1,
-      "lastSeen": "2026-12-29T21:18:10.491Z"
+      "diskFreeGb": 51.7,
+      "lastSeen": "2026-12-29T21:27:30.386Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt089-review20-cpu-b7eb-tc-r2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 162.9,
-      "lastSeen": "2026-12-29T21:18:21.728Z"
+      "diskFreeGb": 158.8,
+      "lastSeen": "2026-12-29T21:29:07.922Z"
     },
     {
       "id": "win-dev",
@@ -160,19 +160,19 @@
         "nvidia"
       ],
       "diskFreeGb": 29.5,
-      "lastSeen": "2026-12-29T21:18:44.732Z"
+      "lastSeen": "2026-12-29T21:29:10.820Z"
     }
   ],
   "running": [
     {
+      "id": "tt089-review20-cpu-b7eb-tc-r2",
+      "project": "tinytour",
+      "machine": "thinkcentre-i5"
+    },
+    {
       "id": "filler-units-05dcb188-win-dev-e168-r2",
       "project": "tinytour",
       "machine": "win-dev"
-    },
-    {
-      "id": "v0880-gsi-05dcb188-kickr-e168-r1",
-      "project": "tinytour",
-      "machine": "kickr"
     }
   ],
   "waiting": [],
