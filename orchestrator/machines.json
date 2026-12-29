@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T19:30:04.749Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 0 queued",
+  "generatedAt": "2026-12-29T19:40:24.323Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "tt088-b1270-pixel-six-kit-31cae043-kickr-e168-r4",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 115.7,
-      "lastSeen": "2026-12-29T19:28:39.797Z"
+      "diskFreeGb": 117.8,
+      "lastSeen": "2026-12-29T19:38:44.458Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt088-b1518-yuzu-low-control-a3040f45-p1-e168-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 52,
-      "lastSeen": "2026-12-29T19:27:55.063Z"
+      "diskFreeGb": 60.4,
+      "lastSeen": "2026-12-29T19:39:44.647Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,7 +130,7 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 162.6,
-      "lastSeen": "2026-12-29T19:30:04.690Z"
+      "lastSeen": "2026-12-29T19:40:20.693Z"
     },
     {
       "id": "win-dev",
@@ -159,16 +159,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 25.2,
-      "lastSeen": "2026-12-29T19:30:01.544Z"
+      "diskFreeGb": 32.6,
+      "lastSeen": "2026-12-29T19:40:22.481Z"
     }
   ],
   "running": [
-    {
-      "id": "tt088-b1270-pixel-six-kit-31cae043-kickr-e168-r4",
-      "project": "tinytour",
-      "machine": "kickr"
-    },
     {
       "id": "cli-archive-gate-07f0af1e",
       "project": "peloton",
