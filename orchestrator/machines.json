@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T08:26:37.075Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 1 running, 0 queued",
+  "generatedAt": "2026-12-30T08:37:20.485Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 0 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 117.6,
-      "lastSeen": "2026-12-30T08:24:39.108Z"
+      "lastSeen": "2026-12-30T08:35:22.314Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59.2,
-      "lastSeen": "2026-12-30T08:24:49.629Z"
+      "lastSeen": "2026-12-30T08:35:34.096Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,7 +130,7 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 164.8,
-      "lastSeen": "2026-12-30T08:26:16.933Z"
+      "lastSeen": "2026-12-30T08:36:59.425Z"
     },
     {
       "id": "win-dev",
@@ -159,18 +159,19 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 15.4,
-      "lastSeen": "2026-12-30T08:26:35.575Z"
+      "diskFreeGb": 13.4,
+      "lastSeen": "2026-12-30T08:36:53.996Z"
     }
   ],
-  "running": [
+  "running": [],
+  "waiting": [
     {
-      "id": "filler-routes-vale-sea-r2-2cc71190",
+      "id": "filler-routes-vale-mountain-r3-2cc71190",
       "project": "tinytour",
-      "machine": "win-dev"
+      "target": "p1-gpu-1",
+      "reason": "waiting for a free slot"
     }
   ],
-  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "df3dedca627cd02ecca039c89f965b75a7a891c3",
