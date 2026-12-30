@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T07:49:42.923Z",
-  "summary": "3/6 online (p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 1 queued",
+  "generatedAt": "2026-12-30T07:54:22.307Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -31,9 +31,9 @@
     },
     {
       "id": "kickr",
-      "mode": "offline",
-      "currentJobId": "tt089-live-430c3635-ride-kickr-e168-r1",
-      "activeHeavy": 1,
+      "mode": "full",
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 110.2,
-      "lastSeen": "2026-12-30T07:46:27.953Z"
+      "diskFreeGb": 117.7,
+      "lastSeen": "2026-12-30T07:51:52.249Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59.2,
-      "lastSeen": "2026-12-30T07:48:06.010Z"
+      "lastSeen": "2026-12-30T07:54:04.998Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt-highlands-approved-cpu-db70b61a-tc-e168-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 157.3,
-      "lastSeen": "2026-12-30T07:49:38.384Z"
+      "diskFreeGb": 164.8,
+      "lastSeen": "2026-12-30T07:53:55.498Z"
     },
     {
       "id": "win-dev",
@@ -160,17 +160,12 @@
         "nvidia"
       ],
       "diskFreeGb": 20.7,
-      "lastSeen": "2026-12-30T07:49:27.326Z"
+      "lastSeen": "2026-12-30T07:54:06.633Z"
     }
   ],
   "running": [
     {
-      "id": "tt-highlands-approved-cpu-db70b61a-tc-e168-r1",
-      "project": "tinytour",
-      "machine": "thinkcentre-i5"
-    },
-    {
-      "id": "tt089-live-430c3635-ride-kickr-e168-r1",
+      "id": "tt089-live-430c3635-row-kickr-e168-r1",
       "project": "tinytour",
       "machine": "kickr"
     },
@@ -182,10 +177,10 @@
   ],
   "waiting": [
     {
-      "id": "tt089-live-430c3635-row-kickr-e168-r1",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Target machine \"kickr\" is offline"
+      "id": "p1-1241-load-bounded4-16a15211",
+      "project": "peloton",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with p1-1241-load-bounded4-309b2e1a; other machines will not take it"
     }
   ],
   "groups": [],
