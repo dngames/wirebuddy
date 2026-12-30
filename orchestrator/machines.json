@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T22:15:26.663Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 0 queued",
+  "generatedAt": "2026-12-30T22:26:18.038Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "tt090-sa-calobra-flora-raw-preflight-kickr-e169-r3",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 109,
-      "lastSeen": "2026-12-30T22:15:13.978Z"
+      "diskFreeGb": 116.6,
+      "lastSeen": "2026-12-30T22:25:17.589Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt090-expanded-25d4dfa0-ordinary-native8-p1-e169-r1",
+      "currentJobId": "tt090-rowing-photo-finish-base19c-p1-e169-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 45.6,
-      "lastSeen": "2026-12-30T22:15:16.948Z"
+      "diskFreeGb": 46.9,
+      "lastSeen": "2026-12-30T22:25:04.196Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,7 +130,7 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 165.7,
-      "lastSeen": "2026-12-30T22:15:26.136Z"
+      "lastSeen": "2026-12-30T22:26:17.281Z"
     },
     {
       "id": "win-dev",
@@ -159,21 +159,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 0,
+      "diskFreeGb": 0.2,
       "lowDisk": true,
-      "lastSeen": "2026-12-30T22:15:00.732Z"
+      "lastSeen": "2026-12-30T22:26:04.604Z"
     }
   ],
   "running": [
     {
-      "id": "tt090-expanded-25d4dfa0-ordinary-native8-p1-e169-r1",
+      "id": "tt090-rowing-photo-finish-base19c-p1-e169-r1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
-    },
-    {
-      "id": "tt090-sa-calobra-flora-raw-preflight-kickr-e169-r3",
-      "project": "tinytour",
-      "machine": "kickr"
     },
     {
       "id": "tt090-expanded-6122f4f8-independent-units-tc-e169-r1",
