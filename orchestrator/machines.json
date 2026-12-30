@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T02:00:20.938Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 0 queued",
+  "generatedAt": "2026-12-30T02:10:43.359Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 1 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v0890-gsi-25c9b34d-kickr-e168-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 110.1,
-      "lastSeen": "2026-12-30T02:00:11.792Z"
+      "diskFreeGb": 117.7,
+      "lastSeen": "2026-12-30T02:10:01.819Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 52,
-      "lastSeen": "2026-12-30T01:59:52.416Z"
+      "lastSeen": "2026-12-30T02:10:25.725Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,13 +130,13 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 165,
-      "lastSeen": "2026-12-30T02:00:12.098Z"
+      "lastSeen": "2026-12-30T02:10:16.703Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "vw090-flora-coast-east-shared-9db1-win-dev-e168-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,21 +159,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 28.1,
-      "lastSeen": "2026-12-30T02:00:15.990Z"
+      "diskFreeGb": 36.5,
+      "lastSeen": "2026-12-30T02:10:40.709Z"
     }
   ],
   "running": [
-    {
-      "id": "vw090-flora-coast-east-shared-9db1-win-dev-e168-r1",
-      "project": "tinytour",
-      "machine": "win-dev"
-    },
-    {
-      "id": "v0890-gsi-25c9b34d-kickr-e168-r1",
-      "project": "tinytour",
-      "machine": "kickr"
-    },
     {
       "id": "v0890-bench-25c9b34d-p1-gpu-1-e168-r1",
       "project": "tinytour",
