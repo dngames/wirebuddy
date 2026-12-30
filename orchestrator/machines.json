@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T15:11:31.610Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 1 running, 0 queued",
+  "generatedAt": "2026-12-30T15:21:48.098Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 109.3,
-      "lastSeen": "2026-12-30T15:10:54.290Z"
+      "lastSeen": "2026-12-30T15:20:50.013Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 55.2,
-      "lastSeen": "2026-12-30T15:10:32.880Z"
+      "diskFreeGb": 55,
+      "lastSeen": "2026-12-30T15:21:30.725Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt098-review20-11318fcf-continuity-tc-e169-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 173.5,
-      "lastSeen": "2026-12-30T15:11:08.337Z"
+      "diskFreeGb": 165.9,
+      "lastSeen": "2026-12-30T15:21:46.793Z"
     },
     {
       "id": "win-dev",
@@ -159,18 +159,30 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 20.2,
-      "lastSeen": "2026-12-30T15:11:14.944Z"
+      "diskFreeGb": 20.3,
+      "lastSeen": "2026-12-30T15:21:18.528Z"
     }
   ],
   "running": [
+    {
+      "id": "tt098-review20-11318fcf-continuity-tc-e169-r1",
+      "project": "tinytour",
+      "machine": "thinkcentre-i5"
+    },
     {
       "id": "tt097-review20-e6384e10-continuity-kickr-e169-r1",
       "project": "tinytour",
       "machine": "kickr"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "tt096-review20-718ad25f-ui-native-p1-e169-r1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "waiting for a free slot"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "df3dedca627cd02ecca039c89f965b75a7a891c3",
