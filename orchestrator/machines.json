@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T11:02:22.968Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 1 queued",
+  "generatedAt": "2026-12-30T11:05:55.978Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 109.7,
-      "lastSeen": "2026-12-30T11:02:22.783Z"
+      "lastSeen": "2026-12-30T11:05:00.456Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 48.4,
-      "lastSeen": "2026-12-30T11:01:30.744Z"
+      "lastSeen": "2026-12-30T11:04:07.177Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,7 +130,7 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 158.3,
-      "lastSeen": "2026-12-30T11:02:21.150Z"
+      "lastSeen": "2026-12-30T11:05:52.278Z"
     },
     {
       "id": "win-dev",
@@ -159,8 +159,9 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 13.4,
-      "lastSeen": "2026-12-30T11:02:18.060Z"
+      "diskFreeGb": 2.3,
+      "lowDisk": true,
+      "lastSeen": "2026-12-30T11:05:53.656Z"
     }
   ],
   "running": [
@@ -186,6 +187,18 @@
     }
   ],
   "waiting": [
+    {
+      "id": "tt090-corrected-review-boathouse-19c00e4a-win-dev-e169-r1",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Waiting for disk space on win-dev: 2.3 GB free. The runner cleans old job folders (newest kept) and takes the job as soon as there is room"
+    },
+    {
+      "id": "tt090-corrected-review-stage-19c00e4a-win-dev-e169-r1",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Waiting for disk space on win-dev: 2.3 GB free. The runner cleans old job folders (newest kept) and takes the job as soon as there is room"
+    },
     {
       "id": "v0900-gsi-2cc71190-kickr-e169-r1",
       "project": "tinytour",
