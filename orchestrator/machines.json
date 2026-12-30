@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T17:03:38.061Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 0 queued",
+  "generatedAt": "2026-12-30T17:09:39.818Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,7 +32,7 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "tt-history-confirm-focus-6574f2ae-kickr-e169-r1",
+      "currentJobId": "tt-lazy-legal-41aa4940-kickr-e169-r1",
       "activeHeavy": 0,
       "activeLight": 1,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 108.5,
-      "lastSeen": "2026-12-30T17:03:19.258Z"
+      "diskFreeGb": 112.9,
+      "lastSeen": "2026-12-30T17:09:37.267Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 45.8,
-      "lastSeen": "2026-12-30T17:02:59.416Z"
+      "lastSeen": "2026-12-30T17:08:50.506Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt-rower-workout-radio-1c4f2cd2-tc-e169-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 166.2,
-      "lastSeen": "2026-12-30T17:03:36.647Z"
+      "diskFreeGb": 173.4,
+      "lastSeen": "2026-12-30T17:09:29.705Z"
     },
     {
       "id": "win-dev",
@@ -159,25 +159,21 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 20,
-      "lastSeen": "2026-12-30T17:03:20.032Z"
+      "diskFreeGb": 6.6,
+      "lowDisk": true,
+      "lastSeen": "2026-12-30T17:09:23.710Z"
     }
   ],
   "running": [
     {
-      "id": "tt-rower-workout-radio-1c4f2cd2-tc-e169-r1",
+      "id": "tt-lazy-legal-41aa4940-kickr-e169-r1",
       "project": "tinytour",
-      "machine": "thinkcentre-i5"
+      "machine": "kickr"
     },
     {
       "id": "tt-yuzu-fork-fit-bc1fcf9f-p1-e169-r1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
-    },
-    {
-      "id": "tt-history-confirm-focus-6574f2ae-kickr-e169-r1",
-      "project": "tinytour",
-      "machine": "kickr"
     }
   ],
   "waiting": [],
