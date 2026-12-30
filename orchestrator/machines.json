@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T10:51:34.207Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 2 queued",
+  "generatedAt": "2026-12-30T11:02:22.968Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 109.7,
-      "lastSeen": "2026-12-30T10:50:37.787Z"
+      "lastSeen": "2026-12-30T11:02:22.783Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 48.4,
-      "lastSeen": "2026-12-30T10:50:40.782Z"
+      "lastSeen": "2026-12-30T11:01:30.744Z"
     },
     {
       "id": "p1-gpu-2",
@@ -129,13 +129,13 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 158.8,
-      "lastSeen": "2026-12-30T10:51:30.053Z"
+      "diskFreeGb": 158.3,
+      "lastSeen": "2026-12-30T11:02:21.150Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "v0900-browser-2cc71190-win-dev-e169-r1",
+      "currentJobId": "v0900-hosted-2cc71190-win-dev-e169-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -159,8 +159,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 12.1,
-      "lastSeen": "2026-12-30T10:51:30.359Z"
+      "diskFreeGb": 13.4,
+      "lastSeen": "2026-12-30T11:02:18.060Z"
     }
   ],
   "running": [
@@ -170,7 +170,7 @@
       "machine": "thinkcentre-i5"
     },
     {
-      "id": "v0900-browser-2cc71190-win-dev-e169-r1",
+      "id": "v0900-hosted-2cc71190-win-dev-e169-r1",
       "project": "tinytour",
       "machine": "win-dev"
     },
@@ -186,12 +186,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "v0900-hosted-2cc71190-win-dev-e169-r1",
-      "project": "tinytour",
-      "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with v0900-browser-2cc71190-win-dev-e169-r1; other machines will not take it"
-    },
     {
       "id": "v0900-gsi-2cc71190-kickr-e169-r1",
       "project": "tinytour",
