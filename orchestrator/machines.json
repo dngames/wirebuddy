@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:34:01.701Z",
+  "generatedAt": "2026-12-30T21:44:16.075Z",
   "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
   "machines": [
     {
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt090-sa-calobra-flora-raw-preflight-kickr-e169-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 116.6,
-      "lastSeen": "2026-12-30T21:33:50.271Z"
+      "diskFreeGb": 114.4,
+      "lastSeen": "2026-12-30T21:44:07.638Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt090-expanded-870d3bc7-device-panel-p1-e169-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 46.5,
-      "lastSeen": "2026-12-30T21:33:37.886Z"
+      "diskFreeGb": 54,
+      "lastSeen": "2026-12-30T21:42:41.921Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt090-expanded-9b4141ec-selected517-tc-e169-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 165.8,
-      "lastSeen": "2026-12-30T21:33:58.060Z"
+      "diskFreeGb": 173.4,
+      "lastSeen": "2026-12-30T21:43:51.549Z"
     },
     {
       "id": "win-dev",
@@ -161,19 +161,19 @@
       ],
       "diskFreeGb": 7.5,
       "lowDisk": true,
-      "lastSeen": "2026-12-30T21:33:43.257Z"
+      "lastSeen": "2026-12-30T21:43:47.164Z"
     }
   ],
   "running": [
     {
-      "id": "tt090-expanded-870d3bc7-device-panel-p1-e169-r1",
+      "id": "tt090-expanded-443d3517-calibration-native-p1-e169-r1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     },
     {
-      "id": "tt090-expanded-9b4141ec-selected517-tc-e169-r1",
+      "id": "tt090-sa-calobra-flora-raw-preflight-kickr-e169-r1",
       "project": "tinytour",
-      "machine": "thinkcentre-i5"
+      "machine": "kickr"
     }
   ],
   "waiting": [],
