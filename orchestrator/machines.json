@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T03:55:00.574Z",
+  "generatedAt": "2026-12-30T04:05:06.711Z",
   "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
   "machines": [
     {
@@ -32,7 +32,7 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "tt-vw-ventoux-8db7-cpu-kickr-e168-r1",
+      "currentJobId": "tt-vw-ventoux-8db7-cpu-kickr-e168-r2",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 110.5,
-      "lastSeen": "2026-12-30T03:54:21.499Z"
+      "diskFreeGb": 110.2,
+      "lastSeen": "2026-12-30T04:04:02.099Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt-vw-sa-calobra-roadside-70c1-cpu-p1-e168-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 56.8,
-      "lastSeen": "2026-12-30T03:53:54.440Z"
+      "diskFreeGb": 59.5,
+      "lastSeen": "2026-12-30T04:04:23.188Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt094-review20-5f62-complete-cpu-tc-e168-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,14 +129,14 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 157.4,
-      "lastSeen": "2026-12-30T03:54:57.932Z"
+      "diskFreeGb": 164.9,
+      "lastSeen": "2026-12-30T04:05:00.602Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt093-review20-43bb-ui-native-win-dev-e168-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,20 +159,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 22.2,
-      "lastSeen": "2026-12-30T03:54:44.214Z"
+      "diskFreeGb": 15.1,
+      "lastSeen": "2026-12-30T04:05:03.484Z"
     }
   ],
   "running": [
     {
-      "id": "tt094-review20-5f62-complete-cpu-tc-e168-r1",
+      "id": "tt093-review20-43bb-ui-native-win-dev-e168-r1",
       "project": "tinytour",
-      "machine": "thinkcentre-i5"
+      "machine": "win-dev"
     },
     {
-      "id": "tt-vw-sa-calobra-roadside-70c1-cpu-p1-e168-r1",
+      "id": "tt-vw-ventoux-8db7-cpu-kickr-e168-r2",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
+      "machine": "kickr"
     }
   ],
   "waiting": [],
