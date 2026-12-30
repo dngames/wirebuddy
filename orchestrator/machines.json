@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T22:26:18.038Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-30T22:36:49.439Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt090-sa-calobra-lint-child-kickr-e169-r4",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 116.6,
-      "lastSeen": "2026-12-30T22:25:17.589Z"
+      "diskFreeGb": 114.3,
+      "lastSeen": "2026-12-30T22:36:26.397Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt090-rowing-photo-finish-base19c-p1-e169-r1",
+      "currentJobId": "tt090-reconnect-049f1b4a-p1-e169-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 46.9,
-      "lastSeen": "2026-12-30T22:25:04.196Z"
+      "lastSeen": "2026-12-30T22:36:08.214Z"
     },
     {
       "id": "p1-gpu-2",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 165.7,
-      "lastSeen": "2026-12-30T22:26:17.281Z"
+      "diskFreeGb": 164.2,
+      "lastSeen": "2026-12-30T22:36:48.320Z"
     },
     {
       "id": "win-dev",
@@ -161,12 +161,17 @@
       ],
       "diskFreeGb": 0.2,
       "lowDisk": true,
-      "lastSeen": "2026-12-30T22:26:04.604Z"
+      "lastSeen": "2026-12-30T22:36:38.956Z"
     }
   ],
   "running": [
     {
-      "id": "tt090-rowing-photo-finish-base19c-p1-e169-r1",
+      "id": "tt090-sa-calobra-lint-child-kickr-e169-r4",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
+    {
+      "id": "tt090-reconnect-049f1b4a-p1-e169-r1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     },
