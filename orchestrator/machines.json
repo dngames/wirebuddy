@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T13:56:07.022Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-30T14:07:12.796Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt094-review20-ec1af56a-continuity-kickr-e169-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 117.2,
-      "lastSeen": "2026-12-30T13:55:58.680Z"
+      "diskFreeGb": 109.7,
+      "lastSeen": "2026-12-30T14:06:49.305Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0900-browser-19c00e4a-p1-gpu-1-e169-r2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54.9,
-      "lastSeen": "2026-12-30T13:55:37.427Z"
+      "diskFreeGb": 47.2,
+      "lastSeen": "2026-12-30T14:05:52.446Z"
     },
     {
       "id": "p1-gpu-2",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 159.3,
-      "lastSeen": "2026-12-30T13:56:02.816Z"
+      "diskFreeGb": 158.5,
+      "lastSeen": "2026-12-30T14:07:09.346Z"
     },
     {
       "id": "win-dev",
@@ -159,23 +159,35 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 19.7,
-      "lastSeen": "2026-12-30T13:55:50.138Z"
+      "diskFreeGb": 14.2,
+      "lastSeen": "2026-12-30T14:06:54.151Z"
     }
   ],
   "running": [
     {
+      "id": "tt094-review20-ec1af56a-continuity-kickr-e169-r1",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
+    {
+      "id": "v0900-browser-19c00e4a-p1-gpu-1-e169-r2",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
       "id": "tt-highlands-approved-cpu-2fd9be90-tc-e169-r1",
       "project": "tinytour",
       "machine": "thinkcentre-i5"
-    },
-    {
-      "id": "v0900-hosted-19c00e4a-p1-gpu-1-e169-r1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "v0900-hosted-19c00e4a-p1-gpu-1-e169-r2",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with v0900-browser-19c00e4a-p1-gpu-1-e169-r2; other machines will not take it"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "df3dedca627cd02ecca039c89f965b75a7a891c3",
