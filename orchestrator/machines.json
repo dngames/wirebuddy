@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T18:12:16.704Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-30T18:22:34.501Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 0 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,9 +32,9 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "tt-own-route-look-road-keyboard-1489e9ed-kickr-e169-r1",
+      "currentJobId": null,
       "activeHeavy": 0,
-      "activeLight": 1,
+      "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
         "baker",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 109.4,
-      "lastSeen": "2026-12-30T18:11:05.946Z"
+      "diskFreeGb": 116.9,
+      "lastSeen": "2026-12-30T18:22:18.090Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54.3,
-      "lastSeen": "2026-12-30T18:10:53.694Z"
+      "diskFreeGb": 54.2,
+      "lastSeen": "2026-12-30T18:21:25.426Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,7 +130,7 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 173.4,
-      "lastSeen": "2026-12-30T18:11:50.605Z"
+      "lastSeen": "2026-12-30T18:22:21.713Z"
     },
     {
       "id": "win-dev",
@@ -159,20 +159,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 20,
-      "lastSeen": "2026-12-30T18:11:48.741Z"
+      "diskFreeGb": 19.9,
+      "lastSeen": "2026-12-30T18:22:21.991Z"
     }
   ],
-  "running": [
-    {
-      "id": "tt-own-route-look-road-keyboard-1489e9ed-kickr-e169-r1",
-      "project": "tinytour",
-      "machine": "kickr"
-    }
-  ],
+  "running": [],
   "waiting": [
     {
-      "id": "tt-route-remaining-precision-afad4066-p1-e169-r1",
+      "id": "tt-event-pager-focus-afc41808-kickr-e169-r1",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "waiting for a free slot"
+    },
+    {
+      "id": "tt-climbs-pane-66c6dc9f-p1-e169-r1",
       "project": "tinytour",
       "target": "p1-gpu-1",
       "reason": "waiting for a free slot"
