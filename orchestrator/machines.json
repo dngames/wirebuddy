@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T06:54:37.208Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-30T07:08:13.159Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 117.7,
-      "lastSeen": "2026-12-30T06:52:27.558Z"
+      "lastSeen": "2026-12-30T07:07:54.948Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "p1-1241-load-default-309b2e1a",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59.2,
-      "lastSeen": "2026-12-30T06:54:02.393Z"
+      "lastSeen": "2026-12-30T07:08:09.735Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,12 +130,12 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 164.9,
-      "lastSeen": "2026-12-30T06:54:06.374Z"
+      "lastSeen": "2026-12-30T07:07:58.659Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "tt089-release-status-readonly-win-dev-e168-r1",
+      "currentJobId": "REL-20261230070054-c1bc",
       "activeHeavy": 0,
       "activeLight": 1,
       "capabilities": [
@@ -159,23 +159,28 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 21.6,
-      "lastSeen": "2026-12-30T06:54:34.376Z"
+      "diskFreeGb": 21.1,
+      "lastSeen": "2026-12-30T07:08:12.038Z"
     }
   ],
   "running": [
     {
-      "id": "tt089-release-status-readonly-win-dev-e168-r1",
+      "id": "REL-20261230070054-c1bc",
       "project": "tinytour",
       "machine": "win-dev"
+    },
+    {
+      "id": "p1-1241-load-default-309b2e1a",
+      "project": "peloton",
+      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
     {
-      "id": "p1-1241-load-default-309b2e1a",
+      "id": "p1-1241-load-bounded4-309b2e1a",
       "project": "peloton",
       "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
+      "reason": "Pinned to p1-gpu-1, which is busy with p1-1241-load-default-309b2e1a; other machines will not take it"
     }
   ],
   "groups": [],
