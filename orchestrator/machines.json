@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T23:50:31.044Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 1 queued",
+  "generatedAt": "2026-12-30T00:00:58.398Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,7 +32,7 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v0890-units-7c46124e-kickr-e168-r1",
+      "currentJobId": "v0890-gsi-7c46124e-kickr-e168-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 110.2,
-      "lastSeen": "2026-12-29T23:49:57.606Z"
+      "lastSeen": "2026-12-30T00:00:28.972Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 52,
-      "lastSeen": "2026-12-29T23:50:00.798Z"
+      "lastSeen": "2026-12-30T00:00:32.257Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,12 +130,12 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 157.3,
-      "lastSeen": "2026-12-29T23:50:27.725Z"
+      "lastSeen": "2026-12-30T00:00:53.824Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "vw090-flora-coast-east-stock-99a5-win-dev-e168-r1",
+      "currentJobId": "v0890-reveal-fixture-ab-25c9b34d-win-dev-e168-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -160,12 +160,12 @@
         "nvidia"
       ],
       "diskFreeGb": 28.8,
-      "lastSeen": "2026-12-29T23:50:29.452Z"
+      "lastSeen": "2026-12-30T00:00:55.156Z"
     }
   ],
   "running": [
     {
-      "id": "vw090-flora-coast-east-stock-99a5-win-dev-e168-r1",
+      "id": "v0890-reveal-fixture-ab-25c9b34d-win-dev-e168-r1",
       "project": "tinytour",
       "machine": "win-dev"
     },
@@ -175,19 +175,17 @@
       "machine": "thinkcentre-i5"
     },
     {
+      "id": "v0890-gsi-7c46124e-kickr-e168-r1",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
+    {
       "id": "v0890-bench-7c46124e-p1-gpu-1-e168-r1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     }
   ],
-  "waiting": [
-    {
-      "id": "v0890-gsi-7c46124e-kickr-e168-r1",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with v0890-units-7c46124e-kickr-e168-r1; other machines will not take it"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "df3dedca627cd02ecca039c89f965b75a7a891c3",
