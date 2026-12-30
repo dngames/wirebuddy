@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T18:33:16.363Z",
+  "generatedAt": "2026-12-30T18:43:20.863Z",
   "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 0 queued",
   "machines": [
     {
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 108.4,
-      "lastSeen": "2026-12-30T18:32:27.787Z"
+      "lastSeen": "2026-12-30T18:42:53.242Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt-climbs-pane-66c6dc9f-p1-e169-r1",
+      "currentJobId": "tt-rider-undo-calibration-native-7218b6ca-p1-e169-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 45.8,
-      "lastSeen": "2026-12-30T18:32:10.208Z"
+      "diskFreeGb": 46.6,
+      "lastSeen": "2026-12-30T18:41:37.570Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,7 +108,7 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt-transfer-ride-time-bac83ff3-tc-e169-r1",
+      "currentJobId": "tt-race-progress-transfer-3a255347-tc-e169-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 169.2,
-      "lastSeen": "2026-12-30T18:33:14.786Z"
+      "diskFreeGb": 167.1,
+      "lastSeen": "2026-12-30T18:43:16.806Z"
     },
     {
       "id": "win-dev",
@@ -160,24 +160,24 @@
         "nvidia"
       ],
       "diskFreeGb": 20,
-      "lastSeen": "2026-12-30T18:32:56.985Z"
+      "lastSeen": "2026-12-30T18:42:59.976Z"
     }
   ],
   "running": [
     {
-      "id": "tt-transfer-ride-time-bac83ff3-tc-e169-r1",
+      "id": "tt-race-progress-transfer-3a255347-tc-e169-r1",
       "project": "tinytour",
       "machine": "thinkcentre-i5"
+    },
+    {
+      "id": "tt-rider-undo-calibration-native-7218b6ca-p1-e169-r1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
     },
     {
       "id": "tt-event-pager-focus-afc41808-kickr-e169-r1",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "tt-climbs-pane-66c6dc9f-p1-e169-r1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [],
