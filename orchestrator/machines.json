@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T15:42:52.260Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-30T15:53:16.143Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 109.3,
-      "lastSeen": "2026-12-30T15:42:32.508Z"
+      "lastSeen": "2026-12-30T15:51:45.646Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 55,
-      "lastSeen": "2026-12-30T15:41:28.010Z"
+      "lastSeen": "2026-12-30T15:51:48.825Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,9 +108,9 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": null,
+      "currentJobId": "tt098-ftp-provenance-9c3eb694-tc-e169-r1",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "baker",
         "cpu-test",
@@ -129,14 +129,14 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 173.5,
-      "lastSeen": "2026-12-30T15:42:41.248Z"
+      "diskFreeGb": 173.1,
+      "lastSeen": "2026-12-30T15:53:14.151Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vale-sea-r2-19c00e4a-b",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,15 +159,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 20.2,
-      "lastSeen": "2026-12-30T15:42:23.934Z"
+      "diskFreeGb": 13.2,
+      "lastSeen": "2026-12-30T15:53:12.281Z"
     }
   ],
   "running": [
     {
-      "id": "tt098-review20-11318fcf-ui-native-p1-e169-r1",
+      "id": "tt098-ftp-provenance-9c3eb694-tc-e169-r1",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
+      "machine": "thinkcentre-i5"
+    },
+    {
+      "id": "filler-routes-vale-sea-r2-19c00e4a-b",
+      "project": "tinytour",
+      "machine": "win-dev"
     },
     {
       "id": "tt097-review20-58fb43f7-continuity-kickr-e169-r2",
