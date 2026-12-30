@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T10:19:30.649Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 0 running, 0 queued",
+  "generatedAt": "2026-12-30T10:30:23.402Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 117.4,
-      "lastSeen": "2026-12-30T10:18:55.076Z"
+      "lastSeen": "2026-12-30T10:29:02.089Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54.4,
-      "lastSeen": "2026-12-30T10:19:21.602Z"
+      "diskFreeGb": 54.2,
+      "lastSeen": "2026-12-30T10:29:33.798Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt-highlands-approved-cpu-rest-db70b61a-tc-e169-r2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,15 +129,15 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 166,
-      "lastSeen": "2026-12-30T10:19:10.667Z"
+      "diskFreeGb": 158.4,
+      "lastSeen": "2026-12-30T10:30:23.138Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
+      "currentJobId": "v0900-preflight-2cc71190-win-dev-e169-r2",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -159,11 +159,22 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 20.7,
-      "lastSeen": "2026-12-30T10:19:29.023Z"
+      "diskFreeGb": 13.2,
+      "lastSeen": "2026-12-30T10:30:20.944Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "tt-highlands-approved-cpu-rest-db70b61a-tc-e169-r2",
+      "project": "tinytour",
+      "machine": "thinkcentre-i5"
+    },
+    {
+      "id": "v0900-preflight-2cc71190-win-dev-e169-r2",
+      "project": "tinytour",
+      "machine": "win-dev"
+    }
+  ],
   "waiting": [],
   "groups": [],
   "hub": {
