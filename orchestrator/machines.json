@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T02:52:17.196Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-30T03:02:30.798Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 117.7,
-      "lastSeen": "2026-12-30T02:51:37.326Z"
+      "lastSeen": "2026-12-30T03:02:10.174Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt091-review20-dcaa-complete-cpu-p1-e168-r1",
+      "currentJobId": "tt091-review20-c64e-test-contracts-p1-e168-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 51.9,
-      "lastSeen": "2026-12-30T02:51:08.119Z"
+      "diskFreeGb": 52.3,
+      "lastSeen": "2026-12-30T03:01:28.749Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt092-review20-eb9b-complete-cpu-tc-e168-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,14 +129,14 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 157.4,
-      "lastSeen": "2026-12-30T02:52:15.095Z"
+      "diskFreeGb": 164.9,
+      "lastSeen": "2026-12-30T03:02:13.472Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vw-file-r2-25c9b34d-b",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,23 +159,25 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 35.7,
-      "lastSeen": "2026-12-30T02:52:01.328Z"
+      "diskFreeGb": 28.3,
+      "lastSeen": "2026-12-30T03:01:48.646Z"
     }
   ],
   "running": [
     {
-      "id": "tt092-review20-eb9b-complete-cpu-tc-e168-r1",
-      "project": "tinytour",
-      "machine": "thinkcentre-i5"
-    },
-    {
-      "id": "tt091-review20-dcaa-complete-cpu-p1-e168-r1",
+      "id": "tt091-review20-c64e-test-contracts-p1-e168-r1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "tt091-review20-c64e-gallery-native-win-dev-e168-r1",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Pinned to win-dev, which is busy with filler-routes-vw-file-r2-25c9b34d-b; other machines will not take it"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "df3dedca627cd02ecca039c89f965b75a7a891c3",
