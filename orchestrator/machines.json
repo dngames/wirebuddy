@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T19:35:24.002Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 0 running, 0 queued",
+  "generatedAt": "2026-12-30T19:45:30.762Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,9 +32,9 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
+      "currentJobId": "tt-literal-i18n-83368f98-kickr-e169-r1",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "gpu-webgpu",
         "baker",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 116.8,
-      "lastSeen": "2026-12-30T19:35:13.971Z"
+      "diskFreeGb": 109.3,
+      "lastSeen": "2026-12-30T19:44:54.330Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt-boathouse-settings-warning-810f545e-p1-e169-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54.2,
-      "lastSeen": "2026-12-30T19:34:12.000Z"
+      "diskFreeGb": 46.7,
+      "lastSeen": "2026-12-30T19:43:42.599Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,13 +130,13 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 173.4,
-      "lastSeen": "2026-12-30T19:35:14.097Z"
+      "lastSeen": "2026-12-30T19:45:12.173Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vw-file-r2-19c00e4a-c",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,11 +159,27 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 23.1,
-      "lastSeen": "2026-12-30T19:35:21.418Z"
+      "diskFreeGb": 12.7,
+      "lastSeen": "2026-12-30T19:45:28.919Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "filler-routes-vw-file-r2-19c00e4a-c",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
+      "id": "tt-literal-i18n-83368f98-kickr-e169-r1",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
+    {
+      "id": "tt-boathouse-settings-warning-810f545e-p1-e169-r1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    }
+  ],
   "waiting": [],
   "groups": [],
   "hub": {
