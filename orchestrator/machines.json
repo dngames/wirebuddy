@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T21:13:35.769Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 1 running, 1 queued",
+  "generatedAt": "2026-12-30T21:23:46.841Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt090-expanded-9b4141ec-supplement64-kickr-e169-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 116.6,
-      "lastSeen": "2026-12-30T21:12:44.109Z"
+      "diskFreeGb": 109.1,
+      "lastSeen": "2026-12-30T21:23:35.310Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 54,
-      "lastSeen": "2026-12-30T21:13:24.830Z"
+      "lastSeen": "2026-12-30T21:22:37.772Z"
     },
     {
       "id": "p1-gpu-2",
@@ -129,14 +129,14 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 166.3,
-      "lastSeen": "2026-12-30T21:13:31.301Z"
+      "diskFreeGb": 165.8,
+      "lastSeen": "2026-12-30T21:23:42.113Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "filler-routes-vale-sea-r2-f9183b67",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,26 +159,24 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 0.1,
+      "diskFreeGb": 7.5,
       "lowDisk": true,
-      "lastSeen": "2026-12-30T21:13:31.118Z"
+      "lastSeen": "2026-12-30T21:23:40.349Z"
     }
   ],
   "running": [
+    {
+      "id": "tt090-expanded-9b4141ec-supplement64-kickr-e169-r1",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
     {
       "id": "tt090-expanded-9b4141ec-selected517-tc-e169-r1",
       "project": "tinytour",
       "machine": "thinkcentre-i5"
     }
   ],
-  "waiting": [
-    {
-      "id": "tt090-expanded-9b4141ec-original-preflight-p1-e169-r1",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "df3dedca627cd02ecca039c89f965b75a7a891c3",
