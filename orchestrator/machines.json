@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T15:21:48.098Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-30T15:32:21.362Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,7 +32,7 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "tt097-review20-e6384e10-continuity-kickr-e169-r1",
+      "currentJobId": "tt097-review20-58fb43f7-continuity-kickr-e169-r2",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 109.3,
-      "lastSeen": "2026-12-30T15:20:50.013Z"
+      "diskFreeGb": 109.7,
+      "lastSeen": "2026-12-30T15:31:23.234Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 55,
-      "lastSeen": "2026-12-30T15:21:30.725Z"
+      "lastSeen": "2026-12-30T15:31:43.266Z"
     },
     {
       "id": "p1-gpu-2",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 165.9,
-      "lastSeen": "2026-12-30T15:21:46.793Z"
+      "diskFreeGb": 165.8,
+      "lastSeen": "2026-12-30T15:32:17.726Z"
     },
     {
       "id": "win-dev",
@@ -159,30 +159,28 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 20.3,
-      "lastSeen": "2026-12-30T15:21:18.528Z"
+      "diskFreeGb": 20.2,
+      "lastSeen": "2026-12-30T15:31:51.705Z"
     }
   ],
   "running": [
     {
+      "id": "tt097-review20-58fb43f7-ui-native-p1-e169-r1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "tt097-review20-58fb43f7-continuity-kickr-e169-r2",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
+    {
       "id": "tt098-review20-11318fcf-continuity-tc-e169-r1",
       "project": "tinytour",
       "machine": "thinkcentre-i5"
-    },
-    {
-      "id": "tt097-review20-e6384e10-continuity-kickr-e169-r1",
-      "project": "tinytour",
-      "machine": "kickr"
     }
   ],
-  "waiting": [
-    {
-      "id": "tt096-review20-718ad25f-ui-native-p1-e169-r1",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "df3dedca627cd02ecca039c89f965b75a7a891c3",
