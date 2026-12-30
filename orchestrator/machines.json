@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T17:11:29.291Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-30T17:22:03.521Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 109.7,
-      "lastSeen": "2026-12-30T17:10:46.060Z"
+      "diskFreeGb": 108.4,
+      "lastSeen": "2026-12-30T17:21:26.310Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt-yuzu-fork-fit-bc1fcf9f-p1-e169-r1",
+      "currentJobId": "tt-row-pause-switch-3d4a5459-p1-e169-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 45.8,
-      "lastSeen": "2026-12-30T17:11:27.432Z"
+      "diskFreeGb": 47.1,
+      "lastSeen": "2026-12-30T17:21:03.970Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt-private-route-retention-2884bffb-tc-e169-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 173.4,
-      "lastSeen": "2026-12-30T17:11:01.628Z"
+      "diskFreeGb": 171.8,
+      "lastSeen": "2026-12-30T17:22:01.729Z"
     },
     {
       "id": "win-dev",
@@ -159,20 +159,25 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 20.1,
-      "lastSeen": "2026-12-30T17:11:25.747Z"
+      "diskFreeGb": 20,
+      "lastSeen": "2026-12-30T17:22:00.714Z"
     }
   ],
   "running": [
     {
+      "id": "tt-private-route-retention-2884bffb-tc-e169-r1",
+      "project": "tinytour",
+      "machine": "thinkcentre-i5"
+    },
+    {
+      "id": "tt-row-pause-switch-3d4a5459-p1-e169-r1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
       "id": "tt-lazy-legal-41aa4940-kickr-e169-r1",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "tt-yuzu-fork-fit-bc1fcf9f-p1-e169-r1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [],
