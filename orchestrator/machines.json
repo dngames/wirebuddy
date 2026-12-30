@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T06:21:04.822Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-30T06:34:31.795Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 1 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 117.7,
-      "lastSeen": "2026-12-30T06:19:17.986Z"
+      "lastSeen": "2026-12-30T06:34:02.761Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-photos-p1000-win-r2-25c9b34d-b",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54.2,
-      "lastSeen": "2026-12-30T06:18:10.279Z"
+      "diskFreeGb": 59.2,
+      "lastSeen": "2026-12-30T06:34:07.573Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt096-review20-0d72-complete-cpu-tc-e168-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,14 +129,14 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 157.3,
-      "lastSeen": "2026-12-30T06:21:01.672Z"
+      "diskFreeGb": 164.9,
+      "lastSeen": "2026-12-30T06:34:12.180Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-rtx500-25c9b34d-c",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,20 +159,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 21.6,
-      "lastSeen": "2026-12-30T06:21:02.879Z"
+      "diskFreeGb": 17.9,
+      "lastSeen": "2026-12-30T06:34:29.469Z"
     }
   ],
   "running": [
     {
-      "id": "filler-photos-p1000-win-r2-25c9b34d-b",
+      "id": "filler-photos-rtx500-25c9b34d-c",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "tt096-review20-0d72-complete-cpu-tc-e168-r1",
-      "project": "tinytour",
-      "machine": "thinkcentre-i5"
+      "machine": "win-dev"
     }
   ],
   "waiting": [],
