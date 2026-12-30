@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T08:37:20.485Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 0 running, 1 queued",
+  "generatedAt": "2026-12-30T08:48:04.615Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 1 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 117.6,
-      "lastSeen": "2026-12-30T08:35:22.314Z"
+      "lastSeen": "2026-12-30T08:47:03.786Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vale-mountain-r3-2cc71190",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 59.2,
-      "lastSeen": "2026-12-30T08:35:34.096Z"
+      "diskFreeGb": 51.8,
+      "lastSeen": "2026-12-30T08:47:41.408Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,13 +130,13 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 164.8,
-      "lastSeen": "2026-12-30T08:36:59.425Z"
+      "lastSeen": "2026-12-30T08:47:37.496Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "filler-routes-vale-sea-r2-2cc71190",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,19 +159,18 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 13.4,
-      "lastSeen": "2026-12-30T08:36:53.996Z"
+      "diskFreeGb": 20.8,
+      "lastSeen": "2026-12-30T08:48:03.986Z"
     }
   ],
-  "running": [],
-  "waiting": [
+  "running": [
     {
       "id": "filler-routes-vale-mountain-r3-2cc71190",
       "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
+      "machine": "p1-gpu-1"
     }
   ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "df3dedca627cd02ecca039c89f965b75a7a891c3",
