@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T19:45:30.762Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 0 queued",
+  "generatedAt": "2026-12-30T19:55:54.446Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,7 +32,7 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "tt-literal-i18n-83368f98-kickr-e169-r1",
+      "currentJobId": "tt-manual-copy-owner-b225df7c-kickr-e169-r1",
       "activeHeavy": 0,
       "activeLight": 1,
       "capabilities": [
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 109.3,
-      "lastSeen": "2026-12-30T19:44:54.330Z"
+      "diskFreeGb": 109.7,
+      "lastSeen": "2026-12-30T19:54:54.539Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt-boathouse-settings-warning-810f545e-p1-e169-r1",
+      "currentJobId": "tt-garage-course-labels-f94b2d9b-p1-e169-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 46.7,
-      "lastSeen": "2026-12-30T19:43:42.599Z"
+      "lastSeen": "2026-12-30T19:54:36.077Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,13 +130,13 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 173.4,
-      "lastSeen": "2026-12-30T19:45:12.173Z"
+      "lastSeen": "2026-12-30T19:55:43.501Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "filler-routes-vw-file-r2-19c00e4a-c",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,23 +159,18 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 12.7,
-      "lastSeen": "2026-12-30T19:45:28.919Z"
+      "diskFreeGb": 20,
+      "lastSeen": "2026-12-30T19:55:30.242Z"
     }
   ],
   "running": [
     {
-      "id": "filler-routes-vw-file-r2-19c00e4a-c",
-      "project": "tinytour",
-      "machine": "win-dev"
-    },
-    {
-      "id": "tt-literal-i18n-83368f98-kickr-e169-r1",
+      "id": "tt-manual-copy-owner-b225df7c-kickr-e169-r1",
       "project": "tinytour",
       "machine": "kickr"
     },
     {
-      "id": "tt-boathouse-settings-warning-810f545e-p1-e169-r1",
+      "id": "tt-garage-course-labels-f94b2d9b-p1-e169-r1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     }
