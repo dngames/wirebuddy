@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T06:50:34.439Z",
-  "summary": "3/6 online (kickr, thinkcentre-i5, win-dev), 0 running, 0 queued",
+  "generatedAt": "2026-12-30T06:54:37.208Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,11 +54,11 @@
         "nvidia"
       ],
       "diskFreeGb": 117.7,
-      "lastSeen": "2026-12-30T06:49:56.253Z"
+      "lastSeen": "2026-12-30T06:52:27.558Z"
     },
     {
       "id": "p1-gpu-1",
-      "mode": "offline",
+      "mode": "full",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59.2,
-      "lastSeen": "2026-12-30T06:45:58.528Z"
+      "lastSeen": "2026-12-30T06:54:02.393Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,14 +130,14 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 164.9,
-      "lastSeen": "2026-12-30T06:50:34.046Z"
+      "lastSeen": "2026-12-30T06:54:06.374Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "filler-photos-rtx500-25c9b34d-c",
-      "activeHeavy": 1,
-      "activeLight": 0,
+      "currentJobId": "tt089-release-status-readonly-win-dev-e168-r1",
+      "activeHeavy": 0,
+      "activeLight": 1,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -159,12 +159,25 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 13.2,
-      "lastSeen": "2026-12-30T06:50:11.711Z"
+      "diskFreeGb": 21.6,
+      "lastSeen": "2026-12-30T06:54:34.376Z"
     }
   ],
-  "running": [],
-  "waiting": [],
+  "running": [
+    {
+      "id": "tt089-release-status-readonly-win-dev-e168-r1",
+      "project": "tinytour",
+      "machine": "win-dev"
+    }
+  ],
+  "waiting": [
+    {
+      "id": "p1-1241-load-default-309b2e1a",
+      "project": "peloton",
+      "target": "p1-gpu-1",
+      "reason": "waiting for a free slot"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "df3dedca627cd02ecca039c89f965b75a7a891c3",
