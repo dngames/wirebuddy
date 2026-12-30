@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T07:31:44.001Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-30T07:40:48.385Z",
+  "summary": "3/6 online (p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -31,7 +31,7 @@
     },
     {
       "id": "kickr",
-      "mode": "full",
+      "mode": "offline",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 117.7,
-      "lastSeen": "2026-12-30T07:30:07.302Z"
+      "lastSeen": "2026-12-30T07:37:31.200Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59.2,
-      "lastSeen": "2026-12-30T07:31:29.299Z"
+      "lastSeen": "2026-12-30T07:39:51.330Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt-highlands-approved-cpu-db70b61a-tc-e168-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,13 +129,13 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 164.9,
-      "lastSeen": "2026-12-30T07:31:32.108Z"
+      "diskFreeGb": 157.3,
+      "lastSeen": "2026-12-30T07:40:47.829Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "REL-20261230070054-c1bc",
+      "currentJobId": "v0900-preflight-2cc71190-win-dev-e168-r1",
       "activeHeavy": 0,
       "activeLight": 1,
       "capabilities": [
@@ -159,23 +159,41 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 21.1,
-      "lastSeen": "2026-12-30T07:31:15.799Z"
+      "diskFreeGb": 13.9,
+      "lastSeen": "2026-12-30T07:40:46.987Z"
     }
   ],
   "running": [
     {
-      "id": "p1-1241-load-default-16a15211",
-      "project": "peloton",
-      "machine": "p1-gpu-1"
+      "id": "tt-highlands-approved-cpu-db70b61a-tc-e168-r1",
+      "project": "tinytour",
+      "machine": "thinkcentre-i5"
+    },
+    {
+      "id": "tt089-live-430c3635-ride-kickr-e168-r1",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
+    {
+      "id": "v0900-preflight-2cc71190-win-dev-e168-r1",
+      "project": "tinytour",
+      "machine": "win-dev"
+    }
+  ],
+  "waiting": [
+    {
+      "id": "tt089-live-430c3635-row-kickr-e168-r1",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "Target machine \"kickr\" is offline"
     },
     {
       "id": "p1-1241-load-bounded4-309b2e1a",
       "project": "peloton",
-      "machine": "p1-gpu-1"
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with p1-1241-load-default-16a15211; other machines will not take it"
     }
   ],
-  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "df3dedca627cd02ecca039c89f965b75a7a891c3",
