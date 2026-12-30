@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T20:36:01.633Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 0 queued",
+  "generatedAt": "2026-12-30T20:46:35.415Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 116.8,
-      "lastSeen": "2026-12-30T20:34:31.909Z"
+      "lastSeen": "2026-12-30T20:46:18.064Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt-segment-recent-board-838882e0-p1-e169-r1",
+      "currentJobId": "tt-row-watch-identity-dedf0a88-p1-e169-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 51.5,
-      "lastSeen": "2026-12-30T20:35:47.937Z"
+      "diskFreeGb": 46.9,
+      "lastSeen": "2026-12-30T20:45:25.112Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,7 +108,7 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt-row-2k-durable-9deb4288-tc-e169-r1",
+      "currentJobId": "tt-device-card-focus-1fdb8a6c-tc-e169-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 165.9,
-      "lastSeen": "2026-12-30T20:35:59.577Z"
+      "diskFreeGb": 171.2,
+      "lastSeen": "2026-12-30T20:46:33.445Z"
     },
     {
       "id": "win-dev",
@@ -160,27 +160,29 @@
         "nvidia"
       ],
       "diskFreeGb": 20,
-      "lastSeen": "2026-12-30T20:35:49.911Z"
+      "lastSeen": "2026-12-30T20:46:24.103Z"
     }
   ],
   "running": [
     {
-      "id": "tt-segment-recent-board-838882e0-p1-e169-r1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "tt-archive-route-name-72634234-kickr-e169-r1",
-      "project": "tinytour",
-      "machine": "kickr"
-    },
-    {
-      "id": "tt-row-2k-durable-9deb4288-tc-e169-r1",
+      "id": "tt-device-card-focus-1fdb8a6c-tc-e169-r1",
       "project": "tinytour",
       "machine": "thinkcentre-i5"
+    },
+    {
+      "id": "tt-row-watch-identity-dedf0a88-p1-e169-r1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "tt-history-repeat-9c4e9809-kickr-e169-r1",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "waiting for a free slot"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "df3dedca627cd02ecca039c89f965b75a7a891c3",
