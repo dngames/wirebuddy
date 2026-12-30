@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T19:04:05.907Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 0 queued",
+  "generatedAt": "2026-12-30T19:10:10.321Z",
+  "summary": "3/6 online (p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -31,10 +31,10 @@
     },
     {
       "id": "kickr",
-      "mode": "full",
-      "currentJobId": null,
+      "mode": "offline",
+      "currentJobId": "tt-transfer-ride-time-app-bac83ff3-kickr-e169-r1",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "gpu-webgpu",
         "baker",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 116.8,
-      "lastSeen": "2026-12-30T19:02:21.949Z"
+      "diskFreeGb": 109.4,
+      "lastSeen": "2026-12-30T19:07:04.952Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt-watch-strip-focus-8e00bce7-p1-e169-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 45.8,
-      "lastSeen": "2026-12-30T19:04:04.945Z"
+      "diskFreeGb": 54.3,
+      "lastSeen": "2026-12-30T19:07:12.972Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt-version-rollback-note-e1917c03-tc-e169-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 166,
-      "lastSeen": "2026-12-30T19:04:03.389Z"
+      "diskFreeGb": 173.4,
+      "lastSeen": "2026-12-30T19:09:53.926Z"
     },
     {
       "id": "win-dev",
@@ -159,30 +159,26 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 12.6,
-      "lastSeen": "2026-12-30T19:04:02.720Z"
+      "diskFreeGb": 3,
+      "lowDisk": true,
+      "lastSeen": "2026-12-30T19:10:08.733Z"
     }
   ],
   "running": [
+    {
+      "id": "tt-yuzu-fork-keyboard-68478775-p1-e169-r3",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "tt-transfer-ride-time-app-bac83ff3-kickr-e169-r1",
       "project": "tinytour",
       "machine": "kickr"
     },
     {
-      "id": "tt-version-rollback-note-e1917c03-tc-e169-r1",
-      "project": "tinytour",
-      "machine": "thinkcentre-i5"
-    },
-    {
       "id": "filler-routes-vale-sea-r2-19c00e4a-c",
       "project": "tinytour",
       "machine": "win-dev"
-    },
-    {
-      "id": "tt-watch-strip-focus-8e00bce7-p1-e169-r1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [],
