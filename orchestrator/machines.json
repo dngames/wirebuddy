@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T19:55:54.446Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-30T20:06:14.100Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,9 +32,9 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "tt-manual-copy-owner-b225df7c-kickr-e169-r1",
+      "currentJobId": null,
       "activeHeavy": 0,
-      "activeLight": 1,
+      "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
         "baker",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 109.7,
-      "lastSeen": "2026-12-30T19:54:54.539Z"
+      "diskFreeGb": 116.8,
+      "lastSeen": "2026-12-30T20:05:25.472Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt-garage-course-labels-f94b2d9b-p1-e169-r1",
+      "currentJobId": "tt-yuzu-fork-real-language-c37a3374-p1-e169-r4",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 46.7,
-      "lastSeen": "2026-12-30T19:54:36.077Z"
+      "diskFreeGb": 46.9,
+      "lastSeen": "2026-12-30T20:04:59.507Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,7 +130,7 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 173.4,
-      "lastSeen": "2026-12-30T19:55:43.501Z"
+      "lastSeen": "2026-12-30T20:06:09.759Z"
     },
     {
       "id": "win-dev",
@@ -160,22 +160,29 @@
         "nvidia"
       ],
       "diskFreeGb": 20,
-      "lastSeen": "2026-12-30T19:55:30.242Z"
+      "lastSeen": "2026-12-30T20:06:04.077Z"
     }
   ],
   "running": [
     {
-      "id": "tt-manual-copy-owner-b225df7c-kickr-e169-r1",
+      "id": "tt-recommend-day-54a49f80-tc-e169-r1",
       "project": "tinytour",
-      "machine": "kickr"
+      "machine": "thinkcentre-i5"
     },
     {
-      "id": "tt-garage-course-labels-f94b2d9b-p1-e169-r1",
+      "id": "tt-yuzu-fork-real-language-c37a3374-p1-e169-r4",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "tt-quick-workout-a11y-7372602c-kickr-e169-r1",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "waiting for a free slot"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "df3dedca627cd02ecca039c89f965b75a7a891c3",
