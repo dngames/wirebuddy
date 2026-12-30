@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T20:06:14.100Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-30T20:11:24.814Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt-quick-workout-a11y-7372602c-kickr-e169-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 116.8,
-      "lastSeen": "2026-12-30T20:05:25.472Z"
+      "diskFreeGb": 109.7,
+      "lastSeen": "2026-12-30T20:09:56.787Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt-yuzu-fork-real-language-c37a3374-p1-e169-r4",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 46.9,
-      "lastSeen": "2026-12-30T20:04:59.507Z"
+      "diskFreeGb": 54,
+      "lastSeen": "2026-12-30T20:10:42.839Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt-recommend-day-54a49f80-tc-e169-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 173.4,
-      "lastSeen": "2026-12-30T20:06:09.759Z"
+      "diskFreeGb": 165,
+      "lastSeen": "2026-12-30T20:11:20.338Z"
     },
     {
       "id": "win-dev",
@@ -159,30 +159,24 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 20,
-      "lastSeen": "2026-12-30T20:06:04.077Z"
+      "diskFreeGb": 6.6,
+      "lowDisk": true,
+      "lastSeen": "2026-12-30T20:11:06.883Z"
     }
   ],
   "running": [
     {
+      "id": "tt-quick-workout-a11y-7372602c-kickr-e169-r1",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
+    {
       "id": "tt-recommend-day-54a49f80-tc-e169-r1",
       "project": "tinytour",
       "machine": "thinkcentre-i5"
-    },
-    {
-      "id": "tt-yuzu-fork-real-language-c37a3374-p1-e169-r4",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     }
   ],
-  "waiting": [
-    {
-      "id": "tt-quick-workout-a11y-7372602c-kickr-e169-r1",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "waiting for a free slot"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "df3dedca627cd02ecca039c89f965b75a7a891c3",
