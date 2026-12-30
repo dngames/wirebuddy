@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:13:37.422Z",
+  "generatedAt": "2026-12-30T13:24:25.431Z",
   "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 2 queued",
   "machines": [
     {
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 109.6,
-      "lastSeen": "2026-12-30T13:13:00.648Z"
+      "lastSeen": "2026-12-30T13:23:53.094Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 47.8,
-      "lastSeen": "2026-12-30T13:13:03.834Z"
+      "lastSeen": "2026-12-30T13:24:23.011Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "filler-units-19c00e4a-thinkcentre-i5-e169-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,14 +129,14 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 158.4,
-      "lastSeen": "2026-12-30T13:13:36.451Z"
+      "diskFreeGb": 166,
+      "lastSeen": "2026-12-30T13:24:18.577Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vw-file-r2-19c00e4a",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,15 +159,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 19.9,
-      "lastSeen": "2026-12-30T13:13:33.675Z"
+      "diskFreeGb": 12.6,
+      "lastSeen": "2026-12-30T13:24:20.896Z"
     }
   ],
   "running": [
     {
-      "id": "filler-units-19c00e4a-thinkcentre-i5-e169-r1",
+      "id": "filler-routes-vw-file-r2-19c00e4a",
       "project": "tinytour",
-      "machine": "thinkcentre-i5"
+      "machine": "win-dev"
     },
     {
       "id": "v0900-gsi-19c00e4a-kickr-e169-r1",
