@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T00:23:12.238Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 5 queued",
+  "generatedAt": "2026-12-30T00:34:48.095Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 110.1,
-      "lastSeen": "2026-12-30T00:22:14.064Z"
+      "lastSeen": "2026-12-30T00:32:03.033Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 52,
-      "lastSeen": "2026-12-30T00:22:38.898Z"
+      "lastSeen": "2026-12-30T00:33:12.357Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,7 +108,7 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "v0890-static-stage-25c9b34d-thinkcentre-i5-e168-r1",
+      "currentJobId": "filler-units-25c9b34d-thinkcentre-i5-e168-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 159,
-      "lastSeen": "2026-12-30T00:23:10.721Z"
+      "diskFreeGb": 160.9,
+      "lastSeen": "2026-12-30T00:34:45.361Z"
     },
     {
       "id": "win-dev",
@@ -159,25 +159,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 32.8,
-      "lastSeen": "2026-12-30T00:23:08.399Z"
+      "diskFreeGb": 27.8,
+      "lastSeen": "2026-12-30T00:34:45.164Z"
     }
   ],
   "running": [
     {
-      "id": "v0890-browser-25c9b34d-win-dev-e168-r1",
-      "project": "tinytour",
-      "machine": "win-dev"
-    },
-    {
-      "id": "v0890-static-stage-25c9b34d-thinkcentre-i5-e168-r1",
+      "id": "filler-units-25c9b34d-thinkcentre-i5-e168-r1",
       "project": "tinytour",
       "machine": "thinkcentre-i5"
     },
     {
-      "id": "v0890-gsi-7c46124e-kickr-e168-r1",
+      "id": "v0890-browser-25c9b34d-win-dev-e168-r1",
       "project": "tinytour",
-      "machine": "kickr"
+      "machine": "win-dev"
     },
     {
       "id": "v0890-bench-7c46124e-p1-gpu-1-e168-r1",
@@ -186,12 +181,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "filler-units-25c9b34d-thinkcentre-i5-e168-r1",
-      "project": "tinytour",
-      "target": "thinkcentre-i5",
-      "reason": "Pinned to thinkcentre-i5, which is busy with v0890-static-stage-25c9b34d-thinkcentre-i5-e168-r1; other machines will not take it"
-    },
     {
       "id": "v0890-hosted-25c9b34d-win-dev-e168-r1",
       "project": "tinytour",
