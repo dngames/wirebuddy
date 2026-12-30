@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:53:28.907Z",
+  "generatedAt": "2026-12-30T17:03:38.061Z",
   "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 0 queued",
   "machines": [
     {
@@ -32,9 +32,9 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
+      "currentJobId": "tt-history-confirm-focus-6574f2ae-kickr-e169-r1",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "gpu-webgpu",
         "baker",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 116.9,
-      "lastSeen": "2026-12-30T16:52:17.941Z"
+      "diskFreeGb": 108.5,
+      "lastSeen": "2026-12-30T17:03:19.258Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt-race-tt-portrait-composed-1a08a686-p1-e169-r1",
+      "currentJobId": "tt-yuzu-fork-fit-bc1fcf9f-p1-e169-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 46.3,
-      "lastSeen": "2026-12-30T16:53:16.114Z"
+      "diskFreeGb": 45.8,
+      "lastSeen": "2026-12-30T17:02:59.416Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,7 +108,7 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt-archived-workout-analysis-05ecb54b-tc-e169-r1",
+      "currentJobId": "tt-rower-workout-radio-1c4f2cd2-tc-e169-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 169.8,
-      "lastSeen": "2026-12-30T16:53:25.286Z"
+      "diskFreeGb": 166.2,
+      "lastSeen": "2026-12-30T17:03:36.647Z"
     },
     {
       "id": "win-dev",
@@ -160,24 +160,24 @@
         "nvidia"
       ],
       "diskFreeGb": 20,
-      "lastSeen": "2026-12-30T16:53:17.788Z"
+      "lastSeen": "2026-12-30T17:03:20.032Z"
     }
   ],
   "running": [
     {
-      "id": "tt-archived-workout-analysis-05ecb54b-tc-e169-r1",
+      "id": "tt-rower-workout-radio-1c4f2cd2-tc-e169-r1",
       "project": "tinytour",
       "machine": "thinkcentre-i5"
+    },
+    {
+      "id": "tt-yuzu-fork-fit-bc1fcf9f-p1-e169-r1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
     },
     {
       "id": "tt-history-confirm-focus-6574f2ae-kickr-e169-r1",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "tt-race-tt-portrait-composed-1a08a686-p1-e169-r1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [],
