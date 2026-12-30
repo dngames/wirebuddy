@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T18:22:34.501Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 0 running, 2 queued",
+  "generatedAt": "2026-12-30T18:33:16.363Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,9 +32,9 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
+      "currentJobId": "tt-event-pager-focus-afc41808-kickr-e169-r1",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "gpu-webgpu",
         "baker",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 116.9,
-      "lastSeen": "2026-12-30T18:22:18.090Z"
+      "diskFreeGb": 108.4,
+      "lastSeen": "2026-12-30T18:32:27.787Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt-climbs-pane-66c6dc9f-p1-e169-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54.2,
-      "lastSeen": "2026-12-30T18:21:25.426Z"
+      "diskFreeGb": 45.8,
+      "lastSeen": "2026-12-30T18:32:10.208Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt-transfer-ride-time-bac83ff3-tc-e169-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 173.4,
-      "lastSeen": "2026-12-30T18:22:21.713Z"
+      "diskFreeGb": 169.2,
+      "lastSeen": "2026-12-30T18:33:14.786Z"
     },
     {
       "id": "win-dev",
@@ -159,25 +159,28 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 19.9,
-      "lastSeen": "2026-12-30T18:22:21.991Z"
+      "diskFreeGb": 20,
+      "lastSeen": "2026-12-30T18:32:56.985Z"
     }
   ],
-  "running": [],
-  "waiting": [
+  "running": [
+    {
+      "id": "tt-transfer-ride-time-bac83ff3-tc-e169-r1",
+      "project": "tinytour",
+      "machine": "thinkcentre-i5"
+    },
     {
       "id": "tt-event-pager-focus-afc41808-kickr-e169-r1",
       "project": "tinytour",
-      "target": "kickr",
-      "reason": "waiting for a free slot"
+      "machine": "kickr"
     },
     {
       "id": "tt-climbs-pane-66c6dc9f-p1-e169-r1",
       "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
+      "machine": "p1-gpu-1"
     }
   ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "df3dedca627cd02ecca039c89f965b75a7a891c3",
