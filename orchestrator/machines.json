@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T01:28:38.375Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 0 queued",
+  "generatedAt": "2026-12-30T01:39:22.580Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 110.2,
-      "lastSeen": "2026-12-30T01:28:23.842Z"
+      "lastSeen": "2026-12-30T01:38:20.718Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 52,
-      "lastSeen": "2026-12-30T01:27:42.424Z"
+      "lastSeen": "2026-12-30T01:39:01.469Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "filler-units-25c9b34d-thinkcentre-i5-e168-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,13 +129,13 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 157.4,
-      "lastSeen": "2026-12-30T01:28:35.727Z"
+      "diskFreeGb": 165,
+      "lastSeen": "2026-12-30T01:39:06.301Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "filler-routes-vale-sea-r2-25c9b34d",
+      "currentJobId": "vw090-flora-coast-east-observe-9b90-win-dev-e168-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -159,20 +159,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 29.4,
-      "lastSeen": "2026-12-30T01:28:37.061Z"
+      "diskFreeGb": 28.2,
+      "lastSeen": "2026-12-30T01:39:20.410Z"
     }
   ],
   "running": [
     {
-      "id": "filler-routes-vale-sea-r2-25c9b34d",
+      "id": "vw090-flora-coast-east-observe-9b90-win-dev-e168-r1",
       "project": "tinytour",
       "machine": "win-dev"
-    },
-    {
-      "id": "filler-units-25c9b34d-thinkcentre-i5-e168-r1",
-      "project": "tinytour",
-      "machine": "thinkcentre-i5"
     },
     {
       "id": "v0890-gsi-25c9b34d-kickr-e168-r1",
