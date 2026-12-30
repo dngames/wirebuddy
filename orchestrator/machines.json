@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T09:40:04.771Z",
+  "generatedAt": "2026-12-30T09:50:20.598Z",
   "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 0 running, 0 queued",
   "machines": [
     {
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 117.4,
-      "lastSeen": "2026-12-30T09:39:09.514Z"
+      "lastSeen": "2026-12-30T09:49:20.367Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-photos-p1000-win-r2-2cc71190",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 46.1,
-      "lastSeen": "2026-12-30T09:39:12.462Z"
+      "diskFreeGb": 54.4,
+      "lastSeen": "2026-12-30T09:49:45.579Z"
     },
     {
       "id": "p1-gpu-2",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 165.3,
-      "lastSeen": "2026-12-30T09:40:00.499Z"
+      "diskFreeGb": 166,
+      "lastSeen": "2026-12-30T09:50:03.393Z"
     },
     {
       "id": "win-dev",
@@ -159,8 +159,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 20.7,
-      "lastSeen": "2026-12-30T09:39:50.810Z"
+      "diskFreeGb": 20.8,
+      "lastSeen": "2026-12-30T09:49:52.915Z"
     }
   ],
   "running": [],
