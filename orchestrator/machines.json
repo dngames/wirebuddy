@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T04:05:06.711Z",
+  "generatedAt": "2026-12-30T04:15:46.876Z",
   "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
   "machines": [
     {
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "tt-vw-ventoux-8db7-cpu-kickr-e168-r2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 110.2,
-      "lastSeen": "2026-12-30T04:04:02.099Z"
+      "diskFreeGb": 117.7,
+      "lastSeen": "2026-12-30T04:14:26.955Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59.5,
-      "lastSeen": "2026-12-30T04:04:23.188Z"
+      "lastSeen": "2026-12-30T04:13:40.468Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,12 +130,12 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 164.9,
-      "lastSeen": "2026-12-30T04:05:00.602Z"
+      "lastSeen": "2026-12-30T04:15:35.739Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "tt093-review20-43bb-ui-native-win-dev-e168-r1",
+      "currentJobId": "tt094-review20-5f62-ui-native-win-dev-e168-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -159,20 +159,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 15.1,
-      "lastSeen": "2026-12-30T04:05:03.484Z"
+      "diskFreeGb": 14.7,
+      "lastSeen": "2026-12-30T04:15:46.604Z"
     }
   ],
   "running": [
     {
-      "id": "tt093-review20-43bb-ui-native-win-dev-e168-r1",
+      "id": "filler-routes-vale-mountain-r3-25c9b34d",
       "project": "tinytour",
-      "machine": "win-dev"
+      "machine": "p1-gpu-1"
     },
     {
-      "id": "tt-vw-ventoux-8db7-cpu-kickr-e168-r2",
+      "id": "tt094-review20-5f62-ui-native-win-dev-e168-r1",
       "project": "tinytour",
-      "machine": "kickr"
+      "machine": "win-dev"
     }
   ],
   "waiting": [],
