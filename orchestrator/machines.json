@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T17:32:40.990Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-30T17:42:49.471Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,9 +32,9 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
+      "currentJobId": "tt-settings-profile-auto-32b18eab-kickr-e169-r1",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "gpu-webgpu",
         "baker",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 116.9,
-      "lastSeen": "2026-12-30T17:31:57.323Z"
+      "diskFreeGb": 108.4,
+      "lastSeen": "2026-12-30T17:42:29.140Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt-loading-cover-owner-aa434896-p1-e169-r1",
+      "currentJobId": "tt-pixel-dense-workout-836b2877-p1-e169-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 46.7,
-      "lastSeen": "2026-12-30T17:31:19.108Z"
+      "diskFreeGb": 45.8,
+      "lastSeen": "2026-12-30T17:42:00.542Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt-transfer-body-ftp-df54b918-tc-e169-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 173.4,
-      "lastSeen": "2026-12-30T17:32:31.851Z"
+      "diskFreeGb": 166.9,
+      "lastSeen": "2026-12-30T17:42:49.356Z"
     },
     {
       "id": "win-dev",
@@ -160,19 +160,24 @@
         "nvidia"
       ],
       "diskFreeGb": 20,
-      "lastSeen": "2026-12-30T17:32:34.512Z"
+      "lastSeen": "2026-12-30T17:42:39.048Z"
     }
   ],
   "running": [
     {
+      "id": "tt-transfer-body-ftp-df54b918-tc-e169-r1",
+      "project": "tinytour",
+      "machine": "thinkcentre-i5"
+    },
+    {
+      "id": "tt-pixel-dense-workout-836b2877-p1-e169-r1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
       "id": "tt-settings-profile-auto-32b18eab-kickr-e169-r1",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "tt-loading-cover-owner-aa434896-p1-e169-r1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [],
