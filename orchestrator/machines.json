@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T07:42:52.067Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 2 queued",
+  "generatedAt": "2026-12-30T07:49:42.923Z",
+  "summary": "3/6 online (p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -31,7 +31,7 @@
     },
     {
       "id": "kickr",
-      "mode": "full",
+      "mode": "offline",
       "currentJobId": "tt089-live-430c3635-ride-kickr-e168-r1",
       "activeHeavy": 1,
       "activeLight": 0,
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 117.9,
-      "lastSeen": "2026-12-30T07:41:25.349Z"
+      "diskFreeGb": 110.2,
+      "lastSeen": "2026-12-30T07:46:27.953Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "p1-1241-load-bounded4-309b2e1a",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59.2,
-      "lastSeen": "2026-12-30T07:42:34.391Z"
+      "lastSeen": "2026-12-30T07:48:06.010Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,14 +130,14 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 157.3,
-      "lastSeen": "2026-12-30T07:42:47.763Z"
+      "lastSeen": "2026-12-30T07:49:38.384Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "v0900-preflight-2cc71190-win-dev-e168-r1",
+      "currentJobId": null,
       "activeHeavy": 0,
-      "activeLight": 1,
+      "activeLight": 0,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -159,8 +159,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 13.3,
-      "lastSeen": "2026-12-30T07:42:50.514Z"
+      "diskFreeGb": 20.7,
+      "lastSeen": "2026-12-30T07:49:27.326Z"
     }
   ],
   "running": [
@@ -175,9 +175,9 @@
       "machine": "kickr"
     },
     {
-      "id": "v0900-preflight-2cc71190-win-dev-e168-r1",
-      "project": "tinytour",
-      "machine": "win-dev"
+      "id": "p1-1241-load-bounded4-309b2e1a",
+      "project": "peloton",
+      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
@@ -185,13 +185,7 @@
       "id": "tt089-live-430c3635-row-kickr-e168-r1",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with tt089-live-430c3635-ride-kickr-e168-r1; other machines will not take it"
-    },
-    {
-      "id": "p1-1241-load-bounded4-309b2e1a",
-      "project": "peloton",
-      "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
+      "reason": "Target machine \"kickr\" is offline"
     }
   ],
   "groups": [],
