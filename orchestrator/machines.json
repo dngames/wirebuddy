@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T18:43:20.863Z",
+  "generatedAt": "2026-12-30T18:53:42.849Z",
   "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 0 queued",
   "machines": [
     {
@@ -32,7 +32,7 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "tt-event-pager-focus-afc41808-kickr-e169-r1",
+      "currentJobId": "tt-first-weight-owner-3289d94c-kickr-e169-r1",
       "activeHeavy": 0,
       "activeLight": 1,
       "capabilities": [
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 108.4,
-      "lastSeen": "2026-12-30T18:42:53.242Z"
+      "diskFreeGb": 109.4,
+      "lastSeen": "2026-12-30T18:52:23.778Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt-rider-undo-calibration-native-7218b6ca-p1-e169-r1",
+      "currentJobId": "tt-realistic-graph-pause-d7601616-p1-e169-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 46.6,
-      "lastSeen": "2026-12-30T18:41:37.570Z"
+      "diskFreeGb": 45.8,
+      "lastSeen": "2026-12-30T18:53:27.292Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,7 +108,7 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt-race-progress-transfer-3a255347-tc-e169-r1",
+      "currentJobId": "tt-delete-backup-barrier-fea074e1-tc-e169-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 167.1,
-      "lastSeen": "2026-12-30T18:43:16.806Z"
+      "diskFreeGb": 165.9,
+      "lastSeen": "2026-12-30T18:53:42.357Z"
     },
     {
       "id": "win-dev",
@@ -160,24 +160,24 @@
         "nvidia"
       ],
       "diskFreeGb": 20,
-      "lastSeen": "2026-12-30T18:42:59.976Z"
+      "lastSeen": "2026-12-30T18:53:34.659Z"
     }
   ],
   "running": [
     {
-      "id": "tt-race-progress-transfer-3a255347-tc-e169-r1",
+      "id": "tt-delete-backup-barrier-fea074e1-tc-e169-r1",
       "project": "tinytour",
       "machine": "thinkcentre-i5"
     },
     {
-      "id": "tt-rider-undo-calibration-native-7218b6ca-p1-e169-r1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "tt-event-pager-focus-afc41808-kickr-e169-r1",
+      "id": "tt-first-weight-owner-3289d94c-kickr-e169-r1",
       "project": "tinytour",
       "machine": "kickr"
+    },
+    {
+      "id": "tt-realistic-graph-pause-d7601616-p1-e169-r1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [],
