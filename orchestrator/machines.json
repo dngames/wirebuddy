@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T05:45:19.263Z",
-  "summary": "2/6 online (thinkcentre-i5, win-dev), 0 running, 0 queued",
+  "generatedAt": "2026-12-30T06:08:03.190Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -31,7 +31,7 @@
     },
     {
       "id": "kickr",
-      "mode": "offline",
+      "mode": "full",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -53,12 +53,12 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 117,
-      "lastSeen": "2026-12-30T05:39:39.620Z"
+      "diskFreeGb": 117.7,
+      "lastSeen": "2026-12-30T06:05:50.951Z"
     },
     {
       "id": "p1-gpu-1",
-      "mode": "offline",
+      "mode": "full",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 58.8,
-      "lastSeen": "2026-12-30T05:40:38.232Z"
+      "diskFreeGb": 59.4,
+      "lastSeen": "2026-12-30T06:06:03.858Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,7 +108,7 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt095-review20-abbd-complete-cpu-tc-e168-r1",
+      "currentJobId": "tt096-review20-0d72-complete-cpu-tc-e168-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 156.5,
-      "lastSeen": "2026-12-30T05:44:39.941Z"
+      "diskFreeGb": 157.3,
+      "lastSeen": "2026-12-30T06:08:00.709Z"
     },
     {
       "id": "win-dev",
@@ -159,11 +159,22 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 21.6,
-      "lastSeen": "2026-12-30T05:45:18.296Z"
+      "diskFreeGb": 21.5,
+      "lastSeen": "2026-12-30T06:07:40.889Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "filler-photos-p1000-win-r2-25c9b34d-b",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "tt096-review20-0d72-complete-cpu-tc-e168-r1",
+      "project": "tinytour",
+      "machine": "thinkcentre-i5"
+    }
+  ],
   "waiting": [],
   "groups": [],
   "hub": {
