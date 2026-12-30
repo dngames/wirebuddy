@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T19:12:50.463Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 0 queued",
+  "generatedAt": "2026-12-30T19:24:32.526Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 4 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,7 +32,7 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "tt-transfer-ride-time-app-bac83ff3-kickr-e169-r1",
+      "currentJobId": "tt-quickcard-drag-1b0bc20e-kickr-e169-r1",
       "activeHeavy": 0,
       "activeLight": 1,
       "capabilities": [
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 108.4,
-      "lastSeen": "2026-12-30T19:12:21.892Z"
+      "diskFreeGb": 109.3,
+      "lastSeen": "2026-12-30T19:23:28.468Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt-yuzu-fork-keyboard-68478775-p1-e169-r3",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 48.4,
-      "lastSeen": "2026-12-30T19:11:03.364Z"
+      "diskFreeGb": 54.3,
+      "lastSeen": "2026-12-30T19:22:34.065Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,7 +108,7 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt-continued-summary-1ed960fd-tc-e169-r1",
+      "currentJobId": "tt-maxhr-durable-1acc4266-tc-e169-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -129,14 +129,14 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 167.1,
-      "lastSeen": "2026-12-30T19:12:47.494Z"
+      "diskFreeGb": 166.3,
+      "lastSeen": "2026-12-30T19:24:27.432Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-photos-rtx500-19c00e4a-c",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,23 +159,28 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 20,
-      "lastSeen": "2026-12-30T19:12:45.818Z"
+      "diskFreeGb": 16.6,
+      "lastSeen": "2026-12-30T19:24:29.503Z"
     }
   ],
   "running": [
     {
-      "id": "tt-continued-summary-1ed960fd-tc-e169-r1",
+      "id": "filler-photos-rtx500-19c00e4a-c",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
+      "id": "tt-maxhr-durable-1acc4266-tc-e169-r1",
       "project": "tinytour",
       "machine": "thinkcentre-i5"
     },
     {
-      "id": "tt-yuzu-fork-keyboard-68478775-p1-e169-r3",
+      "id": "tt-saved-route-radio-d2b87819-p1-e169-r1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     },
     {
-      "id": "tt-transfer-ride-time-app-bac83ff3-kickr-e169-r1",
+      "id": "tt-quickcard-drag-1b0bc20e-kickr-e169-r1",
       "project": "tinytour",
       "machine": "kickr"
     }
