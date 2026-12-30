@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T07:08:13.159Z",
+  "generatedAt": "2026-12-30T07:19:38.625Z",
   "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 1 queued",
   "machines": [
     {
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 117.7,
-      "lastSeen": "2026-12-30T07:07:54.948Z"
+      "lastSeen": "2026-12-30T07:18:58.867Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "p1-1241-load-default-309b2e1a",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59.2,
-      "lastSeen": "2026-12-30T07:08:09.735Z"
+      "lastSeen": "2026-12-30T07:18:00.954Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,7 +130,7 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 164.9,
-      "lastSeen": "2026-12-30T07:07:58.659Z"
+      "lastSeen": "2026-12-30T07:19:13.895Z"
     },
     {
       "id": "win-dev",
@@ -159,8 +159,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 21.1,
-      "lastSeen": "2026-12-30T07:08:12.038Z"
+      "diskFreeGb": 21,
+      "lastSeen": "2026-12-30T07:19:35.090Z"
     }
   ],
   "running": [
@@ -170,17 +170,17 @@
       "machine": "win-dev"
     },
     {
-      "id": "p1-1241-load-default-309b2e1a",
+      "id": "p1-1241-load-bounded4-309b2e1a",
       "project": "peloton",
       "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
     {
-      "id": "p1-1241-load-bounded4-309b2e1a",
+      "id": "p1-1241-load-default-16a15211",
       "project": "peloton",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with p1-1241-load-default-309b2e1a; other machines will not take it"
+      "reason": "waiting for a free slot"
     }
   ],
   "groups": [],
