@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T05:11:46.305Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 0 running, 0 queued",
+  "generatedAt": "2026-12-30T05:25:42.089Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 1 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 117.7,
-      "lastSeen": "2026-12-30T05:10:10.504Z"
+      "lastSeen": "2026-12-30T05:25:27.333Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59.5,
-      "lastSeen": "2026-12-30T05:11:02.159Z"
+      "lastSeen": "2026-12-30T05:23:38.910Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt095-review20-abbd-complete-cpu-tc-e168-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 164.9,
-      "lastSeen": "2026-12-30T05:11:16.542Z"
+      "diskFreeGb": 157.9,
+      "lastSeen": "2026-12-30T05:25:38.485Z"
     },
     {
       "id": "win-dev",
@@ -160,10 +160,16 @@
         "nvidia"
       ],
       "diskFreeGb": 21.6,
-      "lastSeen": "2026-12-30T05:11:38.097Z"
+      "lastSeen": "2026-12-30T05:25:37.797Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "tt095-review20-abbd-complete-cpu-tc-e168-r1",
+      "project": "tinytour",
+      "machine": "thinkcentre-i5"
+    }
+  ],
   "waiting": [],
   "groups": [],
   "hub": {
