@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T02:31:20.541Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 1 running, 0 queued",
+  "generatedAt": "2026-12-30T02:41:25.525Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 117.7,
-      "lastSeen": "2026-12-30T02:30:00.576Z"
+      "lastSeen": "2026-12-30T02:40:05.429Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-photos-p1000-win-r2-25c9b34d",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 52.4,
-      "lastSeen": "2026-12-30T02:30:45.068Z"
+      "diskFreeGb": 59.5,
+      "lastSeen": "2026-12-30T02:40:25.888Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt090-review20-149b-configured-tc-e168-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,15 +129,15 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 165,
-      "lastSeen": "2026-12-30T02:30:58.168Z"
+      "diskFreeGb": 157.4,
+      "lastSeen": "2026-12-30T02:41:25.179Z"
     },
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "v0890-canonical-remote-25c9b34d-win-dev-e168-r2",
-      "activeHeavy": 0,
-      "activeLight": 1,
+      "currentJobId": "tt090-review20-149b-ui-native-win-dev-e168-r1",
+      "activeHeavy": 1,
+      "activeLight": 0,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -159,15 +159,20 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 28.8,
-      "lastSeen": "2026-12-30T02:31:02.485Z"
+      "diskFreeGb": 27.9,
+      "lastSeen": "2026-12-30T02:41:22.273Z"
     }
   ],
   "running": [
     {
-      "id": "filler-photos-p1000-win-r2-25c9b34d",
+      "id": "tt090-review20-149b-ui-native-win-dev-e168-r1",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
+      "machine": "win-dev"
+    },
+    {
+      "id": "tt090-review20-149b-configured-tc-e168-r1",
+      "project": "tinytour",
+      "machine": "thinkcentre-i5"
     }
   ],
   "waiting": [],
