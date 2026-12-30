@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T07:19:38.625Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 1 queued",
+  "generatedAt": "2026-12-30T07:31:44.001Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 117.7,
-      "lastSeen": "2026-12-30T07:18:58.867Z"
+      "lastSeen": "2026-12-30T07:30:07.302Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "p1-1241-load-default-16a15211",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59.2,
-      "lastSeen": "2026-12-30T07:18:00.954Z"
+      "lastSeen": "2026-12-30T07:31:29.299Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,7 +130,7 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 164.9,
-      "lastSeen": "2026-12-30T07:19:13.895Z"
+      "lastSeen": "2026-12-30T07:31:32.108Z"
     },
     {
       "id": "win-dev",
@@ -159,15 +159,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 21,
-      "lastSeen": "2026-12-30T07:19:35.090Z"
+      "diskFreeGb": 21.1,
+      "lastSeen": "2026-12-30T07:31:15.799Z"
     }
   ],
   "running": [
     {
-      "id": "REL-20261230070054-c1bc",
-      "project": "tinytour",
-      "machine": "win-dev"
+      "id": "p1-1241-load-default-16a15211",
+      "project": "peloton",
+      "machine": "p1-gpu-1"
     },
     {
       "id": "p1-1241-load-bounded4-309b2e1a",
@@ -175,14 +175,7 @@
       "machine": "p1-gpu-1"
     }
   ],
-  "waiting": [
-    {
-      "id": "p1-1241-load-default-16a15211",
-      "project": "peloton",
-      "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "df3dedca627cd02ecca039c89f965b75a7a891c3",
