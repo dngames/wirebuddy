@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T23:38:20.673Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 1 running, 0 queued",
+  "generatedAt": "2026-12-30T23:48:50.365Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt090-flora-sa-current266-before-cpu-kickr-e169-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 116.5,
-      "lastSeen": "2026-12-30T23:37:32.754Z"
+      "diskFreeGb": 109,
+      "lastSeen": "2026-12-30T23:48:00.293Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt090-title-language-dismiss-abedb625-p1-e169-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54,
-      "lastSeen": "2026-12-30T23:37:51.337Z"
+      "diskFreeGb": 46.5,
+      "lastSeen": "2026-12-30T23:48:03.309Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,7 +130,7 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 165.7,
-      "lastSeen": "2026-12-30T23:38:16.487Z"
+      "lastSeen": "2026-12-30T23:48:47.532Z"
     },
     {
       "id": "win-dev",
@@ -161,10 +161,20 @@
       ],
       "diskFreeGb": 0,
       "lowDisk": true,
-      "lastSeen": "2026-12-30T23:38:01.592Z"
+      "lastSeen": "2026-12-30T23:48:34.792Z"
     }
   ],
   "running": [
+    {
+      "id": "tt090-title-language-dismiss-abedb625-p1-e169-r1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "tt090-flora-sa-current266-before-cpu-kickr-e169-r1",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
     {
       "id": "tt090-expanded-3614c549-independent-units-tc-e169-r2",
       "project": "tinytour",
