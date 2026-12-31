@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T23:53:40.883Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 3 running, 0 queued",
+  "generatedAt": "2026-12-31T00:00:38.286Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 0 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "tt090-flora-sa-current266-before-cpu-kickr-e169-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 109,
-      "lastSeen": "2026-12-30T23:52:26.693Z"
+      "diskFreeGb": 116.5,
+      "lastSeen": "2026-12-31T00:00:17.132Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt090-title-language-dismiss-abedb625-p1-e169-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 45.6,
-      "lastSeen": "2026-12-30T23:52:31.158Z"
+      "diskFreeGb": 54,
+      "lastSeen": "2026-12-31T00:00:20.896Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt090-expanded-3614c549-independent-units-tc-e169-r2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 165.6,
-      "lastSeen": "2026-12-30T23:53:38.130Z"
+      "diskFreeGb": 173.3,
+      "lastSeen": "2026-12-31T00:00:16.061Z"
     },
     {
       "id": "win-dev",
@@ -161,26 +161,10 @@
       ],
       "diskFreeGb": 0,
       "lowDisk": true,
-      "lastSeen": "2026-12-30T23:53:36.282Z"
+      "lastSeen": "2026-12-31T00:00:08.554Z"
     }
   ],
-  "running": [
-    {
-      "id": "tt090-title-language-dismiss-abedb625-p1-e169-r1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "tt090-flora-sa-current266-before-cpu-kickr-e169-r1",
-      "project": "tinytour",
-      "machine": "kickr"
-    },
-    {
-      "id": "tt090-expanded-3614c549-independent-units-tc-e169-r2",
-      "project": "tinytour",
-      "machine": "thinkcentre-i5"
-    }
-  ],
+  "running": [],
   "waiting": [],
   "groups": [],
   "hub": {
