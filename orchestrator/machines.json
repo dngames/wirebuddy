@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T13:07:01.612Z",
-  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 0 running, 0 queued",
+  "generatedAt": "2026-12-31T13:28:50.197Z",
+  "summary": "1/6 online (thinkcentre-i5), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -31,7 +31,7 @@
     },
     {
       "id": "kickr",
-      "mode": "full",
+      "mode": "offline",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 116.5,
-      "lastSeen": "2026-12-31T13:06:12.511Z"
+      "lastSeen": "2026-12-31T13:13:13.931Z"
     },
     {
       "id": "p1-gpu-1",
-      "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "mode": "offline",
+      "currentJobId": "v0900-browser-41ddaf74-p1-gpu-1-e172-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 57.5,
-      "lastSeen": "2026-12-31T13:06:31.000Z"
+      "diskFreeGb": 48,
+      "lastSeen": "2026-12-31T13:13:42.083Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,7 +130,7 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 173.3,
-      "lastSeen": "2026-12-31T13:06:49.402Z"
+      "lastSeen": "2026-12-31T13:28:43.776Z"
     },
     {
       "id": "win-dev",
@@ -164,8 +164,21 @@
       "lastSeen": "2026-12-31T01:13:27.483Z"
     }
   ],
-  "running": [],
-  "waiting": [],
+  "running": [
+    {
+      "id": "v0900-browser-41ddaf74-p1-gpu-1-e172-r1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    }
+  ],
+  "waiting": [
+    {
+      "id": "v0900-hosted-41ddaf74-p1-gpu-1-e172-r1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Target machine \"p1-gpu-1\" is offline"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "16a15211e7372f51095e168629c7c18dfd85ded4",
