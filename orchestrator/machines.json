@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T02:31:08.424Z",
-  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 1 running, 0 queued",
+  "generatedAt": "2026-12-31T02:41:47.112Z",
+  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 3 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 116.5,
-      "lastSeen": "2026-12-31T02:30:27.245Z"
+      "lastSeen": "2026-12-31T02:41:19.409Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "tt090-world-memory-stock19c-p1-e170-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 45.4,
-      "lastSeen": "2026-12-31T02:30:08.000Z"
+      "diskFreeGb": 53.8,
+      "lastSeen": "2026-12-31T02:41:21.909Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt090-expanded-7467a163-independent-units-tc-e171-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 173.3,
-      "lastSeen": "2026-12-31T02:30:55.893Z"
+      "diskFreeGb": 165.7,
+      "lastSeen": "2026-12-31T02:41:44.400Z"
     },
     {
       "id": "win-dev",
@@ -166,9 +166,19 @@
   ],
   "running": [
     {
-      "id": "tt090-world-memory-stock19c-p1-e170-r1",
+      "id": "tt090-number-fullwidth-ffde94ec-kickr-e171-r1",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
+    {
+      "id": "tt090-b838-graph-7467a163-p1-e171-r1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
+    },
+    {
+      "id": "tt090-expanded-7467a163-independent-units-tc-e171-r1",
+      "project": "tinytour",
+      "machine": "thinkcentre-i5"
     }
   ],
   "waiting": [],
