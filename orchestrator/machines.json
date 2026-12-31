@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T20:11:40.803Z",
-  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 1 running, 1 queued",
+  "generatedAt": "2026-12-31T20:22:41.324Z",
+  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 1 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "a117ab41e172r3",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 108.8,
-      "lastSeen": "2026-12-31T20:11:39.214Z"
+      "diskFreeGb": 115.9,
+      "lastSeen": "2026-12-31T20:22:37.503Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt090-b1518-cover-gui-ab-41dd-p1-e172-r3",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 53.5,
-      "lastSeen": "2026-12-31T20:10:31.671Z"
+      "diskFreeGb": 55,
+      "lastSeen": "2026-12-31T20:21:37.878Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,7 +130,7 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 173.2,
-      "lastSeen": "2026-12-31T20:11:14.586Z"
+      "lastSeen": "2026-12-31T20:22:33.836Z"
     },
     {
       "id": "win-dev",
@@ -166,19 +166,12 @@
   ],
   "running": [
     {
-      "id": "a117ab41e172r3",
+      "id": "tt090-b1518-cover-gui-ab-41dd-p1-e172-r3",
       "project": "tinytour",
-      "machine": "kickr"
+      "machine": "p1-gpu-1"
     }
   ],
-  "waiting": [
-    {
-      "id": "filler-routes-vw-coast-r2-41ddaf74",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
-    }
-  ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "16a15211e7372f51095e168629c7c18dfd85ded4",
