@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T13:39:52.821Z",
-  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 1 running, 0 queued",
+  "generatedAt": "2026-12-31T14:49:45.269Z",
+  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 1 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 116.5,
-      "lastSeen": "2026-12-31T13:39:17.657Z"
+      "lastSeen": "2026-12-31T14:49:02.655Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 56.4,
-      "lastSeen": "2026-12-31T13:39:21.097Z"
+      "lastSeen": "2026-12-31T14:49:22.279Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt090-r16ui-exact-review-publication-41dd-tc-e172-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 173.3,
-      "lastSeen": "2026-12-31T13:39:47.161Z"
+      "diskFreeGb": 169.2,
+      "lastSeen": "2026-12-31T14:49:45.161Z"
     },
     {
       "id": "win-dev",
@@ -166,12 +166,31 @@
   ],
   "running": [
     {
-      "id": "v0900-hosted-41ddaf74-p1-gpu-1-e172-r1",
+      "id": "tt090-r16ui-exact-review-publication-41dd-tc-e172-r1",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
+      "machine": "thinkcentre-i5"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "tt090-b1139-authoritative-review-41dd-tc-e172-r1",
+      "project": "tinytour",
+      "target": "thinkcentre-i5",
+      "reason": "Pinned to thinkcentre-i5, which is busy with tt090-r16ui-exact-review-publication-41dd-tc-e172-r1; other machines will not take it"
+    },
+    {
+      "id": "tt090-a117-ab-41dd-kickr-e172-r1",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "waiting for a free slot"
+    },
+    {
+      "id": "v0900-hosted-41ddaf74-p1-gpu-1-e172-r1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "waiting for a free slot"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "16a15211e7372f51095e168629c7c18dfd85ded4",
