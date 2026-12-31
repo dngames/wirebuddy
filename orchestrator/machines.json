@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T04:15:00.278Z",
-  "summary": "1/6 online (thinkcentre-i5), 3 running, 0 queued",
+  "generatedAt": "2026-12-31T07:29:44.111Z",
+  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -31,9 +31,9 @@
     },
     {
       "id": "kickr",
-      "mode": "offline",
-      "currentJobId": "tt090-number-fullwidth-ffde94ec-kickr-e171-r1",
-      "activeHeavy": 1,
+      "mode": "full",
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 109.4,
-      "lastSeen": "2026-12-31T04:10:49.765Z"
+      "diskFreeGb": 117.8,
+      "lastSeen": "2026-12-31T07:28:07.674Z"
     },
     {
       "id": "p1-gpu-1",
-      "mode": "offline",
-      "currentJobId": "tt090-b838-graph-7467a163-p1-e171-r1",
-      "activeHeavy": 1,
+      "mode": "full",
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 46.3,
-      "lastSeen": "2026-12-31T04:10:52.303Z"
+      "diskFreeGb": 53.8,
+      "lastSeen": "2026-12-31T07:29:30.208Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,7 +108,7 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt090-expanded-7467-ordinary683-tc-e172-r1",
+      "currentJobId": "v0900-static-stage-7467a163-thinkcentre-i5-e172-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 165.7,
-      "lastSeen": "2026-12-31T04:14:59.123Z"
+      "diskFreeGb": 166,
+      "lastSeen": "2026-12-31T07:29:43.915Z"
     },
     {
       "id": "win-dev",
@@ -166,7 +166,7 @@
   ],
   "running": [
     {
-      "id": "tt090-expanded-7467-ordinary683-tc-e172-r1",
+      "id": "v0900-static-stage-7467a163-thinkcentre-i5-e172-r1",
       "project": "tinytour",
       "machine": "thinkcentre-i5"
     },
@@ -174,14 +174,16 @@
       "id": "tt090-number-fullwidth-ffde94ec-kickr-e171-r1",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "tt090-b838-graph-7467a163-p1-e171-r1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "tt090-number-fullwidth-ffde94ec-kickr-e172-r2",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "waiting for a free slot"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "16a15211e7372f51095e168629c7c18dfd85ded4",
