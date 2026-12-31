@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T19:51:03.691Z",
-  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 2 running, 0 queued",
+  "generatedAt": "2026-12-31T20:01:07.422Z",
+  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 1 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1498r3",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 116.2,
-      "lastSeen": "2026-12-31T19:50:52.773Z"
+      "diskFreeGb": 108.6,
+      "lastSeen": "2026-12-31T20:00:37.038Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-routes-vale-mountain-r3-41ddaf74",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 50.5,
-      "lastSeen": "2026-12-31T19:50:39.947Z"
+      "diskFreeGb": 53.5,
+      "lastSeen": "2026-12-31T20:00:01.851Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt090-b1503-causal-41ddaf74-tc-e172-r2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 165.7,
-      "lastSeen": "2026-12-31T19:50:59.589Z"
+      "diskFreeGb": 173.2,
+      "lastSeen": "2026-12-31T20:00:44.226Z"
     },
     {
       "id": "win-dev",
@@ -166,14 +166,9 @@
   ],
   "running": [
     {
-      "id": "filler-routes-vale-mountain-r3-41ddaf74",
+      "id": "b1498r3",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "tt090-b1503-causal-41ddaf74-tc-e172-r2",
-      "project": "tinytour",
-      "machine": "thinkcentre-i5"
+      "machine": "kickr"
     }
   ],
   "waiting": [],
