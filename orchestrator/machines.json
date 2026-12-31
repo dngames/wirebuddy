@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T19:29:28.714Z",
-  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 2 running, 1 queued",
+  "generatedAt": "2026-12-31T19:40:02.372Z",
+  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 1 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 116.1,
-      "lastSeen": "2026-12-31T19:28:27.162Z"
+      "diskFreeGb": 116.2,
+      "lastSeen": "2026-12-31T19:38:55.160Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 55,
-      "lastSeen": "2026-12-31T19:28:29.896Z"
+      "diskFreeGb": 54.6,
+      "lastSeen": "2026-12-31T19:38:58.304Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,7 +130,7 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 173.2,
-      "lastSeen": "2026-12-31T19:29:09.444Z"
+      "lastSeen": "2026-12-31T19:39:42.876Z"
     },
     {
       "id": "win-dev",
@@ -166,24 +166,12 @@
   ],
   "running": [
     {
-      "id": "v0900-canonical-41ddaf74-kickr-e172-r1",
-      "project": "tinytour",
-      "machine": "kickr"
-    },
-    {
-      "id": "tt090-supplement20-41ddaf74-p1-gpu-1-e172-r1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    }
-  ],
-  "waiting": [
-    {
       "id": "a117type41e172r2",
       "project": "tinytour",
-      "target": "kickr",
-      "reason": "waiting for a free slot"
+      "machine": "kickr"
     }
   ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "16a15211e7372f51095e168629c7c18dfd85ded4",
