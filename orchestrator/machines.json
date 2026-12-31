@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T01:02:57.183Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, thinkcentre-i5, win-dev), 2 running, 0 queued",
+  "generatedAt": "2026-12-31T01:28:52.090Z",
+  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "tt090-expanded-23bd-ordinary649-kickr-e169-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 108.9,
-      "lastSeen": "2026-12-31T01:02:12.659Z"
+      "diskFreeGb": 116.5,
+      "lastSeen": "2026-12-31T01:28:39.935Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 54,
-      "lastSeen": "2026-12-31T01:02:29.274Z"
+      "lastSeen": "2026-12-31T01:27:54.894Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,7 +108,7 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt090-expanded-5eda9cb3-independent-units-tc-e169-r3",
+      "currentJobId": "tt090-expanded-feb085e0-independent-units-tc-e170-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -129,12 +129,12 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 165.8,
-      "lastSeen": "2026-12-31T01:02:52.508Z"
+      "diskFreeGb": 167.4,
+      "lastSeen": "2026-12-31T01:28:49.841Z"
     },
     {
       "id": "win-dev",
-      "mode": "full",
+      "mode": "offline",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -161,22 +161,29 @@
       ],
       "diskFreeGb": 0,
       "lowDisk": true,
-      "lastSeen": "2026-12-31T01:02:55.325Z"
+      "lastSeen": "2026-12-31T01:13:27.483Z"
     }
   ],
   "running": [
     {
+      "id": "tt090-expanded-feb085e0-independent-units-tc-e170-r1",
+      "project": "tinytour",
+      "machine": "thinkcentre-i5"
+    },
+    {
       "id": "tt090-expanded-23bd-ordinary649-kickr-e169-r1",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "tt090-expanded-5eda9cb3-independent-units-tc-e169-r3",
-      "project": "tinytour",
-      "machine": "thinkcentre-i5"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "tt090-title-history-8be90e4f-p1-e170-r1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "waiting for a free slot"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "16a15211e7372f51095e168629c7c18dfd85ded4",
