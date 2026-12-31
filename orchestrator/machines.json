@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T11:29:02.989Z",
-  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 2 running, 1 queued",
+  "generatedAt": "2026-12-31T11:41:23.509Z",
+  "summary": "1/6 online (thinkcentre-i5), 2 running, 0 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -31,9 +31,9 @@
     },
     {
       "id": "kickr",
-      "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "mode": "offline",
+      "currentJobId": "v0900-static-stage-41ddaf74-kickr-e172-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 116.5,
-      "lastSeen": "2026-12-31T11:28:16.691Z"
+      "diskFreeGb": 108.9,
+      "lastSeen": "2026-12-31T11:37:11.176Z"
     },
     {
       "id": "p1-gpu-1",
-      "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "mode": "offline",
+      "currentJobId": "v0900-bench-41ddaf74-p1-gpu-1-e172-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 59.5,
-      "lastSeen": "2026-12-31T11:28:45.004Z"
+      "diskFreeGb": 50,
+      "lastSeen": "2026-12-31T11:37:31.579Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt090-r16ui-facet-ownership-local-ab-41dd-tc-e172-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 166.3,
-      "lastSeen": "2026-12-31T11:29:01.035Z"
+      "diskFreeGb": 173.3,
+      "lastSeen": "2026-12-31T11:40:54.548Z"
     },
     {
       "id": "win-dev",
@@ -166,24 +166,17 @@
   ],
   "running": [
     {
-      "id": "tt090-r16ui-facet-ownership-local-ab-41dd-tc-e172-r1",
-      "project": "tinytour",
-      "machine": "thinkcentre-i5"
-    },
-    {
       "id": "v0900-static-stage-41ddaf74-kickr-e172-r1",
       "project": "tinytour",
       "machine": "kickr"
-    }
-  ],
-  "waiting": [
+    },
     {
       "id": "v0900-bench-41ddaf74-p1-gpu-1-e172-r1",
       "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
+      "machine": "p1-gpu-1"
     }
   ],
+  "waiting": [],
   "groups": [],
   "hub": {
     "commit": "16a15211e7372f51095e168629c7c18dfd85ded4",
