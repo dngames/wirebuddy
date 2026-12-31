@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T02:41:47.112Z",
-  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 3 running, 0 queued",
+  "generatedAt": "2026-12-31T04:07:18.199Z",
+  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 116.5,
-      "lastSeen": "2026-12-31T02:41:19.409Z"
+      "lastSeen": "2026-12-31T04:06:58.250Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 53.8,
-      "lastSeen": "2026-12-31T02:41:21.909Z"
+      "lastSeen": "2026-12-31T04:06:45.956Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,7 +108,7 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "tt090-expanded-7467a163-independent-units-tc-e171-r1",
+      "currentJobId": "tt090-expanded-7467-ordinary683-tc-e172-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 165.7,
-      "lastSeen": "2026-12-31T02:41:44.400Z"
+      "diskFreeGb": 166.7,
+      "lastSeen": "2026-12-31T04:07:17.438Z"
     },
     {
       "id": "win-dev",
@@ -166,22 +166,24 @@
   ],
   "running": [
     {
-      "id": "tt090-number-fullwidth-ffde94ec-kickr-e171-r1",
+      "id": "tt090-expanded-7467-ordinary683-tc-e172-r1",
       "project": "tinytour",
-      "machine": "kickr"
+      "machine": "thinkcentre-i5"
     },
     {
       "id": "tt090-b838-graph-7467a163-p1-e171-r1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
-    },
-    {
-      "id": "tt090-expanded-7467a163-independent-units-tc-e171-r1",
-      "project": "tinytour",
-      "machine": "thinkcentre-i5"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "tt090-number-fullwidth-ffde94ec-kickr-e171-r1",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "waiting for a free slot"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "16a15211e7372f51095e168629c7c18dfd85ded4",
