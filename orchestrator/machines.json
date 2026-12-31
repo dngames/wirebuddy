@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T23:01:21.762Z",
-  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 2 running, 0 queued",
+  "generatedAt": "2026-12-31T23:11:37.635Z",
+  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b1436r3",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 111.1,
-      "lastSeen": "2026-12-31T23:01:09.105Z"
+      "diskFreeGb": 115.3,
+      "lastSeen": "2026-12-31T23:10:25.624Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 61.7,
-      "lastSeen": "2026-12-31T22:59:33.564Z"
+      "diskFreeGb": 61.6,
+      "lastSeen": "2026-12-31T23:11:09.903Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1519ab2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 173.2,
-      "lastSeen": "2026-12-31T23:00:58.172Z"
+      "diskFreeGb": 165.7,
+      "lastSeen": "2026-12-31T23:11:34.229Z"
     },
     {
       "id": "win-dev",
@@ -166,17 +166,19 @@
   ],
   "running": [
     {
-      "id": "filler-routes-vale-mountain-r3-41ddaf74-b",
+      "id": "b1519ab2",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "b1436r3",
-      "project": "tinytour",
-      "machine": "kickr"
+      "machine": "thinkcentre-i5"
     }
   ],
-  "waiting": [],
+  "waiting": [
+    {
+      "id": "tt090-b1201-recovery-observe-41dd-kickr-e172-r3",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "waiting for a free slot"
+    }
+  ],
   "groups": [],
   "hub": {
     "commit": "16a15211e7372f51095e168629c7c18dfd85ded4",
