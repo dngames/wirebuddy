@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T02:02:00.139Z",
-  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 3 running, 1 queued",
+  "generatedAt": "2027-01-01T02:13:12.618Z",
+  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,7 +32,7 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "ttpb41dd-k-r2",
+      "currentJobId": "b1519sea1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 107.6,
-      "lastSeen": "2027-01-01T02:01:13.869Z"
+      "lastSeen": "2027-01-01T02:13:11.410Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1474cpu41p1r3",
+      "currentJobId": "b1475p1e172r3",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 53.9,
-      "lastSeen": "2027-01-01T02:00:54.625Z"
+      "diskFreeGb": 53.8,
+      "lastSeen": "2027-01-01T02:12:31.421Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "ttavg090r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 165.6,
-      "lastSeen": "2027-01-01T02:01:57.160Z"
+      "diskFreeGb": 173.2,
+      "lastSeen": "2027-01-01T02:12:52.008Z"
     },
     {
       "id": "win-dev",
@@ -166,19 +166,14 @@
   ],
   "running": [
     {
-      "id": "ttavg090r1",
-      "project": "tinytour",
-      "machine": "thinkcentre-i5"
-    },
-    {
-      "id": "ttpb41dd-k-r2",
-      "project": "tinytour",
-      "machine": "kickr"
-    },
-    {
-      "id": "b1474cpu41p1r3",
+      "id": "b1475p1e172r3",
       "project": "tinytour",
       "machine": "p1-gpu-1"
+    },
+    {
+      "id": "b1519sea1",
+      "project": "tinytour",
+      "machine": "kickr"
     }
   ],
   "waiting": [
