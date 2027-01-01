@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T16:50:11.897Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 5 queued",
+  "generatedAt": "2027-01-01T17:00:45.350Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,7 +32,7 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b1242-runner-463fa54d",
+      "currentJobId": "b1242-isolate-463fa54d",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 115.6,
-      "lastSeen": "2027-01-01T16:48:47.401Z"
+      "lastSeen": "2027-01-01T16:59:21.345Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 60.3,
-      "lastSeen": "2027-01-01T16:50:03.238Z"
+      "lastSeen": "2027-01-01T17:00:31.728Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 358.7,
-      "lastSeen": "2027-01-01T16:50:10.369Z"
+      "lastSeen": "2027-01-01T17:00:40.466Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -160,28 +160,22 @@
         "nvidia"
       ],
       "diskFreeGb": 91.9,
-      "lastSeen": "2027-01-01T16:49:53.038Z"
+      "lastSeen": "2027-01-01T17:00:25.121Z"
     }
   ],
   "running": [
     {
+      "id": "b1242-isolate-463fa54d",
+      "project": "peloton",
+      "machine": "kickr"
+    },
+    {
       "id": "b1242-confirm4-463fa54d",
       "project": "peloton",
       "machine": "p1-gpu-1"
-    },
-    {
-      "id": "b1242-runner-463fa54d",
-      "project": "peloton",
-      "machine": "kickr"
     }
   ],
   "waiting": [
-    {
-      "id": "b1242-isolate-463fa54d",
-      "project": "peloton",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with b1242-runner-463fa54d; other machines will not take it"
-    },
     {
       "id": "a97c1",
       "project": "tinytour",
