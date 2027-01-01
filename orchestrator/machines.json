@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T19:43:29.085Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
+  "generatedAt": "2027-01-01T19:51:25.537Z",
+  "summary": "3/6 online (kickr, p1-gpu-1, p1-gpu-2), 2 running, 9 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,7 +32,7 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v0910-preflight-30c1dd4f-kickr-e172-r1",
+      "currentJobId": "v0910-units-30c1dd4f-kickr-e172-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 99.4,
-      "lastSeen": "2027-01-01T19:43:07.602Z"
+      "diskFreeGb": 101.4,
+      "lastSeen": "2027-01-01T19:49:59.182Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0910-browser-30c1dd4f-p1-e172-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 59,
-      "lastSeen": "2027-01-01T19:43:25.156Z"
+      "diskFreeGb": 54.1,
+      "lastSeen": "2027-01-01T19:50:18.161Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 373.5,
-      "lastSeen": "2027-01-01T19:43:04.239Z"
+      "diskFreeGb": 373,
+      "lastSeen": "2027-01-01T19:50:59.047Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -134,9 +134,9 @@
     },
     {
       "id": "win-dev",
-      "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "mode": "offline",
+      "currentJobId": "filler-photos-rtx500-30c1dd4f",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,18 +159,65 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 89.5,
-      "lastSeen": "2027-01-01T19:43:26.331Z"
+      "diskFreeGb": 86.9,
+      "lastSeen": "2027-01-01T19:47:43.227Z"
     }
   ],
   "running": [
     {
-      "id": "v0910-preflight-30c1dd4f-kickr-e172-r1",
+      "id": "v0910-browser-30c1dd4f-p1-e172-r1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "v0910-units-30c1dd4f-kickr-e172-r1",
       "project": "tinytour",
       "machine": "kickr"
     }
   ],
   "waiting": [
+    {
+      "id": "v0910-supp18-30c1dd4f-p1-e172-r1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with v0910-browser-30c1dd4f-p1-e172-r1; other machines will not take it"
+    },
+    {
+      "id": "a97j3wd2",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Target machine \"win-dev\" is offline"
+    },
+    {
+      "id": "v0910-independent-units-30c1dd4f-p1-gpu-1-e172-r1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with v0910-browser-30c1dd4f-p1-e172-r1; other machines will not take it"
+    },
+    {
+      "id": "v0910-gsi-30c1dd4f-kickr-e172-r1",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with v0910-units-30c1dd4f-kickr-e172-r1; other machines will not take it"
+    },
+    {
+      "id": "v0910-static-stage-30c1dd4f-win-dev-e172-r1",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Target machine \"win-dev\" is offline"
+    },
+    {
+      "id": "v0910-hosted-30c1dd4f-p1-e172-r1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with v0910-browser-30c1dd4f-p1-e172-r1; other machines will not take it"
+    },
+    {
+      "id": "v0910-bench-30c1dd4f-win-dev-e172-r1",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Target machine \"win-dev\" is offline"
+    },
     {
       "id": "b774cpu2",
       "project": "tinytour",
