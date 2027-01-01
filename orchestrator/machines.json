@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T20:33:00.547Z",
-  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 5 running, 6 queued",
+  "generatedAt": "2027-01-01T20:35:09.511Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 6 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-01T20:33:00.509Z"
+      "lastSeen": "2027-01-01T20:35:05.714Z"
     },
     {
       "id": "kickr",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 99,
-      "lastSeen": "2027-01-01T20:32:11.548Z"
+      "diskFreeGb": 99.2,
+      "lastSeen": "2027-01-01T20:33:22.238Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 55,
-      "lastSeen": "2027-01-01T20:31:27.630Z"
+      "diskFreeGb": 50.9,
+      "lastSeen": "2027-01-01T20:33:53.544Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "ttfitdiag3p2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 364.5,
-      "lastSeen": "2027-01-01T20:32:56.911Z"
+      "diskFreeGb": 373,
+      "lastSeen": "2027-01-01T20:34:40.567Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -159,16 +159,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 80.1,
-      "lastSeen": "2027-01-01T20:32:55.635Z"
+      "diskFreeGb": 80,
+      "lastSeen": "2027-01-01T20:35:05.837Z"
     }
   ],
   "running": [
-    {
-      "id": "ttfitdiag3p2",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
     {
       "id": "v0910-gsi-30c1dd4f-i5-hub-e172-r1",
       "project": "tinytour",
@@ -178,11 +173,6 @@
       "id": "v0910-independent-units-30c1dd4f-p1-gpu-1-e172-r1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
-    },
-    {
-      "id": "v0910-units-30c1dd4f-kickr-e172-r1",
-      "project": "tinytour",
-      "machine": "kickr"
     },
     {
       "id": "v0910-bench-30c1dd4f-win-dev-e172-r1",
@@ -231,7 +221,7 @@
   "groups": [],
   "hub": {
     "commit": "fdb8dfae8dc095ceb170ca313bb3cf87fa667d9c",
-    "lastGood": "84eb98bda2720f9e35f5593d416d016b6e41ff82",
+    "lastGood": "fdb8dfae8dc095ceb170ca313bb3cf87fa667d9c",
     "lastUpdate": {
       "from": "69275d2db83952b5f905ffe370e27e4ac4068e91",
       "to": "eb5a69f95a83ebf2ab78ee13b37cca59ec45bd2c",
