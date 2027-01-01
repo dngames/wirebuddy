@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T22:05:09.972Z",
-  "summary": "6/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, thinkcentre-i5, win-dev), 2 running, 2 queued",
+  "generatedAt": "2027-01-01T22:11:31.591Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-01T22:04:43.706Z"
+      "lastSeen": "2027-01-01T22:11:13.147Z"
     },
     {
       "id": "kickr",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 99,
-      "lastSeen": "2027-01-01T22:05:01.000Z"
+      "diskFreeGb": 98.9,
+      "lastSeen": "2027-01-01T22:11:00.414Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1243-ada-e5856ed6",
+      "currentJobId": "tt092ctnativep1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 58.5,
-      "lastSeen": "2027-01-01T22:04:24.868Z"
+      "diskFreeGb": 51.3,
+      "lastSeen": "2027-01-01T22:09:45.525Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 373,
-      "lastSeen": "2027-01-01T22:04:46.818Z"
+      "lastSeen": "2027-01-01T22:11:28.524Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -159,8 +159,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 75.8,
-      "lastSeen": "2027-01-01T22:04:46.624Z"
+      "diskFreeGb": 72.2,
+      "lastSeen": "2027-01-01T22:11:02.945Z"
     }
   ],
   "running": [
@@ -170,18 +170,12 @@
       "machine": "kickr"
     },
     {
-      "id": "b1243-ada-e5856ed6",
-      "project": "peloton",
+      "id": "tt092ctnativep1",
+      "project": "tinytour",
       "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
-    {
-      "id": "tt092ctnativep1",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1243-ada-e5856ed6; other machines will not take it"
-    },
     {
       "id": "b1503t241e172r1",
       "project": "tinytour",
@@ -191,8 +185,8 @@
   ],
   "groups": [],
   "hub": {
-    "commit": "fdb8dfae8dc095ceb170ca313bb3cf87fa667d9c",
-    "lastGood": "fdb8dfae8dc095ceb170ca313bb3cf87fa667d9c",
+    "commit": "e5856ed6b76a9dbdc99cbca4ca7236583a67158c",
+    "lastGood": "e5856ed6b76a9dbdc99cbca4ca7236583a67158c",
     "lastUpdate": {
       "from": "69275d2db83952b5f905ffe370e27e4ac4068e91",
       "to": "eb5a69f95a83ebf2ab78ee13b37cca59ec45bd2c",
