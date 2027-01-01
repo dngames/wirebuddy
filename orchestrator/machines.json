@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T12:15:09.778Z",
+  "generatedAt": "2027-01-01T12:25:35.853Z",
   "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 1 running, 1 queued",
   "machines": [
     {
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 115.8,
-      "lastSeen": "2027-01-01T12:13:29.999Z"
+      "lastSeen": "2027-01-01T12:24:43.961Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "wi3",
+      "currentJobId": "wi4",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 49.3,
-      "lastSeen": "2027-01-01T12:14:31.109Z"
+      "diskFreeGb": 49.2,
+      "lastSeen": "2027-01-01T12:24:46.940Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,7 +130,7 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 173.1,
-      "lastSeen": "2027-01-01T12:15:06.798Z"
+      "lastSeen": "2027-01-01T12:25:32.798Z"
     },
     {
       "id": "win-dev",
@@ -166,7 +166,7 @@
   ],
   "running": [
     {
-      "id": "wi3",
+      "id": "wi4",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     }
