@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T08:01:12.910Z",
-  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 3 running, 1 queued",
+  "generatedAt": "2027-01-01T08:12:03.499Z",
+  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 0 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 116.3,
-      "lastSeen": "2027-01-01T07:59:49.412Z"
+      "lastSeen": "2027-01-01T08:11:24.802Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "winertp2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 52.5,
-      "lastSeen": "2027-01-01T08:01:01.154Z"
+      "diskFreeGb": 60.9,
+      "lastSeen": "2027-01-01T08:11:49.676Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": "b1066v2tc172",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 167.7,
-      "lastSeen": "2027-01-01T08:01:08.533Z"
+      "diskFreeGb": 173.1,
+      "lastSeen": "2027-01-01T08:11:52.026Z"
     },
     {
       "id": "win-dev",
@@ -164,24 +164,14 @@
       "lastSeen": "2026-12-31T01:13:27.483Z"
     }
   ],
-  "running": [
-    {
-      "id": "b1066v2tc172",
-      "project": "tinytour",
-      "machine": "thinkcentre-i5"
-    },
-    {
-      "id": "ss1",
-      "project": "tinytour",
-      "machine": "kickr"
-    },
-    {
-      "id": "winertp2",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    }
-  ],
+  "running": [],
   "waiting": [
+    {
+      "id": "b1064k1",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "waiting for a free slot"
+    },
     {
       "id": "b1503t241e172r1",
       "project": "tinytour",
