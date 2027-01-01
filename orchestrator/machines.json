@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T17:11:20.522Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 4 queued",
+  "generatedAt": "2027-01-01T17:20:08.416Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1064kg1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 115.6,
-      "lastSeen": "2027-01-01T17:10:38.625Z"
+      "diskFreeGb": 112.5,
+      "lastSeen": "2027-01-01T17:18:59.589Z"
     },
     {
       "id": "p1-gpu-1",
-      "mode": "full",
-      "currentJobId": "a97c1",
+      "mode": "draining",
+      "currentJobId": "b1242-maint-p1-gpu-1-463fa54d",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 52.5,
-      "lastSeen": "2027-01-01T17:11:18.062Z"
+      "diskFreeGb": 59.8,
+      "lastSeen": "2027-01-01T17:19:24.433Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 358.7,
-      "lastSeen": "2027-01-01T17:11:15.532Z"
+      "lastSeen": "2027-01-01T17:20:05.853Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -159,24 +159,18 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 91.9,
-      "lastSeen": "2027-01-01T17:10:57.233Z"
+      "diskFreeGb": 91.8,
+      "lastSeen": "2027-01-01T17:19:59.061Z"
     }
   ],
   "running": [
     {
-      "id": "a97c1",
+      "id": "b1064kg1",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
+      "machine": "kickr"
     }
   ],
   "waiting": [
-    {
-      "id": "b1242-maint-p1-gpu-1-463fa54d",
-      "project": "peloton",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with a97c1; other machines will not take it"
-    },
     {
       "id": "b1242-ada-84eb98bd",
       "project": "peloton",
@@ -193,7 +187,7 @@
       "id": "b1503t241e172r1",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Target machine \"p1-gpu-1\" does not meet job requirements"
+      "reason": "Target machine \"p1-gpu-1\" is in mode \"draining\""
     }
   ],
   "groups": [],
