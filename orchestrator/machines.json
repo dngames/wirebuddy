@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T18:29:12.191Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 6 queued",
+  "generatedAt": "2027-01-01T18:40:29.169Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 8 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0910-units-2917ead9-kickr-e172-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 115.2,
-      "lastSeen": "2027-01-01T18:27:27.533Z"
+      "diskFreeGb": 107.5,
+      "lastSeen": "2027-01-01T18:39:41.614Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "b1242-ada-84eb98bd-p1",
+      "currentJobId": "v0910-browser-2917ead9-p1-e172-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 59.8,
-      "lastSeen": "2027-01-01T18:27:58.575Z"
+      "diskFreeGb": 56.8,
+      "lastSeen": "2027-01-01T18:39:15.335Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-routes-own-looks-r2-2917ead9",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 366.4,
-      "lastSeen": "2027-01-01T18:29:08.000Z"
+      "diskFreeGb": 373.6,
+      "lastSeen": "2027-01-01T18:40:16.642Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -159,11 +159,16 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 86,
-      "lastSeen": "2027-01-01T18:29:07.697Z"
+      "diskFreeGb": 84.3,
+      "lastSeen": "2027-01-01T18:40:28.717Z"
     }
   ],
   "running": [
+    {
+      "id": "v0910-browser-2917ead9-p1-e172-r1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "v0910-bench-2917ead9-win-dev-e172-r1",
       "project": "tinytour",
@@ -173,24 +178,32 @@
       "id": "v0910-units-2917ead9-kickr-e172-r1",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "filler-routes-own-looks-r2-2917ead9",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
-    {
-      "id": "b1242-ada-84eb98bd-p1",
-      "project": "peloton",
-      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
     {
+      "id": "a97j3wd1",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Pinned to win-dev, which is busy with v0910-bench-2917ead9-win-dev-e172-r1; other machines will not take it"
+    },
+    {
+      "id": "v0910-independent-units-2917ead9-p1-gpu-1-e172-r1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with v0910-browser-2917ead9-p1-e172-r1; other machines will not take it"
+    },
+    {
+      "id": "v0910-supp18-2917ead9-p1-e172-r1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with v0910-browser-2917ead9-p1-e172-r1; other machines will not take it"
+    },
+    {
       "id": "v0910-gsi-2917ead9-kickr-e172-r1",
       "project": "tinytour",
       "target": "kickr",
-      "reason": "waiting for a free slot"
+      "reason": "Pinned to kickr, which is busy with v0910-units-2917ead9-kickr-e172-r1; other machines will not take it"
     },
     {
       "id": "v0910-static-stage-2917ead9-win-dev-e172-r1",
@@ -202,13 +215,7 @@
       "id": "v0910-hosted-2917ead9-p1-e172-r1",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1242-ada-84eb98bd-p1; other machines will not take it"
-    },
-    {
-      "id": "v0910-browser-2917ead9-p1-e172-r1",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with b1242-ada-84eb98bd-p1; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with v0910-browser-2917ead9-p1-e172-r1; other machines will not take it"
     },
     {
       "id": "b774cpu2",
