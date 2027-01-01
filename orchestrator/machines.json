@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T19:53:24.983Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 10 queued",
+  "generatedAt": "2027-01-01T20:04:24.343Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 10 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 99.4,
-      "lastSeen": "2027-01-01T19:52:14.078Z"
+      "diskFreeGb": 99.1,
+      "lastSeen": "2027-01-01T20:03:54.359Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 51.2,
-      "lastSeen": "2027-01-01T19:52:00.434Z"
+      "diskFreeGb": 50.3,
+      "lastSeen": "2027-01-01T20:04:18.279Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "ttfitcpu30c1p2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 365.8,
-      "lastSeen": "2027-01-01T19:53:24.695Z"
+      "diskFreeGb": 373,
+      "lastSeen": "2027-01-01T20:04:09.792Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -159,16 +159,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 87.3,
-      "lastSeen": "2027-01-01T19:53:22.092Z"
+      "diskFreeGb": 81,
+      "lastSeen": "2027-01-01T20:04:23.022Z"
     }
   ],
   "running": [
-    {
-      "id": "ttfitcpu30c1p2",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
     {
       "id": "v0910-browser-30c1dd4f-p1-e172-r1",
       "project": "tinytour",
@@ -187,16 +182,16 @@
   ],
   "waiting": [
     {
+      "id": "tt091-selected687-30c1-kickr-e172-r1",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with v0910-units-30c1dd4f-kickr-e172-r1; other machines will not take it"
+    },
+    {
       "id": "s91wd2",
       "project": "tinytour",
       "target": "win-dev",
       "reason": "Pinned to win-dev, which is busy with v0910-bench-30c1dd4f-win-dev-e172-r1; other machines will not take it"
-    },
-    {
-      "id": "ttfitmount30c1p2",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with ttfitcpu30c1p2; other machines will not take it"
     },
     {
       "id": "v0910-supp18-30c1dd4f-p1-e172-r1",
