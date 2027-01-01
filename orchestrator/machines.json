@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T08:33:49.368Z",
-  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 1 running, 1 queued",
+  "generatedAt": "2027-01-01T12:04:12.306Z",
+  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 1 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "achnext41k2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 116.1,
-      "lastSeen": "2027-01-01T08:33:34.644Z"
+      "diskFreeGb": 113.2,
+      "lastSeen": "2027-01-01T12:04:05.833Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "wi3",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 57.8,
-      "lastSeen": "2027-01-01T08:33:16.026Z"
+      "diskFreeGb": 60.3,
+      "lastSeen": "2027-01-01T12:02:51.411Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,7 +130,7 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 173.1,
-      "lastSeen": "2027-01-01T08:33:19.426Z"
+      "lastSeen": "2027-01-01T12:03:56.608Z"
     },
     {
       "id": "win-dev",
@@ -166,12 +166,18 @@
   ],
   "running": [
     {
-      "id": "wi3",
+      "id": "achnext41k2",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
+      "machine": "kickr"
     }
   ],
   "waiting": [
+    {
+      "id": "wi3",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "waiting for a free slot"
+    },
     {
       "id": "b1503t241e172r1",
       "project": "tinytour",
