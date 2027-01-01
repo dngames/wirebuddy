@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T23:24:22.524Z",
-  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
+  "generatedAt": "2027-01-01T23:36:22.616Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "filler-units-i5-r2-30c1dd4f",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-01T23:24:20.679Z"
+      "lastSeen": "2027-01-01T23:36:18.300Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 106.4,
-      "lastSeen": "2027-01-01T23:23:16.408Z"
+      "lastSeen": "2027-01-01T23:35:23.856Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 58.4,
-      "lastSeen": "2027-01-01T23:23:19.410Z"
+      "diskFreeGb": 58.2,
+      "lastSeen": "2027-01-01T23:36:08.637Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b15l1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 366.8,
-      "lastSeen": "2027-01-01T23:24:22.213Z"
+      "diskFreeGb": 373,
+      "lastSeen": "2027-01-01T23:36:10.789Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -159,23 +159,24 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 60.7,
-      "lastSeen": "2027-01-01T23:23:52.684Z"
+      "diskFreeGb": 46.4,
+      "lastSeen": "2027-01-01T23:36:05.906Z"
     }
   ],
   "running": [
     {
-      "id": "b15l1",
+      "id": "REL-20270101232630-3c7e",
       "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
-    {
-      "id": "filler-units-i5-r2-30c1dd4f",
-      "project": "tinytour",
-      "machine": "i5-hub"
+      "machine": "win-dev"
     }
   ],
   "waiting": [
+    {
+      "id": "v0920-preflight-7dfb0bca-kickr-e173-r1",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "waiting for a free slot"
+    },
     {
       "id": "b1503t241e172r1",
       "project": "tinytour",
