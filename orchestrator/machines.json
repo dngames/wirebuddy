@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T16:21:29.735Z",
-  "summary": "3/6 online (kickr, p1-gpu-1, p1-gpu-2), 0 running, 2 queued",
+  "generatedAt": "2027-01-01T16:29:02.378Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 5 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1168xert1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 115.6,
-      "lastSeen": "2027-01-01T16:20:44.582Z"
+      "diskFreeGb": 108.1,
+      "lastSeen": "2027-01-01T16:28:38.804Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 60.3,
-      "lastSeen": "2027-01-01T16:20:31.149Z"
+      "lastSeen": "2027-01-01T16:27:11.985Z"
     },
     {
       "id": "p1-gpu-2",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 359.7,
-      "lastSeen": "2027-01-01T16:21:28.440Z"
+      "diskFreeGb": 358.7,
+      "lastSeen": "2027-01-01T16:28:58.554Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -134,7 +134,7 @@
     },
     {
       "id": "win-dev",
-      "mode": "offline",
+      "mode": "light",
       "currentJobId": null,
       "activeHeavy": 0,
       "activeLight": 0,
@@ -159,13 +159,41 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 0,
-      "lowDisk": true,
-      "lastSeen": "2026-12-31T01:13:27.483Z"
+      "diskFreeGb": 92.1,
+      "lastSeen": "2027-01-01T16:28:46.496Z"
     }
   ],
-  "running": [],
+  "running": [
+    {
+      "id": "b1242-main-827fe779",
+      "project": "peloton",
+      "machine": "p1-gpu-1"
+    },
+    {
+      "id": "b1168xert1",
+      "project": "tinytour",
+      "machine": "kickr"
+    }
+  ],
   "waiting": [
+    {
+      "id": "b1242-confirm4-463fa54d",
+      "project": "peloton",
+      "target": "p1-gpu-1",
+      "reason": "waiting for a free slot"
+    },
+    {
+      "id": "b1242-ada-84eb98bd",
+      "project": "peloton",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with b1413-casttable-3e8afbcf-p1-gpu-2; other machines will not take it"
+    },
+    {
+      "id": "b1242-runner-463fa54d",
+      "project": "peloton",
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with b1168xert1; other machines will not take it"
+    },
     {
       "id": "b774cpu2",
       "project": "tinytour",
