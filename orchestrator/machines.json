@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T03:56:35.496Z",
-  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 0 running, 3 queued",
+  "generatedAt": "2027-01-01T04:34:23.059Z",
+  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 115.1,
-      "lastSeen": "2027-01-01T03:56:28.820Z"
+      "lastSeen": "2027-01-01T04:32:39.961Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 61.2,
-      "lastSeen": "2027-01-01T03:56:02.807Z"
+      "lastSeen": "2027-01-01T04:32:43.548Z"
     },
     {
       "id": "p1-gpu-2",
@@ -130,7 +130,7 @@
         "intel gen-12lp"
       ],
       "diskFreeGb": 173.1,
-      "lastSeen": "2027-01-01T03:56:29.599Z"
+      "lastSeen": "2027-01-01T04:34:18.309Z"
     },
     {
       "id": "win-dev",
@@ -164,20 +164,19 @@
       "lastSeen": "2026-12-31T01:13:27.483Z"
     }
   ],
-  "running": [],
-  "waiting": [
+  "running": [
     {
       "id": "b1066k",
       "project": "tinytour",
-      "target": "kickr",
-      "reason": "waiting for a free slot"
+      "machine": "kickr"
     },
     {
       "id": "latethumbdom41r1",
       "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
-    },
+      "machine": "p1-gpu-1"
+    }
+  ],
+  "waiting": [
     {
       "id": "b1503t241e172r1",
       "project": "tinytour",
