@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T22:22:07.355Z",
-  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 2 queued",
+  "generatedAt": "2027-01-01T22:28:44.761Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-01T22:22:03.422Z"
+      "lastSeen": "2027-01-01T22:28:39.804Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "sacalobraartcpu1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 106.5,
-      "lastSeen": "2027-01-01T22:21:08.602Z"
+      "diskFreeGb": 98.8,
+      "lastSeen": "2027-01-01T22:27:25.475Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,12 +80,12 @@
         "nvidia"
       ],
       "diskFreeGb": 58.5,
-      "lastSeen": "2027-01-01T22:21:37.222Z"
+      "lastSeen": "2027-01-01T22:27:00.543Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b1244-linux-bundled",
+      "currentJobId": "b1244-linux-repeat",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 373,
-      "lastSeen": "2027-01-01T22:22:05.630Z"
+      "lastSeen": "2027-01-01T22:28:42.565Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -134,9 +134,9 @@
     },
     {
       "id": "win-dev",
-      "mode": "full",
-      "currentJobId": "filler-routes-vw-file-r2-30c1dd4f",
-      "activeHeavy": 1,
+      "mode": "light",
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,39 +159,33 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 62,
-      "lastSeen": "2027-01-01T22:22:06.118Z"
+      "diskFreeGb": 53.2,
+      "lastSeen": "2027-01-01T22:28:23.659Z"
     }
   ],
   "running": [
+    {
+      "id": "b1244-linux-repeat",
+      "project": "peloton",
+      "machine": "p1-gpu-2"
+    },
+    {
+      "id": "filler-photos-p1000-win-r2-30c1dd4f",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "filler-units-i5-r2-30c1dd4f",
       "project": "tinytour",
       "machine": "i5-hub"
     },
     {
-      "id": "b1244-linux-bundled",
-      "project": "peloton",
-      "machine": "p1-gpu-2"
-    },
-    {
       "id": "sacalobraartcpu1",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "filler-routes-vw-file-r2-30c1dd4f",
-      "project": "tinytour",
-      "machine": "win-dev"
     }
   ],
   "waiting": [
-    {
-      "id": "tt091-release-status-readonly-win-dev-e172-r1",
-      "project": "tinytour",
-      "target": "win-dev",
-      "reason": "Pinned to win-dev, which is busy with filler-routes-vw-file-r2-30c1dd4f; other machines will not take it"
-    },
     {
       "id": "b1503t241e172r1",
       "project": "tinytour",
