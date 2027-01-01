@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T00:57:47.970Z",
-  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 1 running, 2 queued",
+  "generatedAt": "2027-01-01T01:30:22.070Z",
+  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,9 +32,9 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
+      "currentJobId": "v0900-canonical-41ddaf74-kickr-e172-r2",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "gpu-webgpu",
         "baker",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 115.3,
-      "lastSeen": "2027-01-01T00:57:25.257Z"
+      "diskFreeGb": 112.9,
+      "lastSeen": "2027-01-01T01:30:19.788Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 61.4,
-      "lastSeen": "2027-01-01T00:56:57.792Z"
+      "lastSeen": "2027-01-01T01:28:42.462Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tt090-b1447-first-contact-ab-41dd-tc-e172-r2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 173.1,
-      "lastSeen": "2027-01-01T00:57:38.918Z"
+      "diskFreeGb": 165.7,
+      "lastSeen": "2027-01-01T01:30:17.180Z"
     },
     {
       "id": "win-dev",
@@ -166,18 +166,22 @@
   ],
   "running": [
     {
-      "id": "b1451k4e172",
+      "id": "tt090-b1447-first-contact-ab-41dd-tc-e172-r2",
+      "project": "tinytour",
+      "machine": "thinkcentre-i5"
+    },
+    {
+      "id": "v0900-canonical-41ddaf74-kickr-e172-r2",
       "project": "tinytour",
       "machine": "kickr"
-    }
-  ],
-  "waiting": [
+    },
     {
       "id": "b1220domr2",
       "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
-    },
+      "machine": "p1-gpu-1"
+    }
+  ],
+  "waiting": [
     {
       "id": "b1503t241e172r1",
       "project": "tinytour",
