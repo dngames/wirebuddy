@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T17:20:08.416Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 3 queued",
+  "generatedAt": "2027-01-01T17:22:07.727Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 6 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 112.5,
-      "lastSeen": "2027-01-01T17:18:59.589Z"
+      "diskFreeGb": 108.1,
+      "lastSeen": "2027-01-01T17:21:31.704Z"
     },
     {
       "id": "p1-gpu-1",
-      "mode": "draining",
-      "currentJobId": "b1242-maint-p1-gpu-1-463fa54d",
-      "activeHeavy": 1,
+      "mode": "full",
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59.8,
-      "lastSeen": "2027-01-01T17:19:24.433Z"
+      "lastSeen": "2027-01-01T17:20:48.266Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 358.7,
-      "lastSeen": "2027-01-01T17:20:05.853Z"
+      "lastSeen": "2027-01-01T17:22:05.659Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -160,7 +160,7 @@
         "nvidia"
       ],
       "diskFreeGb": 91.8,
-      "lastSeen": "2027-01-01T17:19:59.061Z"
+      "lastSeen": "2027-01-01T17:21:59.491Z"
     }
   ],
   "running": [
@@ -171,6 +171,24 @@
     }
   ],
   "waiting": [
+    {
+      "id": "b1242-main-827fe779-p1",
+      "project": "peloton",
+      "target": "p1-gpu-1",
+      "reason": "waiting for a free slot"
+    },
+    {
+      "id": "b1242-runner-463fa54d-p1",
+      "project": "peloton",
+      "target": "p1-gpu-1",
+      "reason": "waiting for a free slot"
+    },
+    {
+      "id": "b1242-verify-p1-gpu-1-463fa54d",
+      "project": "peloton",
+      "target": "p1-gpu-1",
+      "reason": "waiting for a free slot"
+    },
     {
       "id": "b1242-ada-84eb98bd",
       "project": "peloton",
@@ -187,7 +205,7 @@
       "id": "b1503t241e172r1",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Target machine \"p1-gpu-1\" is in mode \"draining\""
+      "reason": "Target machine \"p1-gpu-1\" does not meet job requirements"
     }
   ],
   "groups": [],
