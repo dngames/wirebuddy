@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T17:22:07.727Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 6 queued",
+  "generatedAt": "2027-01-01T17:32:25.422Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,7 +32,7 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "b1064kg1",
+      "currentJobId": "a97cpuk1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 108.1,
-      "lastSeen": "2027-01-01T17:21:31.704Z"
+      "diskFreeGb": 111.5,
+      "lastSeen": "2027-01-01T17:30:42.282Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1242-runner-463fa54d-p1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59.8,
-      "lastSeen": "2027-01-01T17:20:48.266Z"
+      "lastSeen": "2027-01-01T17:31:37.288Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 358.7,
-      "lastSeen": "2027-01-01T17:22:05.659Z"
+      "lastSeen": "2027-01-01T17:32:20.773Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -135,9 +135,9 @@
     {
       "id": "win-dev",
       "mode": "light",
-      "currentJobId": null,
+      "currentJobId": "REL-20270101172939-1c43",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -159,15 +159,25 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 91.8,
-      "lastSeen": "2027-01-01T17:21:59.491Z"
+      "diskFreeGb": 92.1,
+      "lastSeen": "2027-01-01T17:32:25.071Z"
     }
   ],
   "running": [
     {
-      "id": "b1064kg1",
+      "id": "REL-20270101172939-1c43",
+      "project": "tinytour",
+      "machine": "win-dev"
+    },
+    {
+      "id": "a97cpuk1",
       "project": "tinytour",
       "machine": "kickr"
+    },
+    {
+      "id": "b1242-runner-463fa54d-p1",
+      "project": "peloton",
+      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
@@ -175,19 +185,7 @@
       "id": "b1242-main-827fe779-p1",
       "project": "peloton",
       "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
-    },
-    {
-      "id": "b1242-runner-463fa54d-p1",
-      "project": "peloton",
-      "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
-    },
-    {
-      "id": "b1242-verify-p1-gpu-1-463fa54d",
-      "project": "peloton",
-      "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
+      "reason": "Pinned to p1-gpu-1, which is busy with b1242-runner-463fa54d-p1; other machines will not take it"
     },
     {
       "id": "b1242-ada-84eb98bd",
