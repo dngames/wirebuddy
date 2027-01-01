@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T17:57:22.416Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 4 queued",
+  "generatedAt": "2027-01-01T18:08:27.833Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 115.6,
-      "lastSeen": "2027-01-01T17:55:28.912Z"
+      "diskFreeGb": 115.2,
+      "lastSeen": "2027-01-01T18:06:39.188Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59.8,
-      "lastSeen": "2027-01-01T17:55:40.106Z"
+      "lastSeen": "2027-01-01T18:07:08.723Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 358.7,
-      "lastSeen": "2027-01-01T17:57:20.929Z"
+      "lastSeen": "2027-01-01T18:08:26.026Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -135,8 +135,8 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "a180exc1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,19 +159,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 84.4,
-      "lastSeen": "2027-01-01T17:57:17.706Z"
+      "diskFreeGb": 91.9,
+      "lastSeen": "2027-01-01T18:08:23.713Z"
     }
   ],
   "running": [
     {
-      "id": "a180exc1",
-      "project": "tinytour",
-      "machine": "win-dev"
-    },
-    {
-      "id": "live090-ride-smoke-kickr-e172-r1",
-      "project": "tinytour",
+      "id": "b1242-verify-kickr-463fa54d",
+      "project": "peloton",
       "machine": "kickr"
     },
     {
@@ -181,12 +176,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "b1242-verify-kickr-463fa54d",
-      "project": "peloton",
-      "target": "kickr",
-      "reason": "waiting for a free slot"
-    },
     {
       "id": "b1242-ada-84eb98bd-p1",
       "project": "peloton",
