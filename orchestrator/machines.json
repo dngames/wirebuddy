@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T07:28:50.237Z",
-  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 1 running, 2 queued",
+  "generatedAt": "2027-01-01T07:40:15.599Z",
+  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 114.4,
-      "lastSeen": "2027-01-01T07:27:03.619Z"
+      "diskFreeGb": 114.3,
+      "lastSeen": "2027-01-01T07:38:21.969Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "latethumbdom41r2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 61.2,
-      "lastSeen": "2027-01-01T07:27:39.357Z"
+      "diskFreeGb": 53.6,
+      "lastSeen": "2027-01-01T07:39:25.276Z"
     },
     {
       "id": "p1-gpu-2",
@@ -108,8 +108,8 @@
     {
       "id": "thinkcentre-i5",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "b1517seatc1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 173.1,
-      "lastSeen": "2027-01-01T07:28:39.425Z"
+      "diskFreeGb": 165.6,
+      "lastSeen": "2027-01-01T07:40:06.993Z"
     },
     {
       "id": "win-dev",
@@ -166,18 +166,17 @@
   ],
   "running": [
     {
-      "id": "b1519seatype2",
+      "id": "r3mixkr2",
       "project": "tinytour",
       "machine": "kickr"
+    },
+    {
+      "id": "latethumbdom41r2",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
-    {
-      "id": "latethumbdom41r1",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
-    },
     {
       "id": "b1503t241e172r1",
       "project": "tinytour",
