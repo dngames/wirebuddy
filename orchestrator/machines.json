@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T17:32:25.422Z",
-  "summary": "4/6 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 4 queued",
+  "generatedAt": "2027-01-01T17:43:21.238Z",
+  "summary": "4/6 online (kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "a97cpuk1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 111.5,
-      "lastSeen": "2027-01-01T17:30:42.282Z"
+      "diskFreeGb": 115.6,
+      "lastSeen": "2027-01-01T17:42:58.177Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 59.8,
-      "lastSeen": "2027-01-01T17:31:37.288Z"
+      "lastSeen": "2027-01-01T17:42:11.391Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 358.7,
-      "lastSeen": "2027-01-01T17:32:20.773Z"
+      "lastSeen": "2027-01-01T17:43:20.992Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -135,9 +135,9 @@
     {
       "id": "win-dev",
       "mode": "light",
-      "currentJobId": "REL-20270101172939-1c43",
+      "currentJobId": null,
       "activeHeavy": 0,
-      "activeLight": 1,
+      "activeLight": 0,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -159,21 +159,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 92.1,
-      "lastSeen": "2027-01-01T17:32:25.071Z"
+      "diskFreeGb": 91.8,
+      "lastSeen": "2027-01-01T17:43:03.574Z"
     }
   ],
   "running": [
-    {
-      "id": "REL-20270101172939-1c43",
-      "project": "tinytour",
-      "machine": "win-dev"
-    },
-    {
-      "id": "a97cpuk1",
-      "project": "tinytour",
-      "machine": "kickr"
-    },
     {
       "id": "b1242-runner-463fa54d-p1",
       "project": "peloton",
