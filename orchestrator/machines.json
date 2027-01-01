@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T13:08:17.432Z",
-  "summary": "3/6 online (kickr, p1-gpu-1, thinkcentre-i5), 2 running, 1 queued",
+  "generatedAt": "2027-01-01T16:12:18.342Z",
+  "summary": "2/6 online (kickr, p1-gpu-1), 0 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -32,8 +32,8 @@
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "rkmenu-k-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,14 +53,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 108.3,
-      "lastSeen": "2027-01-01T13:07:19.381Z"
+      "diskFreeGb": 115.8,
+      "lastSeen": "2027-01-01T16:12:03.800Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "bm2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 44.9,
-      "lastSeen": "2027-01-01T13:07:22.554Z"
+      "diskFreeGb": 60.7,
+      "lastSeen": "2027-01-01T16:11:51.647Z"
     },
     {
       "id": "p1-gpu-2",
@@ -107,9 +107,9 @@
     },
     {
       "id": "thinkcentre-i5",
-      "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "mode": "offline",
+      "currentJobId": "b774cpu2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -129,8 +129,8 @@
       "gpuAdapters": [
         "intel gen-12lp"
       ],
-      "diskFreeGb": 173.1,
-      "lastSeen": "2027-01-01T13:08:16.080Z"
+      "diskFreeGb": 172.2,
+      "lastSeen": "2027-01-01T13:16:01.322Z"
     },
     {
       "id": "win-dev",
@@ -164,19 +164,26 @@
       "lastSeen": "2026-12-31T01:13:27.483Z"
     }
   ],
-  "running": [
+  "running": [],
+  "waiting": [
     {
-      "id": "rkmenu-k-r1",
+      "id": "b1064ko2",
       "project": "tinytour",
-      "machine": "kickr"
+      "target": "kickr",
+      "reason": "waiting for a free slot"
     },
     {
-      "id": "bm2",
+      "id": "a97stockp1r2",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
-    }
-  ],
-  "waiting": [
+      "target": "p1-gpu-1",
+      "reason": "waiting for a free slot"
+    },
+    {
+      "id": "b774cpu2",
+      "project": "tinytour",
+      "target": "thinkcentre-i5",
+      "reason": "Target machine \"thinkcentre-i5\" is offline"
+    },
     {
       "id": "b1503t241e172r1",
       "project": "tinytour",
