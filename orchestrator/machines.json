@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T08:19:38.761Z",
-  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 7 queued",
+  "generatedAt": "2027-01-02T08:26:55.171Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 6 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-02T08:19:37.465Z"
+      "lastSeen": "2027-01-02T08:26:53.219Z"
     },
     {
       "id": "kickr",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 97.8,
-      "lastSeen": "2027-01-02T08:18:33.447Z"
+      "diskFreeGb": 97.6,
+      "lastSeen": "2027-01-02T08:26:07.861Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,13 +79,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 50.1,
-      "lastSeen": "2027-01-02T08:19:23.996Z"
+      "diskFreeGb": 48.1,
+      "lastSeen": "2027-01-02T08:26:50.321Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b005-clock-main-0d2d2311",
+      "currentJobId": "t92cd347p2staticr2",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -103,8 +103,8 @@
         "intel gen-12lp",
         "nvidia"
       ],
-      "diskFreeGb": 372.2,
-      "lastSeen": "2027-01-02T08:19:34.816Z"
+      "diskFreeGb": 364.6,
+      "lastSeen": "2027-01-02T08:26:53.560Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -160,14 +160,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 37.8,
-      "lastSeen": "2027-01-02T08:19:12.334Z"
+      "diskFreeGb": 37.7,
+      "lastSeen": "2027-01-02T08:26:43.545Z"
     }
   ],
   "running": [
     {
-      "id": "b005-clock-main-0d2d2311",
-      "project": "peloton",
+      "id": "t92cd347p2staticr2",
+      "project": "tinytour",
       "machine": "p1-gpu-2"
     },
     {
@@ -187,12 +187,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "b005-clock-pilot-867b2487",
-      "project": "peloton",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with b005-clock-main-0d2d2311; other machines will not take it"
-    },
     {
       "id": "tt092normalint10i5",
       "project": "tinytour",
@@ -232,7 +226,7 @@
   ],
   "groups": [],
   "hub": {
-    "commit": "27fa56e56aeff0df64b033732a4872eea2d65c59",
+    "commit": "867b24874d83d75a5435a17b435c1e8cd2380307",
     "lastGood": "27fa56e56aeff0df64b033732a4872eea2d65c59",
     "lastUpdate": {
       "from": "69275d2db83952b5f905ffe370e27e4ac4068e91",
