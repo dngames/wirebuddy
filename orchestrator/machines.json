@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-02T12:27:48.990Z",
-  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 5 queued",
+  "generatedAt": "2027-01-02T12:39:00.676Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 7 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "farmtrackmain20i5e174live092",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-02T12:27:33.051Z"
+      "lastSeen": "2027-01-02T12:38:58.518Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "dutchcpu158kickrcd347staticr2",
+      "currentJobId": "dutchcpu158kickrcd347staticr3",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 97.3,
-      "lastSeen": "2027-01-02T12:27:47.267Z"
+      "lastSeen": "2027-01-02T12:38:56.854Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "piccosttta1e174r6",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,13 +79,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 53.2,
-      "lastSeen": "2027-01-02T12:26:09.435Z"
+      "diskFreeGb": 46,
+      "lastSeen": "2027-01-02T12:38:54.903Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "composed35live092cpu130p2e174",
+      "currentJobId": "phone-code-main-55f065b7",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 356.1,
-      "lastSeen": "2027-01-02T12:27:46.922Z"
+      "diskFreeGb": 363.8,
+      "lastSeen": "2027-01-02T12:38:56.542Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -159,34 +159,56 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 36.3,
-      "lastSeen": "2027-01-02T12:27:48.481Z"
+      "diskFreeGb": 20.3,
+      "lastSeen": "2027-01-02T12:38:41.269Z"
     }
   ],
   "running": [
     {
-      "id": "composed35live092cpu130p2e174",
-      "project": "tinytour",
+      "id": "phone-code-main-55f065b7",
+      "project": "peloton",
       "machine": "p1-gpu-2"
     },
     {
-      "id": "dutchcpu158kickrcd347staticr2",
+      "id": "dutchcpu158kickrcd347staticr3",
       "project": "tinytour",
       "machine": "kickr"
-    }
-  ],
-  "waiting": [
+    },
     {
-      "id": "b1515e3native1",
+      "id": "farmtrackmain20i5e174live092",
       "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
+      "machine": "i5-hub"
     },
     {
       "id": "piccosttta1e174r6",
       "project": "tinytour",
+      "machine": "p1-gpu-1"
+    }
+  ],
+  "waiting": [
+    {
+      "id": "phone-code-pilot-ae6d7be9",
+      "project": "peloton",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with phone-code-main-55f065b7; other machines will not take it"
+    },
+    {
+      "id": "composed35live092native7p1e174",
+      "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
+      "reason": "Pinned to p1-gpu-1, which is busy with piccosttta1e174r6; other machines will not take it"
+    },
+    {
+      "id": "composed35live092mounta23p2e174",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with phone-code-main-55f065b7; other machines will not take it"
+    },
+    {
+      "id": "piccosttta1e174r7",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with piccosttta1e174r6; other machines will not take it"
     },
     {
       "id": "picmatvwb1e174r1",
