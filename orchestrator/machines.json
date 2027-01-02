@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-02T01:01:11.007Z",
-  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
+  "generatedAt": "2027-01-02T01:11:20.763Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 5 running, 8 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0920-gsi-46e6beb4-i5-hub-e173-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-02T01:00:57.980Z"
+      "lastSeen": "2027-01-02T01:11:17.792Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "t92lock",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 105.8,
-      "lastSeen": "2027-01-02T01:00:02.346Z"
+      "diskFreeGb": 108.6,
+      "lastSeen": "2027-01-02T01:10:27.226Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 50.5,
-      "lastSeen": "2027-01-02T01:00:54.912Z"
+      "lastSeen": "2027-01-02T01:10:30.341Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "tfieldhintp2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 373.2,
-      "lastSeen": "2027-01-02T01:01:10.347Z"
+      "diskFreeGb": 364.7,
+      "lastSeen": "2027-01-02T01:11:20.274Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -160,14 +160,24 @@
         "nvidia"
       ],
       "diskFreeGb": 51.1,
-      "lastSeen": "2027-01-02T01:01:10.374Z"
+      "lastSeen": "2027-01-02T01:11:16.306Z"
     }
   ],
   "running": [
     {
-      "id": "t92lock",
+      "id": "v0920-units-46e6beb4-kickr-e173-r1",
       "project": "tinytour",
       "machine": "kickr"
+    },
+    {
+      "id": "v0920-gsi-46e6beb4-i5-hub-e173-r1",
+      "project": "tinytour",
+      "machine": "i5-hub"
+    },
+    {
+      "id": "tfieldhintp2",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
     },
     {
       "id": "v0920-bench-7dfb0bca-win-dev-e173-r1",
@@ -181,6 +191,48 @@
     }
   ],
   "waiting": [
+    {
+      "id": "n093cpu232p2",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with tfieldhintp2; other machines will not take it"
+    },
+    {
+      "id": "b1139lapfactp2r2",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with tfieldhintp2; other machines will not take it"
+    },
+    {
+      "id": "v0920-static-stage-46e6beb4-kickr-e173-r1",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "waiting for a free slot"
+    },
+    {
+      "id": "v0920-independent-units-46e6beb4-p1-gpu-1-e173-r1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with v0920-independent-units-7dfb0bca-p1-gpu-1-e173-r1; other machines will not take it"
+    },
+    {
+      "id": "v0920-hosted-46e6beb4-p1-r1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with v0920-independent-units-7dfb0bca-p1-gpu-1-e173-r1; other machines will not take it"
+    },
+    {
+      "id": "v0920-browser-46e6beb4-p1-r1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with v0920-independent-units-7dfb0bca-p1-gpu-1-e173-r1; other machines will not take it"
+    },
+    {
+      "id": "v0920-bench-46e6beb4-win-dev-e173-r1",
+      "project": "tinytour",
+      "target": "win-dev",
+      "reason": "Pinned to win-dev, which is busy with v0920-bench-7dfb0bca-win-dev-e173-r1; other machines will not take it"
+    },
     {
       "id": "b1503t241e172r1",
       "project": "tinytour",
