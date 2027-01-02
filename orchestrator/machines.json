@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-02T12:56:22.655Z",
-  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 3 queued",
+  "generatedAt": "2027-01-02T13:07:01.467Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 4 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "composed35live092mountc29i5e174",
+      "currentJobId": "farmtrackorder15i5e174live092",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-02T12:56:20.704Z"
+      "lastSeen": "2027-01-02T13:06:58.165Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "composed35live092mountb26kickre174",
+      "currentJobId": "composed35live092mountd24kickre174",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 97.1,
-      "lastSeen": "2027-01-02T12:56:14.850Z"
+      "diskFreeGb": 96.2,
+      "lastSeen": "2027-01-02T13:06:57.904Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "piccosttta1e174r7",
+      "currentJobId": "piccosttta1e174r8",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 50.6,
-      "lastSeen": "2027-01-02T12:55:38.051Z"
+      "diskFreeGb": 44.8,
+      "lastSeen": "2027-01-02T13:06:17.718Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 363.8,
-      "lastSeen": "2027-01-02T12:55:55.363Z"
+      "lastSeen": "2027-01-02T13:06:56.121Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -159,23 +159,34 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 12.9,
-      "lastSeen": "2027-01-02T12:56:05.903Z"
+      "diskFreeGb": 22.1,
+      "lastSeen": "2027-01-02T13:06:51.338Z"
     }
   ],
   "running": [
     {
-      "id": "composed35live092mountc29i5e174",
+      "id": "farmtrackorder15i5e174live092",
       "project": "tinytour",
       "machine": "i5-hub"
     },
     {
-      "id": "piccosttta1e174r7",
+      "id": "composed35live092mountd24kickre174",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
+    {
+      "id": "piccosttta1e174r8",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
+    {
+      "id": "b1515e3native2",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with piccosttta1e174r8; other machines will not take it"
+    },
     {
       "id": "picmatvwb1e174r1",
       "project": "tinytour",
