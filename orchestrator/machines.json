@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T10:04:20.294Z",
-  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 7 queued",
+  "generatedAt": "2027-01-02T10:16:50.802Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 7 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-02T10:04:16.046Z"
+      "lastSeen": "2027-01-02T10:16:47.221Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 97.3,
-      "lastSeen": "2027-01-02T10:03:26.150Z"
+      "lastSeen": "2027-01-02T10:16:37.587Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 46.1,
-      "lastSeen": "2027-01-02T10:03:29.039Z"
+      "lastSeen": "2027-01-02T10:14:13.059Z"
     },
     {
       "id": "p1-gpu-2",
@@ -104,7 +104,7 @@
         "nvidia"
       ],
       "diskFreeGb": 372.1,
-      "lastSeen": "2027-01-02T10:04:18.361Z"
+      "lastSeen": "2027-01-02T10:16:48.427Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -161,7 +161,7 @@
         "nvidia"
       ],
       "diskFreeGb": 36.8,
-      "lastSeen": "2027-01-02T10:04:09.708Z"
+      "lastSeen": "2027-01-02T10:16:46.916Z"
     }
   ],
   "running": [
@@ -179,11 +179,6 @@
       "id": "v0920-bench-cd3477ae-i5-hub-e174-r1",
       "project": "tinytour",
       "machine": "i5-hub"
-    },
-    {
-      "id": "tt092extradet1p1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
