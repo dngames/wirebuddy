@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-02T15:52:09.793Z",
-  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
+  "generatedAt": "2027-01-02T16:03:41.486Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 9 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "b1423carouselcpu6i5",
+      "currentJobId": "q60-b-083faeb7-bench",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-02T15:52:05.661Z"
+      "lastSeen": "2027-01-02T16:03:38.162Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "ttstartvalelint2d68kickr3",
+      "currentJobId": "next26bb9dnativea3kickre176",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 98.7,
-      "lastSeen": "2027-01-02T15:52:09.109Z"
+      "lastSeen": "2027-01-02T16:03:41.413Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,12 +80,12 @@
         "nvidia"
       ],
       "diskFreeGb": 48.6,
-      "lastSeen": "2027-01-02T15:52:06.756Z"
+      "lastSeen": "2027-01-02T16:02:51.359Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "floraalmond117cpu84264",
+      "currentJobId": "q60-b-083faeb7-generated-serial",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 356.1,
-      "lastSeen": "2027-01-02T15:52:06.390Z"
+      "diskFreeGb": 356,
+      "lastSeen": "2027-01-02T16:03:37.496Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -159,26 +159,26 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 3.1,
+      "diskFreeGb": 3,
       "lowDisk": true,
-      "lastSeen": "2027-01-02T15:51:39.876Z"
+      "lastSeen": "2027-01-02T16:03:23.625Z"
     }
   ],
   "running": [
     {
-      "id": "b1423carouselcpu6i5",
+      "id": "q60-b-083faeb7-bench",
       "project": "tinytour",
       "machine": "i5-hub"
     },
     {
-      "id": "ttstartvalelint2d68kickr3",
-      "project": "tinytour",
-      "machine": "kickr"
-    },
-    {
-      "id": "floraalmond117cpu84264",
+      "id": "q60-b-083faeb7-generated-serial",
       "project": "tinytour",
       "machine": "p1-gpu-2"
+    },
+    {
+      "id": "next26bb9dnativea3kickre176",
+      "project": "tinytour",
+      "machine": "kickr"
     },
     {
       "id": "q60-083faeb7-gsi-win-r2",
@@ -187,6 +187,42 @@
     }
   ],
   "waiting": [
+    {
+      "id": "visualb621b1015bb7ei5e176",
+      "project": "tinytour",
+      "target": "i5-hub",
+      "reason": "Pinned to i5-hub, which is busy with q60-b-083faeb7-bench; other machines will not take it"
+    },
+    {
+      "id": "q60-b-083faeb7-static-stage",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with q60-b-083faeb7-generated-serial; other machines will not take it"
+    },
+    {
+      "id": "q60-b-083faeb7-integration",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with q60-083faeb7-gsi-win-r2; other machines will not take it"
+    },
+    {
+      "id": "q60-b-083faeb7-browser",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with q60-083faeb7-gsi-win-r2; other machines will not take it"
+    },
+    {
+      "id": "q60-b-083faeb7-units",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with next26bb9dnativea3kickre176; other machines will not take it"
+    },
+    {
+      "id": "watchdefault20c6e05p2e176",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with q60-b-083faeb7-generated-serial; other machines will not take it"
+    },
     {
       "id": "picmatvwb1e174r1",
       "project": "tinytour",
