@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T09:42:36.036Z",
-  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 6 queued",
+  "generatedAt": "2027-01-02T09:53:33.119Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 5 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-02T09:42:34.059Z"
+      "lastSeen": "2027-01-02T09:53:30.108Z"
     },
     {
       "id": "kickr",
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 97.4,
-      "lastSeen": "2027-01-02T09:41:57.782Z"
+      "lastSeen": "2027-01-02T09:52:55.938Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "v0920-rest-cd3477ae-p1-e174-r1",
+      "currentJobId": "tt092extradet1p1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 43.2,
-      "lastSeen": "2027-01-02T09:41:36.101Z"
+      "diskFreeGb": 46.5,
+      "lastSeen": "2027-01-02T09:52:16.700Z"
     },
     {
       "id": "p1-gpu-2",
@@ -104,7 +104,7 @@
         "nvidia"
       ],
       "diskFreeGb": 372.1,
-      "lastSeen": "2027-01-02T09:42:33.236Z"
+      "lastSeen": "2027-01-02T09:53:28.309Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -161,7 +161,7 @@
         "nvidia"
       ],
       "diskFreeGb": 37.3,
-      "lastSeen": "2027-01-02T09:42:34.558Z"
+      "lastSeen": "2027-01-02T09:53:06.877Z"
     }
   ],
   "running": [
@@ -176,14 +176,14 @@
       "machine": "kickr"
     },
     {
-      "id": "v0920-rest-cd3477ae-p1-e174-r1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
       "id": "v0920-bench-cd3477ae-i5-hub-e174-r1",
       "project": "tinytour",
       "machine": "i5-hub"
+    },
+    {
+      "id": "tt092extradet1p1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
@@ -210,12 +210,6 @@
       "project": "tinytour",
       "target": "kickr",
       "reason": "Pinned to kickr, which is busy with v0920-units-cd3477ae-kickr-e174-r1; other machines will not take it"
-    },
-    {
-      "id": "tt092extradet1p1",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with v0920-rest-cd3477ae-p1-e174-r1; other machines will not take it"
     },
     {
       "id": "b1503t241e172r1",
