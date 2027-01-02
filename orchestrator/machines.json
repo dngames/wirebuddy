@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-02T00:29:32.859Z",
-  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 5 running, 3 queued",
+  "generatedAt": "2027-01-02T00:39:53.571Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "v0920-gsi-7dfb0bca-i5-hub-e173-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-02T00:29:30.736Z"
+      "lastSeen": "2027-01-02T00:39:45.692Z"
     },
     {
       "id": "kickr",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 100.9,
-      "lastSeen": "2027-01-02T00:29:30.088Z"
+      "diskFreeGb": 101,
+      "lastSeen": "2027-01-02T00:39:22.737Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 51,
-      "lastSeen": "2027-01-02T00:29:08.527Z"
+      "diskFreeGb": 50.6,
+      "lastSeen": "2027-01-02T00:39:42.356Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "touchresizep2e173r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 364.7,
-      "lastSeen": "2027-01-02T00:29:31.468Z"
+      "diskFreeGb": 373.2,
+      "lastSeen": "2027-01-02T00:39:31.943Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -159,16 +159,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 51.8,
-      "lastSeen": "2027-01-02T00:29:32.574Z"
+      "diskFreeGb": 51.2,
+      "lastSeen": "2027-01-02T00:39:53.515Z"
     }
   ],
   "running": [
-    {
-      "id": "touchresizep2e173r1",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
     {
       "id": "v0920-bench-7dfb0bca-win-dev-e173-r1",
       "project": "tinytour",
@@ -183,20 +178,9 @@
       "id": "v0920-units-7dfb0bca-kickr-e173-r1",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "v0920-gsi-7dfb0bca-i5-hub-e173-r1",
-      "project": "tinytour",
-      "machine": "i5-hub"
     }
   ],
   "waiting": [
-    {
-      "id": "b788watchdom6p2",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with touchresizep2e173r1; other machines will not take it"
-    },
     {
       "id": "v0920-static-stage-7dfb0bca-kickr-e173-r1",
       "project": "tinytour",
