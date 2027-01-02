@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2027-01-02T04:19:53.723Z",
-  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 5 running, 2 queued",
+  "generatedAt": "2027-01-02T04:30:02.929Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "namedwatchcover46e6i5e173r2",
+      "currentJobId": null,
       "activeHeavy": 0,
-      "activeLight": 1,
+      "activeLight": 0,
       "capabilities": [
         "baker",
         "cpu-test",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-02T04:19:49.558Z"
+      "lastSeen": "2027-01-02T04:29:56.724Z"
     },
     {
       "id": "kickr",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 101.6,
-      "lastSeen": "2027-01-02T04:19:42.701Z"
+      "diskFreeGb": 100.2,
+      "lastSeen": "2027-01-02T04:29:53.933Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,13 +80,13 @@
         "nvidia"
       ],
       "diskFreeGb": 50.3,
-      "lastSeen": "2027-01-02T04:17:28.309Z"
+      "lastSeen": "2027-01-02T04:29:56.504Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "n22p2",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 364.6,
-      "lastSeen": "2027-01-02T04:19:51.621Z"
+      "diskFreeGb": 373.1,
+      "lastSeen": "2027-01-02T04:29:56.035Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -160,20 +160,10 @@
         "nvidia"
       ],
       "diskFreeGb": 47.7,
-      "lastSeen": "2027-01-02T04:19:50.036Z"
+      "lastSeen": "2027-01-02T04:30:00.951Z"
     }
   ],
   "running": [
-    {
-      "id": "n22p2",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
-    {
-      "id": "namedwatchcover46e6i5e173r2",
-      "project": "tinytour",
-      "machine": "i5-hub"
-    },
     {
       "id": "t92ja22kd",
       "project": "tinytour",
