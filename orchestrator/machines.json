@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T14:31:49.383Z",
-  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 5 queued",
+  "generatedAt": "2027-01-02T14:43:04.960Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 8 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-02T14:31:46.940Z"
+      "lastSeen": "2027-01-02T14:43:02.783Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "q60-083faeb7-units-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 107.2,
-      "lastSeen": "2027-01-02T14:31:41.769Z"
+      "diskFreeGb": 100,
+      "lastSeen": "2027-01-02T14:43:01.054Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "v0930-gsi-bb9d50cc-p1-e174-r1",
+      "currentJobId": "piccosttta1e174r9",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 45.4,
-      "lastSeen": "2027-01-02T14:29:39.787Z"
+      "diskFreeGb": 44.6,
+      "lastSeen": "2027-01-02T14:41:24.438Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "q60-083faeb7-gsi-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 363.7,
-      "lastSeen": "2027-01-02T14:31:22.639Z"
+      "diskFreeGb": 356.1,
+      "lastSeen": "2027-01-02T14:43:01.121Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -159,34 +159,57 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 18.7,
-      "lastSeen": "2027-01-02T14:31:33.920Z"
+      "diskFreeGb": 11.5,
+      "lastSeen": "2027-01-02T14:42:58.690Z"
     }
   ],
   "running": [
     {
+      "id": "q60-083faeb7-gsi-r1",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
+    {
+      "id": "q60-083faeb7-units-r1",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
+    {
       "id": "v0930-bench-bb9d50cc-i5-hub-e174-r1",
       "project": "tinytour",
       "machine": "i5-hub"
-    },
-    {
-      "id": "v0930-gsi-bb9d50cc-p1-e174-r1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
     {
+      "id": "q60-083faeb7-static-r1",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with q60-083faeb7-gsi-r1; other machines will not take it"
+    },
+    {
+      "id": "q60-083faeb7-bench-r1",
+      "project": "tinytour",
+      "target": "i5-hub",
+      "reason": "Pinned to i5-hub, which is busy with v0930-bench-bb9d50cc-i5-hub-e174-r1; other machines will not take it"
+    },
+    {
+      "id": "q60-083faeb7-browser-r1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with piccosttta1e174r9; other machines will not take it"
+    },
+    {
+      "id": "next26bb9dnativea5p1e174",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "Pinned to p1-gpu-1, which is busy with piccosttta1e174r9; other machines will not take it"
+    },
+    {
       "id": "piccosttta1e175r10",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with v0930-gsi-bb9d50cc-p1-e174-r1; other machines will not take it"
-    },
-    {
-      "id": "piccosttta1e174r9",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with v0930-gsi-bb9d50cc-p1-e174-r1; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with piccosttta1e174r9; other machines will not take it"
     },
     {
       "id": "picmatvwb1e174r1",
