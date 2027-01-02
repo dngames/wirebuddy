@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T13:28:04.047Z",
-  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 6 queued",
+  "generatedAt": "2027-01-02T13:38:10.322Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 7 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-02T13:28:00.998Z"
+      "lastSeen": "2027-01-02T13:38:06.770Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 96.9,
-      "lastSeen": "2027-01-02T13:28:03.939Z"
+      "lastSeen": "2027-01-02T13:38:09.979Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 44.5,
-      "lastSeen": "2027-01-02T13:27:31.729Z"
+      "diskFreeGb": 41.6,
+      "lastSeen": "2027-01-02T13:38:07.614Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 356.1,
-      "lastSeen": "2027-01-02T13:27:59.538Z"
+      "lastSeen": "2027-01-02T13:38:09.610Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -159,8 +159,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 21.7,
-      "lastSeen": "2027-01-02T13:27:56.818Z"
+      "diskFreeGb": 21.3,
+      "lastSeen": "2027-01-02T13:37:59.413Z"
     }
   ],
   "running": [
@@ -186,6 +186,12 @@
     }
   ],
   "waiting": [
+    {
+      "id": "b1518window091kickr4",
+      "project": "tinytour",
+      "target": "kickr",
+      "reason": "Pinned to kickr, which is busy with v0930-units-bb9d50cc-kickr-e174-r1; other machines will not take it"
+    },
     {
       "id": "b1416cd347stock39cand42cpu",
       "project": "tinytour",
