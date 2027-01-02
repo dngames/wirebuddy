@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T11:45:18.140Z",
-  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 4 queued",
+  "generatedAt": "2027-01-02T11:55:42.168Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-02T11:45:13.597Z"
+      "lastSeen": "2027-01-02T11:55:39.585Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 105.1,
-      "lastSeen": "2027-01-02T11:45:11.426Z"
+      "lastSeen": "2027-01-02T11:55:19.152Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,12 +80,12 @@
         "nvidia"
       ],
       "diskFreeGb": 53.2,
-      "lastSeen": "2027-01-02T11:44:34.484Z"
+      "lastSeen": "2027-01-02T11:54:29.802Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "externalninefirst22cpu47p2e174",
+      "currentJobId": "externalninefirst22mounta14p2e174",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 356.2,
-      "lastSeen": "2027-01-02T11:45:13.287Z"
+      "lastSeen": "2027-01-02T11:55:20.416Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -135,9 +135,9 @@
     {
       "id": "win-dev",
       "mode": "light",
-      "currentJobId": null,
+      "currentJobId": "REL-20270102115132-9d7d",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -160,17 +160,17 @@
         "nvidia"
       ],
       "diskFreeGb": 36.4,
-      "lastSeen": "2027-01-02T11:45:12.558Z"
+      "lastSeen": "2027-01-02T11:55:37.647Z"
     }
   ],
   "running": [
     {
-      "id": "externalninefirst22cpu47p2e174",
+      "id": "REL-20270102115132-9d7d",
       "project": "tinytour",
-      "machine": "p1-gpu-2"
+      "machine": "win-dev"
     },
     {
-      "id": "first22repeatcandidatep1e174",
+      "id": "piccosttta1e174r4",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     },
@@ -181,12 +181,6 @@
     }
   ],
   "waiting": [
-    {
-      "id": "piccosttta1e174r4",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "waiting for a free slot"
-    },
     {
       "id": "picmatvwb1e174r1",
       "project": "tinytour",
