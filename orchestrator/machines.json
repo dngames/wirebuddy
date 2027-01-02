@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T07:10:06.966Z",
-  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
+  "generatedAt": "2027-01-02T07:15:01.182Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-02T07:10:04.205Z"
+      "lastSeen": "2027-01-02T07:14:58.789Z"
     },
     {
       "id": "kickr",
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 102.4,
-      "lastSeen": "2027-01-02T07:09:07.577Z"
+      "diskFreeGb": 97.1,
+      "lastSeen": "2027-01-02T07:14:36.000Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "t924948orig22p1",
+      "currentJobId": "picmattta1e174r2",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 49.4,
-      "lastSeen": "2027-01-02T07:08:48.541Z"
+      "diskFreeGb": 50.7,
+      "lastSeen": "2027-01-02T07:14:12.519Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "b1246-pilot-a8277ab6",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -100,10 +100,11 @@
         "bash"
       ],
       "gpuAdapters": [
+        "intel gen-12lp",
         "nvidia"
       ],
       "diskFreeGb": 372.2,
-      "lastSeen": "2027-01-02T07:10:04.639Z"
+      "lastSeen": "2027-01-02T07:14:31.159Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -159,8 +160,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 39.8,
-      "lastSeen": "2027-01-02T07:09:44.880Z"
+      "diskFreeGb": 39.3,
+      "lastSeen": "2027-01-02T07:14:59.571Z"
     }
   ],
   "running": [
@@ -175,23 +176,12 @@
       "machine": "i5-hub"
     },
     {
-      "id": "b1246-pilot-a8277ab6",
-      "project": "peloton",
-      "machine": "p1-gpu-2"
-    },
-    {
-      "id": "t924948orig22p1",
+      "id": "picmattta1e174r2",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
-    {
-      "id": "picmattta1e174r2",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with t924948orig22p1; other machines will not take it"
-    },
     {
       "id": "picmatvwa1e174r1",
       "project": "tinytour",
@@ -207,7 +197,7 @@
   ],
   "groups": [],
   "hub": {
-    "commit": "469b7f230221a32b894efb0d8c7c93ca50eb4ab3",
+    "commit": "a8277ab627a13e8e2812c46e704f2981115c8cb3",
     "lastGood": "469b7f230221a32b894efb0d8c7c93ca50eb4ab3",
     "lastUpdate": {
       "from": "69275d2db83952b5f905ffe370e27e4ac4068e91",
