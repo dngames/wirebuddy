@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-02T02:24:56.144Z",
-  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 3 queued",
+  "generatedAt": "2027-01-02T02:35:13.169Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "v0920-preflight-0a9f9b68-i5-e173-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-02T02:24:52.399Z"
+      "lastSeen": "2027-01-02T02:34:52.299Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "t92anchork19",
+      "currentJobId": "t92anchorkd",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 105.6,
-      "lastSeen": "2027-01-02T02:24:09.808Z"
+      "diskFreeGb": 105.7,
+      "lastSeen": "2027-01-02T02:34:33.764Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 50.3,
-      "lastSeen": "2027-01-02T02:23:56.024Z"
+      "lastSeen": "2027-01-02T02:33:18.735Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 373.1,
-      "lastSeen": "2027-01-02T02:24:37.988Z"
+      "lastSeen": "2027-01-02T02:34:53.875Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -159,18 +159,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 37.4,
-      "lastSeen": "2027-01-02T02:24:51.967Z"
+      "diskFreeGb": 35.6,
+      "lastSeen": "2027-01-02T02:35:12.800Z"
     }
   ],
   "running": [
     {
-      "id": "v0920-preflight-0a9f9b68-i5-e173-r1",
-      "project": "tinytour",
-      "machine": "i5-hub"
-    },
-    {
-      "id": "t92anchork19",
+      "id": "t92anchorkd",
       "project": "tinytour",
       "machine": "kickr"
     },
