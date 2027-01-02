@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T09:53:33.119Z",
-  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 5 queued",
+  "generatedAt": "2027-01-02T10:04:20.294Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 7 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-02T09:53:30.108Z"
+      "lastSeen": "2027-01-02T10:04:16.046Z"
     },
     {
       "id": "kickr",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 97.4,
-      "lastSeen": "2027-01-02T09:52:55.938Z"
+      "diskFreeGb": 97.3,
+      "lastSeen": "2027-01-02T10:03:26.150Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 46.5,
-      "lastSeen": "2027-01-02T09:52:16.700Z"
+      "diskFreeGb": 46.1,
+      "lastSeen": "2027-01-02T10:03:29.039Z"
     },
     {
       "id": "p1-gpu-2",
@@ -104,7 +104,7 @@
         "nvidia"
       ],
       "diskFreeGb": 372.1,
-      "lastSeen": "2027-01-02T09:53:28.309Z"
+      "lastSeen": "2027-01-02T10:04:18.361Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -160,8 +160,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 37.3,
-      "lastSeen": "2027-01-02T09:53:06.877Z"
+      "diskFreeGb": 36.8,
+      "lastSeen": "2027-01-02T10:04:09.708Z"
     }
   ],
   "running": [
@@ -187,6 +187,18 @@
     }
   ],
   "waiting": [
+    {
+      "id": "b005-notice-pilot-c08d21e2",
+      "project": "peloton",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with b1042-full-9dbbfb4e-e13; other machines will not take it"
+    },
+    {
+      "id": "b005-notice-main-404594c7",
+      "project": "peloton",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with b1042-full-9dbbfb4e-e13; other machines will not take it"
+    },
     {
       "id": "first22cpu96p2e174",
       "project": "tinytour",
