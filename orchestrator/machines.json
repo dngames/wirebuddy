@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T07:15:01.182Z",
-  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
+  "generatedAt": "2027-01-02T07:17:20.431Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-02T07:14:58.789Z"
+      "lastSeen": "2027-01-02T07:17:16.583Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 97.1,
-      "lastSeen": "2027-01-02T07:14:36.000Z"
+      "lastSeen": "2027-01-02T07:16:36.774Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 50.7,
-      "lastSeen": "2027-01-02T07:14:12.519Z"
+      "diskFreeGb": 49.5,
+      "lastSeen": "2027-01-02T07:16:19.178Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "heldenterawards27p2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -103,8 +103,8 @@
         "intel gen-12lp",
         "nvidia"
       ],
-      "diskFreeGb": 372.2,
-      "lastSeen": "2027-01-02T07:14:31.159Z"
+      "diskFreeGb": 364.6,
+      "lastSeen": "2027-01-02T07:17:18.962Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -161,10 +161,15 @@
         "nvidia"
       ],
       "diskFreeGb": 39.3,
-      "lastSeen": "2027-01-02T07:14:59.571Z"
+      "lastSeen": "2027-01-02T07:16:59.950Z"
     }
   ],
   "running": [
+    {
+      "id": "heldenterawards27p2",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
     {
       "id": "t92framekdr2",
       "project": "tinytour",
@@ -198,7 +203,7 @@
   "groups": [],
   "hub": {
     "commit": "a8277ab627a13e8e2812c46e704f2981115c8cb3",
-    "lastGood": "469b7f230221a32b894efb0d8c7c93ca50eb4ab3",
+    "lastGood": "a8277ab627a13e8e2812c46e704f2981115c8cb3",
     "lastUpdate": {
       "from": "69275d2db83952b5f905ffe370e27e4ac4068e91",
       "to": "eb5a69f95a83ebf2ab78ee13b37cca59ec45bd2c",
