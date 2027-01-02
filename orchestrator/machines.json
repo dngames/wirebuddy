@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T14:59:40.541Z",
-  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 5 running, 7 queued",
+  "generatedAt": "2027-01-02T15:04:26.379Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 6 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-02T14:59:35.859Z"
+      "lastSeen": "2027-01-02T15:04:21.543Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 99.5,
-      "lastSeen": "2027-01-02T14:59:37.886Z"
+      "lastSeen": "2027-01-02T15:04:23.143Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "piccosttta1e175r10",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 44.6,
-      "lastSeen": "2027-01-02T14:58:49.346Z"
+      "diskFreeGb": 53,
+      "lastSeen": "2027-01-02T15:02:21.125Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 356.1,
-      "lastSeen": "2027-01-02T14:59:36.170Z"
+      "lastSeen": "2027-01-02T15:04:26.195Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -135,9 +135,9 @@
     {
       "id": "win-dev",
       "mode": "light",
-      "currentJobId": "v0930assemblybb9d50ccwdlight175r1",
+      "currentJobId": null,
       "activeHeavy": 0,
-      "activeLight": 1,
+      "activeLight": 0,
       "capabilities": [
         "release-host",
         "gpu-webgpu",
@@ -159,17 +159,11 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 6.6,
-      "lowDisk": true,
-      "lastSeen": "2027-01-02T14:59:37.143Z"
+      "diskFreeGb": 11.4,
+      "lastSeen": "2027-01-02T15:04:00.574Z"
     }
   ],
   "running": [
-    {
-      "id": "v0930assemblybb9d50ccwdlight175r1",
-      "project": "tinytour",
-      "machine": "win-dev"
-    },
     {
       "id": "q60-083faeb7-bench-r1",
       "project": "tinytour",
@@ -181,14 +175,14 @@
       "machine": "p1-gpu-2"
     },
     {
+      "id": "q60-083faeb7-browser-r1",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
+    {
       "id": "q60-083faeb7-units-r1",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "piccosttta1e175r10",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
@@ -209,12 +203,6 @@
       "project": "tinytour",
       "target": "p1-gpu-2",
       "reason": "Pinned to p1-gpu-2, which is busy with q60-083faeb7-gsi-r1; other machines will not take it"
-    },
-    {
-      "id": "q60-083faeb7-browser-r1",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with piccosttta1e175r10; other machines will not take it"
     },
     {
       "id": "picmatvwb1e174r1",
