@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T05:59:19.374Z",
+  "generatedAt": "2027-01-02T06:09:46.905Z",
   "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
   "machines": [
     {
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-02T05:59:18.382Z"
+      "lastSeen": "2027-01-02T06:09:20.890Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 108.4,
-      "lastSeen": "2027-01-02T05:58:54.696Z"
+      "lastSeen": "2027-01-02T06:09:27.109Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "filler-routes-vale-mountain-r3-0a9f9b68",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 57.9,
-      "lastSeen": "2027-01-02T05:58:42.007Z"
+      "diskFreeGb": 50.5,
+      "lastSeen": "2027-01-02T06:08:07.850Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 372.2,
-      "lastSeen": "2027-01-02T05:58:57.498Z"
+      "lastSeen": "2027-01-02T06:09:30.819Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -135,8 +135,8 @@
     {
       "id": "win-dev",
       "mode": "full",
-      "currentJobId": "v0920-bench-0a9f9b68-win-dev-e173-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,15 +159,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 47.5,
-      "lastSeen": "2027-01-02T05:59:18.972Z"
+      "diskFreeGb": 55.1,
+      "lastSeen": "2027-01-02T06:09:26.937Z"
     }
   ],
   "running": [
     {
-      "id": "v0920-bench-0a9f9b68-win-dev-e173-r1",
+      "id": "filler-routes-vale-mountain-r3-0a9f9b68",
       "project": "tinytour",
-      "machine": "win-dev"
+      "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
