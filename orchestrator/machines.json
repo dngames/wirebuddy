@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T05:22:26.430Z",
-  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 1 queued",
+  "generatedAt": "2027-01-02T05:33:47.505Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-02T05:22:23.818Z"
+      "lastSeen": "2027-01-02T05:33:44.937Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 108.4,
-      "lastSeen": "2027-01-02T05:21:55.290Z"
+      "lastSeen": "2027-01-02T05:33:02.680Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "t92ja22p1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54.4,
-      "lastSeen": "2027-01-02T05:21:40.794Z"
+      "diskFreeGb": 57.9,
+      "lastSeen": "2027-01-02T05:33:47.489Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-routes-own-looks-r2-0a9f9b68",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 365.6,
-      "lastSeen": "2027-01-02T05:22:22.298Z"
+      "diskFreeGb": 373.1,
+      "lastSeen": "2027-01-02T05:33:23.033Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -160,24 +160,14 @@
         "nvidia"
       ],
       "diskFreeGb": 47.5,
-      "lastSeen": "2027-01-02T05:22:25.807Z"
+      "lastSeen": "2027-01-02T05:33:46.778Z"
     }
   ],
   "running": [
     {
-      "id": "filler-routes-own-looks-r2-0a9f9b68",
-      "project": "tinytour",
-      "machine": "p1-gpu-2"
-    },
-    {
       "id": "filler-units-i5-r2-0a9f9b68",
       "project": "tinytour",
       "machine": "i5-hub"
-    },
-    {
-      "id": "t92ja22p1",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
     },
     {
       "id": "v0920-bench-0a9f9b68-win-dev-e173-r1",
