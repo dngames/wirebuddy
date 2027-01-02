@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-02T02:45:55.429Z",
-  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 2 queued",
+  "generatedAt": "2027-01-02T02:56:52.680Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 5 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "v0920-gsi-0a9f9b68-i5-hub-e173-r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-02T02:45:37.911Z"
+      "lastSeen": "2027-01-02T02:56:50.834Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "t92anchorkd",
+      "currentJobId": "v0920-units-0a9f9b68-kickr-e173-r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 100.2,
-      "lastSeen": "2027-01-02T02:45:33.135Z"
+      "diskFreeGb": 101.4,
+      "lastSeen": "2027-01-02T02:55:28.650Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,12 +80,12 @@
         "nvidia"
       ],
       "diskFreeGb": 50.3,
-      "lastSeen": "2027-01-02T02:44:47.644Z"
+      "lastSeen": "2027-01-02T02:56:35.723Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "filler-far-near-scripted-46e6beb4",
+      "currentJobId": "vwprofile46e6p2r1",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 365.1,
-      "lastSeen": "2027-01-02T02:45:53.240Z"
+      "diskFreeGb": 365.5,
+      "lastSeen": "2027-01-02T02:56:51.415Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -159,20 +159,25 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 34.9,
-      "lastSeen": "2027-01-02T02:45:53.791Z"
+      "diskFreeGb": 34.8,
+      "lastSeen": "2027-01-02T02:56:49.756Z"
     }
   ],
   "running": [
     {
-      "id": "filler-far-near-scripted-46e6beb4",
+      "id": "vwprofile46e6p2r1",
       "project": "tinytour",
       "machine": "p1-gpu-2"
     },
     {
-      "id": "t92anchorkd",
+      "id": "v0920-units-0a9f9b68-kickr-e173-r1",
       "project": "tinytour",
       "machine": "kickr"
+    },
+    {
+      "id": "v0920-gsi-0a9f9b68-i5-hub-e173-r1",
+      "project": "tinytour",
+      "machine": "i5-hub"
     },
     {
       "id": "v0920-independent-units-46e6beb4-p1-gpu-1-e173-r1",
