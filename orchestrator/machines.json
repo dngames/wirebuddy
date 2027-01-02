@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-02T12:17:02.821Z",
-  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 3 queued",
+  "generatedAt": "2027-01-02T12:27:48.990Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 5 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "combinedthreetests20i5e174",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,13 +27,13 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-02T12:16:59.363Z"
+      "lastSeen": "2027-01-02T12:27:33.051Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "dutchcpu158kickrcd347staticr2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 104.8,
-      "lastSeen": "2027-01-02T12:16:55.324Z"
+      "diskFreeGb": 97.3,
+      "lastSeen": "2027-01-02T12:27:47.267Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,12 +80,12 @@
         "nvidia"
       ],
       "diskFreeGb": 53.2,
-      "lastSeen": "2027-01-02T12:16:45.189Z"
+      "lastSeen": "2027-01-02T12:26:09.435Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "benchwitness7ctlr3p2e174",
+      "currentJobId": "composed35live092cpu130p2e174",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 356.2,
-      "lastSeen": "2027-01-02T12:16:59.203Z"
+      "diskFreeGb": 356.1,
+      "lastSeen": "2027-01-02T12:27:46.922Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -160,27 +160,34 @@
         "nvidia"
       ],
       "diskFreeGb": 36.3,
-      "lastSeen": "2027-01-02T12:16:43.836Z"
+      "lastSeen": "2027-01-02T12:27:48.481Z"
     }
   ],
   "running": [
     {
-      "id": "benchwitness7ctlr3p2e174",
+      "id": "composed35live092cpu130p2e174",
       "project": "tinytour",
       "machine": "p1-gpu-2"
     },
     {
-      "id": "first22repeatvisiblecandidatep1e174",
+      "id": "dutchcpu158kickrcd347staticr2",
       "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
-      "id": "combinedthreetests20i5e174",
-      "project": "tinytour",
-      "machine": "i5-hub"
+      "machine": "kickr"
     }
   ],
   "waiting": [
+    {
+      "id": "b1515e3native1",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "waiting for a free slot"
+    },
+    {
+      "id": "piccosttta1e174r6",
+      "project": "tinytour",
+      "target": "p1-gpu-1",
+      "reason": "waiting for a free slot"
+    },
     {
       "id": "picmatvwb1e174r1",
       "project": "tinytour",
