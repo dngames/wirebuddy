@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-02T06:42:38.032Z",
-  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 2 running, 1 queued",
+  "generatedAt": "2027-01-02T06:47:59.704Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 1 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "rowpixorigini5r1",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-02T06:42:30.179Z"
+      "lastSeen": "2027-01-02T06:47:56.518Z"
     },
     {
       "id": "kickr",
@@ -54,13 +54,13 @@
         "nvidia"
       ],
       "diskFreeGb": 106.1,
-      "lastSeen": "2027-01-02T06:40:55.511Z"
+      "lastSeen": "2027-01-02T06:46:54.116Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "filler-routes-vw-coast-r2-0a9f9b68",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -79,8 +79,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 50.5,
-      "lastSeen": "2027-01-02T06:41:39.731Z"
+      "diskFreeGb": 57.9,
+      "lastSeen": "2027-01-02T06:47:44.383Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 372.2,
-      "lastSeen": "2027-01-02T06:42:14.620Z"
+      "lastSeen": "2027-01-02T06:47:34.242Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -134,9 +134,9 @@
     },
     {
       "id": "win-dev",
-      "mode": "full",
-      "currentJobId": "filler-photos-rtx500-0a9f9b68",
-      "activeHeavy": 1,
+      "mode": "light",
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "release-host",
@@ -159,20 +159,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 47.5,
-      "lastSeen": "2027-01-02T06:42:36.140Z"
+      "diskFreeGb": 56.4,
+      "lastSeen": "2027-01-02T06:47:37.434Z"
     }
   ],
   "running": [
     {
-      "id": "filler-photos-rtx500-0a9f9b68",
+      "id": "rowpixorigini5r1",
       "project": "tinytour",
-      "machine": "win-dev"
-    },
-    {
-      "id": "filler-routes-vw-coast-r2-0a9f9b68",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
+      "machine": "i5-hub"
     }
   ],
   "waiting": [
