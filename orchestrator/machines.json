@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-02T10:52:38.879Z",
-  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 5 queued",
+  "generatedAt": "2027-01-02T11:03:50.890Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 6 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "v0920-bench-cd3477ae-i5-hub-e174-r1",
+      "currentJobId": "surfacetransab20i5e174",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-02T10:52:37.566Z"
+      "lastSeen": "2027-01-02T11:03:46.331Z"
     },
     {
       "id": "kickr",
@@ -54,12 +54,12 @@
         "nvidia"
       ],
       "diskFreeGb": 97.5,
-      "lastSeen": "2027-01-02T10:52:38.312Z"
+      "lastSeen": "2027-01-02T11:03:48.586Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "first22c7p1e174",
+      "currentJobId": "benchwitness7ctlp1e174",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 45,
-      "lastSeen": "2027-01-02T10:52:18.379Z"
+      "diskFreeGb": 45.9,
+      "lastSeen": "2027-01-02T11:02:49.351Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "first22a37p2e174",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 363.8,
-      "lastSeen": "2027-01-02T10:52:25.239Z"
+      "diskFreeGb": 355.3,
+      "lastSeen": "2027-01-02T11:03:46.712Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -159,44 +159,50 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 36.6,
-      "lastSeen": "2027-01-02T10:52:33.687Z"
+      "diskFreeGb": 36.5,
+      "lastSeen": "2027-01-02T11:03:35.450Z"
     }
   ],
   "running": [
+    {
+      "id": "surfacetransab20i5e174",
+      "project": "tinytour",
+      "machine": "i5-hub"
+    },
+    {
+      "id": "benchwitness7ctlp1e174",
+      "project": "tinytour",
+      "machine": "p1-gpu-1"
+    },
     {
       "id": "first22a37p2e174",
       "project": "tinytour",
       "machine": "p1-gpu-2"
     },
     {
-      "id": "first22c7p1e174",
-      "project": "tinytour",
-      "machine": "p1-gpu-1"
-    },
-    {
       "id": "v0920-gsi-cd3477ae-kickr-e174-r1",
       "project": "tinytour",
       "machine": "kickr"
-    },
-    {
-      "id": "v0920-bench-cd3477ae-i5-hub-e174-r1",
-      "project": "tinytour",
-      "machine": "i5-hub"
     }
   ],
   "waiting": [
     {
-      "id": "benchwitness7ctlp1e174",
+      "id": "roadshoulderab20i5e174",
       "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with first22c7p1e174; other machines will not take it"
+      "target": "i5-hub",
+      "reason": "Pinned to i5-hub, which is busy with surfacetransab20i5e174; other machines will not take it"
+    },
+    {
+      "id": "b1515e3cpu125r2p2e174",
+      "project": "tinytour",
+      "target": "p1-gpu-2",
+      "reason": "Pinned to p1-gpu-2, which is busy with first22a37p2e174; other machines will not take it"
     },
     {
       "id": "piccosttta1e174r1",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with first22c7p1e174; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with benchwitness7ctlp1e174; other machines will not take it"
     },
     {
       "id": "picmatvwb1e174r1",
