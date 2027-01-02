@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2027-01-02T04:09:51.115Z",
-  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 2 queued",
+  "generatedAt": "2027-01-02T04:19:53.723Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 5 running, 2 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": null,
+      "currentJobId": "namedwatchcover46e6i5e173r2",
       "activeHeavy": 0,
-      "activeLight": 0,
+      "activeLight": 1,
       "capabilities": [
         "baker",
         "cpu-test",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-02T04:09:21.983Z"
+      "lastSeen": "2027-01-02T04:19:49.558Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "wrecftp46e6ke173r1",
+      "currentJobId": "t92ja22kd",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 104.9,
-      "lastSeen": "2027-01-02T04:09:06.959Z"
+      "diskFreeGb": 101.6,
+      "lastSeen": "2027-01-02T04:19:42.701Z"
     },
     {
       "id": "p1-gpu-1",
@@ -79,14 +79,14 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 54.4,
-      "lastSeen": "2027-01-02T04:08:52.778Z"
+      "diskFreeGb": 50.3,
+      "lastSeen": "2027-01-02T04:17:28.309Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": null,
-      "activeHeavy": 0,
+      "currentJobId": "n22p2",
+      "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
         "gpu-webgpu",
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 373.1,
-      "lastSeen": "2027-01-02T04:09:47.562Z"
+      "diskFreeGb": 364.6,
+      "lastSeen": "2027-01-02T04:19:51.621Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -159,13 +159,23 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 47.8,
-      "lastSeen": "2027-01-02T04:09:49.162Z"
+      "diskFreeGb": 47.7,
+      "lastSeen": "2027-01-02T04:19:50.036Z"
     }
   ],
   "running": [
     {
-      "id": "wrecftp46e6ke173r1",
+      "id": "n22p2",
+      "project": "tinytour",
+      "machine": "p1-gpu-2"
+    },
+    {
+      "id": "namedwatchcover46e6i5e173r2",
+      "project": "tinytour",
+      "machine": "i5-hub"
+    },
+    {
+      "id": "t92ja22kd",
       "project": "tinytour",
       "machine": "kickr"
     },
