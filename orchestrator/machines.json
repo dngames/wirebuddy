@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-02T12:39:00.676Z",
-  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 7 queued",
+  "generatedAt": "2027-01-02T12:49:22.734Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 5 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "farmtrackmain20i5e174live092",
+      "currentJobId": "composed35live092mountc29i5e174",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-02T12:38:58.518Z"
+      "lastSeen": "2027-01-02T12:49:21.993Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "dutchcpu158kickrcd347staticr3",
+      "currentJobId": "composed35live092mountb26kickre174",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,13 +53,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 97.3,
-      "lastSeen": "2027-01-02T12:38:56.854Z"
+      "diskFreeGb": 97.1,
+      "lastSeen": "2027-01-02T12:49:19.290Z"
     },
     {
       "id": "p1-gpu-1",
       "mode": "full",
-      "currentJobId": "piccosttta1e174r6",
+      "currentJobId": "composed35live092native7p1e174",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -79,13 +79,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 46,
-      "lastSeen": "2027-01-02T12:38:54.903Z"
+      "diskFreeGb": 44.8,
+      "lastSeen": "2027-01-02T12:48:47.518Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "phone-code-main-55f065b7",
+      "currentJobId": "composed35live092mounta23p2e174",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -102,8 +102,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 363.8,
-      "lastSeen": "2027-01-02T12:38:56.542Z"
+      "diskFreeGb": 356.2,
+      "lastSeen": "2027-01-02T12:48:55.333Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -159,56 +159,39 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 20.3,
-      "lastSeen": "2027-01-02T12:38:41.269Z"
+      "diskFreeGb": 20.4,
+      "lastSeen": "2027-01-02T12:49:18.858Z"
     }
   ],
   "running": [
     {
-      "id": "phone-code-main-55f065b7",
-      "project": "peloton",
-      "machine": "p1-gpu-2"
-    },
-    {
-      "id": "dutchcpu158kickrcd347staticr3",
-      "project": "tinytour",
-      "machine": "kickr"
-    },
-    {
-      "id": "farmtrackmain20i5e174live092",
+      "id": "composed35live092mountc29i5e174",
       "project": "tinytour",
       "machine": "i5-hub"
     },
     {
-      "id": "piccosttta1e174r6",
+      "id": "composed35live092mountb26kickre174",
+      "project": "tinytour",
+      "machine": "kickr"
+    },
+    {
+      "id": "composed35live092native7p1e174",
       "project": "tinytour",
       "machine": "p1-gpu-1"
     }
   ],
   "waiting": [
     {
-      "id": "phone-code-pilot-ae6d7be9",
+      "id": "phone-code-hotfix20-ae6d7be9",
       "project": "peloton",
       "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with phone-code-main-55f065b7; other machines will not take it"
-    },
-    {
-      "id": "composed35live092native7p1e174",
-      "project": "tinytour",
-      "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with piccosttta1e174r6; other machines will not take it"
-    },
-    {
-      "id": "composed35live092mounta23p2e174",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with phone-code-main-55f065b7; other machines will not take it"
+      "reason": "Pinned to p1-gpu-2, which is busy with composed35live092mounta23p2e174; other machines will not take it"
     },
     {
       "id": "piccosttta1e174r7",
       "project": "tinytour",
       "target": "p1-gpu-1",
-      "reason": "Pinned to p1-gpu-1, which is busy with piccosttta1e174r6; other machines will not take it"
+      "reason": "Pinned to p1-gpu-1, which is busy with composed35live092native7p1e174; other machines will not take it"
     },
     {
       "id": "picmatvwb1e174r1",
