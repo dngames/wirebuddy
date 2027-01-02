@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T13:49:09.385Z",
-  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 6 queued",
+  "generatedAt": "2027-01-02T13:59:22.499Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 5 queued",
   "machines": [
     {
       "id": "i5-hub",
@@ -27,7 +27,7 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-02T13:49:07.895Z"
+      "lastSeen": "2027-01-02T13:59:18.652Z"
     },
     {
       "id": "kickr",
@@ -54,7 +54,7 @@
         "nvidia"
       ],
       "diskFreeGb": 96.9,
-      "lastSeen": "2027-01-02T13:49:05.633Z"
+      "lastSeen": "2027-01-02T13:59:21.344Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,12 +80,12 @@
         "nvidia"
       ],
       "diskFreeGb": 45.4,
-      "lastSeen": "2027-01-02T13:49:08.518Z"
+      "lastSeen": "2027-01-02T13:59:13.904Z"
     },
     {
       "id": "p1-gpu-2",
       "mode": "full",
-      "currentJobId": "q60-083faeb7-linux-parallel-r1",
+      "currentJobId": "b1416cd347stock39cand42cpu",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 356.1,
-      "lastSeen": "2027-01-02T13:49:04.704Z"
+      "lastSeen": "2027-01-02T13:59:21.101Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -159,13 +159,13 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 21.1,
-      "lastSeen": "2027-01-02T13:49:03.353Z"
+      "diskFreeGb": 20.9,
+      "lastSeen": "2027-01-02T13:59:08.179Z"
     }
   ],
   "running": [
     {
-      "id": "q60-083faeb7-linux-parallel-r1",
+      "id": "b1416cd347stock39cand42cpu",
       "project": "tinytour",
       "machine": "p1-gpu-2"
     },
@@ -191,12 +191,6 @@
       "project": "tinytour",
       "target": "kickr",
       "reason": "Pinned to kickr, which is busy with v0930-units-bb9d50cc-kickr-e174-r1; other machines will not take it"
-    },
-    {
-      "id": "b1416cd347stock39cand42cpu",
-      "project": "tinytour",
-      "target": "p1-gpu-2",
-      "reason": "Pinned to p1-gpu-2, which is busy with q60-083faeb7-linux-parallel-r1; other machines will not take it"
     },
     {
       "id": "piccosttta1e174r9",
