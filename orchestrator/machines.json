@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-02T00:50:57.280Z",
-  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 4 running, 2 queued",
+  "generatedAt": "2027-01-02T01:01:11.007Z",
+  "summary": "5/6 online (i5-hub, kickr, p1-gpu-1, p1-gpu-2, win-dev), 3 running, 1 queued",
   "machines": [
     {
       "id": "i5-hub",
       "mode": "full",
-      "currentJobId": "v0920-preflight-46e6beb4-i5-e173-r1",
-      "activeHeavy": 1,
+      "currentJobId": null,
+      "activeHeavy": 0,
       "activeLight": 0,
       "capabilities": [
         "baker",
@@ -27,12 +27,12 @@
         "nvidia"
       ],
       "diskFreeGb": 34,
-      "lastSeen": "2027-01-02T00:50:52.989Z"
+      "lastSeen": "2027-01-02T01:00:57.980Z"
     },
     {
       "id": "kickr",
       "mode": "full",
-      "currentJobId": "v0920-static-stage-7dfb0bca-kickr-e173-r1",
+      "currentJobId": "t92lock",
       "activeHeavy": 1,
       "activeLight": 0,
       "capabilities": [
@@ -53,8 +53,8 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 101,
-      "lastSeen": "2027-01-02T00:50:05.360Z"
+      "diskFreeGb": 105.8,
+      "lastSeen": "2027-01-02T01:00:02.346Z"
     },
     {
       "id": "p1-gpu-1",
@@ -80,7 +80,7 @@
         "nvidia"
       ],
       "diskFreeGb": 50.5,
-      "lastSeen": "2027-01-02T00:50:09.995Z"
+      "lastSeen": "2027-01-02T01:00:54.912Z"
     },
     {
       "id": "p1-gpu-2",
@@ -103,7 +103,7 @@
         "nvidia"
       ],
       "diskFreeGb": 373.2,
-      "lastSeen": "2027-01-02T00:50:38.029Z"
+      "lastSeen": "2027-01-02T01:01:10.347Z"
     },
     {
       "id": "thinkcentre-i5",
@@ -159,15 +159,15 @@
       "gpuAdapters": [
         "nvidia"
       ],
-      "diskFreeGb": 51.2,
-      "lastSeen": "2027-01-02T00:50:54.455Z"
+      "diskFreeGb": 51.1,
+      "lastSeen": "2027-01-02T01:01:10.374Z"
     }
   ],
   "running": [
     {
-      "id": "v0920-preflight-46e6beb4-i5-e173-r1",
+      "id": "t92lock",
       "project": "tinytour",
-      "machine": "i5-hub"
+      "machine": "kickr"
     },
     {
       "id": "v0920-bench-7dfb0bca-win-dev-e173-r1",
@@ -178,20 +178,9 @@
       "id": "v0920-independent-units-7dfb0bca-p1-gpu-1-e173-r1",
       "project": "tinytour",
       "machine": "p1-gpu-1"
-    },
-    {
-      "id": "v0920-static-stage-7dfb0bca-kickr-e173-r1",
-      "project": "tinytour",
-      "machine": "kickr"
     }
   ],
   "waiting": [
-    {
-      "id": "t92lock",
-      "project": "tinytour",
-      "target": "kickr",
-      "reason": "Pinned to kickr, which is busy with v0920-static-stage-7dfb0bca-kickr-e173-r1; other machines will not take it"
-    },
     {
       "id": "b1503t241e172r1",
       "project": "tinytour",
